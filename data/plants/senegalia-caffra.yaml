@@ -1,0 +1,163 @@
+id: ''
+botanical_name: Senegalia caffra
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/3/Plant/Acacia-caffra
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Acacia caffra (=Senegalia caffra) is a very hardy, deciduous, drought resistant, graceful…”.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Senegalia caffra
+  synonyms: Acacia caffra
+  family: Fabaceae
+  common_en: Common Hook Thorn; Cat Thorn
+  common_af: Gewone Haakdoring; katdoring
+  common_other: Umtholo (Zulu); Motholo (N. Sotho); Mbvhinya-xihloka (Tsonga); Morutlhare (Tswana); Muvunda-mbado
+    (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained
+  height_min: 3.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: White, Cream
+  flowering_months: Sep, Oct, Nov
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia caffra
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia caffra
+  family:
+  - src: rh
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Gewone Haakdoring, katdoring; Common Hook Thorn, Cat Thorn; Morutlhare;
+      Muvunda-mbado; Umtholo; Motholo; Mbvhinya-xihloka'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal, Free State,
+      Eastern Cape, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Woodland, wooded grassland and along rivers and streams
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 3 to 8 m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Acacia caffra (=Senegalia caffra) is a very hardy, deciduous, drought resistant, graceful tree
+      with feathery foliage that gives the tree a weeping shape.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The flowers buzz with the insect life around them.
+  thorns:
+  - src: rh
+    basis: stated
+    quote: It has a few scattered small hook thorns and fissured, flaking bark which attract Woodpeckers.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/3/Plant/Acacia-caffra'

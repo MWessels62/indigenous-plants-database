@@ -1,0 +1,188 @@
+id: ''
+botanical_name: Searsia lancea
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea
+notes:
+- 'Drought: sources differ (RH → Medium; RH → Low); conservative value Low used. RH tags disagree with
+  each other (Drought Hardy, Needs Watering); RH description says “Searsia (=Rhus) lancea is a very hardy,
+  evergreen, drought resistant tree with a graceful…” – review. RH ''Drought Hardy'' read as Medium (RH
+  does not define its scale).'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “Searsia (=Rhus) lancea is a very hardy, evergreen, drought resistant tree with a graceful…”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Searsia lancea
+  synonyms: Rhus lancea
+  family: Anacardiaceae
+  common_en: Karee
+  common_af: Karee
+  common_other: Umhlakotshane (Zulu); Mošabêlê (Tswana); Mushakaladza (Venda)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy, Clay, Adaptable
+  height_min: Unknown
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature
+  flower_colour: Yellow
+  flowering_months: Jun, Jul, Aug, Sep
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia lancea
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Rhus lancea
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ANACARDIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Karee; Karee; Mushakaladza; Mošabêlê; Umhlakotshane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Free State, Mpumalanga, KwaZulu Natal,
+      Eastern Cape, Western Cape, Northern Cape Habitat:Wooded Grassland,…'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: stated
+    quote: Plant in sun or semi-shade in virtually any soil type.
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size up to 8m
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Searsia (=Rhus) lancea is a very hardy, evergreen, drought resistant tree with a graceful,
+      weeping form.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id003
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id003
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug, Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Wildlife garden plant: The flowers attract insects and are followed by edible fruit that attract
+      birds to the garden.'
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  birds:
+  - src: rh
+    basis: stated
+    quote: The inconspicuous yellow-green flowers (male and female flowers on separate plants, therefore
+      only female plants bear fruit) from June to September attract ins…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea'

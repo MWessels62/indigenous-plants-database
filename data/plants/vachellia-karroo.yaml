@@ -1,0 +1,169 @@
+id: ''
+botanical_name: Vachellia karroo
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/6/Plant/Acacia-karroo
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+derived_fields:
+- biomes
+values:
+  botanical_name: Vachellia karroo
+  synonyms: Acacia karroo
+  family: Fabaceae
+  common_en: Sweet Thorn
+  common_af: Soetdoring
+  common_other: Umunga (Zulu); Mooka (Tswana); Muunga (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna, Desert
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  height_min: 4.0
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia karroo
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia karroo
+  family:
+  - src: rh
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Soetdoring; Sweet Thorn; Muunga; Mooka; Umunga'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal, Free State,
+      Northern Cape, Eastern Cape, Western Cape Biome:Grassland, Savanna,…'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Wide range of conditions from almost desert-like in the Karoo to grassland and savannah.
+  - src: rh
+    basis: derived
+    quote: Wide range of conditions from almost desert-like in the Karoo to grassland and savannah.
+  - src: rh
+    basis: derived
+    quote: Wide range of conditions from almost desert-like in the Karoo to grassland and savannah.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: 4 to 15m'
+  height_max:
+  - *id002
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It is a host to various butterflies and attracts a multitude of insects and therefore also
+      attracts many birds.
+  butterfly_host:
+  - &id003
+    src: rh
+    basis: stated
+    quote: It is a host to various butterflies and attracts a multitude of insects and therefore also
+      attracts many birds.
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id003
+  - *id004
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/6/Plant/Acacia-karroo'

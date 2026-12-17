@@ -1,0 +1,176 @@
+id: ''
+botanical_name: Leonotis leonurus
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Maintenance derived: “Plant in sun or semi-shade and cut back severely after flowering for best results
+  and mas…”.'
+derived_fields:
+- biomes
+- maintenance
+- water
+values:
+  botanical_name: Leonotis leonurus
+  synonyms: ''
+  family: Lamiaceae
+  common_en: Wild Dagga
+  common_af: Wildedagga
+  common_other: umcwili (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Screen
+  flower_colour: Orange
+  flowering_months: Feb, Mar, Apr, Jun, Jul
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Leonotis leonurus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Dagga; Wildedagga; umcwili'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape, Western Cape Biome:Grassland'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Grassland
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size Up to 2m
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, Jun, Jul'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: An important food and nectar plant for sunbirds, bees and butterflies during autumn and winter.
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The Bush Bronze butterfly (Cacyreus lingeus) uses Leonotis leonurus
+      as one of its larval food plants.'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  - *id006
+  birds:
+  - src: rh
+    basis: stated
+    quote: An important food and nectar plant for sunbirds, bees and butterflies during autumn and winter.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Plant in sun or semi-shade and cut back severely after flowering for best results and mass
+      flowering the next season.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus'

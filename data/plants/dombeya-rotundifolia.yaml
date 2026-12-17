@@ -1,0 +1,169 @@
+id: ''
+botanical_name: Dombeya rotundifolia
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/43/Plant/Dombeya-rotundifolia
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Dombeya rotundifolia is a very hardy, deciduous, drought and fire resistant, upright
+  tree.”.'
+derived_fields:
+- shape
+values:
+  botanical_name: Dombeya rotundifolia
+  synonyms: ''
+  family: Sterculiaceae
+  common_en: Common Wild Pear
+  common_af: Gewonedrolpeer
+  common_other: Unhliziyonkulu (Zulu); Mokgoba (N. Sotho); Molobare (Tswana); Tshiluvhari (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  height_min: 3.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White
+  flowering_months: Jul, Aug, Sep
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Ragged Skipper (Caprona pillaana)
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dombeya rotundifolia
+  family:
+  - src: rh
+    basis: stated
+    quote: Family STERCULIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Common Wild Pear; Gewonedrolpeer; Tshiluvhari; Molobare; Unhliziyonkulu;
+      Mokgoba'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal Biome:Grassland
+      Natural Habitat: Bushveld, rocky outcrops and grassland. Often a…'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size 3 to 5m
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Dombeya rotundifolia is a very hardy, deciduous, drought and fire resistant, upright tree.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It is a good bird, insect and butterfly tree.
+  butterfly_host:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The Wild Pear is a host plant to the larval stage of the Ragged Skipper
+      (Caprona pillaana) butterfly, as well as the larvae of several moth species.'
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id003
+  - *id004
+  invasive_roots:
+  - src: rh
+    basis: stated
+    quote: It has a non-aggressive root system which makes it an ideal tree for a small garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/43/Plant/Dombeya-rotundifolia'

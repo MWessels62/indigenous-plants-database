@@ -1,0 +1,150 @@
+id: ''
+botanical_name: Bulbine frutescens
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/532/Plant/Bulbine-frutescens
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Bulbine frutescens is a very hardy, evergreen, vigorous, spreading, succulent shrublet
+  or…”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Bulbine frutescens
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Stalked bulbine; snake flower; cat's tail; burn jelly plant
+  common_af: Balsem kopieva; geelkatstert
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, Free State, KwaZulu-Natal, Eastern Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained
+  height_min: 0.3
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bulbine frutescens
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Balsem kopieva, geelkatstert; Stalked bulbine, snake flower, cat''s tail,
+      burn jelly plant'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, KwaZulu Natal, Free State, Northern Cape, Eastern Cape, Western Cape
+      Habitat:Rocky grassland, Succulent rich thickets'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 30 to 50 cm'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Bulbine frutescens is a very hardy, evergreen, vigorous, spreading, succulent shrublet or groundcover
+      with grey-green, smooth, short, succulent, quill-like lea…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Throughout the year it bears spikes of pretty, star-shaped, yellow or orange flowers that attract
+      insects.They also make good cut flowers.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/532/Plant/Bulbine-frutescens'

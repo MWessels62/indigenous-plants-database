@@ -1,0 +1,140 @@
+id: ''
+botanical_name: Eragrostis curvula
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/377/Plant/Eragrostis-curvula
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Eragrostis curvula is a hardy, densely tufted, densely leafy, robust but graceful grass
+  w…”.'
+derived_fields:
+- shape
+values:
+  botanical_name: Eragrostis curvula
+  synonyms: ''
+  family: Poaceae
+  common_en: Weeping Love Grass
+  common_af: Oulandsgras
+  common_other: umsingisane (Zulu)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  height_min: 0.4
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Brown
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Aug, Sep, Oct, Nov, Dec
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eragrostis curvula
+  family:
+  - src: rh
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Weeping Love Grass; Oulandsgras; umsingisane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
+      Cape, Eastern Cape, Western Cape Biome:Grassland Habitat:Grassland,…'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 40cm to 1m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Eragrostis curvula is a hardy, densely tufted, densely leafy, robust but graceful grass with
+      a graceful, weeping habit.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Aug, Sep, Oct, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: An attractive garden subject that will encourage seed-eating birds to visit the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/377/Plant/Eragrostis-curvula'

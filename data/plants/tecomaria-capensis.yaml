@@ -1,0 +1,180 @@
+id: ''
+botanical_name: Tecomaria capensis
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/200/Plant/Tecomaria-capensis
+notes:
+- 'Shape derived: “Tecomaria capensis is a hardy, evergreen, fast growing, colourful, rambling shrub has
+  att…”.'
+derived_fields:
+- shape
+values:
+  botanical_name: Tecomaria capensis
+  synonyms: Tecoma capensis
+  family: Bignoniaceae
+  common_en: Cape-honeysuckle; tecomaria
+  common_af: Kaapse kanferfoelie; trompetters
+  common_other: lungana (Zulu); incwincwi (Zulu); uchacha (Zulu); udodo (Zulu); ugcangca (Zulu); imunyane
+    (Zulu); molaka (Sesotho); malangula (Swazi); mpashile (Venda); umsilingi (Xhosa); icakatha (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Screen
+  garden_uses: Screen
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tecomaria capensis
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Tecoma capensis
+  family:
+  - src: rh
+    basis: stated
+    quote: Family BIGNONIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cape-honeysuckle, tecomaria; Kaapse kanferfoelie, trompetters; mpashile;
+      lungana, incwincwi, uchacha, udodo, ugcangca, imunyane; umsilingi, icakatha; malangula; molaka'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size Up to 3m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Tecomaria capensis is a hardy, evergreen, fast growing, colourful, rambling shrub has attractive,
+      bright green foliage.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id006
+    src: rh
+    basis: stated
+    quote: This plant can be trained into a standard, used as a screening plant, clipped into a formal
+      hedge or simply used as a beautiful shrub.
+  hedge_type:
+  - *id004
+  - *id005
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They attract sunbirds, other nectar feeding birds, bees and butterflies to the garden.
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Tecomaria capensis is a larval host plant for more than one species
+      of butterfly.'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  - *id008
+  birds:
+  - src: rh
+    basis: stated
+    quote: They attract sunbirds, other nectar feeding birds, bees and butterflies to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/200/Plant/Tecomaria-capensis'

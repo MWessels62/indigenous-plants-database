@@ -1,0 +1,156 @@
+id: ''
+botanical_name: Celtis africana
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/26/Plant/Celtis-africana
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+derived_fields:
+- water
+values:
+  botanical_name: Celtis africana
+  synonyms: ''
+  family: Ulmaceae
+  common_en: White Stinkwood
+  common_af: Witstinkhout
+  common_other: umvumvu (Zulu); mothibadifate (N. Sotho); mumvumvu (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Western Cape, Northern
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Loamy
+  height_min: 10.0
+  height_max: 30.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Yellow
+  flowering_months: Aug, Sep, Oct
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Celtis africana
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ULMACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: White Stinkwood; Witstinkhout; mothibadifate; mumvumvu; umvumvu'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, Free State, KwaZulu Natal,
+      Northern Cape, Western Cape, Eastern Cape Biome:Forest Habitat:Fore…'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 10 to 30m
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It is a host plant to butterflies and moths and many birds relish the larvae of these creatures
+      as well as the small yellow berries that are produced prolifica…
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: It is a host plant to butterflies and moths and many birds relish the larvae of these creatures
+      as well as the small yellow berries that are produced prolifically in summer.
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  birds:
+  - src: rh
+    basis: stated
+    quote: It is a host plant to butterflies and moths and many birds relish the larvae of these creatures
+      as well as the small yellow berries that are produced prolifica…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/26/Plant/Celtis-africana'

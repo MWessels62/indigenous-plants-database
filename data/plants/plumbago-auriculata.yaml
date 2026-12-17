@@ -1,0 +1,215 @@
+id: ''
+botanical_name: Plumbago auriculata
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/178/Plant/Plumbago-auriculata-Blue
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “Water well in summer and less in winter to give it a resting period for best
+  results.”.'
+- 'Shape derived: “Plumbago auriculata blue is a hardy, scrambling, much branched, evergreen shrub.”.'
+- 'Maintenance derived: “Prune regularly to keep smaller and in shape as it can get quite wild.”.'
+derived_fields:
+- biomes
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Plumbago auriculata
+  synonyms: Plumbago capensis
+  family: Plumbaginaceae
+  common_en: Leadwort
+  common_af: Blousyselbos
+  common_other: umabophe (Zulu)
+  plant_type: Climber, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Groundcover, Screen, Container
+  flower_colour: Blue
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Common
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Plumbago auriculata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Plumbago capensis
+  family:
+  - src: rh
+    basis: stated
+    quote: Family PLUMBAGINACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Leadwort; Blousyselbos; umabophe'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, Mpumalanga, KwaZulu Natal, Free State, Eastern Cape, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Scrub, Thicket, Valley Bushveld
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: Water well in summer and less in winter to give it a resting period for best results.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size Up to 2m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Plumbago auriculata blue is a hardy, scrambling, much branched, evergreen shrub.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id006
+    src: rh
+    basis: stated
+    quote: A popular garden and hedging plant that is also suitable for covering banks.
+  hedge_type:
+  - *id004
+  - *id005
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It is an important butterfly host plant and attracts both butterflies and birds to the garden.
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: stated
+    quote: It is an important butterfly host plant and attracts both butterflies and birds to the garden.
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  - *id008
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune regularly to keep smaller and in shape as it can get quite wild.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/178/Plant/Plumbago-auriculata-Blue'
+  - src: rh
+    basis: stated
+    quote: A popular garden and hedging plant that is also suitable for covering banks.

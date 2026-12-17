@@ -1,0 +1,157 @@
+id: ''
+botanical_name: Themeda triandra
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/508/Plant/Themeda-triandra
+notes:
+- Biomes derived from habitat wording.
+- 'Shape derived: “Themeda triandra is a very hardy, evergreen, tall, tufted grass with foliage in many
+  shad…”.'
+- 'Maintenance derived: “As with most grasses they should be cut back once a year and if possible, burnt
+  once ever…”.'
+derived_fields:
+- biomes
+- maintenance
+- shape
+values:
+  botanical_name: Themeda triandra
+  synonyms: ''
+  family: Poaceae
+  common_en: red grass
+  common_af: rooigras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy, Wet / marshy
+  height_min: 0.5
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Themeda triandra
+  family:
+  - src: rh
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: rooigras; red grass'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, N. West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, N. Cape, E.
+      Cape, W. Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Climax grassland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size 0.5 to 1m
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Themeda triandra is a very hardy, evergreen, tall, tufted grass with foliage in many shades
+      of green that turn reddish when older.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
+  butterfly_host:
+  - &id003
+    src: rh
+    basis: stated
+    quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id003
+  - *id004
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: As with most grasses they should be cut back once a year and if possible, burnt once every
+      5 years.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/508/Plant/Themeda-triandra'

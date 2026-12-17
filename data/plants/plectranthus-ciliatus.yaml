@@ -1,0 +1,175 @@
+id: ''
+botanical_name: Plectranthus ciliatus
+confidence: Low
+last_updated: '2026-12-17'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/310/Plant/Plectranthus-ciliatus
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Maintenance derived: “Plant in a shady to semi-shade spot, in well-composted soil with adequate water
+  and prune…”.'
+derived_fields:
+- biomes
+- maintenance
+- water
+values:
+  botanical_name: Plectranthus ciliatus
+  synonyms: ''
+  family: Lamiaceae
+  common_en: White Wild Sage
+  common_af: Gespikkelde Muishondblaar
+  common_other: Umsuthuza (Zulu); Lephele-phele (Sesotho)
+  plant_type: Groundcover
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Tender
+  drought: Low
+  water: Medium
+  soil: Loamy
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Plectranthus ciliatus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Gespikkelde Muishondblaar; White Wild Sage; Umsuthuza; Lephele-phele'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Western Cape, Eastern Cape, KwaZulu Natal, Mpumalanga, Swaziland, Limpopo, Gauteng
+      Biome:Forest'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Evergreen Forest, Forest margin
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size Up to 60cm
+  height_max:
+  - *id002
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It has spikes of white or mauve flowers from September to May, that attract insects and butterflies
+      to the garden.
+  butterfly_host:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Plectranthus ciliatus is a host plant to a number of South African Butterfly
+      species: Bush Bronze, Mocker Blue, Eyed Pansy, Garden Inspector, the March Commodor and the African
+      Leaf Commodor Please…'
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id003
+  - *id004
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Plant in a shady to semi-shade spot, in well-composted soil with adequate water and prune back
+      lightly after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/310/Plant/Plectranthus-ciliatus'
