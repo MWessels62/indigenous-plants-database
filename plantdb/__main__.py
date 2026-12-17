@@ -3,6 +3,8 @@
   fetch <batch.yaml> [--sources rh,pza,redlist]
         Fetch and parse source pages for every species in a batch file.
         Saves structured facts to data/source_facts/<slug>.json (git-ignored).
+  add <batch.yaml> [--sources ...]
+        One step for new plants: fetch + build + check.
   build <batch.yaml>
         Build data/plants/<slug>.yaml records (values + evidence) from the
         fetched facts and any data/overrides/<slug>.yaml review overrides.
@@ -66,6 +68,12 @@ def cmd_build(args) -> int:
     return 0
 
 
+def cmd_add(args) -> int:
+    cmd_fetch(args)
+    cmd_build(args)
+    return cmd_check(args)
+
+
 def cmd_check(args) -> int:
     from .validate import run_checks
     report = run_checks()
@@ -87,6 +95,10 @@ def main(argv=None) -> int:
     f.add_argument("batch")
     f.add_argument("--sources", default="rh,pza,redlist")
     f.set_defaults(func=cmd_fetch)
+    a = sub.add_parser("add")
+    a.add_argument("batch")
+    a.add_argument("--sources", default="rh,pza,redlist")
+    a.set_defaults(func=cmd_add)
     b = sub.add_parser("build")
     b.add_argument("batch")
     b.set_defaults(func=cmd_build)
