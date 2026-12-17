@@ -1,0 +1,10 @@
+# Local caches and build output
+.cache/
+build/
+__pycache__/
+*.pyc
+
+# Secrets (none are needed with the Sheets connector, but never commit them)
+.env
+*service-account*.json
+*credentials*.json
