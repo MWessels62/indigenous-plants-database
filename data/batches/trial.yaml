@@ -1,0 +1,31 @@
+# Trial batch: ~20 well-known Joburg-suitable species.
+# name: accepted botanical name (SANBI); synonyms: other names to try when
+# matching source pages; redlist: candidate SANBI Red List page found by web
+# search (verified against the page's own species name before use).
+batch: trial
+species:
+  # Trees
+  - {name: Searsia lancea, synonyms: [Rhus lancea], redlist: "https://redlist.sanbi.org/species.php?species=5522-71"}
+  - {name: Senegalia caffra, synonyms: [Acacia caffra], redlist: "https://redlist.sanbi.org/species.php?species=15469-4"}
+  - {name: Vachellia karroo, synonyms: [Acacia karroo], redlist: "https://redlist.sanbi.org/species.php?species=15470-13"}
+  - {name: Combretum erythrophyllum, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=2039-19"}
+  - {name: Celtis africana, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=3436-1"}
+  - {name: Dombeya rotundifolia, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1847-15"}
+  # Shrubs
+  - {name: Aloe arborescens, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=2206-12"}
+  - {name: Leonotis leonurus, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1702-15"}
+  - {name: Plumbago auriculata, synonyms: [Plumbago capensis, Plumbago auriculata Blue], redlist: "https://redlist.sanbi.org/species.php?species=3567-1"}
+  - {name: Buddleja saligna, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1972-8"}
+  - {name: Tecomaria capensis, synonyms: [Tecoma capensis], redlist: "https://redlist.sanbi.org/species.php?species=718-1"}
+  # Groundcovers / perennials
+  - {name: Bulbine frutescens, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=2212-24"}
+  - {name: Dietes grandiflora, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1571-4"}
+  - {name: Agapanthus praecox, synonyms: [Agapanthus praecox Blue], redlist: "https://redlist.sanbi.org/genus.php?genus=481"}
+  - {name: Plectranthus ciliatus, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1671-15"}
+  # Grasses
+  - {name: Themeda triandra, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1214-1"}
+  - {name: Eragrostis curvula, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1367-27"}
+  # Bulbs
+  - {name: Crinum bulbispermum, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=2087-5"}
+  - {name: Eucomis autumnalis, synonyms: [], redlist: "https://redlist.sanbi.org/genus.php?genus=3790"}
+  - {name: Tulbaghia violacea, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=483-viov"}

@@ -158,8 +158,9 @@ COLUMNS: list[Column] = [
     Column("drought", "Drought tolerance", "Climate & site", "single",
            "Ability to survive dry periods once established.",
            lookup="high_med_low",
-           rule="'Drought Resistant' = High; 'Drought Hardy' = see Notes; "
-                "'Needs Watering' = Low. Conflicts: lower rating wins.",
+           rule="'Drought Resistant' = High; 'Drought Hardy' = Medium "
+                "(conservative: RH does not define its scale); 'Needs "
+                "Watering' = Low. Conflicts: lower rating wins.",
            required=True, width=120),
     Column("soil", "Soil preference", "Climate & site", "multi",
            "Soil types it does well in.", lookup="soil",
@@ -302,11 +303,13 @@ DICTIONARY_NOTES = [
                   "recorded in Notes."),
     ("Multi-select", "Multi-select cells hold values separated by a comma "
                      "and a space, e.g. 'Full sun, Partial shade'."),
-    ("Nursery availability", "Common = currently stocked by Random Harvest "
-                             "and described by a source as widely available "
-                             "or commonly grown; Specialist = stocked by an "
-                             "indigenous specialist nursery only; Rare = not "
-                             "found in Gauteng nursery listings checked."),
+    ("Nursery availability", "Common = listed by Random Harvest AND described "
+                             "by a source as popular, widely grown or readily "
+                             "available; Specialist = listed by Random Harvest "
+                             "(indigenous specialist nursery) only; Unknown = "
+                             "not found in the listings checked (absence is "
+                             "not proof of rarity). Rare is used only when a "
+                             "source says the plant is hard to obtain."),
     ("Pet toxicity", "Screening aid only, not veterinary advice. Absence "
                      "of a toxicity record does not mean a plant is safe."),
 ]

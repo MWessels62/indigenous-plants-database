@@ -8,3 +8,6 @@ __pycache__/
 .env
 *service-account*.json
 *credentials*.json
+
+# Extracted third-party source text (not redistributed)
+data/source_facts/

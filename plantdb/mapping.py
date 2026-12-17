@@ -1,0 +1,885 @@
+"""Turn parsed source facts into Sheet values, with evidence for each.
+
+Every value carries Evidence: which source, the exact words it came from,
+and whether it was
+  - "stated":  the source says it outright,
+  - "mapped":  a documented 1:1 vocabulary mapping (e.g. RH 'Frost Hardy'
+               -> Hardy; see the Data Dictionary), or
+  - "derived": worked out from a specific source sentence (Option B).
+Nothing comes from general knowledge. No evidence -> "Unknown".
+
+Conflicts between sources are resolved conservatively and noted.
+Manual review overrides live in data/overrides/<slug>.yaml and always win
+(each override must carry its own source quote).
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+
+from . import schema
+
+U = schema.UNKNOWN
+
+
+@dataclass
+class Evidence:
+    src: str            # rh | pza | redlist | batch
+    basis: str          # stated | mapped | derived
+    quote: str
+
+
+@dataclass
+class Field:
+    value: object = U
+    evidence: list[Evidence] = field(default_factory=list)
+    note: str = ""
+
+
+def _sentences(*texts: str) -> list[str]:
+    out = []
+    for t in texts:
+        if t:
+            out += [s.strip() for s in re.split(r"(?<=[.!?])\s+", t) if s.strip()]
+    return out
+
+
+def _find(pattern: str, sentences: list[str]) -> str | None:
+    rx = re.compile(pattern, re.I)
+    for s in sentences:
+        if rx.search(s):
+            return s
+    return None
+
+
+def _short(s: str, n: int = 160) -> str:
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if len(s) <= n else s[: n - 1] + "…"
+
+
+PROVINCE_NAMES = {
+    "gauteng": "Gauteng", "limpopo": "Limpopo", "mpumalanga": "Mpumalanga",
+    "north west": "North West", "north west province": "North West",
+    "northwest": "North West", "free state": "Free State",
+    "kwazulu natal": "KwaZulu-Natal", "kwazulu-natal": "KwaZulu-Natal",
+    "kzn": "KwaZulu-Natal", "eastern cape": "Eastern Cape",
+    "western cape": "Western Cape", "northern cape": "Northern Cape",
+}
+FROST_RANK = {"Tender": 0, "Moderate": 1, "Hardy": 2}
+LEVEL_RANK = {"Low": 0, "Medium": 1, "High": 2}
+GROWTH_RANK = {"Slow": 0, "Medium": 1, "Fast": 2}
+
+RH_FROST = {"Frost Hardy": "Hardy", "Very hardy": "Hardy",
+            "Fairly Hardy": "Moderate", "Protect when young": "Moderate",
+            "Susceptible to Frost": "Tender", "Delicate": "Tender"}
+RH_DROUGHT = {"Drought Resistant": "High", "Drought Hardy": "Medium",
+              "Needs Watering": "Low"}
+RH_GROWTH = {"Fast Growing": "Fast", "Moderate": "Medium",
+             "Slow Growing": "Slow"}
+RH_LEAF = {"Evergreen": "Evergreen", "Deciduous": "Deciduous",
+           "Semi-Deciduous": "Semi-deciduous",
+           "Variably deciduous": "Semi-deciduous"}
+RH_SUN = {"Sun - Full": "Full sun", "Sun - Morning": "Full sun",
+          "Sun - Afternoon": "Full sun", "Hot afternoon sun": "Full sun",
+          "Semi-shade": "Partial shade", "Shade - Light": "Partial shade",
+          "Under deciduous trees": "Partial shade",
+          "Shade": "Shade", "Shade - Deep": "Shade"}
+PZA_SUN = {"full sun": "Full sun", "sun": "Full sun",
+           "semi shade": "Partial shade", "semi-shade": "Partial shade",
+           "half shade": "Partial shade", "morning sun (semi shade)": "Partial shade",
+           "afternoon sun (semi shade)": "Partial shade",
+           "partial shade": "Partial shade", "shade": "Shade",
+           "full shade": "Shade", "deep shade": "Shade"}
+RH_SOIL = {"Clay Soil": "Clay", "Loamy - Compost rich Soil": "Loamy",
+           "Sandy Soil": "Sandy", "Well-drained": "Well-drained"}
+PZA_SOIL = {"sandy": "Sandy", "loam": "Loamy", "clay": "Clay"}
+RH_TYPE = {"Tree - Large": "Tree", "Tree - Medium": "Tree",
+           "Tree - Small": "Tree", "Shrub - Large": "Shrub",
+           "Shrub - Medium": "Shrub", "Shrub - Small": "Shrub",
+           "Succulents": "Succulent", "Grasses": "Grass",
+           "Bulbs and Rhizomes": "Bulb", "Climbers": "Climber"}
+PZA_TYPE = {"tree": "Tree", "shrub": "Shrub", "succulent": "Succulent",
+            "grass": "Grass", "bulb": "Bulb", "climber": "Climber",
+            "groundcover": "Groundcover", "perennial": "Perennial",
+            "herbaceous perennial": "Perennial", "geophyte": "Bulb"}
+RH_USE = {"Groundcover": "Groundcover", "Container Plant": "Container",
+          "Specimen": "Feature", "Form Plant": "Feature",
+          "Rockeries and retaining walls": "Rockery",
+          "Retaining wall blocks": "Rockery",
+          "Screen plant - large": "Screen", "Screen plant - medium": "Screen",
+          "Screen plant - small": "Screen", "Hedge": "Screen",
+          "Hedge - clipped": "Screen", "Wind Barrier": "Screen"}
+RH_GARDEN_TYPE_USE = {"Wetland and Marsh Gardens": "Pond edge"}
+PZA_FEATURE_USE = {"Feature plant": "Feature", "Hedge/screen": "Screen",
+                   "Container plant": "Container", "Groundcover": "Groundcover",
+                   "Pot plant": "Container"}
+COLOURS = ["White", "Cream", "Yellow", "Orange", "Red", "Pink", "Purple",
+           "Blue", "Green", "Brown"]
+PZA_COLOUR = {"mauve": "Purple", "lilac": "Purple", "violet": "Purple",
+              "purple": "Purple"}
+SEASON_MONTHS = {"spring": ["Sep", "Oct", "Nov"], "summer": ["Dec", "Jan", "Feb"],
+                 "autumn": ["Mar", "Apr", "May"], "winter": ["Jun", "Jul", "Aug"]}
+BIOME_WORDS = [(r"\bsavann?ah?\b|\bbushveld\b", "Savanna"),
+               (r"\bgrassland", "Grassland"), (r"\bforests?\b", "Forest"),
+               (r"\bfynbos\b", "Fynbos"), (r"\bsucculent karoo\b", "Succulent Karoo"),
+               (r"\bnama[- ]karoo\b", "Nama-Karoo"),
+               (r"\balbany thicket\b", "Albany Thicket"),
+               (r"\bindian ocean coastal belt\b", "Indian Ocean Coastal Belt"),
+               (r"\bdesert\b", "Desert")]
+
+
+def _months_sorted(ms):
+    return [m for m in schema.MONTHS if m in set(ms)]
+
+
+def _join(vals):
+    return schema.MULTI_SEP.join(vals)
+
+
+class Builder:
+    """Builds one plant record from its facts."""
+
+    def __init__(self, facts: dict, batch_entry: dict):
+        self.name = batch_entry["name"]
+        self.synonyms = batch_entry.get("synonyms", [])
+        self.rh = facts.get("random_harvest") or {}
+        self.pza = facts.get("pza") or {}
+        self.rl = facts.get("redlist") or {}
+        self.fields: dict[str, Field] = {}
+        self.notes: list[str] = []
+        sec = self.pza.get("sections", {}) if self.pza else {}
+        self.pza_text = " ".join(sec.get(k, "") for k in
+                                 ("introduction", "description", "distribution",
+                                  "ecology", "growing", "uses", "conservation"))
+        self.pza_sent = _sentences(self.pza_text)
+        self.rh_sent = _sentences(self.rh.get("description", ""),
+                                  self.rh.get("wildlife", ""),
+                                  self.rh.get("uses", ""))
+        self.rh_attr = self.rh.get("attributes", {}) if self.rh else {}
+
+    # -- helpers --------------------------------------------------------------
+    def set(self, key, value, *evidence, note=""):
+        self.fields[key] = Field(value, list(evidence), note)
+
+    def rh_ev(self, quote, basis="mapped"):
+        return Evidence("rh", basis, _short(quote))
+
+    def pza_ev(self, quote, basis="stated"):
+        return Evidence("pza", basis, _short(quote))
+
+    def text_rule(self, key_pattern, value, basis="derived"):
+        """First matching sentence in PZA then RH -> (value, evidence)."""
+        s = _find(key_pattern, self.pza_sent)
+        if s:
+            return value, self.pza_ev(s, basis)
+        s = _find(key_pattern, self.rh_sent)
+        if s:
+            return value, self.rh_ev(s, basis)
+        return None, None
+
+    # -- fields ---------------------------------------------------------------
+    def build(self) -> dict[str, Field]:
+        b = self
+        b.set("botanical_name", b.name, Evidence("batch", "stated", b.name))
+        b._synonyms()
+        b._family()
+        b._common_names()
+        b._plant_type()
+        b._leaf_habit()
+        b._provinces()
+        b._biomes()
+        b._highveld()
+        b._sun()
+        b._frost()
+        b._drought()
+        b._water()
+        b._soil()
+        b._size()
+        b._shape()
+        b._growth()
+        b._hedge()
+        b._garden_uses()
+        b._flowers()
+        b._wildlife()
+        b._safety()
+        b._nursery()
+        b._conservation()
+        return b.fields
+
+    def _synonyms(self):
+        syns = [s for s in self.synonyms if s.lower() != self.name.lower()
+                and not s.endswith((" Blue", " White", " Yellow"))]
+        m = re.search(r"\(=\s*([A-Z][a-z]+ [a-z-]+)\s*\)", self.rh.get("description", ""))
+        if m and m.group(1) != self.name and m.group(1) not in syns:
+            syns.append(m.group(1))
+        for alt in (self.rh.get("matched_name"), self.pza.get("matched_name")):
+            if alt and alt != self.name and alt not in syns and \
+                    not alt.endswith((" Blue", " White", " Yellow")):
+                syns.append(alt)
+        self.set("synonyms", "; ".join(syns),
+                 *(Evidence("batch", "stated", s) for s in syns))
+
+    def _family(self):
+        fam = (self.pza.get("family") or "").strip()
+        if fam:
+            self.set("family", fam, self.pza_ev("Family: " + fam))
+        elif self.rh.get("family"):
+            f = self.rh["family"].capitalize()
+            self.set("family", f, self.rh_ev("Family " + self.rh["family"], "stated"))
+        else:
+            self.set("family", U)
+
+    def _common_names(self):
+        by_lang: dict[str, list[str]] = {}
+        ev = []
+        # PZA: "krantz aloe (English), kransaalwyn (Afrikaans), ..."
+        cn = self.pza.get("common_names", "")
+        for part in re.findall(r"([^,()]+?)\s*\(([^)]+)\)", cn):
+            names, lang = part[0].strip(), part[1].strip().lower()
+            for n in re.split(r"\s+or\s+|;", names):
+                if n.strip():
+                    by_lang.setdefault(lang, []).append(n.strip())
+        if cn:
+            ev.append(self.pza_ev("Common names: " + cn))
+        for lang, names in (self.rh.get("common_names") or {}).items():
+            for n in re.split(r",|;", names):
+                if n.strip():
+                    by_lang.setdefault(lang.lower(), []).append(n.strip())
+        if self.rh.get("common_names"):
+            rh_names = "; ".join(v for v in self.rh["common_names"].values() if v)
+            # Not shortened: the spot-check verifies each listed name on the RH page.
+            ev.append(Evidence("rh", "stated", "Common Names block: " + rh_names))
+
+        def uniq(xs):
+            seen, out = set(), []
+            for x in xs:
+                k = x.lower()
+                if k not in seen:
+                    seen.add(k)
+                    out.append(x)
+            return out
+
+        en = uniq(by_lang.pop("english", []))
+        af = uniq(by_lang.pop("afrikaans", []))
+        others = []
+        order = ["zulu", "isizulu"] + sorted(by_lang)
+        for lang in dict.fromkeys(order):
+            for n in uniq(by_lang.get(lang, [])):
+                others.append(f"{n} ({lang.title()})")
+        for key, val in (("common_en", "; ".join(en)), ("common_af", "; ".join(af)),
+                         ("common_other", "; ".join(uniq(others)))):
+            if val:
+                self.set(key, val, *ev)
+            else:
+                self.set(key, U)
+
+    def _plant_type(self):
+        vals, ev = [], []
+        for t in self.rh_attr.get("Plant Type", []):
+            v = RH_TYPE.get(t)
+            if t == "Groundcovers and Perennials":
+                v = None  # resolved from PZA type / garden uses below
+                if "Groundcover" in self.rh_attr.get("Garden Uses", []):
+                    v = "Groundcover"
+            if v and v not in vals:
+                vals.append(v)
+                ev.append(self.rh_ev("Plant Type: " + t))
+        for t in self.pza.get("attributes", {}).get("Plant Type", []):
+            v = PZA_TYPE.get(t.lower())
+            if v and v not in vals:
+                vals.append(v)
+                ev.append(self.pza_ev("Plant Type: " + t))
+        if not vals and "Groundcovers and Perennials" in self.rh_attr.get("Plant Type", []):
+            vals = ["Perennial"]
+            ev.append(self.rh_ev("Plant Type: Groundcovers and Perennials", "derived"))
+        self.set("plant_type", _join(vals[:2]) if vals else U, *ev[:2],
+                 note="" if len(vals) <= 2 else f"Other types per sources: {', '.join(vals[2:])}")
+
+    def _leaf_habit(self):
+        rh = self.rh_attr.get("Evergreen or Deciduous", [])
+        if rh and RH_LEAF.get(rh[0]):
+            self.set("leaf_habit", RH_LEAF[rh[0]], self.rh_ev("Evergreen or Deciduous: " + rh[0]))
+            return
+        for pat, val in ((r"semi-deciduous|semi deciduous", "Semi-deciduous"),
+                         (r"\bdeciduous\b", "Deciduous"), (r"\bevergreen\b", "Evergreen")):
+            v, e = self.text_rule(pat, val, "stated")
+            if v:
+                self.set("leaf_habit", v, e)
+                return
+        self.set("leaf_habit", U)
+
+    def _provinces(self):
+        found, ev = [], []
+        def add(raw, src_ev):
+            p = PROVINCE_NAMES.get(raw.strip().lower().rstrip("."))
+            if p and p not in found:
+                found.append(p)
+            return p
+        for d in self.rh.get("distribution", []):
+            add(d, None)
+        if self.rh.get("distribution"):
+            ev.append(self.rh_ev("Distribution: " + ", ".join(self.rh["distribution"]), "stated"))
+        for d in self.pza.get("attributes", {}).get("SA Distribution", []):
+            add(d, None)
+        if self.pza.get("attributes", {}).get("SA Distribution"):
+            ev.append(self.pza_ev("SA Distribution: " + ", ".join(
+                self.pza["attributes"]["SA Distribution"])))
+        if self.rl.get("provinces"):
+            for d in self.rl["provinces"].split(","):
+                add(d, None)
+            ev.append(Evidence("redlist", "stated", "Provincial distribution: " + self.rl["provinces"]))
+        order = [p for p in schema.LOOKUPS["province"] if p in found]
+        self.set("provinces", _join(order) if order else U, *ev)
+
+    def _biomes(self):
+        found, ev = [], []
+        rl_text = " ".join(self.rl.get(k, "") for k in ("major_habitats", "habitat"))
+        for pat, biome in BIOME_WORDS:
+            if re.search(pat, rl_text, re.I) and biome not in found:
+                found.append(biome)
+        if found:
+            ev.append(Evidence("redlist", "stated", _short(rl_text)))
+        else:
+            sources = [("pza", self.pza.get("sections", {}).get("distribution", "")),
+                       ("rh", self.rh.get("natural_habitat", ""))]
+            for src, text in sources:
+                for pat, biome in BIOME_WORDS:
+                    s = _find(pat, _sentences(text))
+                    if s and biome not in found:
+                        found.append(biome)
+                        ev.append(Evidence(src, "derived", _short(s)))
+        order = [b for b in schema.LOOKUPS["biome"] if b in found]
+        self.set("biomes", _join(order) if order else U, *ev,
+                 note="" if not found or ev[0].src == "redlist" else
+                 "Biomes derived from habitat wording.")
+
+    def _highveld(self):
+        uses = self.rh_attr.get("Garden Uses", [])
+        if "Local to Gauteng" in uses:
+            self.set("highveld_native", "Y", self.rh_ev("Garden Uses: Local to Gauteng"))
+            return
+        prov = self.fields["provinces"].value
+        if prov != U:
+            if "Gauteng" in prov:
+                self.set("highveld_native", "Y", *self.fields["provinces"].evidence,
+                         note="")
+            else:
+                self.set("highveld_native", "N", *self.fields["provinces"].evidence)
+            return
+        self.set("highveld_native", U)
+
+    def _sun(self):
+        vals, ev = [], []
+        for p in self.rh_attr.get("Position", []):
+            v = RH_SUN.get(p)
+            if v and v not in vals:
+                vals.append(v)
+            if v:
+                ev.append(self.rh_ev("Position: " + p))
+        for a in self.pza.get("attributes", {}).get("Aspect", []):
+            v = PZA_SUN.get(a.lower())
+            if v and v not in vals:
+                vals.append(v)
+            if v:
+                ev.append(self.pza_ev("Aspect: " + a, "mapped"))
+        order = [s for s in schema.LOOKUPS["sun"] if s in vals]
+        self.set("sun", _join(order) if order else U, *ev)
+
+    def _frost(self):
+        cands = []
+        for h in self.rh_attr.get("Hardiness - Frost", []):
+            if h in RH_FROST:
+                cands.append((RH_FROST[h], self.rh_ev("Hardiness - Frost: " + h)))
+        for s in _sentences(self.pza_text):
+            if "frost" not in s.lower() or re.search(
+                    r"seedling|cutting|sow|germinat|frost[- ]free|zone", s, re.I):
+                continue
+            neg = re.search(r"\b(?:not|cannot|can't|won't|doesn't|unable to)\b[^.,;]{0,25}"
+                            r"(?:tolerat|withstand|surviv|resist|hardy)[^.,;]{0,20}?"
+                            r"(severe |heavy |hard |sharp )?frost", s, re.I)
+            if neg:
+                # "will not tolerate severe frost" -> Moderate; "does not tolerate frost" -> Tender
+                cands.append(("Moderate" if neg.group(1) else "Tender", self.pza_ev(s, "mapped")))
+            elif re.search(r"frost[- ]?tender|frost[- ]sensitive|sensitive to frost|"
+                           r"susceptible to frost|killed by frost|damaged by frost", s, re.I):
+                cands.append(("Tender", self.pza_ev(s, "mapped")))
+            elif re.search(r"(?:moderate|light|mild|some) frost|sensitive to (?:severe|heavy|hard) frost|"
+                           r"protect(?:ed)? (?:it )?(?:from|against) (?:severe|heavy|hard) frost", s, re.I):
+                cands.append(("Moderate", self.pza_ev(s, "mapped")))
+            elif re.search(r"(?:young|new) plants?.{0,40}protect", s, re.I):
+                cands.append(("Moderate", self.pza_ev(s, "derived")))
+            elif re.search(r"frost[- ]hardy|frost[- ]resistant|frost[- ]tolerant|"
+                           r"(?:tolerates?|withstands?|survives?|resistant to) (?:severe |heavy |hard |sharp )?frost",
+                           s, re.I):
+                cands.append(("Hardy", self.pza_ev(s, "mapped")))
+        if not cands:
+            self.set("frost", U)
+            return
+        low = min(cands, key=lambda c: FROST_RANK[c[0]])
+        distinct = {c[0] for c in cands}
+        note = ""
+        if len(distinct) > 1:
+            note = ("Frost: sources differ (" + "; ".join(
+                f"{c[1].src.upper()} → {c[0]}" for c in cands) +
+                f"); conservative value {low[0]} used.")
+        self.set("frost", low[0], *[c[1] for c in cands], note=note)
+
+    def _drought(self):
+        cands = []
+        for h in self.rh_attr.get("Hardiness - Drought", []):
+            if h in RH_DROUGHT:
+                cands.append((RH_DROUGHT[h], self.rh_ev("Hardiness - Drought: " + h)))
+        if "Drought resistant" in self.pza.get("special_features", []):
+            cands.append(("High", self.pza_ev("Special feature: Drought resistant", "mapped")))
+        else:
+            s = _find(r"(?:very |extremely |highly )?drought[- ](?:tolerant|resistant|hardy)|"
+                      r"tolerates? (?:drought|dry conditions)",
+                      [x for x in self.pza_sent if not re.search(r"\bnot\b[^.]{0,20}(?:drought|dry)", x, re.I)])
+            if s:
+                cands.append(("High", self.pza_ev(s, "derived")))
+        s = _find(r"\bnot\b[^.]{0,20}(?:drought|dry)|cannot tolerate (?:drought|dry)", self.pza_sent)
+        if s:
+            cands.append(("Low", self.pza_ev(s, "derived")))
+        if not cands:
+            self.set("drought", U)
+            return
+        low = min(cands, key=lambda c: LEVEL_RANK[c[0]])
+        note = ""
+        if len({c[0] for c in cands}) > 1:
+            note = ("Drought: sources differ (" + "; ".join(
+                f"{c[1].src.upper()} → {c[0]}" for c in cands) +
+                f"); conservative value {low[0]} used.")
+        rh_vals = {RH_DROUGHT[h] for h in self.rh_attr.get("Hardiness - Drought", []) if h in RH_DROUGHT}
+        if len(rh_vals) > 1:
+            d = _find(r"drought[- ](?:tolerant|resistant|hardy)", self.rh_sent)
+            note = (note + " " if note else "") + \
+                "RH tags disagree with each other (" + ", ".join(self.rh_attr["Hardiness - Drought"]) + ")" + \
+                (f"; RH description says “{_short(d, 90)}”" if d else "") + " – review."
+        if any(c[1].quote.endswith("Drought Hardy") for c in cands):
+            note = (note + " " if note else "") + \
+                "RH 'Drought Hardy' read as Medium (RH does not define its scale)."
+        self.set("drought", low[0], *[c[1] for c in cands], note=note)
+
+    def _water(self):
+        plant_types = self.rh_attr.get("Plant Type", [])
+        if "Water Plants" in plant_types:
+            self.set("water", "High", self.rh_ev("Plant Type: Water Plants", "derived"),
+                     note="Water needs derived from RH 'Water Plants' category.")
+            return
+        v, e = self.text_rule(r"(?:needs?|requires?|likes?|prefers?) (?:regular|plenty of|ample|lots of) water|"
+                              r"keep(?:s)? (?:the soil )?moist|water (?:well|regularly)", "Medium")
+        if not v and "Needs Watering" in self.rh_attr.get("Hardiness - Drought", []):
+            v, e = "Medium", self.rh_ev("Hardiness - Drought: Needs Watering", "derived")
+        if not v:
+            v, e = self.text_rule(r"water[- ]?wise|little water|(?:very )?little watering|"
+                                  r"low water|minimal water", "Low")
+        if not v and self.fields.get("drought") and self.fields["drought"].value == "High":
+            v, e = "Low", Evidence(self.fields["drought"].evidence[0].src, "derived",
+                                   "Drought tolerance High: " + self.fields["drought"].evidence[0].quote)
+        if v:
+            self.set("water", v, e, note=f"Water needs derived: “{_short(e.quote, 90)}”.")
+        else:
+            self.set("water", U)
+
+    def _soil(self):
+        vals, ev = [], []
+        for s in self.rh_attr.get("Soil", []):
+            v = RH_SOIL.get(s)
+            if v and v not in vals:
+                vals.append(v)
+                ev.append(self.rh_ev("Soil: " + s))
+        for s in self.pza.get("attributes", {}).get("Soil type", []):
+            v = PZA_SOIL.get(s.lower())
+            if v and v not in vals:
+                vals.append(v)
+                ev.append(self.pza_ev("Soil type: " + s, "mapped"))
+        for pat, val in ((r"(?:any|most|wide range of|variety of|all) (?:types of )?soils?|"
+                          r"not fussy about soil|adaptable", "Adaptable"),
+                         (r"\bclay\b", "Clay"),
+                         (r"marsh|waterlogged|wetland|boggy", "Wet / marshy"),
+                         (r"moist soil|damp soil", "Moist")):
+            if val in vals:
+                continue
+            v, e = self.text_rule(pat, val, "stated")
+            if v and re.search(r"soil|grow|plant|thriv|tolerat", e.quote, re.I):
+                vals.append(v)
+                ev.append(e)
+        order = [s for s in schema.LOOKUPS["soil"] if s in vals]
+        self.set("soil", _join(order) if order else U, *ev)
+
+    def _size(self):
+        num = r"(\d+(?:[.,]\d+)?)"
+        unit = r"\s*(cm|mm|m)\b"
+        def to_m(x, u):
+            x = float(x.replace(",", "."))
+            return round(x / 100, 2) if u == "cm" else round(x / 1000, 3) if u == "mm" else x
+        rng = num + r"\s*(cm|mm|m)?\s*(?:to|-|–)\s*" + num + unit   # "40cm to 1m", "3 to 8 m"
+
+        def range_m(m):
+            """(lo, hi) in metres from a rng match; lo takes hi's unit if it has none."""
+            lo_u = m.group(2) or m.group(4)
+            return to_m(m.group(1), lo_u), to_m(m.group(3), m.group(4))
+
+        heights, spreads = [], []
+        # RH "Size 3 to 8 m" -> height (RH uses Size for mature height).
+        st = self.rh.get("size_text", "")
+        m = re.search(rng, st)
+        if m:
+            heights.append((*range_m(m), self.rh_ev(st, "stated")))
+        else:
+            m = re.search(r"(?:up to\s*)?" + num + unit, st, re.I)
+            if m:
+                heights.append((None, to_m(m.group(1), m.group(2)), self.rh_ev(st, "stated")))
+        for s in self.pza_sent[:40]:
+            hm = re.search(rng + r"[^.]{0,25}?\b(?:high|tall|in height)", s, re.I)
+            if hm:
+                heights.append((*range_m(hm), self.pza_ev(s)))
+            else:
+                hm = re.search(r"(?:up to|reaches?|grows? to|of)\s*(?:about\s*)?" + num + unit +
+                               r"[^.]{0,15}?\b(?:high|tall|in height)", s, re.I)
+                if hm:
+                    heights.append((None, to_m(hm.group(1), hm.group(2)), self.pza_ev(s)))
+            sm = re.search(rng + r"[^.]{0,20}?\b(?:wide|across|spread|in diameter)", s, re.I) or \
+                re.search(r"spread(?:ing)? (?:of\s*)?(?:up to\s*)?" + rng, s, re.I)
+            if sm:
+                spreads.append((*range_m(sm), self.pza_ev(s)))
+            else:
+                sm = re.search(r"(?:up to\s*)?" + num + unit + r"[^.]{0,10}?\b(?:wide|across|in diameter)", s, re.I) or \
+                    re.search(r"spread(?:ing|s)? (?:of\s*|to\s*)?(?:up to\s*)?" + num + unit, s, re.I)
+                if sm:
+                    spreads.append((None, to_m(sm.group(1), sm.group(2)), self.pza_ev(s)))
+        def combine(items, kmin, kmax, label):
+            if not items:
+                self.set(kmin, U)
+                self.set(kmax, U)
+                return
+            mins = [i[0] for i in items if i[0] is not None]
+            maxs = [i[1] for i in items if i[1] is not None]
+            ev = [i[2] for i in items]
+            note = ""
+            if len({(i[0], i[1]) for i in items}) > 1:
+                note = (f"{label}: sources differ (" + "; ".join(
+                    f"{i[2].src.upper()} {i[0] if i[0] is not None else '?'}–{i[1]} m" for i in items) +
+                    "); widest range used.")
+            self.set(kmin, min(mins) if mins else U, *ev)
+            self.set(kmax, max(maxs) if maxs else U, *ev, note=note)
+        combine(heights, "height_min", "height_max", "Height")
+        combine(spreads, "spread_min", "spread_max", "Spread")
+
+    def _shape(self):
+        rules = [(r"\bweeping\b|drooping|pendulous", "Weeping"),
+                 (r"mat[- ]forming|forms? (?:a )?(?:dense )?mats?|carpet", "Mat-forming"),
+                 (r"\bclimb|scrambl|rambling|twining|creeper", "Climbing"),
+                 (r"\bclump|tufted|tussock|forms? (?:dense )?tufts?", "Clumping"),
+                 (r"flat[- ]topped|flat top|umbrella|spreading crown|wide[- ]spreading|spreading", "Spreading"),
+                 (r"rounded|round(?:ed)? crown|dome|bushy", "Rounded"),
+                 (r"\bupright\b|\berect\b|columnar", "Upright")]
+        rh_desc = _sentences(self.rh.get("description", ""))
+        desc = _sentences(self.pza.get("sections", {}).get("description", ""))
+        parts = re.compile(r"flower|spike|lea(?:f|ves)|branchlet|inflorescence|raceme|panicle|"
+                           r"seed|pod|fruit|head|petal|stamen|catkin|stem|stalk|root|rhizome", re.I)
+
+        def form_find(pat, sents):
+            """First sentence where pat describes the whole plant, not a part
+            ("pendulous flower spikes" is not a weeping plant)."""
+            for sent in sents:
+                for m in re.finditer(pat, sent, re.I):
+                    if not parts.search(sent[m.end():m.end() + 30]):
+                        return sent
+            return None
+
+        for pat, val in rules:
+            s = form_find(pat, rh_desc)
+            if s:
+                self.set("shape", val, self.rh_ev(s, "derived"),
+                         note=f"Shape derived: “{_short(s, 90)}”.")
+                return
+            s = form_find(pat, desc)
+            if s:
+                self.set("shape", val, self.pza_ev(s, "derived"),
+                         note=f"Shape derived: “{_short(s, 90)}”.")
+                return
+        self.set("shape", U)
+
+    def _growth(self):
+        cands = []
+        for g in self.rh_attr.get("Growth Rate", []):
+            if g in RH_GROWTH:
+                cands.append((RH_GROWTH[g], self.rh_ev("Growth Rate: " + g)))
+        for pat, val in ((r"slow[- ]growing|grows? slowly|slow grower", "Slow"),
+                         (r"moderate(?:ly)?[- ](?:fast[- ])?growing|moderate growth", "Medium"),
+                         (r"fast[- ]growing|grows? (?:fast|quickly|rapidly)|quick[- ]growing|rapid growth", "Fast")):
+            s = _find(pat, self.pza_sent)
+            if s:
+                cands.append((val, self.pza_ev(s)))
+                break
+        if not cands:
+            self.set("growth_rate", U)
+            return
+        low = min(cands, key=lambda c: GROWTH_RANK[c[0]])
+        note = ""
+        if len({c[0] for c in cands}) > 1:
+            note = ("Growth rate: sources differ (" + "; ".join(
+                f"{c[1].src.upper()} → {c[0]}" for c in cands) + f"); slower value {low[0]} used.")
+        self.set("growth_rate", low[0], *[c[1] for c in cands], note=note)
+
+    def _hedge(self):
+        uses = self.rh_attr.get("Garden Uses", [])
+        feats = self.pza.get("special_features", [])
+        good_ev, types = [], set()
+        if "Hedge - clipped" in uses:
+            types.add("Formal"); good_ev.append(self.rh_ev("Garden Uses: Hedge - clipped"))
+        if "Hedge" in uses:
+            types.add("Informal"); good_ev.append(self.rh_ev("Garden Uses: Hedge"))
+        for u in uses:
+            if u.startswith("Screen plant") or u in ("Security barrier", "Wind Barrier"):
+                types.add("Screen"); good_ev.append(self.rh_ev("Garden Uses: " + u))
+        if "Hedge/screen" in feats:
+            good_ev.append(self.pza_ev("Special feature: Hedge/screen", "mapped"))
+            if not types:
+                types.add("Screen")
+        s = _find(r"(?:excellent|good|ideal|useful|suitable|popular|impenetrable|dense|informal|formal|clipped)[^.]{0,30}hedg|"
+                  r"hedg\w*[^.]{0,30}(?:plant|screen)|used (?:as|for) (?:a )?hedg|makes? (?:a )?(?:good |fine )?hedge",
+                  [x for x in self.pza_sent + self.rh_sent if not re.search(r"\bnot\b[^.]{0,30}hedg", x, re.I)])
+        if s:
+            good_ev.append(Evidence("pza" if s in self.pza_sent else "rh", "stated", _short(s)))
+            if re.search(r"clipped|formal|trim|shap", s, re.I):
+                types.add("Formal")
+            elif re.search(r"informal", s, re.I):
+                types.add("Informal")
+        bad = _find(r"\bnot\b[^.]{0,30}hedg", self.pza_sent + self.rh_sent)
+        if bad and not good_ev:
+            self.set("hedge", "Poor", Evidence("pza" if bad in self.pza_sent else "rh", "stated", _short(bad)))
+            self.set("hedge_type", schema.NA)
+            return
+        if good_ev:
+            self.set("hedge", "Good", *good_ev)
+            order = [t for t in ("Formal", "Informal", "Screen") if t in types]
+            self.set("hedge_type", _join(order) if order else U, *good_ev)
+        else:
+            self.set("hedge", U)
+            self.set("hedge_type", U)
+
+    def _garden_uses(self):
+        vals, ev = [], []
+        for u in self.rh_attr.get("Garden Uses", []):
+            v = RH_USE.get(u)
+            if v and v not in vals:
+                vals.append(v); ev.append(self.rh_ev("Garden Uses: " + u))
+        for u in self.rh_attr.get("Garden type", []):
+            v = RH_GARDEN_TYPE_USE.get(u)
+            if v and v not in vals:
+                vals.append(v); ev.append(self.rh_ev("Garden type: " + u))
+        for f in self.pza.get("special_features", []):
+            v = PZA_FEATURE_USE.get(f)
+            if v and v not in vals:
+                vals.append(v); ev.append(self.pza_ev("Special feature: " + f, "mapped"))
+        for pat, val in ((r"\bborders?\b", "Border"), (r"\brocker(?:y|ies)\b", "Rockery"),
+                         (r"\bcontainers?\b|\bpots?\b|\btubs?\b", "Container"),
+                         (r"\bgroundcover\b|ground cover", "Groundcover"),
+                         (r"\bponds?\b|water's edge|water features?", "Pond edge")):
+            if val in vals:
+                continue
+            s = _find(pat, self.pza_sent + self.rh_sent)
+            if s and re.search(r"garden|plant|grow|use|suit|ideal|excellent|good", s, re.I):
+                vals.append(val)
+                ev.append(Evidence("pza" if s in self.pza_sent else "rh", "stated", _short(s)))
+        order = [g for g in schema.LOOKUPS["garden_use"] if g in vals]
+        self.set("garden_uses", _join(order) if order else U, *ev)
+
+    def _flowers(self):
+        vals, ev = [], []
+        for c in self.pza.get("attributes", {}).get("Flower colour", []):
+            cl = c.strip().lower()
+            v = PZA_COLOUR.get(cl) or next((x for x in COLOURS if x.lower() == cl), None)
+            if v and v not in vals:
+                vals.append(v)
+        if self.pza.get("attributes", {}).get("Flower colour"):
+            ev.append(self.pza_ev("Flower colour: " + ", ".join(self.pza["attributes"]["Flower colour"])))
+        rh_desc = self.rh.get("description", "")
+        for tag in self.rh_attr.get("Flower colour", []):
+            if tag == "White - Cream":
+                picks = [c for c in ("White", "Cream") if re.search(c.lower(), rh_desc, re.I)] or ["White"]
+            elif tag == "Blue and shades of purple":
+                picks = [c for c in ("Blue", "Purple") if re.search(
+                    c.lower() if c == "Blue" else r"purple|mauve|lilac|violet", rh_desc, re.I)] or ["Blue"]
+            else:
+                picks = [tag.split()[0].capitalize()]
+            for v in picks:
+                if v in COLOURS and v not in vals:
+                    vals.append(v)
+            ev.append(self.rh_ev("Flower colour: " + tag))
+        if not vals:
+            s = _find(r"inconspicuous|insignificant", self.pza_sent + self.rh_sent)
+            if s:
+                vals = ["Inconspicuous"]
+                ev.append(Evidence("pza" if s in self.pza_sent else "rh", "stated", _short(s)))
+        order = [c for c in schema.LOOKUPS["flower_colour"] if c in vals]
+        self.set("flower_colour", _join(order) if order else U, *ev)
+
+        months = (self.rh.get("calendar") or {}).get("flowering", [])
+        if months:
+            self.set("flowering_months", _join(_months_sorted(months)),
+                     self.rh_ev("Flowering calendar: " + ", ".join(months), "stated"))
+            return
+        seasons = self.pza.get("attributes", {}).get("Flowering season", [])
+        ms = []
+        for s in seasons:
+            ms += SEASON_MONTHS.get(s.lower(), [])
+        if ms:
+            self.set("flowering_months", _join(_months_sorted(ms)),
+                     self.pza_ev("Flowering season: " + ", ".join(seasons), "derived"),
+                     note="Flowering months derived from PZA seasons (Sep–Nov spring, "
+                          "Dec–Feb summer, Mar–May autumn, Jun–Aug winter).")
+        else:
+            self.set("flowering_months", U)
+
+    def _wildlife(self):
+        allsent = self.pza_sent + self.rh_sent
+        def src_of(s):
+            return "pza" if s in self.pza_sent else "rh"
+        feats = self.pza.get("special_features", [])
+        # Pollinators
+        s = _find(r"\bbees?\b|honeybee|butterfl|pollinat|insects?\b.{0,30}(?:flower|nectar)|"
+                  r"(?:flower|nectar|scent).{0,40}\binsects?\b", allsent)
+        f = next((x for x in feats if re.search(r"bee|butterfl|insect|pollinat", x, re.I)), None)
+        if f:
+            self.set("pollinators", "Y", self.pza_ev("Special feature: " + f, "mapped"))
+        elif s:
+            self.set("pollinators", "Y", Evidence(src_of(s), "stated", _short(s)))
+        else:
+            self.set("pollinators", U)
+        # Butterfly host
+        s = _find(r"larval (?:food|host)|host plant|(?:food|host) (?:plant )?(?:for|to) (?:the )?(?:larvae|caterpillars?)|"
+                  r"caterpillars? of|larvae of|butterfly host|host to", allsent)
+        tag = "Butterfly Host" in self.rh_attr.get("Garden Uses", [])
+        if s or tag:
+            ev = [Evidence(src_of(s), "stated", _short(s, 220))] if s else []
+            if tag:
+                ev.append(self.rh_ev("Garden Uses: Butterfly Host"))
+            self.set("butterfly_host", "Y", *ev)
+            self.set("butterfly_species", self._butterfly_species(s) if s else "", *ev)
+        else:
+            self.set("butterfly_host", U)
+            self.set("butterfly_species", "")
+        # Birds
+        vals, ev = [], []
+        rules = [("Nectar", r"(?:sunbird|nectar[- ]feeding bird|bird\w*).{0,60}nectar|nectar.{0,60}(?:sunbird|bird)"),
+                 ("Fruit", r"(?:fruits?|berr(?:y|ies)).{0,60}(?:eaten|enjoyed|relished|favoured|attract\w*|food)[^.]{0,40}\bbirds?\b|"
+                           r"\bbirds?\b.{0,60}(?:eat|feed on|enjoy|relish|love)\w*[^.]{0,30}(?:fruits?|berr(?:y|ies))|fruit[- ]eating birds"),
+                 ("Seed", r"seed[- ]eating birds|\bbirds?\b.{0,50}(?:eat|feed on)\w*[^.]{0,20}seeds?|seeds?.{0,40}eaten by birds"),
+                 ("Nesting", r"\bnest(?:ing|s)?\b")]
+        for val, pat in rules:
+            s = _find(pat, allsent)
+            if s and (val != "Nesting" or re.search(r"bird|weaver|sites?", s, re.I)):
+                vals.append(val)
+                ev.append(Evidence(src_of(s), "stated", _short(s)))
+        order = [b for b in schema.LOOKUPS["birds"] if b in vals]
+        self.set("birds", _join(order) if order else U, *ev)
+
+    @staticmethod
+    def _butterfly_species(s: str) -> str:
+        m = re.findall(r"\b([A-Z][a-z]+ [A-Z][a-z]+(?: [A-Z][a-z]+)?)\s*\(([A-Z][a-z]+ [a-z]+)\)", s)
+        return "; ".join(f"{a} ({b})" for a, b in m)
+
+    def _safety(self):
+        allsent = self.pza_sent + self.rh_sent
+        def src_of(s):
+            return "pza" if s in self.pza_sent else "rh"
+        # Pet toxicity: strict - only explicit dog/pet statements.
+        s = _find(r"(?:toxic|poisonous|harmful)[^.]{0,40}\b(?:dogs?|pets?|cats?)\b|"
+                  r"\b(?:dogs?|pets?)\b[^.]{0,40}(?:toxic|poisonous)", allsent)
+        if s:
+            val = "Mildly toxic" if re.search(r"mild|slightly", s, re.I) else "Toxic"
+            self.set("pet_toxicity", val, Evidence(src_of(s), "stated", _short(s)))
+        else:
+            self.set("pet_toxicity", U)
+            p = _find(r"\b(?:poisonous|toxic)\b", allsent)
+            if p:
+                self.notes.append(f"Toxicity mentioned (not dog-specific): “{_short(p, 110)}”.")
+        # Thorns
+        s = _find(r"\bthorns?\b|\bthorny\b|\bspines?\b|\bspiny\b|\bprickles?\b|\bprickly\b", allsent)
+        self.set("thorns", "Y" if s else U,
+                 *( [Evidence(src_of(s), "stated", _short(s))] if s else []))
+        # Roots
+        s = _find(r"non[- ]?(?:aggressive|invasive) root|roots? (?:are|is) not (?:aggressive|invasive)", allsent)
+        if s:
+            self.set("invasive_roots", "Low", Evidence(src_of(s), "stated", _short(s)))
+        else:
+            s = _find(r"(?:aggressive|invasive|extensive) roots?|roots?[^.]{0,40}(?:damage|crack|lift)|"
+                      r"(?:not|never) plant[^.]{0,40}(?:near|close to)[^.]{0,30}(?:wall|paving|pool|house|building|foundation|pipe)", allsent)
+            if s:
+                self.set("invasive_roots", "High", Evidence(src_of(s), "stated", _short(s)))
+            else:
+                self.set("invasive_roots", U)
+        # Maintenance
+        s = _find(r"low[- ]maintenance|little (?:care|maintenance)|no maintenance|thrives? on neglect|"
+                  r"tolerates? (?:drought and )?neglect|easy to maintain|easy[- ]care", allsent)
+        if s:
+            self.set("maintenance", "Low", Evidence(src_of(s), "derived", _short(s)),
+                     note=f"Maintenance derived: “{_short(s, 90)}”.")
+            return
+        s = _find(r"(?:prune|cut back|trim|deadhead)\w*", allsent)
+        if s and re.search(r"regular|after flowering|annual|every|severe|hard", s, re.I):
+            self.set("maintenance", "Medium", Evidence(src_of(s), "derived", _short(s)),
+                     note=f"Maintenance derived: “{_short(s, 90)}”.")
+            return
+        self.set("maintenance", U)
+
+    def _nursery(self):
+        if not self.rh:
+            self.set("nursery", U)
+            return
+        s = _find(r"popular (?:garden|landscap)|widely (?:grown|cultivated|planted|available)|"
+                  r"readily available|commonly (?:grown|cultivated|planted|available)|"
+                  r"available (?:at|from) (?:most|many) nurseries", self.pza_sent + self.rh_sent)
+        ev = [self.rh_ev("Listed in Random Harvest catalogue: " + self.rh.get("url", ""), "stated")]
+        if s:
+            ev.append(Evidence("pza" if s in self.pza_sent else "rh", "stated", _short(s)))
+            self.set("nursery", "Common", *ev)
+        else:
+            self.set("nursery", "Specialist", *ev)
+
+    def _conservation(self):
+        if self.rl.get("status"):
+            self.set("conservation", self.rl["status"],
+                     Evidence("redlist", "stated", "Status: " + self.rl["status"] +
+                              (f" (assessed {self.rl['assessment_date']})" if self.rl.get("assessment_date") else "")))
+            return
+        cons = self.pza.get("sections", {}).get("conservation", "")
+        for cat in schema.LOOKUPS["conservation"]:
+            if cat != U and re.search(r"\b" + re.escape(cat) + r"\b", cons):
+                self.set("conservation", cat, self.pza_ev(cons))
+                return
+        self.set("conservation", U)
+
+
+KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
+
+
+def build_record(facts: dict, batch_entry: dict) -> dict:
+    b = Builder(facts, batch_entry)
+    fields = b.build()
+    urls = [s["url"] for s in (b.rh, b.pza, b.rl) if s and s.get("url")]
+    notes = [f.note for f in fields.values() if f.note] + b.notes
+    derived = sorted(k for k, f in fields.items()
+                     if any(e.basis == "derived" for e in f.evidence))
+    conflicts = [n for n in notes if "sources differ" in n]
+    unknown_key = [k for k in KEY_FIELDS if fields[k].value == U]
+    n_sources = len(urls)
+    if len(unknown_key) >= 2 or n_sources <= 1:
+        conf = "Low"
+    elif derived or conflicts:
+        conf = "Medium"
+    else:
+        conf = "High"
+    return {
+        "botanical_name": b.name,
+        "values": {k: f.value for k, f in fields.items()},
+        "evidence": {k: [e.__dict__ for e in f.evidence] for k, f in fields.items() if f.evidence},
+        "derived_fields": derived,
+        "notes": notes,
+        "source_urls": urls,
+        "confidence": conf,
+    }
