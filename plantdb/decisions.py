@@ -73,6 +73,17 @@ DECISIONS: list[Decision] = [
              "more Unknown values than the trial.",
              "All rows", "Claude – proposed", "In use – not reviewed",
              "2026-12-17"),
+    Decision("S05", "Scope",
+             "There is no set test yet for 'grows well in Johannesburg' or "
+             "'proven on the Highveld'. The trial plants were picked by Claude "
+             "as well-known Joburg garden plants; all 20 are listed by Random "
+             "Harvest, a Gauteng nursery.",
+             "The brief makes this the main inclusion test but does not say "
+             "how to judge it.",
+             "Decides which species go into each new batch, especially Cape "
+             "and KwaZulu-Natal species. Needs a rule before the batches of "
+             "about 50.",
+             "All rows", "Claude – proposed", "Open question", "2026-12-18"),
     # Sources ----------------------------------------------------------------
     Decision("R01", "Sources",
              "Source priority: SANBI PlantZAfrica, then SANBI Red List, then "
