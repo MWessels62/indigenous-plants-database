@@ -49,6 +49,7 @@ values:
   garden_uses: Screen
   flower_colour: Yellow, Orange, Red
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown

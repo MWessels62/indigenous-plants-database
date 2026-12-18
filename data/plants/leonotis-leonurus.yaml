@@ -46,6 +46,7 @@ values:
   garden_uses: Screen, Container
   flower_colour: White, Cream, Yellow, Orange
   flowering_months: Feb, Mar, Apr, Jun, Jul
+  flowering_count: 5
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown

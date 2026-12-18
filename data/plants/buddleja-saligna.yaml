@@ -46,6 +46,7 @@ values:
   garden_uses: Screen, Feature
   flower_colour: White, Cream
   flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''

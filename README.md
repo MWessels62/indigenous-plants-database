@@ -60,6 +60,12 @@ for the two SANBI sites (the project owner approved this).
 
 - **Conflicts:** the most conservative value wins (lower frost or drought tolerance, slower
   growth), and the conflict is written in Notes. For size, the widest range across sources is used.
+- **A source that contradicts itself** on a field (e.g. Random Harvest tagging a plant both
+  "Drought Hardy" and "Needs Watering") is set aside for that field, and the other sources
+  decide. If no other source has a value, its most conservative value is used. Either way it
+  is noted.
+- **Calculated columns:** *Flowering months (count)* is worked out by the script from
+  *Flowering months* (Unknown when the months are Unknown). It is never typed in by hand.
 - **Pet toxicity** is never derived. It is filled only when a source explicitly mentions dogs or pets.
 - **Confidence:**
   - **Low:** only one source, or two or more key fields (frost, sun, water, drought, height, type) Unknown.

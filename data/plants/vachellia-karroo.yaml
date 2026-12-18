@@ -47,6 +47,7 @@ values:
   garden_uses: Screen, Feature
   flower_colour: Yellow
   flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown

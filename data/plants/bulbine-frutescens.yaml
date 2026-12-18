@@ -44,6 +44,7 @@ values:
   garden_uses: Groundcover, Container, Rockery
   flower_colour: Yellow, Orange
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''

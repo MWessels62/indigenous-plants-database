@@ -183,7 +183,8 @@ def validation_requests(plants_rows: int = 1000) -> list[dict]:
                 {"userEnteredValue":
                  f'=OR(ISNUMBER({letter}2),{letter}2="Unknown")'}]},
                 "strict": True,
-                "inputMessage": "A number in metres, or Unknown"}
+                "inputMessage": ("A number in metres, or Unknown" if c.units == "metres"
+                                 else "A whole number, or Unknown")}
         elif c.kind == "date":
             rule = {"condition": {"type": "DATE_IS_VALID"}, "strict": True}
         if rule:
@@ -193,7 +194,7 @@ def validation_requests(plants_rows: int = 1000) -> list[dict]:
     # Number format for size columns and the date column.
     for i, c in enumerate(schema.COLUMNS):
         if c.kind in ("number", "date"):
-            pattern = ({"type": "NUMBER", "pattern": "0.0#"}
+            pattern = ({"type": "NUMBER", "pattern": "0.0#" if c.units == "metres" else "0"}
                        if c.kind == "number" else
                        {"type": "DATE", "pattern": "yyyy-mm-dd"})
             reqs.append({"repeatCell": {

@@ -61,7 +61,8 @@ def _confidence(rec: dict) -> str:
     unknown_key = [k for k in KEY_FIELDS if rec["values"].get(k) == schema.UNKNOWN]
     if len(unknown_key) >= 2 or len(rec["source_urls"]) <= 1:
         return "Low"
-    if rec["derived_fields"] or any("sources differ" in n for n in rec["notes"]):
+    if rec["derived_fields"] or any("sources differ" in n or "contradicts itself" in n
+                                    for n in rec["notes"]):
         return "Medium"
     return "High"
 

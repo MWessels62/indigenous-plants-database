@@ -46,6 +46,7 @@ values:
   garden_uses: Feature, Container
   flower_colour: White
   flowering_months: Jul, Aug, Sep
+  flowering_count: 3
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown

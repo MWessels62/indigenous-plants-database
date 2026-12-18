@@ -47,6 +47,7 @@ values:
   garden_uses: Screen, Feature, Container, Rockery
   flower_colour: Yellow, Orange, Red
   flowering_months: Jun, Jul, Aug
+  flowering_count: 3
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''

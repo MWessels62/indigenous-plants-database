@@ -41,6 +41,7 @@ values:
   garden_uses: Rockery
   flower_colour: Brown
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 11
   pollinators: Unknown
   butterfly_host: Unknown
   butterfly_species: ''

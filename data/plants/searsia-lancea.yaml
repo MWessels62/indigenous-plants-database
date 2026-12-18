@@ -8,11 +8,9 @@ source_urls:
 - https://redlist.sanbi.org/species.php?species=5522-71
 notes:
 - 'Provinces: Red List used; also listed by other sources: KwaZulu-Natal (RH).'
-- 'Drought: sources differ (RH → Medium; RH → Low; PZA → High); conservative value Low used. RH tags disagree
-  with each other (Drought Hardy, Needs Watering); RH description says “Searsia (=Rhus) lancea is a very
-  hardy, evergreen, drought resistant tree with a graceful…” – review. RH ''Drought Hardy'' read as Medium
-  (RH does not define its scale).'
-- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Drought: RH contradicts itself (RH → Medium; RH → Low), so RH is set aside for this field.'
+- 'Water needs derived: “Drought tolerance High: The karee is an excellent shade tree especially in hot
+  regions su…”.'
 - 'Shape derived: “Searsia (=Rhus) lancea is a very hardy, evergreen, drought resistant tree with a graceful…”.'
 - Red List assessment date 2018/11/06.
 derived_fields:
@@ -35,8 +33,8 @@ values:
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
-  drought: Low
-  water: Medium
+  drought: High
+  water: Low
   soil: Sandy, Loamy, Clay, Adaptable
   height_min: Unknown
   height_max: 8.0
@@ -49,6 +47,7 @@ values:
   garden_uses: Screen, Feature, Container
   flower_colour: Yellow, Green
   flowering_months: Jun, Jul, Aug, Sep
+  flowering_count: 4
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown
@@ -140,20 +139,21 @@ evidence:
     quote: Because the tree is both drought- and frost-resistant it does not require any special attention
       once it has established its root system.
   drought:
+  - src: pza
+    basis: derived
+    quote: The karee is an excellent shade tree especially in hot regions such as the Karoo and Kalahari
+      since it is evergreen and drought resistant.
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Needs Watering'
+  water:
   - src: pza
     basis: derived
-    quote: The karee is an excellent shade tree especially in hot regions such as the Karoo and Kalahari
-      since it is evergreen and drought resistant.
-  water:
-  - src: rh
-    basis: derived
-    quote: 'Hardiness - Drought: Needs Watering'
+    quote: 'Drought tolerance High: The karee is an excellent shade tree especially in hot regions such
+      as the Karoo and Kalahari since it is evergreen and drought resistant.'
   soil:
   - src: rh
     basis: mapped

@@ -42,6 +42,7 @@ values:
   garden_uses: Groundcover, Container, Rockery
   flower_colour: White, Purple
   flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown

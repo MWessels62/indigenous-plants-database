@@ -46,6 +46,7 @@ values:
   garden_uses: Feature, Container
   flower_colour: Yellow, Green
   flowering_months: Aug, Sep, Oct
+  flowering_count: 3
   pollinators: Y
   butterfly_host: Y
   butterfly_species: long-nosed butterfly

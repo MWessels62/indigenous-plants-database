@@ -46,6 +46,7 @@ values:
   garden_uses: Groundcover, Container, Rockery
   flower_colour: Pink, Purple
   flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''

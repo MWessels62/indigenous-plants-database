@@ -43,6 +43,7 @@ values:
   garden_uses: Feature
   flower_colour: White, Cream
   flowering_months: Sep, Oct, Nov
+  flowering_count: 3
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''

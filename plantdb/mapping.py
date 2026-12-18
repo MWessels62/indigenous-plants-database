@@ -191,6 +191,38 @@ class Builder:
             return value, self.rh_ev(s, basis)
         return None, None
 
+    def resolve(self, key, label, cands, rank, pick="conservative"):
+        """Choose one value from (value, Evidence) candidates.
+        1. A source whose own candidates disagree contradicts itself: it is
+           set aside for this field (noted). If no other source has a
+           value, its most conservative value is used.
+        2. Remaining disagreement between sources: lowest-ranked value wins.
+        Returns the chosen value (or U)."""
+        if not cands:
+            self.set(key, U)
+            return U
+        by_src: dict[str, set] = {}
+        for v, e in cands:
+            by_src.setdefault(e.src, set()).add(v)
+        selfc = [src for src, vals in by_src.items() if len(vals) > 1]
+        kept = [c for c in cands if c[1].src not in selfc] or cands
+        notes = []
+        for src in selfc:
+            vals = "; ".join(f"{src.upper()} → {v}" for v, e in cands if e.src == src)
+            notes.append(f"{label}: {src.upper()} contradicts itself ({vals}), so "
+                         + (f"{src.upper()} is set aside for this field."
+                            if kept is not cands else
+                            "no other source decides; its most conservative value is used."))
+        low = min(kept, key=lambda c: rank[c[0]])
+        if len({c[0] for c in kept}) > 1:
+            notes.append(f"{label}: sources differ (" + "; ".join(
+                f"{c[1].src.upper()} → {c[0]}" for c in kept) + f"); {pick} value {low[0]} used.")
+        # Deciding evidence first, set-aside evidence after (still cited).
+        ev = [c[1] for c in kept] + [c[1] for c in cands if c not in kept]
+        self.set(key, low[0], *ev, note=" ".join(notes))
+        self._kept = kept
+        return low[0]
+
     # -- fields ---------------------------------------------------------------
     def build(self) -> dict[str, Field]:
         b = self
@@ -214,6 +246,7 @@ class Builder:
         b._hedge()
         b._garden_uses()
         b._flowers()
+        b._flowering_count()
         b._wildlife()
         b._safety()
         b._nursery()
@@ -475,17 +508,7 @@ class Builder:
                            r"(?:tolerates?|withstands?|survives?|resistant to) (?:severe |heavy |hard |sharp )?frost",
                            s, re.I):
                 cands.append(("Hardy", self.pza_ev(s_orig, "mapped")))
-        if not cands:
-            self.set("frost", U)
-            return
-        low = min(cands, key=lambda c: FROST_RANK[c[0]])
-        distinct = {c[0] for c in cands}
-        note = ""
-        if len(distinct) > 1:
-            note = ("Frost: sources differ (" + "; ".join(
-                f"{c[1].src.upper()} → {c[0]}" for c in cands) +
-                f"); conservative value {low[0]} used.")
-        self.set("frost", low[0], *[c[1] for c in cands], note=note)
+        self.resolve("frost", "Frost", cands, FROST_RANK)
 
     def _drought(self):
         cands = []
@@ -506,25 +529,12 @@ class Builder:
                   [x for x in self.pza_sent if not PROPAGATION.search(x)])
         if s:
             cands.append(("Low", self.pza_ev(s, "mapped")))
-        if not cands:
-            self.set("drought", U)
+        if self.resolve("drought", "Drought", cands, LEVEL_RANK) == U:
             return
-        low = min(cands, key=lambda c: LEVEL_RANK[c[0]])
-        note = ""
-        if len({c[0] for c in cands}) > 1:
-            note = ("Drought: sources differ (" + "; ".join(
-                f"{c[1].src.upper()} → {c[0]}" for c in cands) +
-                f"); conservative value {low[0]} used.")
-        rh_vals = {RH_DROUGHT[h] for h in self.rh_attr.get("Hardiness - Drought", []) if h in RH_DROUGHT}
-        if len(rh_vals) > 1:
-            d = _find(r"drought[- ](?:tolerant|resistant|hardy)", self.rh_sent)
-            note = (note + " " if note else "") + \
-                "RH tags disagree with each other (" + ", ".join(self.rh_attr["Hardiness - Drought"]) + ")" + \
-                (f"; RH description says “{_short(d, 90)}”" if d else "") + " – review."
-        if any(c[1].quote.endswith("Drought Hardy") for c in cands):
-            note = (note + " " if note else "") + \
+        if any(c[1].quote.endswith("Drought Hardy") for c in self._kept):
+            f = self.fields["drought"]
+            f.note = (f.note + " " if f.note else "") + \
                 "RH 'Drought Hardy' read as Medium (RH does not define its scale)."
-        self.set("drought", low[0], *[c[1] for c in cands], note=note)
 
     def _water(self):
         plant_types = self.rh_attr.get("Plant Type", [])
@@ -535,7 +545,9 @@ class Builder:
         v, e = self.text_rule(r"(?:needs?|requires?|likes?|prefers?) (?:regular|plenty of|ample|lots of) water|"
                               r"keep(?:s)? (?:the soil )?moist|water (?:well|regularly)", "Medium",
                               skip=PROPAGATION)
-        if not v and "Needs Watering" in self.rh_attr.get("Hardiness - Drought", []):
+        rh_drought = {RH_DROUGHT[h] for h in self.rh_attr.get("Hardiness - Drought", []) if h in RH_DROUGHT}
+        if not v and "Needs Watering" in self.rh_attr.get("Hardiness - Drought", []) \
+                and len(rh_drought) == 1:
             v, e = "Medium", self.rh_ev("Hardiness - Drought: Needs Watering", "derived")
         if not v:
             v, e = self.text_rule(r"(?<!the )water[- ]?wise|little water|(?:very )?little watering|"
@@ -701,15 +713,7 @@ class Builder:
             if s:
                 cands.append((val, self.pza_ev(s)))
                 break
-        if not cands:
-            self.set("growth_rate", U)
-            return
-        low = min(cands, key=lambda c: GROWTH_RANK[c[0]])
-        note = ""
-        if len({c[0] for c in cands}) > 1:
-            note = ("Growth rate: sources differ (" + "; ".join(
-                f"{c[1].src.upper()} → {c[0]}" for c in cands) + f"); slower value {low[0]} used.")
-        self.set("growth_rate", low[0], *[c[1] for c in cands], note=note)
+        self.resolve("growth_rate", "Growth rate", cands, GROWTH_RANK, pick="slower")
 
     def _hedge(self):
         uses = self.rh_attr.get("Garden Uses", [])
@@ -821,6 +825,10 @@ class Builder:
                           "Dec–Feb summer, Mar–May autumn, Jun–Aug winter).")
         else:
             self.set("flowering_months", U)
+
+    def _flowering_count(self):
+        months = self.fields["flowering_months"].value
+        self.set("flowering_count", U if months == U else len(months.split(schema.MULTI_SEP)))
 
     def _wildlife(self):
         allsent = self.pza_sent + self.rh_sent
@@ -985,7 +993,7 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
              for n in [f.note for f in fields.values() if f.note] + b.notes]
     derived = sorted(k for k, f in fields.items()
                      if any(e.basis == "derived" for e in f.evidence))
-    conflicts = [n for n in notes if "sources differ" in n]
+    conflicts = [n for n in notes if "sources differ" in n or "contradicts itself" in n]
     unknown_key = [k for k in KEY_FIELDS if fields[k].value == U]
     n_sources = len(urls)
     if len(unknown_key) >= 2 or n_sources <= 1:

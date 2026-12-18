@@ -222,6 +222,11 @@ COLUMNS: list[Column] = [
            units="3-letter months, calendar order",
            rule="Random Harvest flowering calendar, else source text.",
            required=True, width=200),
+    Column("flowering_count", "Flowering months (count)", "Flowers", "number",
+           "Number of months a year it flowers (1–12).", units="count of months",
+           rule="Calculated by the script from Flowering months; Unknown when "
+                "the months are Unknown.",
+           required=True, width=110),
     # Wildlife -------------------------------------------------------------
     Column("pollinators", "Pollinators", "Wildlife", "single",
            "Attracts bees, butterflies or other pollinating insects.",
@@ -313,7 +318,12 @@ DICTIONARY_NOTES = [
                        "is at most Medium."),
     ("Conflicts", "Where sources disagree, the more conservative value is "
                   "used (e.g. lower frost tolerance) and the conflict is "
-                  "recorded in Notes."),
+                  "recorded in Notes. A source that contradicts itself on a "
+                  "field (e.g. two different drought tags) is set aside for "
+                  "that field and the other sources decide; if no other "
+                  "source has a value, its most conservative value is used. "
+                  "Either way the row is noted and is at most Medium "
+                  "confidence."),
     ("Multi-select", "Multi-select cells hold values separated by a comma "
                      "and a space, e.g. 'Full sun, Partial shade'."),
     ("Nursery availability", "Common = listed by Random Harvest AND described "

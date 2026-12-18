@@ -39,6 +39,7 @@ values:
   garden_uses: Border, Groundcover, Container, Rockery
   flower_colour: White, Blue
   flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''

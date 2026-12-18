@@ -130,6 +130,11 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
                     r.errors.append(f"{name}: {k} is not a number or Unknown ({x!r})")
             if isinstance(a, (int, float)) and isinstance(b, (int, float)) and a > b:
                 r.errors.append(f"{name}: {lo} {a} > {hi} {b}")
+        # 3b. Calculated count must match the months listed
+        fm, fc = vals.get("flowering_months"), vals.get("flowering_count")
+        want = schema.UNKNOWN if fm in (schema.UNKNOWN, None, "") else len(fm.split(schema.MULTI_SEP))
+        if fc != want:
+            r.errors.append(f"{name}: Flowering months (count) is {fc!r}, expected {want!r}")
         # 4. Sources
         if not rec.get("source_urls"):
             r.errors.append(f"{name}: no Source URL")
