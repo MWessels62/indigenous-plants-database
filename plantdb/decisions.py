@@ -1,0 +1,428 @@
+"""Assumptions & Decisions log: every judgement call the data depends on.
+
+Each entry says what was decided, why, what it does to the data, who
+decided it, and whether the owner has reviewed it. The Sheet's
+"Assumptions & Decisions" tab is written from this list, so edit here and
+re-run `python -m plantdb decisions` to get the values to write.
+
+Decided by:  Owner – brief / Owner – setup / Owner – review / Owner – request
+             (the project owner chose it) or Claude – proposed (a working
+             assumption Claude made that the owner has not yet reviewed).
+Status:      Agreed / In use – not reviewed / Open question.
+Examples and counts refer to the 20-plant trial batch (2026-12-18).
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+DECIDED_BY = ["Owner – brief", "Owner – setup", "Owner – review",
+              "Owner – request", "Claude – proposed"]
+STATUS = ["Agreed", "In use – not reviewed", "Open question"]
+HEADERS = ["ID", "Area", "Decision or assumption", "Why",
+           "Effect on the data (example)", "Columns affected", "Decided by",
+           "Status", "Date agreed / last changed"]
+WIDTHS = [60, 110, 380, 280, 360, 170, 140, 150, 110]
+
+
+@dataclass(frozen=True)
+class Decision:
+    id: str
+    area: str
+    decision: str
+    why: str
+    effect: str
+    columns: str
+    decided_by: str
+    status: str
+    date: str
+
+
+DECISIONS: list[Decision] = [
+    # Scope ------------------------------------------------------------------
+    Decision("S01", "Scope",
+             "Include South African indigenous species that grow well in "
+             "Johannesburg, including Cape and KwaZulu-Natal species proven "
+             "on the Highveld.",
+             "Project brief.",
+             "Plants are not limited to Gauteng natives: 6 of 20 trial plants "
+             "are not native to Gauteng (e.g. Agapanthus praecox).",
+             "All rows", "Owner – brief", "Agreed", "2026-12-17"),
+    Decision("S02", "Scope",
+             "Leave out species that are frost-tender AND need high summer "
+             "humidity, unless widely grown in Joburg with protection (then "
+             "flag in Notes).",
+             "Project brief: Joburg has regular hard frost and dry winters.",
+             "No trial plant was excluded under this rule. It is applied when "
+             "choosing each new batch.",
+             "All rows; Notes", "Owner – brief", "Agreed", "2026-12-17"),
+    Decision("S03", "Scope",
+             "Frost-tender plants that are widely grown in Joburg are kept "
+             "(trial: Plumbago auriculata, Plectranthus ciliatus).",
+             "They are common local garden plants, but at least one source "
+             "rates them frost-tender.",
+             "2 trial rows have Frost tolerance = Tender. To be confirmed "
+             "(review question 3).",
+             "Frost tolerance; Notes", "Claude – proposed", "Open question",
+             "2026-12-18"),
+    Decision("S04", "Scope",
+             "The 20 trial plants were hand-picked well-known Joburg garden "
+             "plants, not a random sample.",
+             "To test the pipeline on plants with good source coverage.",
+             "Later batches with less-documented plants will probably have "
+             "more Unknown values than the trial.",
+             "All rows", "Claude – proposed", "In use – not reviewed",
+             "2026-12-17"),
+    # Sources ----------------------------------------------------------------
+    Decision("R01", "Sources",
+             "Source priority: SANBI PlantZAfrica, then SANBI Red List, then "
+             "Random Harvest and Witkoppen nurseries, then other reputable "
+             "sources (each listed on the Sources tab).",
+             "Project brief.",
+             "All 20 trial rows cite Random Harvest and the Red List; 19 cite "
+             "PlantZAfrica (Eragrostis curvula has no PlantZAfrica page).",
+             "Source URL(s); all data columns", "Owner – brief", "Agreed",
+             "2026-12-17"),
+    Decision("R02", "Sources",
+             "Witkoppen nursery is not used yet.",
+             "Random Harvest (also Gauteng-based) covered all 20 trial "
+             "plants.",
+             "Nursery-based values come from Random Harvest alone. Can be "
+             "added for plants Random Harvest does not list.",
+             "Nursery availability; several", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    Decision("R03", "Sources",
+             "Native provinces come from the SANBI Red List when it has them. "
+             "Provinces that only other sources list are given in Notes, not "
+             "added.",
+             "The Red List is SANBI's official distribution record, and the "
+             "cautious choice: wrongly calling a plant local is worse than "
+             "missing one.",
+             "Aloe arborescens: Red List excludes Gauteng, so Highveld native "
+             "= N although PlantZAfrica and Random Harvest list Gauteng. 5 "
+             "rows have extra provinces in Notes.",
+             "Native provinces; Highveld native", "Owner – review", "Agreed",
+             "2026-12-18"),
+    Decision("R04", "Sources",
+             "Conservation status comes from the SANBI Red List only. If a "
+             "species is assessed only at subspecies or variety level, that "
+             "status is used only when every subspecies shares it. The "
+             "assessment date goes in Notes.",
+             "Avoids implying a species-level assessment that does not exist.",
+             "4 rows carry a subspecies or genus-listing note (e.g. "
+             "Agapanthus praecox: 3 subspecies, all Least Concern).",
+             "Conservation status (SANBI)", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    # Accuracy ---------------------------------------------------------------
+    Decision("A01", "Accuracy",
+             "Never invent plant data. If a value cannot be found or "
+             "verified, enter Unknown and lower the confidence.",
+             "Project brief: accuracy matters more than a complete-looking "
+             "sheet.",
+             "Several columns are mostly Unknown (Pet toxicity 20 of 20, "
+             "Spread min 19, Spread max 18, Thorns 18, Maintenance 17).",
+             "All data columns", "Owner – brief", "Agreed", "2026-12-17"),
+    Decision("A02", "Accuracy",
+             "A value may be derived (worked out rather than stated) only "
+             "from a specific cited sentence. Derived values are named in "
+             "Notes and cap the row at Medium confidence.",
+             "Setup choice 'Option b': fills more gaps while staying "
+             "traceable.",
+             "17 of 20 rows have at least one derived value, e.g. Aloe "
+             "arborescens maintenance Low from \"it will tolerate drought and "
+             "neglect once established\".",
+             "Water needs, Maintenance, Shape, Biomes, Flowering months",
+             "Owner – setup", "Agreed", "2026-12-17"),
+    Decision("A03", "Accuracy",
+             "Pet toxicity is never derived: filled only when a source states "
+             "it for dogs or pets. General toxicity mentions are quoted in "
+             "Notes only.",
+             "A wrong 'Non-toxic' could harm a pet.",
+             "All 20 trial rows are Unknown. Combretum erythrophyllum's fruit "
+             "\"reputed to be poisonous\" is quoted in Notes only.",
+             "Pet toxicity (dogs); Notes", "Owner – setup", "Agreed",
+             "2026-12-17"),
+    Decision("A04", "Accuracy",
+             "Where sources disagree, the most conservative value is used "
+             "(lower frost or drought tolerance, slower growth) and the "
+             "conflict is noted.",
+             "Project brief.",
+             "14 rows note a disagreement between sources, e.g. Agapanthus praecox "
+             "frost: Random Harvest Hardy vs PlantZAfrica Moderate, so "
+             "Moderate.",
+             "Frost tolerance, Drought tolerance, Growth rate",
+             "Owner – brief", "Agreed", "2026-12-17"),
+    Decision("A05", "Accuracy",
+             "A source that contradicts itself on a field is set aside for "
+             "that field and the other sources decide. If no other source has "
+             "a value, its most conservative value is used.",
+             "Review question 1, answer (b).",
+             "Searsia lancea: Random Harvest tagged it both 'Drought Hardy' "
+             "and 'Needs Watering'; PlantZAfrica's \"drought resistant\" "
+             "decides, so Drought High and Water needs Low.",
+             "Frost tolerance, Drought tolerance, Growth rate",
+             "Owner – review", "Agreed", "2026-12-18"),
+    Decision("A06", "Accuracy",
+             "When sources give different heights or spreads, the widest "
+             "range across sources is used (not the most conservative).",
+             "A range shows what the plant can reach; picking one source "
+             "would hide the other.",
+             "Celtis africana height 10–30 m (Random Harvest 10–30 m, "
+             "PlantZAfrica up to 25 m).",
+             "Height min/max, Spread min/max", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    Decision("A07", "Accuracy",
+             "Height max can be the plant's size in the wild rather than in "
+             "a garden. Where a source gives a garden or Highveld size, it is "
+             "quoted in Notes but not used in the number.",
+             "Numbers are copied straight from sources, but this does not "
+             "match the column definition ('typical mature height in "
+             "gardens').",
+             "Celtis africana Height max 30 m, but PlantZAfrica says about "
+             "12 m in gardens. Buddleja saligna 10 m, but 4–5 m on the "
+             "Highveld. Matters for Phase 2 sizing.",
+             "Height min/max; Notes", "Claude – proposed", "Open question",
+             "2026-12-18"),
+    Decision("A08", "Accuracy",
+             "Data confidence: Low = 2 or more key fields (frost, sun, water, "
+             "drought, height max, plant type) Unknown, or only 1 source. "
+             "Medium = any derived value or any conflict (size ranges "
+             "included). High = everything else.",
+             "A simple, repeatable rating built from the brief's rules.",
+             "Trial: 0 High, 19 Medium, 1 Low (Themeda triandra). Almost "
+             "every plant has a derived value or a conflict, so High is rare "
+             "under this rule.",
+             "Data confidence", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    # How source wording is read -------------------------------------------
+    Decision("W01", "Field rules",
+             "Highveld native uses 'native to Gauteng' as a stand-in. Random "
+             "Harvest's 'Local to Gauteng' tag counts only if the Red List "
+             "does not exclude Gauteng.",
+             "Joburg sits on the Highveld, and no source states 'Highveld' "
+             "consistently.",
+             "6 of 20 rows are N (e.g. Aloe arborescens, see R03).",
+             "Highveld native", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W02", "Field rules",
+             "Frost wording: 'Frost Hardy' / 'Very hardy' = Hardy; 'Fairly "
+             "Hardy' / 'Protect when young' = Moderate; 'Susceptible to "
+             "Frost' / 'Delicate' = Tender. 'Will not tolerate severe frost' "
+             "= Moderate; 'does not tolerate frost' = Tender. Sentences about "
+             "other plants are ignored.",
+             "Puts different sources' wording on one 3-step scale.",
+             "Searsia lancea was briefly read as Tender from a sentence about "
+             "frost-sensitive plants growing under it; fixed.",
+             "Frost tolerance", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W03", "Field rules",
+             "Drought wording: Random Harvest 'Drought Resistant' = High; "
+             "'Drought Hardy' = Medium; 'Needs Watering' = Low. Low otherwise "
+             "only from an explicit statement (not seed-sowing advice).",
+             "Random Harvest does not define 'Drought Hardy', so the cautious "
+             "middle value is used.",
+             "11 rows note \"RH 'Drought Hardy' read as Medium\".",
+             "Drought tolerance", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W04", "Field rules",
+             "Water needs only from explicit statements (e.g. 'water-wise', "
+             "'needs regular watering'). High only for Random Harvest's "
+             "'Water Plants' category. Wetland-garden tags and watering advice "
+             "for seeds or transplants do not count.",
+             "Garden-style tags and propagation advice describe how a plant "
+             "is used or started, not what it needs once established.",
+             "8 of 20 rows are Unknown.",
+             "Water needs", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W05", "Field rules",
+             "Sizes: only whole-plant sizes count. Flower, leaf, fruit and "
+             "bulb sizes and pruning heights are ignored. 'Up to X' gives "
+             "max X and min Unknown.",
+             "Source text mixes plant and plant-part sizes.",
+             "A 5 mm karee fruit size was wrongly read as plant spread; "
+             "fixed. Height min is Unknown in 8 rows.",
+             "Height min/max, Spread min/max", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    Decision("W06", "Field rules",
+             "Shape / form only from descriptions of the whole plant.",
+             "'Pendulous flower spikes' does not make a plant Weeping.",
+             "9 of 20 rows are Unknown.",
+             "Shape / form", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W07", "Field rules",
+             "Hedge suitability is Good only if a source recommends it for "
+             "hedging, and Poor only if a source says it is unsuitable; "
+             "otherwise Unknown. 'Clipped' or 'neat hedge' = Formal, 'hedge' "
+             "= Informal, 'screen' = Screen.",
+             "Hedging is not inferred from a plant's size or habit.",
+             "13 of 20 rows are Unknown.",
+             "Hedge suitability, Hedge type", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    Decision("W08", "Field rules",
+             "Garden uses are mapped from Random Harvest's tags (e.g. "
+             "'Specimen' = Feature, 'Container Plant' = Container, 'Wetland "
+             "and Marsh Gardens' or text about ponds = Pond edge).",
+             "Turns nursery tags into a short, filterable list.",
+             "1 row (Themeda triandra) is Unknown.",
+             "Garden uses", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W09", "Field rules",
+             "Flowering months come from Random Harvest's flowering calendar "
+             "first; otherwise PlantZAfrica seasons are turned into months "
+             "(spring Sep–Nov, summer Dec–Feb, autumn Mar–May, winter "
+             "Jun–Aug) and marked as derived.",
+             "The calendar is month by month; seasons are coarser.",
+             "All 20 trial rows came from the Random Harvest calendar.",
+             "Flowering months", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W10", "Field rules",
+             "Flowering months (count) is calculated by the script from "
+             "Flowering months (Unknown when the months are Unknown). It is "
+             "never typed in by hand.",
+             "Requested by the owner. Calculating it keeps it in step with "
+             "the months.",
+             "Lets you filter for long flowering: 7 trial plants flower 9–12 "
+             "months a year, and 9 flower 6 months or more.",
+             "Flowering months (count)", "Owner – request", "Agreed",
+             "2026-12-18"),
+    Decision("W11", "Field rules",
+             "Pollinators = Y only if a source says the flowers attract or "
+             "are visited by bees, butterflies or other insects. Being a "
+             "caterpillar host plant or wind-pollinated does not count.",
+             "A host plant feeds caterpillars, not pollinators.",
+             "Themeda triandra (wind-pollinated grass, butterfly host) is "
+             "Unknown.",
+             "Pollinators", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W12", "Field rules",
+             "Birds only from explicit statements (nectar, fruit, seed, "
+             "nesting). Random Harvest's 'Bird Friendly' tag alone is not "
+             "enough. Butterfly species filled only when a source names them.",
+             "The tag does not say what birds get from the plant.",
+             "Birds is Unknown in 13 of 20 rows.",
+             "Birds, Butterfly species", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    Decision("W13", "Field rules",
+             "Maintenance only from explicit statements. 'Easy to grow' does "
+             "not mean Low maintenance.",
+             "Easy to establish is not the same as little ongoing care.",
+             "17 of 20 rows are Unknown.",
+             "Maintenance level", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("W14", "Field rules",
+             "Nursery availability: Common = in Random Harvest's catalogue "
+             "AND a source calls it popular, widely grown or readily "
+             "available; Specialist = in Random Harvest's catalogue only; "
+             "Unknown = not found; Rare only if a source says it is hard to "
+             "obtain.",
+             "Not being in one catalogue is not proof of rarity.",
+             "7 Common, 13 Specialist. Well-known trees such as karee and "
+             "white stinkwood show Specialist because no source calls them "
+             "widely available, so Specialist may understate availability.",
+             "Nursery availability (Gauteng)", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    Decision("W15", "Field rules",
+             "Common names: language labels are standardised (e.g. 'Afr.', "
+             "'Isizulu'), and a name already in the English column is not "
+             "repeated under other languages.",
+             "Sources label languages inconsistently.",
+             "Common name (Zulu / other) is Unknown in 2 rows.",
+             "Common name columns", "Claude – proposed",
+             "In use – not reviewed", "2026-12-18"),
+    Decision("W16", "Field rules",
+             "Native biomes only when a source names a biome or a habitat "
+             "that clearly maps to one; otherwise Unknown. Biomes worked out "
+             "from habitat wording are marked as derived.",
+             "Avoids guessing biomes from loose wording ('desert-like' is "
+             "not Desert).",
+             "5 of 20 rows are Unknown.",
+             "Native biomes", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    # Setup and process ------------------------------------------------------
+    Decision("T01", "Setup",
+             "Claude's Google Sheets connector writes to the Sheet, instead "
+             "of a Google Cloud service account.",
+             "Owner preferred the simpler route.",
+             "No key file is needed; .env holds only the Sheet ID.",
+             "—", "Owner – setup", "Agreed", "2026-12-17"),
+    Decision("T02", "Setup",
+             "Rows are matched on Botanical name. IDs (P0001…) are assigned "
+             "once and never reused, so re-running updates rows instead of "
+             "duplicating them.",
+             "Project brief.",
+             "Every re-run test so far: 0 added, 0 updated, 20 unchanged.",
+             "ID, Botanical name", "Owner – brief", "Agreed", "2026-12-17"),
+    Decision("T03", "Setup",
+             "Corrections go in override files (data/overrides/<plant>.yaml), "
+             "not straight into the Plants tab.",
+             "The script rewrites rows from its records, so a hand edit in "
+             "the Sheet would be overwritten on the next update.",
+             "No overrides used yet.",
+             "All data columns", "Claude – proposed", "In use – not reviewed",
+             "2026-12-18"),
+    Decision("T04", "Setup",
+             "The GitHub code repository is public.",
+             "Owner decision.",
+             "Anyone can see the code and plant records; no credentials are "
+             "stored in it.",
+             "—", "Owner – review", "Agreed", "2026-12-18"),
+    Decision("T05", "Setup",
+             "Fetch politely: at least 10 seconds between requests to the "
+             "same site, follow robots.txt, keep a local copy of each page, "
+             "and stop at once if a site blocks or rate-limits.",
+             "Project brief asked for rate-limited fetching.",
+             "Pages are not fetched twice; checks re-read the saved copies.",
+             "—", "Owner – brief", "Agreed", "2026-12-17"),
+    Decision("T06", "Setup",
+             "A standard browser identifier is used for pza.sanbi.org and "
+             "redlist.sanbi.org; other sites see an honest bot identifier.",
+             "SANBI's firewall rejects non-browser clients.",
+             "Without it no SANBI data could be read.",
+             "—", "Owner – review", "Agreed", "2026-12-17"),
+    Decision("T07", "Setup",
+             "Random Harvest pages are read with plain page loads only (no "
+             "form submissions).",
+             "A form submission once caused an error on their website.",
+             "The plant list was built from alphabet pages (804 plants).",
+             "—", "Claude – proposed", "In use – not reviewed", "2026-12-17"),
+    # Open questions ---------------------------------------------------------
+    Decision("Q01", "Open question",
+             "Add another reputable source to fill the mostly-Unknown "
+             "columns (pet toxicity, spread, thorns, maintenance, invasive "
+             "roots)?",
+             "Current sources rarely cover these topics.",
+             "Until then these columns stay mostly Unknown (see A01).",
+             "Pet toxicity, Spread, Thorns, Maintenance, Invasive roots",
+             "Claude – proposed", "Open question", "2026-12-18"),
+    Decision("Q02", "Open question",
+             "Add 'Insects' to the Birds options (plants that attract insects "
+             "that birds eat)?",
+             "Random Harvest's wildlife notes often say a plant attracts "
+             "insects (e.g. \"Scented flowers attract many insects\"), which "
+             "insect-eating birds feed on.",
+             "Not in the options yet, so such statements are not recorded.",
+             "Birds", "Claude – proposed", "Open question", "2026-12-18"),
+]
+
+
+def values() -> list[list[str]]:
+    """Rows for the Assumptions & Decisions tab, header first."""
+    rows = [HEADERS]
+    for d in DECISIONS:
+        rows.append([d.id, d.area, d.decision, d.why, d.effect, d.columns,
+                     d.decided_by, d.status, d.date])
+    return rows
+
+
+def check() -> list[str]:
+    """Problems with the log itself (unique IDs, allowed values)."""
+    errs, seen = [], set()
+    for d in DECISIONS:
+        if d.id in seen:
+            errs.append(f"Duplicate decision ID {d.id}")
+        seen.add(d.id)
+        if d.decided_by not in DECIDED_BY:
+            errs.append(f"{d.id}: 'Decided by' value {d.decided_by!r} not allowed")
+        if d.status not in STATUS:
+            errs.append(f"{d.id}: status {d.status!r} not allowed")
+    return errs

@@ -89,6 +89,8 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
     r = Report()
     recs = load_all()
     lookups = {k: set(v) for k, v in schema.LOOKUPS.items()}
+    from . import decisions
+    r.errors += [f"Assumptions & Decisions: {e}" for e in decisions.check()]
 
     # 1. Duplicates
     seen: dict[str, str] = {}

@@ -88,6 +88,18 @@ def cmd_rows(args) -> int:
     return 0
 
 
+def cmd_decisions(args) -> int:
+    """Print the Assumptions & Decisions tab: values, or the one-off layout."""
+    from . import decisions, sheet
+    errs = decisions.check()
+    if errs:
+        print("\n".join(errs), file=sys.stderr)
+        return 1
+    out = sheet.decisions_tab_requests() if args.layout else sheet.decisions_values()
+    print(json.dumps(out, ensure_ascii=False))
+    return 0
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="python -m plantdb")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -104,6 +116,10 @@ def main(argv=None) -> int:
     b.set_defaults(func=cmd_build)
     c = sub.add_parser("check")
     c.set_defaults(func=cmd_check)
+    d = sub.add_parser("decisions")
+    d.add_argument("--layout", action="store_true",
+                   help="print the batchUpdate requests that create the tab")
+    d.set_defaults(func=cmd_decisions)
     r = sub.add_parser("rows")
     r.add_argument("export")
     r.set_defaults(func=cmd_rows)

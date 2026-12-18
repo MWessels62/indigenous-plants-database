@@ -31,6 +31,13 @@ sources  →  facts  →  mapping  →  records  →  checks  →  Sheet
 The schema (columns, dropdown values, definitions) lives in one place:
 `plantdb/schema.py`. The Lookups and Data Dictionary tabs are generated from it.
 
+Every judgement call the data depends on (scope, source order, how source wording
+is read, conflicts, confidence) is logged in `plantdb/decisions.py`, which fills the
+**Assumptions & Decisions** tab. Each entry gives the reason, the effect on the data,
+who decided it (the owner, or Claude as a working assumption) and its status:
+*Agreed*, *In use – not reviewed* or *Open question*. Filter the Status column to
+see what still needs review. When a rule changes, update the entry and rewrite the tab.
+
 ### Sources (priority order)
 
 1. **SANBI PlantZAfrica** (pza.sanbi.org): plant descriptions and growing notes.
@@ -163,7 +170,8 @@ The checks report:
 - numbers are numbers, and min ≤ max;
 - every row has at least one source URL;
 - rows with any `Unknown` (with counts per column), Low-confidence rows and the confidence spread;
-- a **spot-check of 5 random rows**: each evidence quote is re-found in the cached source page.
+- a **spot-check of 5 random rows**: each evidence quote is re-found in the cached source page;
+- the Assumptions & Decisions log has unique IDs and only allowed Decided by / Status values.
 
 The command exits with status 1 if any error is found.
 
@@ -178,6 +186,7 @@ The command exits with status 1 if any error is found.
 | `python -m plantdb build <batch.yaml>` | build plant records from facts and overrides |
 | `python -m plantdb check` | quality checks |
 | `python -m plantdb rows <export.json>` | plan the Plants-tab upsert |
+| `python -m plantdb decisions [--layout]` | values for the Assumptions & Decisions tab (`--layout`: the one-off requests that create it) |
 
 ## Files
 

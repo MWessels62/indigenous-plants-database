@@ -11,7 +11,7 @@ from . import schema
 
 # Fixed sheet (tab) IDs so requests can reference them predictably.
 TAB_IDS = {"Plants": 0, "Lookups": 1, "Data Dictionary": 2,
-           "Sources": 3, "Changelog": 4}
+           "Sources": 3, "Changelog": 4, "Assumptions & Decisions": 5}
 
 SOURCES_HEADERS = ["Source ID", "Source", "Publisher", "URL", "Priority",
                    "Used for", "Status", "Access notes", "Date first used"]
@@ -202,3 +202,53 @@ def validation_requests(plants_rows: int = 1000) -> list[dict]:
                 "cell": {"userEnteredFormat": {"numberFormat": pattern}},
                 "fields": "userEnteredFormat.numberFormat"}})
     return reqs
+
+
+STATUS_COLOURS = {"Agreed": {"red": 0.85, "green": 0.94, "blue": 0.85},
+                  "In use – not reviewed": {"red": 1.0, "green": 0.95, "blue": 0.80},
+                  "Open question": {"red": 0.98, "green": 0.85, "blue": 0.83}}
+
+
+def decisions_tab_requests(rows: int = 200) -> list[dict]:
+    """Create and lay out the Assumptions & Decisions tab (run once)."""
+    from . import decisions
+    sid = TAB_IDS["Assumptions & Decisions"]
+    ncols = len(decisions.HEADERS)
+    reqs: list[dict] = [{"addSheet": {"properties": {
+        "sheetId": sid, "title": "Assumptions & Decisions", "index": 3,
+        "gridProperties": {"rowCount": rows, "columnCount": ncols,
+                           "frozenRowCount": 1, "frozenColumnCount": 1}}}},
+        _header_format(sid, ncols)]
+    for i, w in enumerate(decisions.WIDTHS):
+        reqs.append({"updateDimensionProperties": {
+            "range": {"sheetId": sid, "dimension": "COLUMNS",
+                      "startIndex": i, "endIndex": i + 1},
+            "properties": {"pixelSize": w}, "fields": "pixelSize"}})
+    reqs.append({"repeatCell": {
+        "range": _grid(sid, 1, rows, 0, ncols),
+        "cell": {"userEnteredFormat": {"wrapStrategy": "WRAP",
+                                       "verticalAlignment": "TOP"}},
+        "fields": "userEnteredFormat.wrapStrategy,"
+                  "userEnteredFormat.verticalAlignment"}})
+    for col, options, colours in (
+            (decisions.HEADERS.index("Decided by"), decisions.DECIDED_BY, {}),
+            (decisions.HEADERS.index("Status"), decisions.STATUS, STATUS_COLOURS)):
+        vals = []
+        for o in options:
+            v = {"userEnteredValue": o}
+            if o in colours:
+                v["dropdownStyle"] = {"backgroundColorStyle": {"rgbColor": colours[o]}}
+            vals.append(v)
+        reqs.append({"setDataValidation": {
+            "range": _grid(sid, 1, rows, col, col + 1),
+            "rule": {"condition": {"type": "ONE_OF_LIST", "values": vals},
+                     "strict": True, "showCustomUi": True,
+                     "customUiMode": "CHIP"}}})
+    reqs.append({"setBasicFilter": {"filter": {
+        "range": _grid(sid, 0, rows, 0, ncols)}}})
+    return reqs
+
+
+def decisions_values() -> list[list[str]]:
+    from . import decisions
+    return safe_rows(decisions.values())
