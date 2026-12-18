@@ -152,7 +152,8 @@ COLUMNS: list[Column] = [
            "when young; Tender = damaged by frost.", lookup="frost",
            rule="'Frost Hardy'/'Very hardy' = Hardy; 'Fairly Hardy'/'Protect "
                 "when young' = Moderate; 'Susceptible to Frost'/'Delicate' = "
-                "Tender. Conflicts: lower rating wins.",
+                "Tender. Conflicts: lower rating wins. Tender plants get "
+                "a frost-protection flag at the start of Notes.",
            required=True, width=120),
     Column("water", "Water needs", "Climate & site", "single",
            "Water needed once established.", lookup="low_med_high",

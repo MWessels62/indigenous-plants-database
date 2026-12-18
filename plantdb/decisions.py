@@ -57,13 +57,15 @@ DECISIONS: list[Decision] = [
              "choosing each new batch.",
              "All rows; Notes", "Owner – brief", "Agreed", "2026-12-17"),
     Decision("S03", "Scope",
-             "Frost-tender plants that are widely grown in Joburg are kept "
-             "(trial: Plumbago auriculata, Plectranthus ciliatus).",
-             "They are common local garden plants, but at least one source "
-             "rates them frost-tender.",
-             "2 trial rows have Frost tolerance = Tender. To be confirmed "
-             "(review question 3).",
-             "Frost tolerance; Notes", "Claude – proposed", "Open question",
+             "Frost-tender plants are kept (the brief excludes them only if "
+             "they also need high summer humidity). Every plant rated Tender "
+             "gets a flag at the start of Notes: \"Frost-tender: needs a "
+             "sheltered spot or winter protection in Joburg.\"",
+             "Review question 3, answer (a): keeps common Joburg plants while "
+             "making the risk visible.",
+             "2 trial rows flagged: Plumbago auriculata, Plectranthus "
+             "ciliatus. Applies automatically to future batches.",
+             "Frost tolerance; Notes", "Owner – review", "Agreed",
              "2026-12-18"),
     Decision("S04", "Scope",
              "The 20 trial plants were hand-picked well-known Joburg garden "

@@ -984,6 +984,10 @@ class Builder:
 
 KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 
+# Owner decision (review question 3): every frost-tender plant is flagged,
+# first in Notes, so it stands out when planning a Joburg garden.
+FROST_TENDER_FLAG = "Frost-tender: needs a sheltered spot or winter protection in Joburg."
+
 
 def build_record(facts: dict, batch_entry: dict) -> dict:
     b = Builder(facts, batch_entry)
@@ -991,6 +995,8 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
     urls = [s["url"] for s in (b.rh, b.pza, b.rl) if s and s.get("url")]
     notes = [n if n.rstrip().endswith((".", "”", "”.", ")")) else n.rstrip() + "."
              for n in [f.note for f in fields.values() if f.note] + b.notes]
+    if fields["frost"].value == "Tender":
+        notes.insert(0, FROST_TENDER_FLAG)
     derived = sorted(k for k, f in fields.items()
                      if any(e.basis == "derived" for e in f.evidence))
     conflicts = [n for n in notes if "sources differ" in n or "contradicts itself" in n]
