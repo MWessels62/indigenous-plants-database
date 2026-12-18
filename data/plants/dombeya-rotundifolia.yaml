@@ -1,26 +1,34 @@
-id: ''
+id: P0009
 botanical_name: Dombeya rotundifolia
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/43/Plant/Dombeya-rotundifolia
+- https://pza.sanbi.org/dombeya-rotundifolia
+- https://redlist.sanbi.org/species.php?species=1847-15
 notes:
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
-- 'Shape derived: “Dombeya rotundifolia is a very hardy, deciduous, drought and fire resistant, upright
-  tree.”.'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 3.0–5.0 m; PZA ?–10.0 m); widest range used.'
+- 'Shape derived: “It has a single stem and a somewhat rounded crown.”.'
+- 'Conservation: Red List status is for Dombeya rotundifolia (Hochst.) Planch. var. rotundifolia. Red
+  List assessment date 2008/01/15.'
 derived_fields:
+- biomes
 - shape
 values:
   botanical_name: Dombeya rotundifolia
   synonyms: ''
-  family: Sterculiaceae
-  common_en: Common Wild Pear
-  common_af: Gewonedrolpeer
-  common_other: Unhliziyonkulu (Zulu); Mokgoba (N. Sotho); Molobare (Tswana); Tshiluvhari (Venda)
+  family: Malvaceae
+  common_en: wild pear; Common Wild Pear
+  common_af: drolpeer; Gewonedrolpeer
+  common_other: iNhliziyonkhulu (Zulu); Unhliziyonkulu (Zulu); mohlabaphala (Northern Sotho); Mokgoba
+    (Northern Sotho); nsihaphukuma (Tsonga); motubane (Tswana); Molobare (Tswana); Tshiluvhari (Venda)
   plant_type: Tree
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West
-  biomes: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
@@ -28,10 +36,10 @@ values:
   water: Unknown
   soil: Well-drained, Loamy
   height_min: 3.0
-  height_max: 5.0
+  height_max: 10.0
   spread_min: Unknown
   spread_max: Unknown
-  shape: Upright
+  shape: Rounded
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
@@ -40,33 +48,40 @@ values:
   flowering_months: Jul, Aug, Sep
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Ragged Skipper (Caprona pillaana)
+  butterfly_species: Unknown
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Low
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Dombeya rotundifolia
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family STERCULIACEAE
+    quote: 'Family: Malvaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild pear (English); drolpeer (Afrikaans); iNhliziyonkhulu (Zulu); mohlabaphala
+      (N. Sotho); motubane (Tswana); nsihaphukuma (Tsonga)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Common Wild Pear; Gewonedrolpeer; Tshiluvhari; Molobare; Unhliziyonkulu;
       Mokgoba'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -76,14 +91,20 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal Biome:Grassland
-      Natural Habitat: Bushveld, rocky outcrops and grassland. Often a…'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Dombeya rotundifolia grows in woodland, wooded grassland and rocky mountain slopes from KwaZulu-Natal
+      northwards to Ethiopia.
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -97,6 +118,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
@@ -105,6 +129,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
   soil:
   - src: rh
     basis: mapped
@@ -113,20 +140,28 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id002
+  - &id004
     src: rh
     basis: stated
     quote: Size 3 to 5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: It may reach up to 10 m in height but is usually between 3 and 6 m.
   height_max:
-  - *id002
+  - *id004
+  - *id005
   shape:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: Dombeya rotundifolia is a very hardy, deciduous, drought and fire resistant, upright tree.
+    quote: It has a single stem and a somewhat rounded crown.
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This is a deciduous, very fast growing tree, 1 - 1.5 m per year.
   garden_uses:
   - src: rh
     basis: mapped
@@ -135,6 +170,9 @@ evidence:
     basis: mapped
     quote: 'Garden Uses: Specimen'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
   - src: rh
     basis: mapped
     quote: 'Flower colour: White - Cream'
@@ -143,22 +181,21 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jul, Aug, Sep'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: It is a good bird, insect and butterfly tree.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id003
-    src: rh
+  - &id006
+    src: pza
     basis: stated
-    quote: 'Butterfly Host Plant: The Wild Pear is a host plant to the larval stage of the Ragged Skipper
-      (Caprona pillaana) butterfly, as well as the larvae of several moth species.'
-  - &id004
+    quote: It is a larval food plant for the Ragged Skipper (Caprona pillaana ) butterfly.
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id003
-  - *id004
+  - *id006
+  - *id007
   invasive_roots:
   - src: rh
     basis: stated
@@ -167,3 +204,7 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/43/Plant/Dombeya-rotundifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

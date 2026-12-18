@@ -1,35 +1,36 @@
-id: ''
+id: P0013
 botanical_name: Plectranthus ciliatus
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/310/Plant/Plectranthus-ciliatus
+- https://pza.sanbi.org/plectranthus-ciliatus
+- https://redlist.sanbi.org/species.php?species=1671-15
 notes:
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (RH).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
-- 'Maintenance derived: “Plant in a shady to semi-shade spot, in well-composted soil with adequate water
-  and prune…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
-- maintenance
 - water
 values:
   botanical_name: Plectranthus ciliatus
   synonyms: ''
   family: Lamiaceae
   common_en: White Wild Sage
-  common_af: Gespikkelde Muishondblaar
-  common_other: Umsuthuza (Zulu); Lephele-phele (Sesotho)
-  plant_type: Groundcover
+  common_af: wimperspoorsalie; Gespikkelde Muishondblaar
+  common_other: umsuthuza (Zulu); lephele-phele (Sotho)
+  plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
-  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  provinces: Gauteng, Limpopo, KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Forest
   highveld_native: Y
   sun: Partial shade, Shade
   frost: Tender
   drought: Low
   water: Medium
-  soil: Loamy
+  soil: Sandy, Loamy
   height_min: Unknown
   height_max: 0.6
   spread_min: Unknown
@@ -43,53 +44,65 @@ values:
   flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: ''
+  butterfly_species: Unknown
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
-  maintenance: Medium
-  nursery: Specialist
-  conservation: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Plectranthus ciliatus
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family LAMIACEAE
+    quote: 'Family: Lamiaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: speckled spur-flower, eyelash spur-flower, white wild sage; gespikkelde muishondblaar,
+      wimperspoorsalie (Afr.); lephele-phele (Sesotho); umsuthuz…'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Gespikkelde Muishondblaar; White Wild Sage; Umsuthuza; Lephele-phele'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
     quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
   leaf_habit:
   - src: rh
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Western Cape, Eastern Cape, KwaZulu Natal, Mpumalanga, Swaziland, Limpopo, Gauteng
-      Biome:Forest'
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Western Cape'
   biomes:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: Evergreen Forest, Forest margin
+    quote: It is restricted to the moist well-wooded afromontane and subtropical forests where it grows
+      on the forest floor.
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -97,6 +110,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
   frost:
   - src: rh
     basis: mapped
@@ -113,17 +129,28 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
   height_min:
-  - &id002
+  - &id004
     src: rh
     basis: stated
     quote: Size Up to 60cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: grows along the ground) herb that grows up to 0.6m high.
   height_max:
-  - *id002
+  - *id004
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: These seedlings grow fast and will germinate in two to three weeks.
   garden_uses:
   - src: rh
     basis: mapped
@@ -135,6 +162,9 @@ evidence:
     basis: mapped
     quote: 'Garden Uses: Rockeries and retaining walls'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Mauve/Lilac'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Blue and shades of purple'
@@ -146,30 +176,32 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: It has spikes of white or mauve flowers from September to May, that attract insects and butterflies
-      to the garden.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: 'Butterfly Host Plant: Plectranthus ciliatus is a host plant to a number of South African Butterfly
       species: Bush Bronze, Mocker Blue, Eyed Pansy, Garden Inspector, the March Commodor and the African
       Leaf Commodor Please…'
-  - &id004
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id003
-  - *id004
-  maintenance:
-  - src: rh
-    basis: derived
-    quote: Plant in a shady to semi-shade spot, in well-composted soil with adequate water and prune back
-      lightly after flowering.
+  - *id006
+  - *id007
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/310/Plant/Plectranthus-ciliatus'
+  - src: pza
+    basis: stated
+    quote: 'Two cultivars have been introduced into cultivation: ''Drège'' (1268/82 Kirstenbosch)This
+      commonly cultivated species which has dark undersides is thought to com…'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

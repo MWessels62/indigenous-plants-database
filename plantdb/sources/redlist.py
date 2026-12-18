@@ -48,18 +48,36 @@ def matches(page: str, name: str) -> bool:
     return _norm(name) in _norm(text)
 
 
-def find_in_genus(genus_page: str, name: str) -> str | None:
-    """Return the species URL for an exact taxon (species level preferred)."""
-    links = re.findall(r'href="(species\.php\?species=[^"]+)"[^>]*>(.*?)</a>',
-                       genus_page, flags=re.S)
+ABBREV = {"LC": "Least Concern", "NT": "Near Threatened", "VU": "Vulnerable",
+          "EN": "Endangered", "CR": "Critically Endangered", "EW": "Extinct in the Wild",
+          "EX": "Extinct", "DDD": "Data Deficient (DDD)", "DDT": "Data Deficient (DDT)",
+          "Rare": "Rare", "Critically Rare": "Critically Rare", "Declining": "Declining",
+          "Not Evaluated": "Not Evaluated", "NE": "Not Evaluated"}
+INFRA = re.compile(r"\b(?:subsp|var|forma|f)\.\s")
+
+
+def genus_taxa(genus_page: str, name: str) -> list[dict]:
+    """Every taxon in a genus listing whose name starts with `name`:
+    [{label, url, status, infraspecific}] (status as shown in the listing)."""
+    urls = {}
+    for u, label in re.findall(r'href="(species\.php\?species=[^"]+)"[^>]*>(.*?)</a>',
+                               genus_page, flags=re.S):
+        urls[_norm(re.sub(r"<[^>]+>", " ", htmllib.unescape(label)))] = BASE + u
+    lines = _lines(genus_page)
     want = _norm(name)
-    exact = [u for u, label in links
-             if _norm(re.sub(r"<[^>]+>", " ", htmllib.unescape(label))) .startswith(want)]
-    if not exact:
-        return None
-    # Prefer the shortest label = species rather than a subspecies.
-    exact.sort(key=len)
-    return BASE + exact[0]
+    out = []
+    for i, line in enumerate(lines[:-1]):
+        n = _norm(line)
+        if n.split()[:2] == want.split()[:2] and n.startswith(want) and lines[i + 1] in ABBREV:
+            out.append({"label": line, "url": urls.get(n), "status": ABBREV[lines[i + 1]],
+                        "infraspecific": bool(INFRA.search(line))})
+    return out
+
+
+def find_in_genus(genus_page: str, name: str) -> str | None:
+    """URL of the species-level entry for name, if the genus lists one."""
+    sp = [t for t in genus_taxa(genus_page, name) if not t["infraspecific"] and t["url"]]
+    return sp[0]["url"] if sp else None
 
 
 def parse(page: str, url: str) -> dict:
@@ -85,12 +103,25 @@ def parse(page: str, url: str) -> dict:
                 return lines[i + 1]
         return ""
 
+    def after_in(section: str, label: str) -> str:
+        """Line after `label`, searching only after the `section` heading."""
+        try:
+            start = lines.index(section)
+        except ValueError:
+            return ""
+        for i in range(start + 1, len(lines) - 1):
+            if lines[i] == label:
+                return lines[i + 1]
+        return ""
+
+    facts["taxon"] = after("Scientific Name")
     facts["provinces"] = after("Provincial distribution")
-    facts["endemism"] = next((l for l in lines if "endemic to South Africa" in l), "")
-    facts["habitat"] = after("Habitat")
+    facts["endemism"] = after("Endemism")
+    facts["range"] = after("Range")
+    facts["habitat"] = after_in("Habitat and Ecology", "Description")
     facts["major_habitats"] = after("Major habitats")
     facts["synonyms"] = after("Synonyms")
-    facts["common_names"] = after("Common names")
+    facts["common_names"] = after("Common Names")
     facts["assessment_date"] = after("Assessment Date")
     facts["population_trend"] = after("Population trend")
     return facts
@@ -115,6 +146,19 @@ def get(name: str, candidate_url: str | None,
                     facts = parse(page, url)
                     facts["matched_name"] = n
                     return facts
+        # Assessed only below species level: usable only if every listed
+        # subspecies/variety has the same status.
+        for n in names:
+            taxa = genus_taxa(gpage, n)
+            if taxa:
+                statuses = sorted({t["status"] for t in taxa})
+                return {"source": "redlist", "url": genus_url, "taxon": n,
+                        "status": statuses[0] if len(statuses) == 1 else "",
+                        "status_basis": "genus listing (infraspecific taxa)",
+                        "infraspecific": [f"{t['label']}: {t['status']}" for t in taxa],
+                        "provinces": "", "endemism": "", "range": "", "habitat": "",
+                        "major_habitats": "", "synonyms": "", "common_names": "",
+                        "assessment_date": "", "population_trend": "", "matched_name": n}
         return None
 
     if not candidate_url:

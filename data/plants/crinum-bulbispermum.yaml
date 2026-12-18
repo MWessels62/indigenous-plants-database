@@ -1,32 +1,37 @@
-id: ''
+id: P0007
 botanical_name: Crinum bulbispermum
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/343/Plant/Crinum-bulbispermum
+- https://pza.sanbi.org/crinum-bulbispermum
+- https://redlist.sanbi.org/species.php?species=2087-5
 notes:
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Provinces: Red List used; also listed by other sources: Limpopo (RH); Eastern Cape (RH).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–0.8 m; PZA ?–1.0 m); widest range used.'
+- Red List assessment date 2016/06/28.
 derived_fields: []
 values:
   botanical_name: Crinum bulbispermum
   synonyms: ''
   family: Amaryllidaceae
-  common_en: Orange River Lily
+  common_en: Vaal River lily; Orange River Lily
   common_af: Oranjerivierlelie
-  common_other: Umduze (Zulu); Mototse (Tswana)
+  common_other: umnduze (Zulu); Umduze (Zulu); Mototse (Tswana)
   plant_type: Bulb
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
-    Cape
-  biomes: Unknown
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
   frost: Hardy
   drought: Medium
   water: Unknown
-  soil: Well-drained
+  soil: Well-drained, Loamy, Clay
   height_min: Unknown
-  height_max: 0.8
+  height_max: 1.0
   spread_min: Unknown
   spread_max: Unknown
   shape: Unknown
@@ -34,9 +39,9 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Container
-  flower_colour: Pink
+  flower_colour: White, Pink
   flowering_months: Sep, Oct, Nov, Dec
-  pollinators: Unknown
+  pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
@@ -45,25 +50,32 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Crinum bulbispermum
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family AMARYLLIDACEAE
+    quote: 'Family: Amaryllidaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Orange River lily, Vaal River lily (Eng.); Oranjerivierlelie (Afr.); umnduze
+      (Zulu).'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Orange River Lily; Oranjerivierlelie; Umduze; Mototse'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -73,17 +85,24 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape, Northern Cape, North West,
-      Gauteng, Free State'
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern Cape, North
+      West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna'
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
@@ -92,26 +111,48 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
   soil:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size 80cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: The Orange River lily is a large bulbous plant up to 1m high, which produces attractive grey
+      green gracefully arching leaves during the summer months.
   height_max:
-  - *id003
+  - *id004
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The Orange River lily is easily propagated by seed and is quick growing, reaching flowering
+      age after three to four years.
   garden_uses:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Container Plant'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Pink shades'
@@ -119,7 +160,15 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The sickly-sweet scented flowers are pollinated by insects.
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/343/Plant/Crinum-bulbispermum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

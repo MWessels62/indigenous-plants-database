@@ -1,44 +1,52 @@
-id: ''
+id: P0019
 botanical_name: Tulbaghia violacea
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/363/Plant/Tulbaghia-violacea
+- https://pza.sanbi.org/tulbaghia-violacea
+- https://redlist.sanbi.org/species.php?species=483-viov
 notes:
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Provinces: Red List used; also listed by other sources: Limpopo (PZA).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
 - 'Water needs derived: “An excellent groundcover for difficult areas as it can thrive in very poor soils
   and with…”.'
+- 'Shape derived: “They grow from fat, tuberous roots which spread to form clumps of plants.”.'
+- 'Conservation: Red List status is for Tulbaghia violacea Harv. subsp. violacea. Red List assessment
+  date 2005/10/18.'
 derived_fields:
+- shape
 - water
 values:
   botanical_name: Tulbaghia violacea
   synonyms: ''
-  family: Alliaceae
-  common_en: wild garlic; society garlic
-  common_af: wildeknoffel; wildeknoflok
+  family: Amaryllidaceae
+  common_en: society garlic; wild garlic
+  common_af: wildeknoflok; wildeknoffel
   common_other: isihaqa (Zulu); incinsini (Zulu); utswelane (Xhosa)
   plant_type: Bulb
   leaf_habit: Evergreen
-  provinces: KwaZulu-Natal, Eastern Cape
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Unknown
   highveld_native: N
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Medium
   water: Low
-  soil: Well-drained, Sandy, Loamy
+  soil: Well-drained, Sandy, Loamy, Adaptable
   height_min: Unknown
   height_max: 0.25
   spread_min: Unknown
   spread_max: Unknown
-  shape: Unknown
+  shape: Clumping
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Groundcover, Container, Rockery
   flower_colour: Pink, Purple
   flowering_months: Jan, Feb, Mar, Apr
-  pollinators: Unknown
+  pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
@@ -46,27 +54,34 @@ values:
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
-  nursery: Specialist
-  conservation: Unknown
+  nursery: Common
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Tulbaghia violacea
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family ALLIACEAE
+    quote: 'Family: Amaryllidaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild garlic, society garlic (Eng.); wildeknoffel, wildeknoflok (Afr.); utswelane
+      (Xho.); isihaqa, incinsini, (Zul.)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: wildeknoffel, wildeknoflok; wild garlic, society garlic; utswelane; isihaqa,
       incinsini'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -76,12 +91,12 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Western Cape Habitat:Rocky grassland'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -89,6 +104,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
@@ -97,6 +115,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
   water:
   - src: rh
     basis: derived
@@ -112,17 +133,27 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: Tulbaghia violacea grows very easily in most soils.
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size up to 25cm
   height_max:
-  - *id003
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: They grow from fat, tuberous roots which spread to form clumps of plants.
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Tulbaghia violacea is a fast-growing, bulbous plant that reaches a heightof 0.5 m.
   garden_uses:
   - src: rh
     basis: mapped
@@ -134,6 +165,9 @@ evidence:
     basis: mapped
     quote: 'Garden Uses: Rockeries and retaining walls'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Mauve/Lilac'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Blue and shades of purple'
@@ -144,7 +178,19 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/363/Plant/Tulbaghia-violacea'
+  - src: pza
+    basis: stated
+    quote: This is a popular garden plant that is useful for difficult hot corners of the garden as it
+      will tolerate prolonged drought, although it flourishes with regula…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

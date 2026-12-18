@@ -23,9 +23,13 @@ LAST_COL = col_letter(len(schema.COLUMNS) - 1)
 
 
 def _norm_cell(v):
-    if isinstance(v, float) and v.is_integer():
-        return str(int(v))
-    return str(v).strip()
+    """Comparable form of a cell: numbers by value, so the Sheet's formatted
+    "2.0" equals the record's 2 and a re-run changes nothing."""
+    s = str(v).strip()
+    try:
+        return repr(round(float(s), 6))
+    except ValueError:
+        return s
 
 
 def upsert_plan(sheet_values: list[list]) -> dict:
@@ -82,7 +86,9 @@ def upsert_plan(sheet_values: list[list]) -> dict:
             added.append(rec["botanical_name"])
         else:
             current = rows[row_no - 2] + [""] * (len(new_row) - len(rows[row_no - 2]))
-            if [_norm_cell(a) for a in current] == [_norm_cell(b) for b in new_row]:
+            # Sheets hides one leading apostrophe (the text marker safe_cell adds).
+            shown = [b[1:] if isinstance(b, str) and b.startswith("'") else b for b in new_row]
+            if [_norm_cell(a) for a in current] == [_norm_cell(b) for b in shown]:
                 unchanged.append(rec["botanical_name"])
                 continue
             changed.append(rec["botanical_name"])

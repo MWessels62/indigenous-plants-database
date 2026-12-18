@@ -1,13 +1,17 @@
-id: ''
+id: P0004
 botanical_name: Bulbine frutescens
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/532/Plant/Bulbine-frutescens
+- https://pza.sanbi.org/bulbine-frutescens
+- https://redlist.sanbi.org/species.php?species=2212-24
 notes:
-- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Water needs derived: “This is a popular, waterwise garden plant, especially when planted en masse as
+  a ground c…”.'
 - 'Shape derived: “Bulbine frutescens is a very hardy, evergreen, vigorous, spreading, succulent shrublet
   or…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - shape
 - water
@@ -15,19 +19,20 @@ values:
   botanical_name: Bulbine frutescens
   synonyms: ''
   family: Asphodelaceae
-  common_en: Stalked bulbine; snake flower; cat's tail; burn jelly plant
-  common_af: Balsem kopieva; geelkatstert
+  common_en: burn jelly plant; Stalked bulbine; snake flower; cat's tail
+  common_af: geelkatstert; Balsem kopieva
   common_other: Unknown
-  plant_type: Succulent
+  plant_type: Succulent, Perennial
   leaf_habit: Evergreen
-  provinces: Gauteng, Free State, KwaZulu-Natal, Eastern Cape, Northern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
   biomes: Unknown
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Moderate
   drought: High
   water: Low
-  soil: Well-drained
+  soil: Well-drained, Sandy, Loamy, Clay
   height_min: 0.3
   height_max: 0.5
   spread_min: Unknown
@@ -37,7 +42,7 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Groundcover, Container, Rockery
-  flower_colour: Yellow
+  flower_colour: Yellow, Orange
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
   pollinators: Y
   butterfly_host: Unknown
@@ -48,40 +53,49 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Bulbine frutescens
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family ASPHODELACEAE
+    quote: 'Family: Asphodelaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: stalked bulbine, snake flower, cat''s tail, burn jelly plant (Eng.); balsem
+      kopieva, geelkatstert (Afr.)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Balsem kopieva, geelkatstert; Stalked bulbine, snake flower, cat''s tail,
       burn jelly plant'
   common_af:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
     quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
   leaf_habit:
   - src: rh
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Gauteng, KwaZulu Natal, Free State, Northern Cape, Eastern Cape, Western Cape
-      Habitat:Rocky grassland, Succulent rich thickets'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -89,6 +103,15 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
   frost:
   - src: rh
     basis: mapped
@@ -97,21 +120,34 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
   water:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+    quote: This is a popular, waterwise garden plant, especially when planted en masse as a ground cover,
+      or in rock gardens.
   soil:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: 'Size: 30 to 50 cm'
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived
@@ -121,6 +157,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is a fast growing, branched, succulent perennial with fleshy, linear green leaves in opposite
+      rows and clasping the stems at the base.
   garden_uses:
   - src: rh
     basis: mapped
@@ -132,6 +172,9 @@ evidence:
     basis: mapped
     quote: 'Garden Uses: Rockeries and retaining walls'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Yellow shades'
@@ -140,11 +183,14 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
   pollinators:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Throughout the year it bears spikes of pretty, star-shaped, yellow or orange flowers that attract
-      insects.They also make good cut flowers.
+    quote: The brightly coloured flowers attract bees.
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/532/Plant/Bulbine-frutescens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

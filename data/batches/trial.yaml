@@ -27,5 +27,5 @@ species:
   - {name: Eragrostis curvula, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1367-27"}
   # Bulbs
   - {name: Crinum bulbispermum, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=2087-5"}
-  - {name: Eucomis autumnalis, synonyms: [], redlist: "https://redlist.sanbi.org/genus.php?genus=3790"}
+  - {name: Eucomis autumnalis, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=3790-4001"}
   - {name: Tulbaghia violacea, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=483-viov"}

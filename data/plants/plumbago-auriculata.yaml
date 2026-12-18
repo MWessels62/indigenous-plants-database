@@ -1,38 +1,41 @@
-id: ''
+id: P0014
 botanical_name: Plumbago auriculata
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/178/Plant/Plumbago-auriculata-Blue
+- https://pza.sanbi.org/plumbago-auriculata
+- https://redlist.sanbi.org/species.php?species=3567-1
 notes:
 - Biomes derived from habitat wording.
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Frost: sources differ (RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
 - 'Water needs derived: “Water well in summer and less in winter to give it a resting period for best
   results.”.'
 - 'Shape derived: “Plumbago auriculata blue is a hardy, scrambling, much branched, evergreen shrub.”.'
-- 'Maintenance derived: “Prune regularly to keep smaller and in shape as it can get quite wild.”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
-- maintenance
 - shape
 - water
 values:
   botanical_name: Plumbago auriculata
   synonyms: Plumbago capensis
   family: Plumbaginaceae
-  common_en: Leadwort
-  common_af: Blousyselbos
-  common_other: umabophe (Zulu)
+  common_en: plumbago; Leadwort
+  common_af: blousyselbos
+  common_other: umasheleshele (Zulu); umabophe (Zulu); umabophe (Xhosa Zulu)
   plant_type: Climber, Shrub
   leaf_habit: Evergreen
-  provinces: Gauteng, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Savanna
   highveld_native: Y
   sun: Full sun, Partial shade, Shade
-  frost: Moderate
+  frost: Tender
   drought: Medium
   water: Medium
-  soil: Well-drained, Sandy, Loamy
+  soil: Well-drained, Sandy, Loamy, Adaptable
   height_min: Unknown
   height_max: 2.0
   spread_min: Unknown
@@ -40,20 +43,20 @@ values:
   shape: Climbing
   growth_rate: Fast
   hedge: Good
-  hedge_type: Informal, Screen
+  hedge_type: Formal, Informal, Screen
   garden_uses: Groundcover, Screen, Container
-  flower_colour: Blue
+  flower_colour: White, Blue
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: ''
+  butterfly_species: common blue butterfly
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
-  maintenance: Medium
+  maintenance: Unknown
   nursery: Common
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
@@ -64,18 +67,25 @@ evidence:
     basis: stated
     quote: Plumbago capensis
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family PLUMBAGINACEAE
+    quote: 'Family: Plumbaginaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape leadwort, plumbago (English); blousyselbos (Afrikaans); umabophe (Xhosa/
+      Zulu); umasheleshele (Zulu)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Leadwort; Blousyselbos; umabophe'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -88,16 +98,17 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Gauteng, Mpumalanga, KwaZulu Natal, Free State, Eastern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North
+      West, Western Cape'
   biomes:
   - src: rh
     basis: derived
     quote: Scrub, Thicket, Valley Bushveld
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -114,14 +125,29 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
   frost:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Plumbago is somewhat frost tender but will quickly re-grow if damaged.
   drought:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
   water:
   - src: rh
     basis: derived
@@ -136,13 +162,17 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: It is fast growing, drought resistant and rewarding and will grow in any soil, but will perform
+      best if planted with plenty of compost.
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size Up to 2m
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived
@@ -151,23 +181,32 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is fast growing, drought resistant and rewarding and will grow in any soil, but will perform
+      best if planted with plenty of compost.
   hedge:
-  - &id004
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Hedge'
   - &id005
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Wind Barrier'
+    quote: 'Garden Uses: Hedge'
   - &id006
     src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id008
+    src: pza
     basis: stated
-    quote: A popular garden and hedging plant that is also suitable for covering banks.
+    quote: Plumbago makes a very good informal or formal hedge as it responds well to pruning.
   hedge_type:
-  - *id004
   - *id005
   - *id006
+  - *id007
+  - *id008
   garden_uses:
   - src: rh
     basis: mapped
@@ -179,6 +218,9 @@ evidence:
     basis: mapped
     quote: 'Garden Uses: Hedge'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, White'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Blue and shades of purple'
@@ -187,25 +229,23 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: It is an important butterfly host plant and attracts both butterflies and birds to the garden.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id007
-    src: rh
+  - &id009
+    src: pza
     basis: stated
-    quote: It is an important butterfly host plant and attracts both butterflies and birds to the garden.
-  - &id008
+    quote: Plumbago is visited by butterflies and is one of the larval foods plant for the common blue
+      butterfly ( Cyclyrius pirithous ) which is apparently fairly common in gardens as a result of the
+      popularity of plumbago as a g…
+  - &id010
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id007
-  - *id008
-  maintenance:
-  - src: rh
-    basis: derived
-    quote: Prune regularly to keep smaller and in shape as it can get quite wild.
+  - *id009
+  - *id010
   nursery:
   - src: rh
     basis: stated
@@ -213,3 +253,7 @@ evidence:
   - src: rh
     basis: stated
     quote: A popular garden and hedging plant that is also suitable for covering banks.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

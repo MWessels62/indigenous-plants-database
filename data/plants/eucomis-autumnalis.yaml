@@ -1,29 +1,35 @@
-id: ''
+id: P0011
 botanical_name: Eucomis autumnalis
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/350/Plant/Eucomis-autumnalis
+- https://pza.sanbi.org/eucomis-autumnalis
+- https://redlist.sanbi.org/genus.php?genus=3790
 notes:
+- Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
-derived_fields: []
+- 'Conservation: status read from the Red List genus listing.'
+derived_fields:
+- biomes
 values:
   botanical_name: Eucomis autumnalis
   synonyms: ''
   family: Hyacinthaceae
-  common_en: Pineapple Lily
-  common_af: Wildepynappel
-  common_other: Unknown
+  common_en: pineapple lily
+  common_af: krulkoppie; Wildepynappel
+  common_other: umakhandakantsele (Zulu); isithithibala esimathunzi (Xhosa)
   plant_type: Bulb
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Northern Cape
-  biomes: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Forest
   highveld_native: Y
   sun: Full sun
   frost: Hardy
   drought: Medium
   water: Unknown
-  soil: Well-drained, Sandy, Loamy
+  soil: Well-drained, Sandy, Loamy, Wet / marshy
   height_min: 0.25
   height_max: 0.3
   spread_min: Unknown
@@ -32,8 +38,8 @@ values:
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Feature, Container, Rockery
-  flower_colour: White, Yellow, Green
+  garden_uses: Border, Feature, Container, Rockery
+  flower_colour: White, Cream, Yellow, Green
   flowering_months: Jan, Feb, Mar, Apr, Dec
   pollinators: Unknown
   butterfly_host: Unknown
@@ -44,23 +50,32 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Eucomis autumnalis
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family HYACINTHACEAE
+    quote: 'Family: Hyacinthaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pineapple flower, pineapple lily (E), wildepynappel, krulkoppie (A), ubuhlungu
+      becanti, isithithibala esimathunzi (X), umathunga, ukhokho, umakha…'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Pineapple Lily; Wildepynappel'
   common_af:
   - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -74,6 +89,19 @@ evidence:
     basis: stated
     quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Gauteng, Easter Cape, Northern Cape, Free
       State Biome:Grassland Habitat:Damp grassland'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Fritillaria autumnalis, Eucomis undulata , which occurs on mountain slopes, in open grassland
+      and forest margins in the Eastern Cape, Limpopo Province, Zimbabw…
+  - src: pza
+    basis: derived
+    quote: Fritillaria autumnalis, Eucomis undulata , which occurs on mountain slopes, in open grassland
+      and forest margins in the Eastern Cape, Limpopo Province, Zimbabw…
   highveld_native:
   - src: rh
     basis: mapped
@@ -88,6 +116,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
@@ -106,13 +137,17 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: clavata , which grows in open grassland and marshes in KwaZulu-Natal, Lesotho, eastern Free
+      State, Mpumalanga, Gauteng, Limpopo Province, North West Province a…
   height_min:
-  - &id002
+  - &id003
     src: rh
     basis: stated
     quote: Size 25 to 30cm
   height_max:
-  - *id002
+  - *id003
   growth_rate:
   - src: rh
     basis: mapped
@@ -127,7 +162,14 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: Eucomis autumnalis is a magnificent garden plant, well suited to pockets in the rockery, it
+      can also be used in groups in the herbaceous border, in a wall bord…
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream, Yellow'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Green shades'
@@ -145,3 +187,7 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/350/Plant/Eucomis-autumnalis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Eucomis autumnalis (Mill.) Chitt.: Least Concern'

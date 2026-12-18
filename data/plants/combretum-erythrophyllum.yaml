@@ -1,29 +1,37 @@
-id: ''
+id: P0006
 botanical_name: Combretum erythrophyllum
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/28/Plant/Combretum-erythrophyllum
+- https://pza.sanbi.org/combretum-erythrophyllum
+- https://redlist.sanbi.org/species.php?species=2039-19
 notes:
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “They remain on the tree for a long time and are reputed to
+  be poisonous, causing hiccups.”.'
 derived_fields: []
 values:
   botanical_name: Combretum erythrophyllum
   synonyms: ''
   family: Combretaceae
-  common_en: River Bushwillow
-  common_af: Riviervaderlandswilg
-  common_other: Umdubu (Zulu); Modubu (Tswana); Muvuvhu (Venda)
+  common_en: river bushwillow
+  common_af: rooiblad; Riviervaderlandswilg
+  common_other: umhlalavane (Zulu); Umdubu (Zulu); umdubu (Ndebele); modibo (Northern Sotho); modubo (Sotho);
+    Modubu (Tswana); muvuvhu (Venda); umdubu (Xhosa)
   plant_type: Tree
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
   biomes: Unknown
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Medium
   water: Unknown
-  soil: Loamy
+  soil: Sandy, Loamy, Clay
   height_min: Unknown
   height_max: 12.0
   spread_min: Unknown
@@ -33,7 +41,7 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Feature
-  flower_colour: White
+  flower_colour: White, Cream
   flowering_months: Sep, Oct, Nov
   pollinators: Y
   butterfly_host: Unknown
@@ -44,25 +52,32 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Combretum erythrophyllum
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family COMBRETACEAE
+    quote: 'Family: Combretaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: river bushwillow (Eng.), riviervaderlandswilg, rooiblaar, rooiblad (Afr.), umbondwe,
+      umdubu-wehlandze, umhlalavane (Zulu), umdubu (Xhosa), miavan…'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: River Bushwillow; Riviervaderlandswilg; Muvuvhu; Modubu; Umdubu'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -72,13 +87,13 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal Habitat:Along
-      rivers and streams'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -86,34 +101,57 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: This is a popular shade tree, surprisingly drought and frost resistant and fast growing under
+      good conditions, reaching 4-6 m in three years.
   drought:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
   soil:
   - src: rh
     basis: mapped
     quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size up to 12m
   height_max:
-  - *id003
+  - *id004
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This is a popular shade tree, surprisingly drought and frost resistant and fast growing under
+      good conditions, reaching 4-6 m in three years.
   garden_uses:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Specimen'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
   - src: rh
     basis: mapped
     quote: 'Flower colour: White - Cream'
@@ -122,10 +160,14 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Sep, Oct, Nov'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: The flowers attract both birds and insects to the garden.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/28/Plant/Combretum-erythrophyllum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

@@ -120,7 +120,10 @@ COLUMNS: list[Column] = [
     # Climate & site -------------------------------------------------------
     Column("provinces", "Native provinces", "Climate & site", "multi",
            "South African provinces where the plant occurs naturally.",
-           lookup="province", rule="Copied from source distribution lists.",
+           lookup="province",
+           rule="SANBI Red List provincial distribution when available; "
+                "provinces only other sources list are given in Notes, not "
+                "added. Otherwise the union of PlantZAfrica and Random Harvest.",
            required=True, width=220),
     Column("biomes", "Native biomes", "Climate & site", "multi",
            "Biome(s) of its natural habitat (SANBI biome classification).",
@@ -132,9 +135,10 @@ COLUMNS: list[Column] = [
            "Occurs naturally on the Highveld. Uses 'native to Gauteng' as the "
            "proxy, because Joburg sits on the Highveld.",
            lookup="yes_no",
-           rule="Y if a source says it is local to Gauteng or the Highveld, or "
-                "Gauteng is in its distribution. N if the distribution is "
-                "given and excludes Gauteng. Otherwise Unknown.",
+           rule="Y if Gauteng is in the native provinces, or Random Harvest "
+                "tags it 'Local to Gauteng' and the Red List does not exclude "
+                "Gauteng. N if the distribution excludes Gauteng (conflicts "
+                "noted). Otherwise Unknown.",
            required=True, width=120),
     Column("sun", "Sun", "Climate & site", "multi",
            "Light conditions it grows well in.", lookup="sun",
@@ -169,14 +173,18 @@ COLUMNS: list[Column] = [
     # Size & form ----------------------------------------------------------
     Column("height_min", "Height min (m)", "Size & form", "number",
            "Lower end of typical mature height in gardens.", units="metres",
-           rule="Copied from sources. Single figure 'up to X' = min Unknown.",
+           rule="Copied from sources; widest range across sources, conflicts "
+                "noted. Single figure 'up to X' = min Unknown. Sizes of "
+                "flowers, leaves, fruit or bulbs are ignored. Garden or "
+                "Highveld sizes given by a source are quoted in Notes.",
            required=True, width=95),
     Column("height_max", "Height max (m)", "Size & form", "number",
            "Upper end of typical mature height in gardens.", units="metres",
            rule="Copied from sources.", required=True, width=95),
     Column("spread_min", "Spread min (m)", "Size & form", "number",
            "Lower end of typical mature spread.", units="metres",
-           rule="Copied from sources.", required=True, width=95),
+           rule="Copied from sources (whole-plant spread only); widest "
+                "range across sources.", required=True, width=95),
     Column("spread_max", "Spread max (m)", "Size & form", "number",
            "Upper end of typical mature spread.", units="metres",
            rule="Copied from sources.", required=True, width=95),
@@ -218,7 +226,9 @@ COLUMNS: list[Column] = [
     Column("pollinators", "Pollinators", "Wildlife", "single",
            "Attracts bees, butterflies or other pollinating insects.",
            lookup="yes_no",
-           rule="Y if a source says flowers attract bees/insects/butterflies.",
+           rule="Y if a source says the flowers attract or are visited by "
+                "bees, butterflies or other insects. Being a caterpillar "
+                "host plant or wind-pollinated does not count.",
            required=True, width=100),
     Column("butterfly_host", "Butterfly host plant", "Wildlife", "single",
            "Caterpillars of at least one butterfly/moth species feed on it.",
@@ -266,7 +276,10 @@ COLUMNS: list[Column] = [
     Column("conservation", "Conservation status (SANBI)",
            "Practical & safety", "single",
            "Category on the SANBI Red List of South African Plants.",
-           lookup="conservation", rule="SANBI Red List only.",
+           lookup="conservation",
+           rule="SANBI Red List only. If assessed only below species level, "
+                "used only when every subspecies/variety has the same status "
+                "(noted). Assessment date in Notes.",
            required=True, width=170),
     # Meta -----------------------------------------------------------------
     Column("notes", "Notes", "Meta", "text",

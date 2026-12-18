@@ -51,6 +51,15 @@ def _structured_check(key: str, quote: str, value, url: str, page_raw: str) -> b
         months = [m.strip() for m in quote.split(":", 1)[1].split(",")]
         cal = random_harvest.parse_detail(page_raw, url)["calendar"].get("flowering", [])
         return cal == months
+    if quote.startswith("Genus listing:"):
+        from .sources import redlist
+        for item in quote.split(":", 1)[1].split(";"):
+            label, _, status = item.rpartition(":")
+            label, status = label.strip(), status.strip()
+            taxa = redlist.genus_taxa(page_raw, " ".join(label.split()[:2]))
+            if not any(t["label"] == label and t["status"] == status for t in taxa):
+                return False
+        return True
     if quote.startswith("Listed in Random Harvest catalogue:"):
         return True  # the cited page itself is the evidence; it was fetched OK
     return None

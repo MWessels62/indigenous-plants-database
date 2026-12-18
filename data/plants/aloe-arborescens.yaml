@@ -1,30 +1,42 @@
-id: ''
+id: P0002
 botanical_name: Aloe arborescens
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/389/Plant/Aloe-arborescens
+- https://pza.sanbi.org/aloe-arborescens
+- https://redlist.sanbi.org/species.php?species=2206-12
 notes:
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
-derived_fields: []
+- 'Other types per sources: Tree.'
+- 'Provinces: Red List used; also listed by other sources: Gauteng (PZA/RH); North West (PZA/RH); Free
+  State (RH).'
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–3.0 m; PZA 2.0–3.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- 'Maintenance derived: “It is fast-growing, and it will tolerate drought and neglect once established.”.'
+- Red List assessment date 2018/10/31.
+derived_fields:
+- maintenance
 values:
   botanical_name: Aloe arborescens
   synonyms: ''
-  family: Unknown
-  common_en: Krantz Aloe
-  common_af: Kransaalwyn
-  common_other: inhlabaencane (Zulu); ikhala (Xhosa)
-  plant_type: Succulent
+  family: Asphodelaceae
+  common_en: krantz aloe
+  common_af: kransaalwyn
+  common_other: inkalane (Zulu); umhlabana (Zulu); inhlabaencane (Zulu); ikalene (Xhosa); ikhala (Xhosa)
+  plant_type: Succulent, Shrub
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
-  biomes: Unknown
-  highveld_native: Y
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Indian Ocean Coastal Belt
+  highveld_native: N
   sun: Full sun, Partial shade
-  frost: Hardy
+  frost: Moderate
   drought: Medium
   water: Unknown
-  soil: Well-drained
-  height_min: Unknown
+  soil: Well-drained, Sandy, Loamy
+  height_min: 2.0
   height_max: 3.0
   spread_min: Unknown
   spread_max: Unknown
@@ -33,48 +45,65 @@ values:
   hedge: Good
   hedge_type: Informal
   garden_uses: Screen, Feature, Container, Rockery
-  flower_colour: Orange
+  flower_colour: Yellow, Orange, Red
   flowering_months: Jun, Jul, Aug
-  pollinators: Unknown
+  pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Nectar
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
-  maintenance: Unknown
-  nursery: Specialist
-  conservation: Unknown
+  maintenance: Low
+  nursery: Common
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Aloe arborescens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: krantz aloe (English), kransaalwyn (Afrikaans), ikalene (Xhosa), inkalane or
+      umhlabana (Zulu)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Krantz Aloe; Kransaalwyn; inhlabaencane; ikhala'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
     quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
   leaf_habit:
   - src: rh
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Eastern
-      Cape Habitat:Cliffs, Rugged Mountainsides'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Fynbos, Grassland, Indian Ocean Coastal Belt, Savanna'
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -82,41 +111,72 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It enjoys full sun, well-drained, compost-enriched soil and can tolerate moderate frost but
+      is sensitive to severe frost.
   drought:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
   soil:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: 'Size: up to 3m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: The krantz aloe develops into a multiheaded shrub 2 -3m high with striking grey green leaves
+      arranged in attractive rosettes.
   height_max:
-  - *id003
+  - *id004
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: It is fast-growing, and it will tolerate drought and neglect once established.
   hedge:
-  - &id004
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id005
-    src: rh
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id008
+    src: pza
     basis: stated
-    quote: These Aloes are popular as a hedging plant, particularly around cattle kraals.
+    quote: It is grown mainly as an ornamental or as an accent plant, but is also an excellent and impenetrable
+      hedge plant.
   hedge_type:
-  - *id004
-  - *id005
+  - *id006
+  - *id007
+  - *id008
   garden_uses:
   - src: rh
     basis: mapped
@@ -131,6 +191,9 @@ evidence:
     basis: mapped
     quote: 'Garden Uses: Retaining wall blocks'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Orange shades'
@@ -138,12 +201,28 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jun, Jul, Aug'
-  birds:
-  - src: rh
+  pollinators:
+  - src: pza
     basis: stated
-    quote: An attractive Aloe with nectar-rich flowers that provide food for Sunbirds in winter as well
-      as attracting insects and thus other birds.
+    quote: The flowers also attract bees.
+  birds:
+  - src: pza
+    basis: stated
+    quote: As with all the aloes, the flowers produce nectar and are attractive to many kinds of birds,
+      in particular the small and colourful sunbirds, which flit from fl…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It is fast-growing, and it will tolerate drought and neglect once established.
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/389/Plant/Aloe-arborescens'
+  - src: pza
+    basis: stated
+    quote: The krantz aloe is an easy and rewarding plant to grow, and is a popular garden plant in many
+      countries.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

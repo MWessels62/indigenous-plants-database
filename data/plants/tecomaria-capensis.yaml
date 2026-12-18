@@ -1,53 +1,64 @@
-id: ''
+id: P0017
 botanical_name: Tecomaria capensis
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/200/Plant/Tecomaria-capensis
+- https://pza.sanbi.org/tecomaria-capensis
+- https://redlist.sanbi.org/species.php?species=718-1
 notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “It is remarkably tolerant of periods of drought, and is well suited to water-wise
+  gardens.”.'
+- 'Height: sources differ (RH ?–3.0 m; PZA 2.0–3.0 m); widest range used.'
 - 'Shape derived: “Tecomaria capensis is a hardy, evergreen, fast growing, colourful, rambling shrub has
   att…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
+- biomes
+- frost
 - shape
+- water
 values:
   botanical_name: Tecomaria capensis
   synonyms: Tecoma capensis
   family: Bignoniaceae
-  common_en: Cape-honeysuckle; tecomaria
-  common_af: Kaapse kanferfoelie; trompetters
-  common_other: lungana (Zulu); incwincwi (Zulu); uchacha (Zulu); udodo (Zulu); ugcangca (Zulu); imunyane
-    (Zulu); molaka (Sesotho); malangula (Swazi); mpashile (Venda); umsilingi (Xhosa); icakatha (Xhosa)
+  common_en: tecomaria; Cape-honeysuckle
+  common_af: trompetters; Kaapse kanferfoelie
+  common_other: imunyane (Zulu); lungana (Zulu); incwincwi (Zulu); uchacha (Zulu); udodo (Zulu); ugcangca
+    (Zulu); malangula (Siswati); molaka (Sotho); mpashile (Venda); icakatha (Xhosa); umsilingi (Xhosa)
   plant_type: Shrub
   leaf_habit: Evergreen
-  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
-  biomes: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
   highveld_native: N
   sun: Full sun, Partial shade
-  frost: Hardy
-  drought: Unknown
-  water: Unknown
-  soil: Well-drained
-  height_min: Unknown
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  height_min: 2.0
   height_max: 3.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 2.0
+  spread_max: 3.0
   shape: Climbing
   growth_rate: Fast
   hedge: Good
-  hedge_type: Formal, Screen
+  hedge_type: Formal, Informal, Screen
   garden_uses: Screen
   flower_colour: Yellow, Orange, Red
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: ''
+  butterfly_species: Unknown
   birds: Nectar
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
-  nursery: Specialist
-  conservation: Unknown
+  nursery: Common
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
@@ -58,19 +69,26 @@ evidence:
     basis: stated
     quote: Tecoma capensis
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family BIGNONIACEAE
+    quote: 'Family: Bignoniaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape honeysuckle, tecomaria (Eng.); Kaapse kanferfoelie, trompetters (Afr.);
+      malangula (Swazi); umsilingi, icakatha (Xhosa); lungana, incwincwi, …'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Cape-honeysuckle, tecomaria; Kaapse kanferfoelie, trompetters; mpashile;
       lungana, incwincwi, uchacha, udodo, ugcangca, imunyane; umsilingi, icakatha; malangula; molaka'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -80,12 +98,16 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in bush or scrub, occasionally on forest margins.
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -93,21 +115,61 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
   frost:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: derived
+    quote: In areas prone to frost young plants should be protected.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is remarkably tolerant of periods of drought, and is well suited to water-wise gardens.
   soil:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size Up to 3m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Cape honeysuckle is a fast growing, scrambling, multi-stemmed shrub which may grow up to 2-3
+      m high and spread more than 2.5 m.
   height_max:
-  - *id003
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Cape honeysuckle is a fast growing, scrambling, multi-stemmed shrub which may grow up to 2-3
+      m high and spread more than 2.5 m.
+  spread_max:
+  - *id006
   shape:
   - src: rh
     basis: derived
@@ -117,29 +179,41 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Cape honeysuckle is a fast growing, scrambling, multi-stemmed shrub which may grow up to 2-3
+      m high and spread more than 2.5 m.
   hedge:
-  - &id004
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge - clipped'
-  - &id005
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - medium'
-  - &id006
-    src: rh
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: pza
     basis: stated
-    quote: This plant can be trained into a standard, used as a screening plant, clipped into a formal
-      hedge or simply used as a beautiful shrub.
+    quote: It withstands clipping and can be trained into a neat hedge, or allowed to bush out into a
+      more informal hedge.
   hedge_type:
-  - *id004
-  - *id005
-  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
   garden_uses:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge - clipped'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Orange shades'
@@ -154,27 +228,35 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: They attract sunbirds, other nectar feeding birds, bees and butterflies to the garden.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id007
+  - &id011
     src: rh
     basis: stated
     quote: 'Butterfly Host Plant: Tecomaria capensis is a larval host plant for more than one species
       of butterfly.'
-  - &id008
+  - &id012
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id007
-  - *id008
+  - *id011
+  - *id012
   birds:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: They attract sunbirds, other nectar feeding birds, bees and butterflies to the garden.
+    quote: This species attracts and is pollinated by nectar-feeding birds, especially sunbirds.
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/200/Plant/Tecomaria-capensis'
+  - src: pza
+    basis: stated
+    quote: Tecomaria capensis is widely cultivated and very easy to propagate from cuttings or by removing
+      rooted suckers or runners during the active growth phase.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

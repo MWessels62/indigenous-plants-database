@@ -25,6 +25,21 @@ HEADER_BG = {"red": 0.20, "green": 0.40, "blue": 0.24}   # dark green
 HEADER_FG = {"red": 1.0, "green": 1.0, "blue": 1.0}
 
 
+
+def safe_cell(v):
+    """Cells are written with USER_ENTERED semantics, where a leading
+    apostrophe is swallowed as a text marker and = + - @ start a formula.
+    Escape such text so it shows exactly as written."""
+    if isinstance(v, str) and v[:1] in ("'", "=", "+", "@") or (
+            isinstance(v, str) and v[:1] == "-" and not v[1:2].isdigit()):
+        return "'" + v
+    return v
+
+
+def safe_rows(rows):
+    return [[safe_cell(c) for c in r] for r in rows]
+
+
 def col_letter(index: int) -> str:
     """0-based column index -> A1 letter (0 -> A, 26 -> AA)."""
     letters = ""

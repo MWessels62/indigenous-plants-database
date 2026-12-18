@@ -1,13 +1,15 @@
-id: ''
+id: P0010
 botanical_name: Eragrostis curvula
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/377/Plant/Eragrostis-curvula
+- https://redlist.sanbi.org/species.php?species=1367-27
 notes:
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Eragrostis curvula is a hardy, densely tufted, densely leafy, robust but graceful grass
   w…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - shape
 values:
@@ -19,8 +21,8 @@ values:
   common_other: umsingisane (Zulu)
   plant_type: Grass
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
-    Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
   biomes: Unknown
   highveld_native: Y
   sun: Full sun, Partial shade
@@ -48,7 +50,7 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
@@ -77,10 +79,10 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id002
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
-      Cape, Eastern Cape, Western Cape Biome:Grassland Habitat:Grassland,…'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   highveld_native:
   - *id002
   sun:
@@ -138,3 +140,7 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/377/Plant/Eragrostis-curvula'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

@@ -1,36 +1,40 @@
-id: ''
+id: P0016
 botanical_name: Senegalia caffra
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/3/Plant/Acacia-caffra
+- https://pza.sanbi.org/senegalia-caffra
+- https://redlist.sanbi.org/species.php?species=15469-4
 notes:
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Shape derived: “Acacia caffra (=Senegalia caffra) is a very hardy, deciduous, drought resistant, graceful…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
+- drought
 - shape
 - water
 values:
   botanical_name: Senegalia caffra
   synonyms: Acacia caffra
   family: Fabaceae
-  common_en: Common Hook Thorn; Cat Thorn
-  common_af: Gewone Haakdoring; katdoring
-  common_other: Umtholo (Zulu); Motholo (N. Sotho); Mbvhinya-xihloka (Tsonga); Morutlhare (Tswana); Muvunda-mbado
-    (Venda)
+  common_en: cat thorn; Common Hook Thorn
+  common_af: katdoring; Gewone Haakdoring
+  common_other: umTholo (Zulu); Motholo (Northern Sotho); Mbvhinya-xihloka (Tsonga); Morutlhare (Tswana);
+    Muvunda-mbado (Venda)
   plant_type: Tree
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
     Cape
-  biomes: Grassland
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
   drought: High
   water: Low
-  soil: Well-drained
+  soil: Well-drained, Sandy, Loamy
   height_min: 3.0
   height_max: 8.0
   spread_min: Unknown
@@ -48,10 +52,10 @@ values:
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Y
-  invasive_roots: Unknown
+  invasive_roots: High
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
@@ -62,19 +66,26 @@ evidence:
     basis: stated
     quote: Acacia caffra
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family FABACEAE
+    quote: 'Family: Fabaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common hook-thorn, cat thorn(English); gewone haakdoring, katdoring (Afrikaans);
+      umTholo (Zulu); Motholo (N. Sotho); Morutlhare (Tswana); Mbvhiny…'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Gewone Haakdoring, katdoring; Common Hook Thorn, Cat Thorn; Morutlhare;
       Muvunda-mbado; Umtholo; Motholo; Mbvhinya-xihloka'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -84,17 +95,22 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal, Free State,
-      Eastern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
   biomes:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: Woodland, wooded grassland and along rivers and streams
+    quote: Senegalia afra occurs naturally in a wide variety of habitats from coastal scrub to bushveld
+      and highveld grasslands.
+  - src: pza
+    basis: derived
+    quote: Senegalia afra occurs naturally in a wide variety of habitats from coastal scrub to bushveld
+      and highveld grasslands.
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -102,6 +118,15 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
   frost:
   - src: rh
     basis: mapped
@@ -110,6 +135,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: derived
+    quote: It is frost and drought resistant and has a growth rate of about 700mm - 900mm per year.
   water:
   - src: rh
     basis: derived
@@ -118,13 +146,19 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size 3 to 8 m
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived
@@ -142,6 +176,9 @@ evidence:
     basis: mapped
     quote: 'Garden Uses: Specimen'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
   - src: rh
     basis: mapped
     quote: 'Flower colour: White - Cream'
@@ -150,14 +187,23 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Sep, Oct, Nov'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: The flowers buzz with the insect life around them.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   thorns:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: It has a few scattered small hook thorns and fissured, flaking bark which attract Woodpeckers.
+    quote: Like other Senegalia and Vachellia species the common hook-thorn throws a light shade which
+      allows enough light through to enable lawn to grow beneath.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Avoid planting near paving or buildings as it reportedly has an aggressive root system.
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/3/Plant/Acacia-caffra'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

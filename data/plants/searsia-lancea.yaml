@@ -1,31 +1,37 @@
-id: ''
+id: P0015
 botanical_name: Searsia lancea
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea
+- https://pza.sanbi.org/searsia-lancea
+- https://redlist.sanbi.org/species.php?species=5522-71
 notes:
-- 'Drought: sources differ (RH → Medium; RH → Low); conservative value Low used. RH tags disagree with
-  each other (Drought Hardy, Needs Watering); RH description says “Searsia (=Rhus) lancea is a very hardy,
-  evergreen, drought resistant tree with a graceful…” – review. RH ''Drought Hardy'' read as Medium (RH
-  does not define its scale).'
+- 'Provinces: Red List used; also listed by other sources: KwaZulu-Natal (RH).'
+- 'Drought: sources differ (RH → Medium; RH → Low; PZA → High); conservative value Low used. RH tags disagree
+  with each other (Drought Hardy, Needs Watering); RH description says “Searsia (=Rhus) lancea is a very
+  hardy, evergreen, drought resistant tree with a graceful…” – review. RH ''Drought Hardy'' read as Medium
+  (RH does not define its scale).'
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
 - 'Shape derived: “Searsia (=Rhus) lancea is a very hardy, evergreen, drought resistant tree with a graceful…”.'
+- Red List assessment date 2018/11/06.
 derived_fields:
+- drought
 - shape
 - water
 values:
   botanical_name: Searsia lancea
   synonyms: Rhus lancea
   family: Anacardiaceae
-  common_en: Karee
-  common_af: Karee
-  common_other: Umhlakotshane (Zulu); Mošabêlê (Tswana); Mushakaladza (Venda)
+  common_en: karee
+  common_af: rooikaree
+  common_other: Umhlakotshane (Zulu); motshakhutshakhu (Northern Sotho); inhlangutshane (Siswati); mosilabele
+    (Sotho); mosilabele (Tswana); Mošabêlê (Tswana); mushakaladza (Venda); umhlakotshane (Xhosa)
   plant_type: Tree
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Eastern Cape, Western Cape, Northern
     Cape
-  biomes: Unknown
+  biomes: Savanna, Succulent Karoo, Nama-Karoo, Albany Thicket
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
@@ -40,19 +46,19 @@ values:
   growth_rate: Fast
   hedge: Good
   hedge_type: Screen
-  garden_uses: Screen, Feature
-  flower_colour: Yellow
+  garden_uses: Screen, Feature, Container
+  flower_colour: Yellow, Green
   flowering_months: Jun, Jul, Aug, Sep
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: ''
+  butterfly_species: Unknown
   birds: Fruit
   pet_toxicity: Unknown
   thorns: Unknown
-  invasive_roots: Unknown
+  invasive_roots: High
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
@@ -63,18 +69,25 @@ evidence:
     basis: stated
     quote: Rhus lancea
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family ANACARDIACEAE
+    quote: 'Family: Anacardiaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: karee (Eng.); karee, rooikaree (Afr.); mokalabata, monhlohlo, motshakhutshakhu
+      (N.Sotho); inhlangutshane (Siswati); mosinabele, mosilabele (S.Sot…'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Karee; Karee; Mushakaladza; Mošabêlê; Umhlakotshane'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -84,14 +97,20 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West Province, Gauteng, Free State, Mpumalanga, KwaZulu Natal,
-      Eastern Cape, Western Cape, Northern Cape Habitat:Wooded Grassland,…'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Nama Karoo, Savanna, Succulent Karoo'
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -99,10 +118,27 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
   frost:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Because the karee is hardy, frost resistant and evergreen, it is ideal for establishing a protective
+      canopy for frost sensitive and shade loving plants.
+  - src: pza
+    basis: mapped
+    quote: Because the tree is both drought- and frost-resistant it does not require any special attention
+      once it has established its root system.
   drought:
   - src: rh
     basis: mapped
@@ -110,6 +146,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: derived
+    quote: The karee is an excellent shade tree especially in hot regions such as the Karoo and Kalahari
+      since it is evergreen and drought resistant.
   water:
   - src: rh
     basis: derived
@@ -128,12 +168,12 @@ evidence:
     basis: stated
     quote: Plant in sun or semi-shade in virtually any soil type.
   height_min:
-  - &id002
+  - &id004
     src: rh
     basis: stated
     quote: Size up to 8m
   height_max:
-  - *id002
+  - *id004
   shape:
   - src: rh
     basis: derived
@@ -143,13 +183,27 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The tree can grow up to 80 cm a year and is thus fairly fast growing.
   hedge:
-  - &id003
+  - &id005
     src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id007
+    src: pza
+    basis: stated
+    quote: Searsia lancea is suitable for use as a large hedge along the boundaries of properties such
+      as farms because of its dense growth habit.
   hedge_type:
-  - *id003
+  - *id005
+  - *id006
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped
@@ -157,7 +211,14 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
+  - src: pza
+    basis: stated
+    quote: The ripe seed should be sown in seedling trays using a good seedling medium and transplanted
+      into bigger containers when the seedlings reach the two-leaf stage.
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Yellow shades'
@@ -166,23 +227,30 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jun, Jul, Aug, Sep'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: 'Wildlife garden plant: The flowers attract insects and are followed by edible fruit that attract
-      birds to the garden.'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id004
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id004
+  - *id008
   birds:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: The inconspicuous yellow-green flowers (male and female flowers on separate plants, therefore
-      only female plants bear fruit) from June to September attract ins…
+    quote: The fruit is eaten by birds such as bulbuls, guineafowl and francolins.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Searsia lancea does not have an aggressive root system and can be used near paving and tarred
+      surfaces.
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

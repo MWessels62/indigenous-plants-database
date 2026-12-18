@@ -1,53 +1,62 @@
-id: ''
+id: P0020
 botanical_name: Vachellia karroo
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/6/Plant/Acacia-karroo
+- https://pza.sanbi.org/vachellia-karroo
+- https://redlist.sanbi.org/species.php?species=15470-13
 notes:
 - Biomes derived from habitat wording.
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “However, for best performance, water well and deeply (shallow, frequent sprinklings
+  only …”.'
+- 'Shape derived: “Vachellia karroo has a rounded crown, branching fairly low down on the trunk.”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
+- shape
+- water
 values:
   botanical_name: Vachellia karroo
   synonyms: Acacia karroo
   family: Fabaceae
-  common_en: Sweet Thorn
-  common_af: Soetdoring
-  common_other: Umunga (Zulu); Mooka (Tswana); Muunga (Venda)
+  common_en: sweet thorn
+  common_af: soetdoring
+  common_other: umuNga (Zulu); mookana (Northern Sotho); mooka (Tswana); Muunga (Venda)
   plant_type: Tree
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
-    Cape
-  biomes: Grassland, Savanna, Desert
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Medium
-  water: Unknown
+  water: Medium
   soil: Well-drained, Sandy, Loamy
   height_min: 4.0
   height_max: 15.0
   spread_min: Unknown
   spread_max: Unknown
-  shape: Unknown
+  shape: Rounded
   growth_rate: Fast
-  hedge: Unknown
-  hedge_type: Unknown
-  garden_uses: Feature
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature
   flower_colour: Yellow
   flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: ''
-  birds: Unknown
+  butterfly_species: Unknown
+  birds: Nesting
   pet_toxicity: Unknown
-  thorns: Unknown
+  thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
@@ -58,18 +67,25 @@ evidence:
     basis: stated
     quote: Acacia karroo
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family FABACEAE
+    quote: 'Family: Fabaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sweet thorn (English); soetdoring (Afrikaans); mookana (North Sotho); mooka
+      (Tswana); umuNga (Zulu) (Xhosa)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Soetdoring; Sweet Thorn; Muunga; Mooka; Umunga'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -79,14 +95,12 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal, Free State,
-      Northern Cape, Eastern Cape, Western Cape Biome:Grassland, Savanna,…'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   biomes:
-  - src: rh
-    basis: derived
-    quote: Wide range of conditions from almost desert-like in the Karoo to grassland and savannah.
   - src: rh
     basis: derived
     quote: Wide range of conditions from almost desert-like in the Karoo to grassland and savannah.
@@ -97,6 +111,7 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -104,6 +119,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
@@ -112,6 +130,14 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: However, for best performance, water well and deeply (shallow, frequent sprinklings only encourage
+      shallow root growth) until established.
   soil:
   - src: rh
     basis: mapped
@@ -123,21 +149,38 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id002
+  - &id004
     src: rh
     basis: stated
     quote: 'Size: 4 to 15m'
   height_max:
-  - *id002
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Vachellia karroo has a rounded crown, branching fairly low down on the trunk.
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id005
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id005
   garden_uses:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Yellow shades'
@@ -146,24 +189,35 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Oct, Nov, Dec'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: It is a host to various butterflies and attracts a multitude of insects and therefore also
-      attracts many birds.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id003
-    src: rh
+  - &id006
+    src: pza
     basis: stated
-    quote: It is a host to various butterflies and attracts a multitude of insects and therefore also
-      attracts many birds.
-  - &id004
+    quote: Caterpillars of 10 species of butterflies are dependant on the tree for survival.
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id003
-  - *id004
+  - *id006
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds also like to make nests in thorn trees as the thorns offer them some protection from
+      predators.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The thorns were even used by early naturalists to pin the insects they collected!
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/6/Plant/Acacia-karroo'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

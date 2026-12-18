@@ -1,15 +1,19 @@
-id: ''
+id: P0018
 botanical_name: Themeda triandra
 confidence: Low
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/508/Plant/Themeda-triandra
+- https://pza.sanbi.org/themeda-triandra
+- https://redlist.sanbi.org/species.php?species=1214-1
 notes:
 - Biomes derived from habitat wording.
+- 'Height: sources differ (RH 0.5–1.0 m; PZA 0.3–1.5 m); widest range used.'
 - 'Shape derived: “Themeda triandra is a very hardy, evergreen, tall, tufted grass with foliage in many
   shad…”.'
-- 'Maintenance derived: “As with most grasses they should be cut back once a year and if possible, burnt
-  once ever…”.'
+- 'Maintenance derived: “Once established, little maintenance is needed except cutting back in winter
+  to about one…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - maintenance
@@ -23,16 +27,17 @@ values:
   common_other: Unknown
   plant_type: Grass
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal
-  biomes: Grassland
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Unknown
   water: Unknown
-  soil: Well-drained, Loamy, Wet / marshy
-  height_min: 0.5
-  height_max: 1.0
+  soil: Well-drained, Loamy, Clay, Wet / marshy
+  height_min: 0.3
+  height_max: 1.5
   spread_min: Unknown
   spread_max: Unknown
   shape: Clumping
@@ -42,32 +47,37 @@ values:
   garden_uses: Unknown
   flower_colour: Red
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec
-  pollinators: Y
+  pollinators: Unknown
   butterfly_host: Y
-  butterfly_species: ''
+  butterfly_species: Marsh and Common Hottentot Skipper butterflies
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
-  maintenance: Medium
+  maintenance: Low
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Themeda triandra
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family POACEAE
+    quote: 'Family: Poaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red grass (Eng.); rooigras (Afr.)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: rooigras; red grass'
   common_af:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -77,18 +87,25 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, N. West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, N. Cape, E.
-      Cape, W. Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   biomes:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: Climax grassland
+    quote: This grass is widespread in South Africa, growing in undisturbed grasslands to savanna, in
+      areas of average to high rainfall.
+  - src: pza
+    basis: derived
+    quote: This grass is widespread in South Africa, growing in undisturbed grasslands to savanna, in
+      areas of average to high rainfall.
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -96,6 +113,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
@@ -107,16 +127,25 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
   - src: rh
     basis: stated
     quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
   height_min:
-  - &id002
+  - &id004
     src: rh
     basis: stated
     quote: Size 0.5 to 1m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This is a tufted perennial grass which is very variable in appearance and size, ranging from
+      0.3-1.5 m in height.
   height_max:
-  - *id002
+  - *id004
+  - *id005
   shape:
   - src: rh
     basis: derived
@@ -130,28 +159,28 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec'
-  pollinators:
-  - src: rh
-    basis: stated
-    quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
   butterfly_host:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
-  - &id004
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id003
-  - *id004
+  - *id006
+  - *id007
   maintenance:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: As with most grasses they should be cut back once a year and if possible, burnt once every
-      5 years.
+    quote: Once established, little maintenance is needed except cutting back in winter to about one-third
+      of its size and removing most of the old dead leaves.
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/508/Plant/Themeda-triandra'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

@@ -1,31 +1,40 @@
-id: ''
+id: P0008
 botanical_name: Dietes grandiflora
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/262/Plant/Dietes-grandiflora
+- https://pza.sanbi.org/dietes-grandiflora
+- https://redlist.sanbi.org/species.php?species=1571-4
 notes:
-- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “However, for best results and most flowers, plant Dietes grandiflora in full
+  sun or light…”.'
 - 'Shape derived: “Dietes grandiflora is a very hardy, evergreen, clump-forming plant with sword-shaped
   leav…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
+- biomes
 - shape
+- water
 values:
   botanical_name: Dietes grandiflora
   synonyms: ''
   family: Iridaceae
-  common_en: large wild iris; fairy iris
-  common_af: Groot Wilde Iris
+  common_en: fairy iris; large wild iris
+  common_af: groot wilde-iris; Groot Wilde Iris
   common_other: isiqungasehlati (Zulu)
   plant_type: Bulb
   leaf_habit: Evergreen
-  provinces: KwaZulu-Natal
-  biomes: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
   highveld_native: N
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Medium
-  water: Unknown
+  water: Medium
   soil: Well-drained, Sandy, Loamy
   height_min: Unknown
   height_max: 1.0
@@ -35,10 +44,10 @@ values:
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Container, Rockery, Pond edge
-  flower_colour: White
+  garden_uses: Feature, Container, Rockery, Pond edge
+  flower_colour: White, Yellow
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
-  pollinators: Unknown
+  pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
@@ -46,26 +55,33 @@ values:
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
-  nursery: Specialist
-  conservation: Unknown
+  nursery: Common
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Dietes grandiflora
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family IRIDACEAE
+    quote: 'Family: Iridaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large wild iris, fairy iris (Eng.); groot wilde-iris (Afr); isiqungasehlati
+      (Z)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: large wild iris, fairy iris; Groot Wilde Iris; isiqungasehlati'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -75,13 +91,17 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape Natural Habitat: On forest margins, in thicket,
-      near streams'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows naturally along the southern and eastern coastal areas of the Eastern Cape and southern
+      Kwazulu-Natal where it may be found in full sun or partial sha…
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -95,6 +115,15 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
   frost:
   - src: rh
     basis: mapped
@@ -103,6 +132,14 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: However, for best results and most flowers, plant Dietes grandiflora in full sun or light shade
+      in well composted, well drained soil and water well in summer.
   soil:
   - src: rh
     basis: mapped
@@ -114,12 +151,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size 1m
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived
@@ -139,7 +176,13 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
   - src: rh
     basis: mapped
     quote: 'Flower colour: White - Cream'
@@ -147,7 +190,19 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/262/Plant/Dietes-grandiflora'
+  - src: pza
+    basis: stated
+    quote: This well known indigenous iris is commonly grown in gardens and used in large landscapes throughout
+      the country.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

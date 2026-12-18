@@ -1,14 +1,19 @@
-id: ''
+id: P0012
 botanical_name: Leonotis leonurus
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus
+- https://pza.sanbi.org/leonotis-leonurus
+- https://redlist.sanbi.org/species.php?species=1702-15
 notes:
 - Biomes derived from habitat wording.
-- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Water needs derived: “Cover the soil with a thick layer of organic mulch and water well during the
+  active growi…”.'
+- 'Height: sources differ (RH ?–2.0 m; PZA 2.0–3.0 m); widest range used.'
 - 'Maintenance derived: “Plant in sun or semi-shade and cut back severely after flowering for best results
   and mas…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - maintenance
@@ -17,77 +22,91 @@ values:
   botanical_name: Leonotis leonurus
   synonyms: ''
   family: Lamiaceae
-  common_en: Wild Dagga
-  common_af: Wildedagga
-  common_other: umcwili (Zulu)
-  plant_type: Shrub
+  common_en: leonotis; Wild Dagga
+  common_af: duiwelstabak; Wildedagga
+  common_other: utshwala-bezinyoni (Zulu); umcwili (Zulu); umunyamunya (Xhosa)
+  plant_type: Shrub, Perennial
   leaf_habit: Evergreen
-  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
-  biomes: Grassland
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Forest
   highveld_native: N
   sun: Full sun, Partial shade
   frost: Hardy
   drought: High
-  water: Low
-  soil: Well-drained, Loamy
-  height_min: Unknown
-  height_max: 2.0
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  height_min: 2.0
+  height_max: 3.0
   spread_min: Unknown
-  spread_max: Unknown
+  spread_max: 1.5
   shape: Unknown
   growth_rate: Fast
   hedge: Good
   hedge_type: Informal
-  garden_uses: Screen
-  flower_colour: Orange
+  garden_uses: Screen, Container
+  flower_colour: White, Cream, Yellow, Orange
   flowering_months: Feb, Mar, Apr, Jun, Jul
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: ''
+  butterfly_species: Unknown
   birds: Nectar
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Medium
-  nursery: Specialist
-  conservation: Unknown
+  nursery: Common
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Leonotis leonurus
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family LAMIACEAE
+    quote: 'Family: Lamiaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild dagga, lion''s ear, leonotis (Eng.); wildedagga, duiwelstabak (Afr); imvovo,
+      utywala-bengcungcu, umfincafincane, umunyamunya (isiXhosa); umfi…'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Wild Dagga; Wildedagga; umcwili'
   common_af:
   - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
     quote: 'Plant Type: Shrub - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
   leaf_habit:
   - src: rh
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape, Western Cape Biome:Grassland'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
   biomes:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: Grassland
+    quote: It is common and widespread throughout South Africa where it grows amongst rocks and in grassland.
+  - src: pza
+    basis: derived
+    quote: It is found is found in sandy, clayey, loam or stony areas, forest margins or rough grasslands
+      at altitudes ranging from 5-1980 m.
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -95,18 +114,25 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
   frost:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The wild dagga is fast growing and is both drought and frost hardy.
   drought:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Resistant'
   water:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+    quote: Cover the soil with a thick layer of organic mulch and water well during the active growing
+      season.
   soil:
   - src: rh
     basis: mapped
@@ -114,29 +140,65 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size Up to 2m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The wild dagga is a fast-growing, soft-woody, robust shrub which grows up to 2-3m tall and
+      1.5m wide.
   height_max:
-  - *id003
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: The wild dagga is a fast-growing, soft-woody, robust shrub which grows up to 2-3m tall and
+      1.5m wide.
+  spread_max:
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The wild dagga is a fast-growing, soft-woody, robust shrub which grows up to 2-3m tall and
+      1.5m wide.
   hedge:
-  - &id004
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id004
+  - *id007
+  - *id008
   garden_uses:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: Smaller species such as Leonotis ocymifolia are useful for smaller gardens or containers where
+      L.
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream, Yellow, Orange'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Orange shades'
@@ -145,26 +207,28 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Feb, Mar, Apr, Jun, Jul'
   pollinators:
-  - src: rh
-    basis: stated
-    quote: An important food and nectar plant for sunbirds, bees and butterflies during autumn and winter.
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id005
-    src: rh
+  - &id009
+    src: pza
     basis: stated
-    quote: 'Butterfly Host Plant: The Bush Bronze butterfly (Cacyreus lingeus) uses Leonotis leonurus
-      as one of its larval food plants.'
-  - &id006
+    quote: The seeds, or nutlets in botanical terminology, have an oblique surface at the top that is
+      covered by special oil glands that attract ants, which carry off the seeds and in so doing, disperse
+      them (Iwarsson, pers.comm.)…
+  - &id010
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id005
-  - *id006
+  - *id009
+  - *id010
   birds:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: An important food and nectar plant for sunbirds, bees and butterflies during autumn and winter.
+    quote: This plant is a firm favourite in South African gardens for its colourful flower display coupled
+      with its ability to attract nectar feeding sunbirds by the doz…
   maintenance:
   - src: rh
     basis: derived
@@ -174,3 +238,11 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus'
+  - src: pza
+    basis: stated
+    quote: albiflora Benth, and is still widely cultivated today as an attractive alternative to the orange
+      flowered form.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'

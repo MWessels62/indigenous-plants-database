@@ -103,4 +103,5 @@ def sheet_row(rec: dict) -> list:
         if v is None:
             v = ""
         row.append(v)
-    return row
+    from .sheet import safe_cell
+    return [safe_cell(c) for c in row]

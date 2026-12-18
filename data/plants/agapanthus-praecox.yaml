@@ -1,30 +1,33 @@
-id: ''
+id: P0001
 botanical_name: Agapanthus praecox
-confidence: Low
-last_updated: '2026-12-17'
+confidence: Medium
+last_updated: '2026-12-18'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/233/Plant/Agapanthus-praecox-Blue
+- https://pza.sanbi.org/agapanthus-praecox
+- https://redlist.sanbi.org/genus.php?genus=481
 notes:
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
-derived_fields:
-- plant_type
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields: []
 values:
   botanical_name: Agapanthus praecox
   synonyms: ''
-  family: Amaryllidaceae
-  common_en: Giant Blue Agapanthus
-  common_af: Bloulelie
-  common_other: Unknown
-  plant_type: Perennial
+  family: Agapanthaceae
+  common_en: blue lily; Giant Blue Agapanthus
+  common_af: agapant; Bloulelie
+  common_other: ubani (Zulu); isicakathi (Xhosa)
+  plant_type: Bulb
   leaf_habit: Evergreen
-  provinces: KwaZulu-Natal, Eastern Cape
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Unknown
   highveld_native: N
   sun: Full sun, Partial shade
-  frost: Hardy
+  frost: Moderate
   drought: Medium
   water: Unknown
-  soil: Well-drained, Sandy, Loamy
+  soil: Well-drained, Sandy, Loamy, Clay
   height_min: Unknown
   height_max: 0.6
   spread_min: Unknown
@@ -33,10 +36,10 @@ values:
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Container, Rockery
-  flower_colour: Blue
+  garden_uses: Border, Groundcover, Container, Rockery
+  flower_colour: White, Blue
   flowering_months: Jan, Feb, Mar, Apr, Dec
-  pollinators: Unknown
+  pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
@@ -45,39 +48,53 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Specialist
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Agapanthus praecox
   family:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: Family AMARYLLIDACEAE
+    quote: 'Family: Agapanthaceae'
   common_en:
   - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common agapanthus, blue lily (Eng.); bloulelie, agapant (Afr.); isicakathi (Xhosa);
+      ubani (Zulu)'
+  - &id002
     src: rh
     basis: stated
     quote: 'Common Names block: Giant Blue Agapanthus; Bloulelie'
   common_af:
   - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
   plant_type:
-  - src: rh
-    basis: derived
-    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
   leaf_habit:
   - src: rh
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
+  - &id003
     src: rh
     basis: stated
     quote: 'Distribution: KwaZulu Natal, Eastern Cape, Western Cape Biome:Grassland Habitat:Grassland,
       Rocky Outcrops'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Western Cape'
   highveld_native:
-  - *id002
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -85,10 +102,23 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
   frost:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: praecox will tolerate light frost, but is hardy only in the milder parts of the Northern Hemisphere,
+      like the southwest of England and in the Mediterranean.
   drought:
   - src: rh
     basis: mapped
@@ -103,17 +133,24 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
   height_min:
-  - &id003
+  - &id005
     src: rh
     basis: stated
     quote: Size up to 60cm
   height_max:
-  - *id003
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The deciduous species come from the summer rainfall Eastern Cape, KwaZulu-Natal, Swaziland,
+      Free State, Lesotho, Gauteng, Mpumalanga, Limpopo and Mozambique, a…
   garden_uses:
   - src: rh
     basis: mapped
@@ -121,7 +158,18 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: Agapanthus praecox is ideal for mass displays, the larger species and cultivars are wonderful
+      as a backdrop to the herbaceous border, whereas the smaller ones …
+  - src: pza
+    basis: stated
+    quote: 500 mm, flower stalks up to 800 mm tall, bright blue flowers in summer, very floriferous all
+      summer, full sun or partial shade, good ground cover.
   flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, White'
   - src: rh
     basis: mapped
     quote: 'Flower colour: Blue and shades of purple'
@@ -129,7 +177,17 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
   nursery:
   - src: rh
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/233/Plant/Agapanthus-praecox-Blue'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Agapanthus praecox Willd. subsp. minimus (Lindl.) F.M.Leight.: Least Concern;
+      Agapanthus praecox Willd. subsp. orientalis (F.M.Leight.) F.M.Leight.: Least Concern; Agapanthus
+      praecox Willd. subsp. praecox: Least Concern'
