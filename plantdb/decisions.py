@@ -76,16 +76,26 @@ DECISIONS: list[Decision] = [
              "All rows", "Claude – proposed", "In use – not reviewed",
              "2026-12-17"),
     Decision("S05", "Scope",
-             "There is no set test yet for 'grows well in Johannesburg' or "
-             "'proven on the Highveld'. The trial plants were picked by Claude "
-             "as well-known Joburg garden plants; all 20 are listed by Random "
-             "Harvest, a Gauteng nursery.",
-             "The brief makes this the main inclusion test but does not say "
-             "how to judge it.",
-             "Decides which species go into each new batch, especially Cape "
-             "and KwaZulu-Natal species. Needs a rule before the batches of "
-             "about 50.",
-             "All rows", "Claude – proposed", "Open question", "2026-12-18"),
+             "A species qualifies as growing well in Johannesburg if the SANBI "
+             "Red List says it is native to Gauteng, or a cited source says "
+             "outright that it grows well on the Highveld or in Gauteng "
+             "gardens. Plants that fail are not added.",
+             "Review question 4, answer (b): stricter than a nursery-listing "
+             "test.",
+             "14 trial plants qualify as Gauteng natives. None of the other 6 "
+             "has a sentence saying so; 5 of them are tagged Zone 4 "
+             "(Highveld) on PlantZAfrica – see S06.",
+             "All rows", "Owner – review", "Agreed", "2026-12-19"),
+    Decision("S06", "Scope",
+             "Should PlantZAfrica's 'Horticultural zones' tag for Zone 4 "
+             "('Summer rainfall Karoo and Highveld, Frost in winter') count as "
+             "a source saying a plant grows on the Highveld?",
+             "It is SANBI's own garden-climate classification, but it is a "
+             "tag rather than a sentence, and the page does not say how zones "
+             "are assigned.",
+             "If yes: 19 of 20 trial plants qualify; Agapanthus praecox does "
+             "not (Zones 1, 2, 3 and 5 only). If no: 6 trial plants fail.",
+             "All rows", "Claude – proposed", "Open question", "2026-12-19"),
     # Sources ----------------------------------------------------------------
     Decision("R01", "Sources",
              "Source priority: SANBI PlantZAfrica, then SANBI Red List, then "
@@ -126,6 +136,17 @@ DECISIONS: list[Decision] = [
              "Agapanthus praecox: 3 subspecies, all Least Concern).",
              "Conservation status (SANBI)", "Claude – proposed",
              "In use – not reviewed", "2026-12-18"),
+    Decision("R05", "Sources",
+             "Botanical name of the common hook-thorn: the SANBI Red List uses "
+             "Senegalia caffra, but PlantZAfrica now uses Senegalia afra "
+             "(\"previously called Acacia caffra\"). The row keeps Senegalia "
+             "caffra for now.",
+             "The two SANBI sources disagree, and it is not clear which "
+             "reflects the current accepted name.",
+             "Renaming would change the row's matching key, so it needs care "
+             "(the old name would become a synonym).",
+             "Botanical name, Synonyms", "Claude – proposed", "Open question",
+             "2026-12-19"),
     # Accuracy ---------------------------------------------------------------
     Decision("A01", "Accuracy",
              "Never invent plant data. If a value cannot be found or "
