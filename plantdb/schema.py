@@ -325,6 +325,15 @@ DICTIONARY_NOTES = [
                   "source has a value, its most conservative value is used. "
                   "Either way the row is noted and is at most Medium "
                   "confidence."),
+    ("Inclusion rule", "A plant is included if the SANBI Red List says it is "
+                       "native to Gauteng, or a source says it grows well on the "
+                       "Highveld or in Gauteng gardens, or PlantZAfrica lists it "
+                       "for horticultural Zone 4 (Highveld, frost in winter). Non-"
+                       "natives get a 'Highveld suitability' line in Notes. The "
+                       "owner can keep a plant that fails; its Notes then say no "
+                       "specific information was found and whether a Gauteng "
+                       "nursery sells it. See the Assumptions & Decisions tab "
+                       "(S05–S07)."),
     ("Multi-select", "Multi-select cells hold values separated by a comma "
                      "and a space, e.g. 'Full sun, Partial shade'."),
     ("Nursery availability", "Common = listed by Random Harvest AND described "

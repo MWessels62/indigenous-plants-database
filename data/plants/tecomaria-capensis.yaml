@@ -1,12 +1,14 @@
 id: P0017
 botanical_name: Tecomaria capensis
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/200/Plant/Tecomaria-capensis
 - https://pza.sanbi.org/tecomaria-capensis
 - https://redlist.sanbi.org/species.php?species=718-1
 notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, but PlantZAfrica lists it for Zone 4
+  (summer rainfall Karoo and Highveld, frost in winter).'
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Water needs derived: “It is remarkably tolerant of periods of drought, and is well suited to water-wise
@@ -261,3 +263,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

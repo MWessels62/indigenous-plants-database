@@ -1,0 +1,4 @@
+# Owner exception (decision S07): no source shows Highveld suitability, but the
+# owner knows from experience that it grows well in Johannesburg.
+owner_keep:
+  reason: Owner's experience that it grows well in Joburg (review question 5, 2026-12-24).

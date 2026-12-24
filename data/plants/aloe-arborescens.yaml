@@ -1,12 +1,14 @@
 id: P0002
 botanical_name: Aloe arborescens
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/389/Plant/Aloe-arborescens
 - https://pza.sanbi.org/aloe-arborescens
 - https://redlist.sanbi.org/species.php?species=2206-12
 notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, but PlantZAfrica lists it for Zone 4
+  (summer rainfall Karoo and Highveld, frost in winter).'
 - 'Other types per sources: Tree.'
 - 'Provinces: Red List used; also listed by other sources: Gauteng (PZA/RH); North West (PZA/RH); Free
   State (RH).'
@@ -227,3 +229,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -37,6 +37,9 @@ def _apply_overrides(rec: dict, slug: str) -> None:
     if not path.exists():
         return
     for key, ov in (yaml.safe_load(path.read_text()) or {}).items():
+        if key == "owner_keep":
+            _owner_keep(rec, ov)
+            continue
         if key == "notes":
             rec["notes"] += list(ov)
             continue
@@ -56,6 +59,27 @@ def _apply_overrides(rec: dict, slug: str) -> None:
     rec["overridden"] = True
 
 
+def _owner_keep(rec: dict, ov: dict) -> None:
+    """Owner exception (decision S07): keep a plant that fails the inclusion
+    rule, saying plainly that the sources give no Highveld information and
+    whether a Gauteng nursery sells it."""
+    if rec["inclusion"]["qualifies"]:
+        return
+    sold = rec["values"].get("nursery") in ("Common", "Specialist")
+    note = ("Highveld suitability: no specific information in the sources checked "
+            "(" + ("not native to Gauteng per the Red List" if rec["values"].get(
+                "highveld_native") == "N" else "Red List distribution not available") +
+            "; not listed by PlantZAfrica for Zone 4, Highveld). Kept on the owner's experience that it grows well in "
+            "Joburg. " + ("Sold in Gauteng: listed in Random Harvest's catalogue "
+                          "(Gauteng indigenous nursery)." if sold else
+                          "Not found in the Gauteng nursery catalogue checked "
+                          "(Random Harvest)."))
+    pos = 1 if rec["notes"] and rec["notes"][0].startswith("Frost-tender:") else 0
+    rec["notes"].insert(pos, note)
+    rec["inclusion"].update({"qualifies": True, "basis": "owner",
+                             "owner_reason": ov.get("reason", "")})
+
+
 def _confidence(rec: dict) -> str:
     from .mapping import KEY_FIELDS
     unknown_key = [k for k in KEY_FIELDS if rec["values"].get(k) == schema.UNKNOWN]
@@ -73,6 +97,9 @@ def build(batch_entry: dict, today: str | None = None) -> dict:
     facts = json.loads((FACTS_DIR / f"{slug}.json").read_text())
     rec = build_record(facts, batch_entry)
     _apply_overrides(rec, slug)
+    if not rec["inclusion"]["qualifies"]:
+        rec["notes"].append("Does not meet the inclusion rule (decision S05); "
+                            "not added to the Sheet.")
     rec["confidence"] = _confidence(rec)
     path = PLANTS_DIR / f"{slug}.yaml"
     old = yaml.safe_load(path.read_text()) if path.exists() else {}
@@ -83,7 +110,8 @@ def build(batch_entry: dict, today: str | None = None) -> dict:
         rec["last_updated"] = today or dt.date.today().isoformat()
     ordered = {k: rec[k] for k in ("id", "botanical_name", "confidence",
                                    "last_updated", "source_urls", "notes",
-                                   "derived_fields", "values", "evidence")}
+                                   "derived_fields", "values", "evidence",
+                                   "inclusion")}
     PLANTS_DIR.mkdir(parents=True, exist_ok=True)
     path.write_text(yaml.safe_dump(ordered, sort_keys=False, allow_unicode=True,
                                    width=100))

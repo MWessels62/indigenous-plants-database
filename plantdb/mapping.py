@@ -251,6 +251,7 @@ class Builder:
         b._safety()
         b._nursery()
         b._conservation()
+        b._inclusion()
         return b.fields
 
     def _synonyms(self):
@@ -982,6 +983,41 @@ class Builder:
         self.set("conservation", U)
 
 
+ZONE4 = "Zone 4"
+HIGHVELD_PLACE = re.compile(r"\b(?:high ?veld|gauteng|johannesburg|jo'?burg|pretoria)\b", re.I)
+GROWS_WELL = re.compile(r"\b(?:grows? well|does well|thrives?|performs? well|well[- ]suited|"
+                        r"suitable for|successfully grown|grown successfully|"
+                        r"hardy (?:in|on)|ideal for)\b", re.I)
+NOT_WELL = re.compile(r"\b(?:not|never|cannot|can't|struggles?|poorly|unsuitable)\b", re.I)
+
+
+def _inclusion_method(self):
+    """Scope rule S05/S06: does the plant grow well in Johannesburg?
+    1. SANBI Red List distribution includes Gauteng (native), else
+    2. a source sentence says it grows well on the Highveld / in Gauteng, else
+    3. PlantZAfrica lists it for horticultural Zone 4 (Highveld, frost).
+    Otherwise it does not qualify (an owner exception can still keep it)."""
+    rl_prov = self.rl.get("provinces", "")
+    if rl_prov and "gauteng" in rl_prov.lower():
+        self.inclusion = {"qualifies": True, "basis": "native",
+                          "evidence": [Evidence("redlist", "stated",
+                                                "Provincial distribution: " + rl_prov)]}
+        return
+    for src, sents in (("pza", self.pza_sent), ("rh", self.rh_sent)):
+        for snt in sents:
+            if (HIGHVELD_PLACE.search(snt) and GROWS_WELL.search(snt)
+                    and not NOT_WELL.search(snt) and not CITATION.search(snt)):
+                self.inclusion = {"qualifies": True, "basis": "sentence",
+                                  "evidence": [Evidence(src, "stated", _short(snt))]}
+                return
+    zone = next((z for z in self.pza.get("zones", []) if z.startswith(ZONE4 + " ")), None)
+    if zone:
+        self.inclusion = {"qualifies": True, "basis": "zone4",
+                          "evidence": [Evidence("pza", "stated", "Horticultural zones: " + zone)]}
+        return
+    self.inclusion = {"qualifies": False, "basis": "none", "evidence": []}
+
+
 KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 
 # Owner decision (review question 3): every frost-tender plant is flagged,
@@ -997,6 +1033,16 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
              for n in [f.note for f in fields.values() if f.note] + b.notes]
     if fields["frost"].value == "Tender":
         notes.insert(0, FROST_TENDER_FLAG)
+    inc = b.inclusion
+    pos = 1 if notes and notes[0] == FROST_TENDER_FLAG else 0
+    if inc["basis"] == "sentence":
+        e = inc["evidence"][0]
+        notes.insert(pos, f"Highveld suitability ({e.src.upper()}): “{e.quote}”.")
+    elif inc["basis"] == "zone4":
+        why = ("not native to Gauteng per the Red List" if b.rl.get("provinces")
+               else "Red List distribution not available")
+        notes.insert(pos, f"Highveld suitability: {why}, but PlantZAfrica lists it for "
+                          "Zone 4 (summer rainfall Karoo and Highveld, frost in winter).")
     derived = sorted(k for k, f in fields.items()
                      if any(e.basis == "derived" for e in f.evidence))
     conflicts = [n for n in notes if "sources differ" in n or "contradicts itself" in n]
@@ -1016,4 +1062,9 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
         "notes": notes,
         "source_urls": urls,
         "confidence": conf,
+        "inclusion": {"qualifies": inc["qualifies"], "basis": inc["basis"],
+                      "evidence": [e.__dict__ for e in inc["evidence"]]},
     }
+
+
+Builder._inclusion = _inclusion_method

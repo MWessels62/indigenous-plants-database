@@ -58,6 +58,24 @@ def cmd_fetch(args) -> int:
     return 0
 
 
+def cmd_reparse(args) -> int:
+    """Re-parse saved PlantZAfrica pages after a parser change (no network)."""
+    from .sources import pza
+    from .sources.http import _cache_path
+    batch = yaml.safe_load(Path(args.batch).read_text())
+    for sp in batch["species"]:
+        path = FACTS_DIR / f"{slugify(sp['name'])}.json"
+        facts = json.loads(path.read_text())
+        old = facts.get("pza")
+        if old and _cache_path(old["url"]).exists():
+            new = pza.parse(_cache_path(old["url"]).read_text(encoding="utf-8"), old["url"])
+            new["matched_name"] = old.get("matched_name")
+            facts["pza"] = new
+            path.write_text(json.dumps(facts, indent=1, ensure_ascii=False))
+        print(f"{sp['name']:28s} zones: {len((facts.get('pza') or {}).get('zones', []))}")
+    return 0
+
+
 def cmd_build(args) -> int:
     from .records import build
     batch = yaml.safe_load(Path(args.batch).read_text())
@@ -114,6 +132,9 @@ def main(argv=None) -> int:
     b = sub.add_parser("build")
     b.add_argument("batch")
     b.set_defaults(func=cmd_build)
+    rp = sub.add_parser("reparse")
+    rp.add_argument("batch")
+    rp.set_defaults(func=cmd_reparse)
     c = sub.add_parser("check")
     c.set_defaults(func=cmd_check)
     d = sub.add_parser("decisions")

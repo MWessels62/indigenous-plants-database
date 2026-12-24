@@ -60,6 +60,9 @@ def _structured_check(key: str, quote: str, value, url: str, page_raw: str) -> b
             if not any(t["label"] == label and t["status"] == status for t in taxa):
                 return False
         return True
+    if quote.startswith("Horticultural zones:"):
+        from .sources import pza
+        return quote.split(":", 1)[1].strip() in pza.parse(page_raw, url)["zones"]
     if quote.startswith("Listed in Random Harvest catalogue:"):
         return True  # the cited page itself is the evidence; it was fetched OK
     return None
@@ -164,6 +167,23 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
         conf[rec["confidence"]] = conf.get(rec["confidence"], 0) + 1
     r.lines.append("Confidence: " + ", ".join(f"{k} {v}" for k, v in sorted(conf.items())))
 
+    # Inclusion rule (decisions S05–S07)
+    basis = {}
+    for rec in recs:
+        inc = rec.get("inclusion")
+        if not inc:
+            r.errors.append(f"{rec['botanical_name']}: no inclusion result (rebuild the record)")
+            continue
+        basis.setdefault(inc["basis"], []).append(rec["botanical_name"])
+    labels = {"native": "Gauteng native (Red List)", "sentence": "source sentence",
+              "zone4": "PlantZAfrica Zone 4", "owner": "owner exception",
+              "none": "FAIL – not added"}
+    r.lines.append("Inclusion rule: " + ", ".join(
+        f"{labels[k]} {len(v)}" for k, v in basis.items()))
+    for k in ("owner", "none"):
+        if basis.get(k):
+            r.lines.append(f"  {labels[k]}: {', '.join(basis[k])}")
+
     # 6. Spot-check
     rng = random.Random(seed)
     sample = rng.sample(recs, min(spot_n, len(recs)))
@@ -177,7 +197,9 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
                    "redlist": next((u for u in urls if "redlist.sanbi" in u), None)}
         ok = bad = skipped = 0
         failures = []
-        for key, evs in rec.get("evidence", {}).items():
+        ev_items = list(rec.get("evidence", {}).items())
+        ev_items.append(("inclusion", rec.get("inclusion", {}).get("evidence", [])))
+        for key, evs in ev_items:
             if rec["values"].get(key) == schema.UNKNOWN:
                 continue
             for ev in evs:

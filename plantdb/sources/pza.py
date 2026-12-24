@@ -85,6 +85,12 @@ def parse(page: str, url: str) -> dict:
             facts["attributes"][key] = [x.strip() for x in val.split(",")]
     facts["special_features"] = [htmllib.unescape(s).strip() for s in re.findall(
         r'<div class="feature-item">.*?<span>(.*?)</span>', page, flags=re.S)]
+    # Horticultural zones: <h4>Zone N ...</h4> items under the "Horticultural
+    # zones" heading (Zone 4 = summer rainfall Karoo and Highveld, frost).
+    block = re.search(r"Horticultural zones</h3>(.*?)(?:<h3|$)", page, flags=re.S)
+    facts["zones"] = [re.sub(r"\s+", " ", htmllib.unescape(z)).strip() for z in
+                      re.findall(r"<h4>\s*(Zone \d+[^<]*)</h4>", block.group(1))
+                      ] if block else []
     title = re.search(r"<title>(.*?)\s*\|", page, flags=re.S)
     facts["page_title"] = title.group(1).strip() if title else ""
     return facts

@@ -1,12 +1,14 @@
 id: P0011
 botanical_name: Eucomis autumnalis
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/350/Plant/Eucomis-autumnalis
 - https://pza.sanbi.org/eucomis-autumnalis
 - https://redlist.sanbi.org/genus.php?genus=3790
 notes:
+- 'Highveld suitability: Red List distribution not available, but PlantZAfrica lists it for Zone 4 (summer
+  rainfall Karoo and Highveld, frost in winter).'
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Conservation: status read from the Red List genus listing.'
@@ -192,3 +194,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Genus listing: Eucomis autumnalis (Mill.) Chitt.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

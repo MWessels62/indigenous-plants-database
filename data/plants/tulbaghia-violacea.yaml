@@ -1,12 +1,14 @@
 id: P0019
 botanical_name: Tulbaghia violacea
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/363/Plant/Tulbaghia-violacea
 - https://pza.sanbi.org/tulbaghia-violacea
 - https://redlist.sanbi.org/species.php?species=483-viov
 notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, but PlantZAfrica lists it for Zone 4
+  (summer rainfall Karoo and Highveld, frost in winter).'
 - 'Provinces: Red List used; also listed by other sources: Limpopo (PZA).'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -195,3 +197,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

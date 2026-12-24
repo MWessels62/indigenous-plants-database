@@ -60,11 +60,18 @@ def upsert_plan(sheet_values: list[list]) -> dict:
             max_id = max(max_id, int(m.group(1)))
 
     updates, assigned, added, changed, unchanged = [], {}, [], [], []
+    excluded, fails_in_sheet = [], []
     next_row = last_used + 1
     for rec in load_all():
+        qualifies = rec.get("inclusion", {}).get("qualifies", True)
         keys = [rec["botanical_name"].lower()] + [
             s.strip().lower() for s in (rec["values"].get("synonyms") or "").split(";") if s.strip()]
         row_no = next((by_name[k] for k in keys if k in by_name), None)
+        if not qualifies:
+            # Fails the inclusion rule: never added; an existing row is left
+            # untouched for the owner to decide (rows are not deleted by script).
+            (fails_in_sheet if row_no is not None else excluded).append(rec["botanical_name"])
+            continue
         if row_no is not None:
             existing_id = str(rows[row_no - 2][0]).strip()
             if existing_id and rec.get("id") != existing_id:
@@ -94,4 +101,5 @@ def upsert_plan(sheet_values: list[list]) -> dict:
             changed.append(rec["botanical_name"])
         updates.append({"range": f"Plants!A{row_no}:{LAST_COL}{row_no}", "values": [new_row]})
     return {"updates": updates, "assigned_ids": assigned,
-            "summary": {"added": added, "updated": changed, "unchanged": unchanged}}
+            "summary": {"added": added, "updated": changed, "unchanged": unchanged,
+                        "excluded": excluded, "fails_rule_but_in_sheet": fails_in_sheet}}

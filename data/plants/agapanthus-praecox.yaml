@@ -1,12 +1,15 @@
 id: P0001
 botanical_name: Agapanthus praecox
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/233/Plant/Agapanthus-praecox-Blue
 - https://pza.sanbi.org/agapanthus-praecox
 - https://redlist.sanbi.org/genus.php?genus=481
 notes:
+- 'Highveld suitability: no specific information in the sources checked (not native to Gauteng per the
+  Red List; not listed by PlantZAfrica for Zone 4, Highveld). Kept on the owner''s experience that it
+  grows well in Joburg. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
@@ -192,3 +195,8 @@ evidence:
     quote: 'Genus listing: Agapanthus praecox Willd. subsp. minimus (Lindl.) F.M.Leight.: Least Concern;
       Agapanthus praecox Willd. subsp. orientalis (F.M.Leight.) F.M.Leight.: Least Concern; Agapanthus
       praecox Willd. subsp. praecox: Least Concern'
+inclusion:
+  qualifies: true
+  basis: owner
+  evidence: []
+  owner_reason: Owner's experience that it grows well in Joburg (review question 5, 2026-12-24).

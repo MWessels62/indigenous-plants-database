@@ -73,6 +73,13 @@ for the two SANBI sites (the project owner approved this).
   is noted.
 - **Calculated columns:** *Flowering months (count)* is worked out by the script from
   *Flowering months* (Unknown when the months are Unknown). It is never typed in by hand.
+- **Which plants are included:** the Red List says it is native to Gauteng, or a source
+  says it grows well on the Highveld or in Gauteng gardens, or PlantZAfrica lists it for
+  horticultural Zone 4 (Highveld, frost in winter). Plants that fail are never added (the
+  `rows` plan lists them as excluded) and existing rows are never deleted by the script.
+  To keep a plant that fails, on your own experience, create
+  `data/overrides/<plant>.yaml` with `owner_keep: {reason: ...}`. Its Notes will then say
+  no specific Highveld information was found and whether Random Harvest sells it.
 - **Pet toxicity** is never derived. It is filled only when a source explicitly mentions dogs or pets.
 - **Confidence:**
   - **Low:** only one source, or two or more key fields (frost, sun, water, drought, height, type) Unknown.
@@ -171,6 +178,7 @@ The checks report:
 - every row has at least one source URL;
 - rows with any `Unknown` (with counts per column), Low-confidence rows and the confidence spread;
 - a **spot-check of 5 random rows**: each evidence quote is re-found in the cached source page;
+- how each plant meets the inclusion rule (Gauteng native, sentence, Zone 4 or owner exception);
 - the Assumptions & Decisions log has unique IDs and only allowed Decided by / Status values.
 
 The command exits with status 1 if any error is found.
@@ -184,6 +192,7 @@ The command exits with status 1 if any error is found.
 | `python -m plantdb add <batch.yaml>` | fetch + build + check |
 | `python -m plantdb fetch <batch.yaml> [--sources rh,pza,redlist]` | fetch and parse source pages |
 | `python -m plantdb build <batch.yaml>` | build plant records from facts and overrides |
+| `python -m plantdb reparse <batch.yaml>` | re-read saved PlantZAfrica pages after a parser change (no network) |
 | `python -m plantdb check` | quality checks |
 | `python -m plantdb rows <export.json>` | plan the Plants-tab upsert |
 | `python -m plantdb decisions [--layout]` | values for the Assumptions & Decisions tab (`--layout`: the one-off requests that create it) |

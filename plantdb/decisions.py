@@ -78,24 +78,36 @@ DECISIONS: list[Decision] = [
     Decision("S05", "Scope",
              "A species qualifies as growing well in Johannesburg if the SANBI "
              "Red List says it is native to Gauteng, or a cited source says "
-             "outright that it grows well on the Highveld or in Gauteng "
-             "gardens. Plants that fail are not added.",
+             "it grows well on the Highveld or in Gauteng gardens (see S06). "
+             "Plants that fail are not added, unless the owner keeps them "
+             "(S07).",
              "Review question 4, answer (b): stricter than a nursery-listing "
              "test.",
-             "14 trial plants qualify as Gauteng natives. None of the other 6 "
-             "has a sentence saying so; 5 of them are tagged Zone 4 "
-             "(Highveld) on PlantZAfrica – see S06.",
-             "All rows", "Owner – review", "Agreed", "2026-12-19"),
+             "Trial: 13 qualify as Gauteng natives (Red List), 6 via "
+             "PlantZAfrica Zone 4, 1 owner exception. Eucomis autumnalis "
+             "qualifies via Zone 4 only because its Red List species page has "
+             "not been fetched yet.",
+             "All rows; Notes", "Owner – review", "Agreed", "2026-12-19"),
     Decision("S06", "Scope",
-             "Should PlantZAfrica's 'Horticultural zones' tag for Zone 4 "
-             "('Summer rainfall Karoo and Highveld, Frost in winter') count as "
-             "a source saying a plant grows on the Highveld?",
-             "It is SANBI's own garden-climate classification, but it is a "
-             "tag rather than a sentence, and the page does not say how zones "
-             "are assigned.",
-             "If yes: 19 of 20 trial plants qualify; Agapanthus praecox does "
-             "not (Zones 1, 2, 3 and 5 only). If no: 6 trial plants fail.",
-             "All rows", "Claude – proposed", "Open question", "2026-12-19"),
+             "PlantZAfrica's 'Horticultural zones' tag for Zone 4 ('Summer "
+             "rainfall Karoo and Highveld, Frost in winter') counts as a source "
+             "saying a plant grows on the Highveld. Such plants get a Notes "
+             "line saying so.",
+             "Review question 5, answer (b). It is SANBI's own garden-climate "
+             "classification, though a tag rather than a sentence.",
+             "6 trial plants qualify this way (e.g. Aloe arborescens, "
+             "Tecomaria capensis), each with a 'Highveld suitability' note.",
+             "Notes", "Owner – review", "Agreed", "2026-12-24"),
+    Decision("S07", "Scope",
+             "A plant that fails the rule can be kept on the owner's own "
+             "experience. Its Notes say the sources give no specific Highveld "
+             "information, and whether a Gauteng nursery (Random Harvest) "
+             "sells it. Recorded in data/overrides/<plant>.yaml (owner_keep).",
+             "Review question 5: the owner knows Agapanthus praecox grows well "
+             "in Joburg, though no source checked says so.",
+             "1 trial plant: Agapanthus praecox (listed in Random Harvest's "
+             "catalogue).",
+             "Notes", "Owner – review", "Agreed", "2026-12-24"),
     # Sources ----------------------------------------------------------------
     Decision("R01", "Sources",
              "Source priority: SANBI PlantZAfrica, then SANBI Red List, then "
