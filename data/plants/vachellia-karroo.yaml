@@ -1,7 +1,7 @@
 id: P0020
 botanical_name: Vachellia karroo
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/6/Plant/Acacia-karroo
 - https://pza.sanbi.org/vachellia-karroo
@@ -36,6 +36,7 @@ values:
   drought: Medium
   water: Medium
   soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
   height_min: 4.0
   height_max: 15.0
   spread_min: Unknown

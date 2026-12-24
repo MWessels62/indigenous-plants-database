@@ -38,6 +38,7 @@ values:
   drought: High
   water: Medium
   soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
   height_min: 2.0
   height_max: 3.0
   spread_min: Unknown

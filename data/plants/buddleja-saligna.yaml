@@ -1,7 +1,7 @@
 id: P0003
 botanical_name: Buddleja saligna
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/22/Plant/Buddleja-saligna
 - https://pza.sanbi.org/buddleja-saligna
@@ -11,8 +11,6 @@ notes:
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 2.0–7.0 m; PZA ?–10.0 m); widest range used.'
 - Red List assessment date 2005/06/30.
-- 'Size in gardens/Highveld (PZA): “Buddleja saligna is a tree up to 10 m tall in warm moist areas but
-  usually 4 to 5 metres in Highveld areas.”'
 derived_fields:
 - biomes
 - water
@@ -35,6 +33,7 @@ values:
   drought: High
   water: Low
   soil: Loamy, Adaptable
+  garden_height_max: 5.0
   height_min: 2.0
   height_max: 10.0
   spread_min: Unknown
@@ -139,6 +138,11 @@ evidence:
   - src: pza
     basis: stated
     quote: It will grow in most soils but added compost will improve performance.
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: Buddleja saligna is a tree up to 10 m tall in warm moist areas but usually 4 to 5 metres in
+      Highveld areas.
   height_min:
   - &id004
     src: rh

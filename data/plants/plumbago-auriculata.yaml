@@ -1,7 +1,7 @@
 id: P0014
 botanical_name: Plumbago auriculata
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/178/Plant/Plumbago-auriculata-Blue
 - https://pza.sanbi.org/plumbago-auriculata
@@ -37,6 +37,7 @@ values:
   drought: Medium
   water: Medium
   soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
   height_min: Unknown
   height_max: 2.0
   spread_min: Unknown

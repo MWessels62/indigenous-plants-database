@@ -632,7 +632,7 @@ class Builder:
             plants = [m.end() for m in whole.finditer(before)]
             return bool(plants) and max(plants) > max(parts)
 
-        garden_notes = []
+        garden_notes, garden_heights = [], []
         for s in self.pza_sent[:60]:
             if PROPAGATION.search(s) or re.search(r"cut (?:back|down)|prun|trim|top-dress", s, re.I) \
                     or re.match(r"\d", s):
@@ -655,9 +655,27 @@ class Builder:
                     re.search(r"spread(?:ing|s)? (?:of\s*|to\s*)?(?:up to\s*)?" + num + unit, s, re.I)
                 if sm and whole_plant(s, sm.start()):
                     spreads.append((None, to_m(sm.group(1), sm.group(2)), self.pza_ev(s))); hit = True
-            if hit and re.search(r"highveld|gauteng|johannesburg|in (?:a |the )?gardens?|cultivation", s, re.I):
-                garden_notes.append(f"Size in gardens/Highveld (PZA): “{_short(s, 260)}”")
+            gkey = re.compile(r"highveld|gauteng|johannesburg|in (?:a |the )?gardens?|cultivation", re.I)
+            if hit and gkey.search(s):
+                # Decision A07 (b): the garden/Highveld figure is the one in the
+                # clause that names the garden or Highveld ("...up to 10 m in the
+                # wild, but usually 4 to 5 metres in Highveld areas" -> 5 m).
+                clause = next(c for c in re.split(r",?\s+but\s+|;\s*|,\s+while\s+", s)
+                              if gkey.search(c))
+                gm = list(re.finditer(rng, clause)) or list(re.finditer(num + unit, clause))
+                if gm and not re.search(r"wide|across|spread|diameter",
+                                        clause[gm[-1].end():gm[-1].end() + 20], re.I):
+                    g = gm[-1]
+                    garden_heights.append((range_m(g)[1] if g.re.groups >= 4 else
+                                           to_m(g.group(1), g.group(2)), self.pza_ev(s)))
+                else:
+                    garden_notes.append(f"Size in gardens/Highveld (PZA): “{_short(s, 260)}”")
         self.notes.extend(garden_notes)
+        if garden_heights:
+            self.set("garden_height_max", min(h for h, _ in garden_heights),
+                     *(e for _, e in garden_heights))
+        else:
+            self.set("garden_height_max", U)
         def combine(items, kmin, kmax, label):
             if not items:
                 self.set(kmin, U)

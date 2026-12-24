@@ -1,7 +1,7 @@
 id: P0010
 botanical_name: Eragrostis curvula
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/377/Plant/Eragrostis-curvula
 - https://redlist.sanbi.org/species.php?species=1367-27
@@ -30,6 +30,7 @@ values:
   drought: Medium
   water: Unknown
   soil: Well-drained
+  garden_height_max: Unknown
   height_min: 0.4
   height_max: 1.0
   spread_min: Unknown

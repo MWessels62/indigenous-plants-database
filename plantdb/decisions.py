@@ -226,17 +226,18 @@ DECISIONS: list[Decision] = [
              "Height min/max, Spread min/max", "Claude – proposed",
              "In use – not reviewed", "2026-12-18"),
     Decision("A07", "Accuracy",
-             "Height max can be the plant's size in the wild rather than in "
-             "a garden. Where a source gives a garden or Highveld size, it is "
-             "quoted in Notes but not used in the number.",
-             "Numbers are copied straight from sources, but this does not "
-             "match the column definition ('typical mature height in "
-             "gardens').",
-             "Celtis africana Height max 30 m, but PlantZAfrica says about "
-             "12 m in gardens. Buddleja saligna 10 m, but 4–5 m on the "
-             "Highveld. Matters for Phase 2 sizing.",
-             "Height min/max; Notes", "Claude – proposed", "Open question",
-             "2026-12-18"),
+             "Height max keeps the largest height the sources give (often the "
+             "size in the wild). A separate 'Garden height max (m)' column "
+             "holds the garden or Highveld height when a source states one, "
+             "taken from the part of the sentence that names the garden or "
+             "Highveld.",
+             "Review question 7, answer (b): keeps both figures; Phase 2 can "
+             "use the garden figure where there is one.",
+             "2 trial plants have a garden figure: Celtis africana 30 m → 12 m "
+             "in gardens; Buddleja saligna 10 m → 5 m on the Highveld. The "
+             "other 18 are Unknown.",
+             "Height max, Garden height max", "Owner – review", "Agreed",
+             "2026-12-24"),
     Decision("A08", "Accuracy",
              "Data confidence: Low = 2 or more key fields (frost, sun, water, "
              "drought, height max, plant type) Unknown, or only 1 source. "

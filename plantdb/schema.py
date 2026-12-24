@@ -173,15 +173,22 @@ COLUMNS: list[Column] = [
            required=True, width=170),
     # Size & form ----------------------------------------------------------
     Column("height_min", "Height min (m)", "Size & form", "number",
-           "Lower end of typical mature height in gardens.", units="metres",
+           "Lower end of mature height given by the sources.", units="metres",
            rule="Copied from sources; widest range across sources, conflicts "
                 "noted. Single figure 'up to X' = min Unknown. Sizes of "
-                "flowers, leaves, fruit or bulbs are ignored. Garden or "
-                "Highveld sizes given by a source are quoted in Notes.",
+                "flowers, leaves, fruit or bulbs are ignored. A garden or "
+                "Highveld height goes in Garden height max.",
            required=True, width=95),
     Column("height_max", "Height max (m)", "Size & form", "number",
-           "Upper end of typical mature height in gardens.", units="metres",
+           "Upper end of mature height given by the sources. Can be the size "
+           "in the wild; see Garden height max.", units="metres",
            rule="Copied from sources.", required=True, width=95),
+    Column("garden_height_max", "Garden height max (m)", "Size & form", "number",
+           "Maximum height in gardens or on the Highveld, where a source gives "
+           "one. Often smaller than Height max.", units="metres",
+           rule="Only from a source sentence about gardens, cultivation or the "
+                "Highveld, using the figure in that part of the sentence. "
+                "Unknown otherwise.", required=True, width=105),
     Column("spread_min", "Spread min (m)", "Size & form", "number",
            "Lower end of typical mature spread.", units="metres",
            rule="Copied from sources (whole-plant spread only); widest "

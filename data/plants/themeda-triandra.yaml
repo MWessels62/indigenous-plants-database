@@ -1,7 +1,7 @@
 id: P0018
 botanical_name: Themeda triandra
 confidence: Low
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/508/Plant/Themeda-triandra
 - https://pza.sanbi.org/themeda-triandra
@@ -36,6 +36,7 @@ values:
   drought: Unknown
   water: Unknown
   soil: Well-drained, Loamy, Clay, Wet / marshy
+  garden_height_max: Unknown
   height_min: 0.3
   height_max: 1.5
   spread_min: Unknown

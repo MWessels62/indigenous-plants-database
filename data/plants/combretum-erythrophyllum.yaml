@@ -1,7 +1,7 @@
 id: P0006
 botanical_name: Combretum erythrophyllum
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/28/Plant/Combretum-erythrophyllum
 - https://pza.sanbi.org/combretum-erythrophyllum
@@ -32,6 +32,7 @@ values:
   drought: Medium
   water: Unknown
   soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
   height_min: Unknown
   height_max: 12.0
   spread_min: Unknown

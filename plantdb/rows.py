@@ -1,7 +1,7 @@
 """Plan an idempotent upsert of records into the Plants tab.
 
 Input: the current Plants tab values (header + rows), as returned by the
-Sheets connector's get_values for Plants!A1:<last column> (AQ with 43 columns).
+Sheets connector's get_values for Plants!A1:<last column> (AR with 44 columns).
 Output: {"updates": [{"range": "Plants!A5:AQ5", "values": [[...]]}, ...],
          "assigned_ids": {...}, "summary": {...}}
 Rows are matched on Botanical name (case-insensitive, synonyms too), so

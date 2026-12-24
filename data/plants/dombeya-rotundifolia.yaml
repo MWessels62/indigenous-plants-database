@@ -1,7 +1,7 @@
 id: P0009
 botanical_name: Dombeya rotundifolia
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/43/Plant/Dombeya-rotundifolia
 - https://pza.sanbi.org/dombeya-rotundifolia
@@ -35,6 +35,7 @@ values:
   drought: Medium
   water: Unknown
   soil: Well-drained, Loamy
+  garden_height_max: Unknown
   height_min: 3.0
   height_max: 10.0
   spread_min: Unknown

@@ -1,7 +1,7 @@
 id: P0015
 botanical_name: Searsia lancea
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea
 - https://pza.sanbi.org/searsia-lancea
@@ -36,6 +36,7 @@ values:
   drought: High
   water: Low
   soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
   height_min: Unknown
   height_max: 8.0
   spread_min: Unknown

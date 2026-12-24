@@ -1,7 +1,7 @@
 id: P0007
 botanical_name: Crinum bulbispermum
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/343/Plant/Crinum-bulbispermum
 - https://pza.sanbi.org/crinum-bulbispermum
@@ -30,6 +30,7 @@ values:
   drought: Medium
   water: Unknown
   soil: Well-drained, Loamy, Clay
+  garden_height_max: Unknown
   height_min: Unknown
   height_max: 1.0
   spread_min: Unknown

@@ -128,6 +128,11 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
             if c.kind == "multi" and len(items) > 1 and schema.UNKNOWN in items:
                 r.errors.append(f"{name}: {c.header} mixes Unknown with values")
         # 3. Numbers
+        gh, hm = vals.get("garden_height_max"), vals.get("height_max")
+        if not (isinstance(gh, (int, float)) or gh == schema.UNKNOWN):
+            r.errors.append(f"{name}: garden_height_max is not a number or Unknown ({gh!r})")
+        if isinstance(gh, (int, float)) and isinstance(hm, (int, float)) and gh > hm:
+            r.errors.append(f"{name}: Garden height max {gh} m is above Height max {hm} m")
         for lo, hi in schema.NUMERIC_PAIRS:
             a, b = vals.get(lo), vals.get(hi)
             for k, x in ((lo, a), (hi, b)):

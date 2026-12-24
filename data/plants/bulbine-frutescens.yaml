@@ -1,7 +1,7 @@
 id: P0004
 botanical_name: Bulbine frutescens
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/532/Plant/Bulbine-frutescens
 - https://pza.sanbi.org/bulbine-frutescens
@@ -33,6 +33,7 @@ values:
   drought: High
   water: Low
   soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
   height_min: 0.3
   height_max: 0.5
   spread_min: Unknown
