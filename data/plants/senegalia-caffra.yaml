@@ -1,12 +1,13 @@
 id: P0016
 botanical_name: Senegalia caffra
 confidence: Medium
-last_updated: '2026-12-18'
+last_updated: '2026-12-24'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/3/Plant/Acacia-caffra
 - https://pza.sanbi.org/senegalia-caffra
 - https://redlist.sanbi.org/species.php?species=15469-4
 notes:
+- 'Name: PlantZAfrica uses Senegalia afra; Senegalia caffra is kept (the name used by the SANBI Red List).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Shape derived: “Acacia caffra (=Senegalia caffra) is a very hardy, deciduous, drought resistant, graceful…”.'
@@ -18,7 +19,7 @@ derived_fields:
 - water
 values:
   botanical_name: Senegalia caffra
-  synonyms: Acacia caffra
+  synonyms: Acacia caffra; Senegalia afra
   family: Fabaceae
   common_en: cat thorn; Common Hook Thorn
   common_af: katdoring; Gewone Haakdoring
@@ -66,6 +67,9 @@ evidence:
   - src: batch
     basis: stated
     quote: Acacia caffra
+  - src: pza
+    basis: stated
+    quote: Senegalia afra
   family:
   - src: pza
     basis: stated

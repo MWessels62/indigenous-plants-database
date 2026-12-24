@@ -79,7 +79,10 @@ for the two SANBI sites (the project owner approved this).
   `rows` plan lists them as excluded) and existing rows are never deleted by the script.
   To keep a plant that fails, on your own experience, create
   `data/overrides/<plant>.yaml` with `owner_keep: {reason: ...}`. Its Notes will then say
-  no specific Highveld information was found and whether Random Harvest sells it.
+  no specific Highveld information was found. Every plant without explicit Gauteng
+  information (including Zone 4-only plants) gets a line saying whether Random Harvest,
+  a Gauteng nursery, sells it. If PlantZAfrica uses a different name for a plant, that
+  name is added as a synonym.
 - **Pet toxicity** is never derived. It is filled only when a source explicitly mentions dogs or pets.
 - **Confidence:**
   - **Low:** only one source, or two or more key fields (frost, sun, water, drought, height, type) Unknown.

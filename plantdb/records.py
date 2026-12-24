@@ -14,7 +14,7 @@ from pathlib import Path
 import yaml
 
 from . import schema
-from .mapping import build_record
+from .mapping import build_record, gauteng_nursery_text
 
 ROOT = Path(__file__).resolve().parents[1]
 PLANTS_DIR = ROOT / "data" / "plants"
@@ -65,15 +65,11 @@ def _owner_keep(rec: dict, ov: dict) -> None:
     whether a Gauteng nursery sells it."""
     if rec["inclusion"]["qualifies"]:
         return
-    sold = rec["values"].get("nursery") in ("Common", "Specialist")
     note = ("Highveld suitability: no specific information in the sources checked "
             "(" + ("not native to Gauteng per the Red List" if rec["values"].get(
                 "highveld_native") == "N" else "Red List distribution not available") +
             "; not listed by PlantZAfrica for Zone 4, Highveld). Kept on the owner's experience that it grows well in "
-            "Joburg. " + ("Sold in Gauteng: listed in Random Harvest's catalogue "
-                          "(Gauteng indigenous nursery)." if sold else
-                          "Not found in the Gauteng nursery catalogue checked "
-                          "(Random Harvest)."))
+            "Joburg. " + gauteng_nursery_text(rec["values"].get("nursery")))
     pos = 1 if rec["notes"] and rec["notes"][0].startswith("Frost-tender:") else 0
     rec["notes"].insert(pos, note)
     rec["inclusion"].update({"qualifies": True, "basis": "owner",

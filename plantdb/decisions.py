@@ -92,21 +92,27 @@ DECISIONS: list[Decision] = [
              "PlantZAfrica's 'Horticultural zones' tag for Zone 4 ('Summer "
              "rainfall Karoo and Highveld, Frost in winter') counts as a source "
              "saying a plant grows on the Highveld. Such plants get a Notes "
-             "line saying so.",
+             "line saying so, that no source says how they perform in "
+             "Gauteng, and whether a Gauteng nursery sells them (S07).",
              "Review question 5, answer (b). It is SANBI's own garden-climate "
-             "classification, though a tag rather than a sentence.",
+             "classification, though a tag rather than explicit Gauteng "
+             "information.",
              "6 trial plants qualify this way (e.g. Aloe arborescens, "
              "Tecomaria capensis), each with a 'Highveld suitability' note.",
              "Notes", "Owner – review", "Agreed", "2026-12-24"),
     Decision("S07", "Scope",
-             "A plant that fails the rule can be kept on the owner's own "
-             "experience. Its Notes say the sources give no specific Highveld "
-             "information, and whether a Gauteng nursery (Random Harvest) "
-             "sells it. Recorded in data/overrides/<plant>.yaml (owner_keep).",
-             "Review question 5: the owner knows Agapanthus praecox grows well "
-             "in Joburg, though no source checked says so.",
-             "1 trial plant: Agapanthus praecox (listed in Random Harvest's "
-             "catalogue).",
+             "Any plant without explicit information on Gauteng suitability "
+             "(qualifying only via Zone 4, or kept by the owner) has a Notes "
+             "line saying whether a Gauteng nursery sells it (listed in Random "
+             "Harvest's catalogue, or not found). The owner can also keep a "
+             "plant that fails the rule on their own experience; recorded in "
+             "data/overrides/<plant>.yaml (owner_keep).",
+             "Owner's instruction (review questions 5 and 6): nursery "
+             "availability is the practical signal when sources are silent. "
+             "The owner knows Agapanthus praecox grows well in Joburg.",
+             "7 trial plants carry the nursery line (6 Zone 4 plants and "
+             "Agapanthus praecox, the one owner exception); all 7 are listed "
+             "by Random Harvest.",
              "Notes", "Owner – review", "Agreed", "2026-12-24"),
     # Sources ----------------------------------------------------------------
     Decision("R01", "Sources",
@@ -149,16 +155,18 @@ DECISIONS: list[Decision] = [
              "Conservation status (SANBI)", "Claude – proposed",
              "In use – not reviewed", "2026-12-18"),
     Decision("R05", "Sources",
-             "Botanical name of the common hook-thorn: the SANBI Red List uses "
-             "Senegalia caffra, but PlantZAfrica now uses Senegalia afra "
-             "(\"previously called Acacia caffra\"). The row keeps Senegalia "
-             "caffra for now.",
-             "The two SANBI sources disagree, and it is not clear which "
-             "reflects the current accepted name.",
-             "Renaming would change the row's matching key, so it needs care "
-             "(the old name would become a synonym).",
-             "Botanical name, Synonyms", "Claude – proposed", "Open question",
-             "2026-12-19"),
+             "When PlantZAfrica titles a plant's page with another name, our "
+             "botanical name is kept and theirs is added as a synonym, with a "
+             "Notes line. Hook-thorn: Senegalia caffra (SANBI Red List) is "
+             "kept; Senegalia afra (PlantZAfrica, \"previously called Acacia "
+             "caffra\") is a synonym.",
+             "Review question 6, answer (a): the two SANBI sources disagree; "
+             "keeping the name avoids changing the row's matching key, and the "
+             "synonym means searches and future batches find either name.",
+             "1 trial row: Senegalia caffra now lists 'Acacia caffra; "
+             "Senegalia afra'. Applies automatically to future batches.",
+             "Botanical name, Synonyms, Notes", "Owner – review", "Agreed",
+             "2026-12-24"),
     # Accuracy ---------------------------------------------------------------
     Decision("A01", "Accuracy",
              "Never invent plant data. If a value cannot be found or "

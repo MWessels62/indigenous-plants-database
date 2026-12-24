@@ -264,8 +264,17 @@ class Builder:
             if alt and alt != self.name and alt not in syns and \
                     not alt.endswith((" Blue", " White", " Yellow")):
                 syns.append(alt)
-        self.set("synonyms", "; ".join(syns),
-                 *(Evidence("batch", "stated", s) for s in syns))
+        ev = [Evidence("batch", "stated", s) for s in syns]
+        note = ""
+        # Decision R05: if PlantZAfrica titles the page with another name (e.g.
+        # Senegalia afra for Senegalia caffra), keep our name, add theirs as a synonym.
+        title = re.match(r"([A-Z][a-z]+ [a-z-]+)$", (self.pza.get("page_title") or "").strip())
+        if title and title.group(1) != self.name and title.group(1) not in syns:
+            syns.append(title.group(1))
+            ev.append(self.pza_ev(title.group(1)))
+            note = (f"Name: PlantZAfrica uses {title.group(1)}; {self.name} is kept "
+                    "(the name used by the SANBI Red List).")
+        self.set("synonyms", "; ".join(syns), *ev, note=note)
 
     def _family(self):
         fam = (self.pza.get("family") or "").strip()
@@ -1018,6 +1027,14 @@ def _inclusion_method(self):
     self.inclusion = {"qualifies": False, "basis": "none", "evidence": []}
 
 
+def gauteng_nursery_text(nursery_value: str) -> str:
+    """Decision S07: for plants without explicit Gauteng information, say
+    whether a Gauteng nursery sells them."""
+    if nursery_value in ("Common", "Specialist"):
+        return "Sold in Gauteng: listed in Random Harvest's catalogue (Gauteng indigenous nursery)."
+    return "Not found in the Gauteng nursery catalogue checked (Random Harvest)."
+
+
 KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 
 # Owner decision (review question 3): every frost-tender plant is flagged,
@@ -1041,8 +1058,10 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
     elif inc["basis"] == "zone4":
         why = ("not native to Gauteng per the Red List" if b.rl.get("provinces")
                else "Red List distribution not available")
-        notes.insert(pos, f"Highveld suitability: {why}, but PlantZAfrica lists it for "
-                          "Zone 4 (summer rainfall Karoo and Highveld, frost in winter).")
+        notes.insert(pos, f"Highveld suitability: {why}, and no source checked says how it "
+                          "performs in Gauteng; PlantZAfrica lists it for Zone 4 (summer "
+                          "rainfall Karoo and Highveld, frost in winter). "
+                          + gauteng_nursery_text(fields["nursery"].value))
     derived = sorted(k for k, f in fields.items()
                      if any(e.basis == "derived" for e in f.evidence))
     conflicts = [n for n in notes if "sources differ" in n or "contradicts itself" in n]
