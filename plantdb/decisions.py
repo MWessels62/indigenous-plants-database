@@ -351,12 +351,13 @@ DECISIONS: list[Decision] = [
              "2026-12-18"),
     Decision("W12", "Field rules",
              "Birds only from explicit statements (nectar, fruit, seed, "
-             "nesting). Random Harvest's 'Bird Friendly' tag alone is not "
-             "enough. Butterfly species filled only when a source names them.",
+             "nesting), plus 'Insects' (see Q02). Random Harvest's 'Bird "
+             "Friendly' tag alone is not enough. Butterfly species filled only "
+             "when a source names them.",
              "The tag does not say what birds get from the plant.",
-             "Birds is Unknown in 13 of 20 rows.",
+             "Birds is Unknown in 7 of 20 rows (13 before 'Insects' was added).",
              "Birds, Butterfly species", "Claude – proposed",
-             "In use – not reviewed", "2026-12-18"),
+             "In use – not reviewed", "2026-12-24"),
     Decision("W13", "Field rules",
              "Maintenance only from explicit statements. 'Easy to grow' does "
              "not mean Low maintenance.",
@@ -449,14 +450,19 @@ DECISIONS: list[Decision] = [
              "Until then these columns stay mostly Unknown (see A01).",
              "Pet toxicity, Spread, Thorns, Maintenance, Invasive roots",
              "Claude – proposed", "Open question", "2026-12-18"),
-    Decision("Q02", "Open question",
-             "Add 'Insects' to the Birds options (plants that attract insects "
-             "that birds eat)?",
-             "Random Harvest's wildlife notes often say a plant attracts "
-             "insects (e.g. \"Scented flowers attract many insects\"), which "
-             "insect-eating birds feed on.",
-             "Not in the options yet, so such statements are not recorded.",
-             "Birds", "Claude – proposed", "Open question", "2026-12-18"),
+    Decision("Q02", "Field rules",
+             "'Insects' is a Birds option: added whenever a source says the "
+             "plant attracts insects (food for insect-eating birds). It is "
+             "derived, so it is named in Notes and caps the row at Medium "
+             "confidence.",
+             "Review question 8, answer (c). Random Harvest and PlantZAfrica "
+             "often say a plant attracts insects; some name insect-eating "
+             "birds outright.",
+             "10 trial plants gained 'Insects' (e.g. Buddleja saligna: \"The "
+             "flowers attract insects (especially moths) and therefore insect "
+             "feeding birds\"). Confidence unchanged (all already Medium).",
+             "Birds; Notes", "Owner – review", "Agreed", "2026-12-24"),
+
 ]
 
 

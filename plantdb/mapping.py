@@ -903,8 +903,17 @@ class Builder:
             if s and (val != "Nesting" or re.search(r"bird|weaver|sites?", s, re.I)):
                 vals.append(val)
                 ev.append(Evidence(src_of(s), "stated", _short(s)))
+        # Decision Q02 (c): a plant that attracts insects offers food to
+        # insect-eating birds. Derived, so noted and capped at Medium.
+        note = ""
+        s = _find(r"attract\w*[^.]{0,60}\binsects?\b|\binsects?\b[^.]{0,30}attract\w*",
+                  [x for x in allsent if not CITATION.search(x)])
+        if s:
+            vals.append("Insects")
+            ev.append(Evidence(src_of(s), "derived", _short(s)))
+            note = f"Birds 'Insects' derived: “{_short(s, 90)}”."
         order = [b for b in schema.LOOKUPS["birds"] if b in vals]
-        self.set("birds", _join(order) if order else U, *ev)
+        self.set("birds", _join(order) if order else U, *ev, note=note)
 
     @staticmethod
     def _butterfly_species(s: str) -> str:

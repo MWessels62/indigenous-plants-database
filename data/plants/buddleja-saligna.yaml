@@ -10,9 +10,12 @@ notes:
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 2.0–7.0 m; PZA ?–10.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The flowers attract insects (especially moths) and therefore insect feeding
+  birds such as…”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
+- birds
 - water
 values:
   botanical_name: Buddleja saligna
@@ -49,7 +52,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: High
@@ -212,6 +215,11 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The flowers attract insects (especially moths) and therefore insect feeding birds such as robins
+      and apalises to the garden.
   invasive_roots:
   - src: pza
     basis: stated

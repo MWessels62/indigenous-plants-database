@@ -11,9 +11,11 @@ notes:
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Shape derived: “Acacia caffra (=Senegalia caffra) is a very hardy, deciduous, drought resistant, graceful…”.'
+- 'Birds ''Insects'' derived: “Attracts birds and insects to the garden.”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
+- birds
 - drought
 - shape
 - water
@@ -52,7 +54,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Insects
   pet_toxicity: Unknown
   thorns: Y
   invasive_roots: High
@@ -196,6 +198,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: Attracts birds and insects to the garden.
   thorns:
   - src: pza
     basis: stated

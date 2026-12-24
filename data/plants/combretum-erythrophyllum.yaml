@@ -9,10 +9,12 @@ source_urls:
 notes:
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
+- 'Birds ''Insects'' derived: “The flowers attract both birds and insects to the garden.”.'
 - Red List assessment date 2005/06/30.
 - 'Toxicity mentioned (not dog-specific): “They remain on the tree for a long time and are reputed to
   be poisonous, causing hiccups.”.'
-derived_fields: []
+derived_fields:
+- birds
 values:
   botanical_name: Combretum erythrophyllum
   synonyms: ''
@@ -48,7 +50,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -165,6 +167,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract both birds and insects to the garden.
   nursery:
   - src: rh
     basis: stated

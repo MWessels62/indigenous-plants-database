@@ -12,8 +12,10 @@ notes:
 - 'Water needs derived: “Drought tolerance High: The karee is an excellent shade tree especially in hot
   regions su…”.'
 - 'Shape derived: “Searsia (=Rhus) lancea is a very hardy, evergreen, drought resistant tree with a graceful…”.'
+- 'Birds ''Insects'' derived: “The sweetly scented flowers attract bees and other insects to them.”.'
 - Red List assessment date 2018/11/06.
 derived_fields:
+- birds
 - drought
 - shape
 - water
@@ -52,7 +54,7 @@ values:
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown
-  birds: Fruit
+  birds: Fruit, Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: High
@@ -242,6 +244,9 @@ evidence:
   - src: pza
     basis: stated
     quote: The fruit is eaten by birds such as bulbuls, guineafowl and francolins.
+  - src: pza
+    basis: derived
+    quote: The sweetly scented flowers attract bees and other insects to them.
   invasive_roots:
   - src: pza
     basis: stated

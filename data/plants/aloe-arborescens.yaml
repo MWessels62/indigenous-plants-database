@@ -18,9 +18,12 @@ notes:
   read as Medium (RH does not define its scale).'
 - 'Height: sources differ (RH ?–3.0 m; PZA 2.0–3.0 m); widest range used.'
 - 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- 'Birds ''Insects'' derived: “An attractive Aloe with nectar-rich flowers that provide food for Sunbirds
+  in winter as w…”.'
 - 'Maintenance derived: “It is fast-growing, and it will tolerate drought and neglect once established.”.'
 - Red List assessment date 2018/10/31.
 derived_fields:
+- birds
 - maintenance
 values:
   botanical_name: Aloe arborescens
@@ -55,7 +58,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Nectar
+  birds: Nectar, Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -215,6 +218,10 @@ evidence:
     basis: stated
     quote: As with all the aloes, the flowers produce nectar and are attractive to many kinds of birds,
       in particular the small and colourful sunbirds, which flit from fl…
+  - src: rh
+    basis: derived
+    quote: An attractive Aloe with nectar-rich flowers that provide food for Sunbirds in winter as well
+      as attracting insects and thus other birds.
   maintenance:
   - src: pza
     basis: derived

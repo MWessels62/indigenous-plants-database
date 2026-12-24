@@ -49,7 +49,7 @@ LOOKUPS: dict[str, list[str]] = {
                       "Purple", "Blue", "Green", "Brown", "Inconspicuous",
                       UNKNOWN],
     "month": MONTHS + [UNKNOWN],
-    "birds": ["Nectar", "Fruit", "Seed", "Nesting", "None", UNKNOWN],
+    "birds": ["Nectar", "Fruit", "Seed", "Insects", "Nesting", "None", UNKNOWN],
     "pet_toxicity": ["Toxic", "Mildly toxic", "Non-toxic", UNKNOWN],
     "nursery": ["Common", "Specialist", "Rare", UNKNOWN],
     "conservation": ["Least Concern", "Near Threatened", "Vulnerable",
@@ -255,7 +255,9 @@ COLUMNS: list[Column] = [
     Column("birds", "Birds", "Wildlife", "multi",
            "What it offers birds.", lookup="birds",
            rule="From explicit source statements (nectar, fruit, seed, "
-                "nesting). 'Bird Friendly' tag alone is not enough.",
+                "nesting). 'Bird Friendly' tag alone is not enough. 'Insects' = "
+                "a source says the plant attracts insects (food for "
+                "insect-eating birds); this is derived, so noted.",
            required=True, width=150),
     # Practical & safety ---------------------------------------------------
     Column("pet_toxicity", "Pet toxicity (dogs)", "Practical & safety",

@@ -14,11 +14,14 @@ notes:
 - 'Water needs derived: “Cover the soil with a thick layer of organic mulch and water well during the
   active growi…”.'
 - 'Height: sources differ (RH ?–2.0 m; PZA 2.0–3.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “However the nectar and pollen is also attractive to honey bees and other
+  insects who also…”.'
 - 'Maintenance derived: “Plant in sun or semi-shade and cut back severely after flowering for best results
   and mas…”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
+- birds
 - maintenance
 - water
 values:
@@ -54,7 +57,7 @@ values:
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown
-  birds: Nectar
+  birds: Nectar, Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -234,6 +237,10 @@ evidence:
     basis: stated
     quote: This plant is a firm favourite in South African gardens for its colourful flower display coupled
       with its ability to attract nectar feeding sunbirds by the doz…
+  - src: pza
+    basis: derived
+    quote: However the nectar and pollen is also attractive to honey bees and other insects who also visit
+      the flowers.
   maintenance:
   - src: rh
     basis: derived

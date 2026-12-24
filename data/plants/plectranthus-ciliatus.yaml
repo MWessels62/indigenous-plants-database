@@ -11,9 +11,12 @@ notes:
 - 'Provinces: Red List used; also listed by other sources: Mpumalanga (RH).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Birds ''Insects'' derived: “It has spikes of white or mauve flowers from September to May, that attract
+  insects and b…”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
+- birds
 - water
 values:
   botanical_name: Plectranthus ciliatus
@@ -48,7 +51,7 @@ values:
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown
-  birds: Unknown
+  birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -196,6 +199,11 @@ evidence:
   butterfly_species:
   - *id006
   - *id007
+  birds:
+  - src: rh
+    basis: derived
+    quote: It has spikes of white or mauve flowers from September to May, that attract insects and butterflies
+      to the garden.
   nursery:
   - src: rh
     basis: stated

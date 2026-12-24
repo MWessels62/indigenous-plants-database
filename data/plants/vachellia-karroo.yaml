@@ -13,9 +13,12 @@ notes:
 - 'Water needs derived: “However, for best performance, water well and deeply (shallow, frequent sprinklings
   only …”.'
 - 'Shape derived: “Vachellia karroo has a rounded crown, branching fairly low down on the trunk.”.'
+- 'Birds ''Insects'' derived: “The flowers are sweetly scented and are renowned for attracting insects
+  which are essenti…”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
+- birds
 - shape
 - water
 values:
@@ -52,7 +55,7 @@ values:
   pollinators: Y
   butterfly_host: Y
   butterfly_species: Unknown
-  birds: Nesting
+  birds: Insects, Nesting
   pet_toxicity: Unknown
   thorns: Y
   invasive_roots: Unknown
@@ -211,6 +214,10 @@ evidence:
     basis: stated
     quote: Birds also like to make nests in thorn trees as the thorns offer them some protection from
       predators.
+  - src: pza
+    basis: derived
+    quote: The flowers are sweetly scented and are renowned for attracting insects which are essential
+      to any bird garden.
   thorns:
   - src: pza
     basis: stated

@@ -11,8 +11,11 @@ notes:
   a ground c…”.'
 - 'Shape derived: “Bulbine frutescens is a very hardy, evergreen, vigorous, spreading, succulent shrublet
   or…”.'
+- 'Birds ''Insects'' derived: “Throughout the year it bears spikes of pretty, star-shaped, yellow or orange
+  flowers that…”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
+- birds
 - shape
 - water
 values:
@@ -49,7 +52,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -188,6 +191,11 @@ evidence:
   - src: pza
     basis: stated
     quote: The brightly coloured flowers attract bees.
+  birds:
+  - src: rh
+    basis: derived
+    quote: Throughout the year it bears spikes of pretty, star-shaped, yellow or orange flowers that attract
+      insects.They also make good cut flowers.
   nursery:
   - src: rh
     basis: stated

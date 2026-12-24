@@ -12,8 +12,11 @@ notes:
   grows well in Joburg. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “They attract insects and birds to the garden, and also have many medicinal
+  and magical us…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
-derived_fields: []
+derived_fields:
+- birds
 values:
   botanical_name: Agapanthus praecox
   synonyms: ''
@@ -47,7 +50,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -186,6 +189,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: They attract insects and birds to the garden, and also have many medicinal and magical uses.
   nursery:
   - src: rh
     basis: stated
