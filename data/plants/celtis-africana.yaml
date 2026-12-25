@@ -7,6 +7,7 @@ source_urls:
 - https://pza.sanbi.org/celtis-africana
 - https://redlist.sanbi.org/species.php?species=3436-1
 - https://witkoppenwildflower.co.za/celtis-africana-2/
+- https://treesa.org/celtis-africana/
 notes:
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
@@ -230,6 +231,9 @@ evidence:
   - src: wk
     basis: stated
     quote: 'Thorns: No thorns.'
+  - src: treesa
+    basis: stated
+    quote: Deciduous Tree is to 12+m high and lacks spines.
   invasive_roots:
   - src: wk
     basis: mapped

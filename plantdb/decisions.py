@@ -198,16 +198,20 @@ DECISIONS: list[Decision] = [
              "Q03.",
              "Pet toxicity (dogs)", "Owner – review", "Agreed", "2026-12-25"),
     Decision("R08", "Sources",
-             "Tree SA (treesa.org) to be added for trees: thorns, roots and "
-             "spread from its summaries.",
+             "Tree SA (treesa.org) is used for trees: thorns and roots from the "
+             "'General Info – summary' paragraph, read sentence by sentence "
+             "('Stipules lack spines. It has … paired spines.' is thorny). It is "
+             "cited only on rows where it supplied a value.",
              "Review question 10: add after confirming who runs it. It is a "
              "personal project by David Becking (botany-trained) since 2014, "
              "still updated (2026), thanking SANBI-linked botanists (Alice "
              "Notten, Alice Aubrey, Andrew Hankey, Robert Archer) for ID help. "
              "One person's work, not an institution's.",
-             "Not yet fetched. Trees only.",
-             "Thorns, Invasive roots, Spread", "Owner – review", "Agreed",
-             "2026-12-25"),
+             "10 of 20 trial plants have a page; 5 gave thorns (all quotes "
+             "verified, no conflicts). New: Aloe arborescens thorns Y (\"Only "
+             "margins have spines\"). None of the 10 summaries mentions roots or "
+             "spread.",
+             "Thorns, Invasive roots", "Owner – review", "Agreed", "2026-12-25"),
     # Accuracy ---------------------------------------------------------------
     Decision("A01", "Accuracy",
              "Never invent plant data. If a value cannot be found or "
@@ -451,16 +455,19 @@ DECISIONS: list[Decision] = [
              "In use – not reviewed", "2026-12-25"),
     Decision("W18", "Field rules",
              "A tree recommended in an article on indigenous trees for small or "
-             "townhouse gardens, or for planting near walls or paving, is taken "
-             "as Invasive roots risk = Low. This is derived, so it is noted and "
-             "caps the row at Medium; an explicit 'aggressive roots' statement "
-             "from another source still wins (higher risk kept, noted). Each "
-             "article used is listed on the Sources tab.",
+             "townhouse gardens is taken as Invasive roots risk = Low, only where "
+             "no source gives the roots. It is derived (noted, row at most "
+             "Medium); an explicit 'aggressive roots' statement wins (High kept, "
+             "noted). Lists are read by hand into "
+             "data/reference/small_garden_trees.yaml (list headings only, not "
+             "warnings).",
              "Owner's instruction (2026-12-25): such articles imply roots that "
              "won't damage structures; sources rarely state root behaviour "
              "directly.",
-             "Not applied yet: articles to be found and listed on the Sources "
-             "tab before use.",
+             "4 articles (Property24 ×2, Home-Dzine, Estate Living): 28 "
+             "recommendations, 13 species, all quotes verified. Trial: only "
+             "Buddleja saligna and Dombeya rotundifolia are listed, and both "
+             "already had Low from explicit statements, so no values changed.",
              "Invasive roots risk", "Owner – request", "Agreed", "2026-12-25"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
@@ -530,16 +537,17 @@ DECISIONS: list[Decision] = [
              "55 genera listed, 1 reviewed (Crinum). Trial: Crinum bulbispermum "
              "= Mildly toxic, quote verified against the PDF.",
              "Pet toxicity (dogs)", "Owner – review", "Agreed", "2026-12-25"),
-    Decision("Q04", "Open question",
-             "For genera the paper describes as potentially fatal to dogs (e.g. "
-             "cycads, Ornithogalum/chinkerinchee, cardiac-glycoside plants), "
-             "should Pet toxicity be 'Toxic' rather than 'Mildly toxic'?",
-             "Under Q03 every named genus gets 'Mildly toxic', which would "
-             "understate risk for these.",
-             "No trial plant affected. To be settled before a batch includes "
-             "such a genus; until then those genera stay unreviewed (Unknown).",
-             "Pet toxicity (dogs)", "Claude – proposed", "Open question",
-             "2026-12-25"),
+    Decision("Q04", "Field rules",
+             "Pet toxicity from the Botha & Penrith (2009) review is 'Toxic' "
+             "where the reviewed passage describes deaths or severe poisoning in "
+             "dogs or cats, otherwise 'Mildly toxic'. Both quotes go in Notes.",
+             "Review question 12, answer (a): the cautious choice; 'Mildly "
+             "toxic' would understate cycads, chinkerinchee and the "
+             "cardiac-glycoside plants.",
+             "Crinum bulbispermum moved Mildly toxic → Toxic: the garden-lily "
+             "passage says \"in severe cases … the affected animal may not "
+             "recover\".",
+             "Pet toxicity (dogs)", "Owner – review", "Agreed", "2026-12-25"),
     Decision("Q02", "Field rules",
              "'Insects' is a Birds option: added whenever a source says the "
              "plant attracts insects (food for insect-eating birds). It is "

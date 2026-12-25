@@ -212,7 +212,8 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
                    "pza": next((u for u in urls if "pza.sanbi" in u), None),
                    "redlist": next((u for u in urls if "redlist.sanbi" in u), None),
                    "wk": next((u for u in urls if "witkoppenwildflower" in u), None),
-                   "botha2009": next((u for u in urls if "jsava" in u), None)}
+                   "botha2009": next((u for u in urls if "jsava" in u), None),
+                   "treesa": next((u for u in urls if "treesa.org" in u), None)}
         ok = bad = skipped = 0
         failures = []
         ev_items = list(rec.get("evidence", {}).items())

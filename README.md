@@ -43,8 +43,17 @@ see what still needs review. When a rule changes, update the entry and rewrite t
 1. **SANBI PlantZAfrica** (pza.sanbi.org): plant descriptions and growing notes.
 2. **SANBI Red List** (redlist.sanbi.org): conservation status, distribution and habitat.
 3. **Random Harvest Nursery** (randomharvest.co.za): growing attributes and Gauteng availability.
-4. **Witkoppen Wildflower Nursery** (witkoppenwildflower.co.za): growing notes only; the site
-   appears not to have been updated since 2021, so it is not used for availability.
+4. **Witkoppen Wildflower Nursery** (witkoppenwildflower.co.za): spread, thorns, roots and
+   maintenance only. The site appears unmaintained (homepage spam, no updates since ~2022), so
+   only plant posts are read and it is not used for availability.
+5. **Tree SA** (treesa.org): thorns and roots for trees; cited only where it supplies a value.
+6. **Botha & Penrith (2009)**, *J. S. Afr. Vet. Assoc.*: pet toxicity, by genus, through the
+   hand-reviewed table `data/reference/botha_penrith_2009.yaml` (only reviewed genera are used).
+7. **Small-garden tree articles** (Property24, Home-Dzine, Estate Living): a listed tree counts as
+   low root risk when no source says otherwise (`data/reference/small_garden_trees.yaml`).
+
+Fetch a batch from all sources with `python -m plantdb fetch <batch.yaml>`
+(`--sources rh,pza,redlist,wk,treesa` to choose).
 
 The full list, with access dates and status, is in the Sheet's **Sources** tab.
 

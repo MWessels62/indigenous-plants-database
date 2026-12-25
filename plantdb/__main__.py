@@ -33,7 +33,7 @@ def slugify(name: str) -> str:
 
 
 def cmd_fetch(args) -> int:
-    from .sources import pza, random_harvest, redlist, witkoppen
+    from .sources import pza, random_harvest, redlist, treesa, witkoppen
 
     batch = yaml.safe_load(Path(args.batch).read_text())
     wanted = set(args.sources.split(","))
@@ -52,6 +52,9 @@ def cmd_fetch(args) -> int:
         if "wk" in wanted:
             facts["witkoppen"] = witkoppen.get(name, syns)
             status.append("WK " + ("ok" if facts["witkoppen"] else "no post"))
+        if "treesa" in wanted:
+            facts["treesa"] = treesa.get(name, syns)
+            status.append("TreeSA " + ("ok" if facts["treesa"] else "no page"))
         if "redlist" in wanted:
             facts["redlist"] = redlist.get(name, sp.get("redlist"), syns)
             status.append("RedList " + (facts["redlist"]["status"] or "?")
@@ -126,11 +129,11 @@ def main(argv=None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
     f = sub.add_parser("fetch")
     f.add_argument("batch")
-    f.add_argument("--sources", default="rh,pza,redlist,wk")
+    f.add_argument("--sources", default="rh,pza,redlist,wk,treesa")
     f.set_defaults(func=cmd_fetch)
     a = sub.add_parser("add")
     a.add_argument("batch")
-    a.add_argument("--sources", default="rh,pza,redlist,wk")
+    a.add_argument("--sources", default="rh,pza,redlist,wk,treesa")
     a.set_defaults(func=cmd_add)
     b = sub.add_parser("build")
     b.add_argument("batch")

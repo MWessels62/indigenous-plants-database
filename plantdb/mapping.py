@@ -159,6 +159,7 @@ class Builder:
         self.pza = facts.get("pza") or {}
         self.rl = facts.get("redlist") or {}
         self.wk = facts.get("witkoppen") or {}
+        self.ts = facts.get("treesa") or {}
         self.wkf = self.wk.get("fields", {}) if self.wk else {}
         self.fields: dict[str, Field] = {}
         self.notes: list[str] = []
@@ -197,11 +198,31 @@ class Builder:
         cur.evidence.append(ev)
         if cur.value != value:
             keep = max((cur.value, value), key=lambda v: risk_rank.get(v, -1))
-            others = ", ".join(sorted({e.src.upper() for e in cur.evidence if e.src != "wk"}))
-            note = (f"{label}: sources differ ({others} → {cur.value}; WK → {value}); "
+            others = ", ".join(sorted({e.src.upper() for e in cur.evidence[:-1]}))
+            note = (f"{label}: sources differ ({others} → {cur.value}; {ev.src.upper()} → {value}); "
                     f"more cautious value {keep} used.")
             cur.value = keep
             cur.note = (cur.note + " " if cur.note else "") + note
+
+    def _small_garden(self):
+        """Decision W18: a tree recommended in a small-garden article ->
+        Invasive roots risk Low (derived), only if no source gives roots."""
+        hits = [(art, q) for art in _small_garden_table()
+                for name, q in art["trees"].items()
+                if name in [self.name, *self.synonyms]]
+        if not hits:
+            return
+        cur = self.fields.get("invasive_roots")
+        sites = ", ".join(sorted({a["site"] for a, _ in hits}))
+        if cur is None or cur.value == U:
+            for art, q in hits:
+                self.extra_urls.append(art["url"])
+            self.set("invasive_roots", "Low", *(Evidence(a["url"], "derived", q) for a, q in hits),
+                     note=f"Invasive roots derived: recommended for small gardens ({sites}).")
+        elif cur.value == "High":
+            cur.note = (cur.note + " " if cur.note else "") + \
+                (f"Roots: recommended for small gardens ({sites}), but a source says the roots "
+                 "are aggressive; High kept.")
 
     def _pet_reference(self):
         """Decision Q03 (b): genus named in Botha & Penrith (2009) ->
@@ -218,9 +239,38 @@ class Builder:
                               "yet reviewed - left Unknown.")
             return
         self.extra_urls.append(ref["url"])
-        self.set("pet_toxicity", entry["value"], Evidence("botha2009", "derived", entry["quote"]),
-                 note=("Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, "
-                       f"dogs and cats): “{_short(entry['quote'], 160)}”."))
+        ev = [Evidence("botha2009", "derived", entry["quote"])]
+        note = ("Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, "
+                f"dogs and cats): “{_short(entry['quote'], 160)}”.")
+        if entry.get("severity_quote"):
+            # Decision Q04 (a): deaths/severe poisoning described -> Toxic
+            ev.append(Evidence("botha2009", "derived", entry["severity_quote"]))
+            note += f" Severity: “{_short(entry['severity_quote'], 160)}”."
+        self.set("pet_toxicity", entry["value"], *ev, note=note)
+
+    def _treesa(self):
+        """Decision R08: Tree SA summary sentences fill thorns and roots
+        (trees only). Read per sentence: "Stipules lack spines. It has
+        short, curved, paired spines." is thorny."""
+        summ = self.ts.get("summary", "") if self.ts else ""
+        if not summ:
+            return
+        sents = [x.strip() for x in re.split(r"(?<=[.;])\s+", summ) if x.strip()]
+        yes = [x for x in sents if re.search(r"\bspines?\b|\bthorns?\b|spinescent|\bprickles?\b", x, re.I)
+               and not re.search(r"\black(?:s|ing)? (?:spines|thorns)|\bno (?:spines|thorns)\b|without (?:spines|thorns)", x, re.I)]
+        no = [x for x in sents if re.search(r"\bunarmed\b|thornless|spineless|\black(?:s|ing)? (?:spines|thorns)\b", x, re.I)
+              and not re.search(r"\bstipules?\b", x, re.I)]
+        rank = {"N": 0, "Y": 1}
+        if yes:
+            self.merge("thorns", "Thorns", "Y", Evidence("treesa", "stated", _short(yes[0])), rank)
+        elif no:
+            self.merge("thorns", "Thorns", "N", Evidence("treesa", "stated", _short(no[0])), rank)
+        r_low = next((x for x in sents if re.search(r"non[- ]?aggressive roots?", x, re.I)), None)
+        r_high = next((x for x in sents if re.search(r"(?<!non-)(?<!non )aggressive roots?", x, re.I)), None)
+        if r_low:
+            self.merge("invasive_roots", "Roots", "Low", Evidence("treesa", "stated", _short(r_low)), LEVEL_RANK)
+        elif r_high:
+            self.merge("invasive_roots", "Roots", "High", Evidence("treesa", "stated", _short(r_high)), LEVEL_RANK)
 
     def _witkoppen(self):
         """Decision R06: Witkoppen fills thorns, invasive roots and
@@ -319,7 +369,9 @@ class Builder:
         b._wildlife()
         b._safety()
         b._witkoppen()
+        b._treesa()
         b._pet_reference()
+        b._small_garden()
         b._nursery()
         b._conservation()
         b._inclusion()
@@ -1161,6 +1213,18 @@ def _first_sentence(text: str) -> str:
     return (m.group(1) if m else text).strip()
 
 
+_SMALL_GARDEN = None
+
+
+def _small_garden_table() -> list:
+    global _SMALL_GARDEN
+    if _SMALL_GARDEN is None:
+        import yaml
+        path = Path(__file__).resolve().parents[1] / "data" / "reference" / "small_garden_trees.yaml"
+        _SMALL_GARDEN = (yaml.safe_load(path.read_text()) or {}).get("articles", []) if path.exists() else []
+    return _SMALL_GARDEN
+
+
 _PET_TABLE = None
 
 
@@ -1184,6 +1248,10 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
     b = Builder(facts, batch_entry)
     fields = b.build()
     urls = [s["url"] for s in (b.rh, b.pza, b.rl, b.wk) if s and s.get("url")]
+    # Tree SA is cited only where it supplied a value (it often has no data
+    # for the gap columns)
+    if b.ts.get("url") and any(e.src == "treesa" for f in fields.values() for e in f.evidence):
+        urls.append(b.ts["url"])
     urls += [u for u in b.extra_urls if u not in urls]
     notes = [n if n.rstrip().endswith((".", "”", "”.", ")")) else n.rstrip() + "."
              for n in [f.note for f in fields.values() if f.note] + b.notes]

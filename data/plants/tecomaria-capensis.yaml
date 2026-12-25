@@ -7,6 +7,7 @@ source_urls:
 - https://pza.sanbi.org/tecomaria-capensis
 - https://redlist.sanbi.org/species.php?species=718-1
 - https://witkoppenwildflower.co.za/tecomaria-capensis/
+- https://treesa.org/tecomaria-capensis/
 notes:
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
@@ -265,6 +266,9 @@ evidence:
   - src: wk
     basis: stated
     quote: 'Thorns: No thorns.'
+  - src: treesa
+    basis: stated
+    quote: This garden asset is usually an unarmed shrub or a Tree up to 4m high.
   invasive_roots:
   - src: wk
     basis: mapped

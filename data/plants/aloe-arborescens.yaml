@@ -7,6 +7,7 @@ source_urls:
 - https://pza.sanbi.org/aloe-arborescens
 - https://redlist.sanbi.org/species.php?species=2206-12
 - https://witkoppenwildflower.co.za/aloe-arborescens-3/
+- https://treesa.org/aloe-arborescens/
 notes:
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
@@ -62,7 +63,7 @@ values:
   butterfly_species: ''
   birds: Nectar, Insects
   pet_toxicity: Unknown
-  thorns: Unknown
+  thorns: Y
   invasive_roots: Low
   maintenance: Low
   nursery: Common
@@ -231,6 +232,10 @@ evidence:
     basis: derived
     quote: An attractive Aloe with nectar-rich flowers that provide food for Sunbirds in winter as well
       as attracting insects and thus other birds.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: Only margins have spines.
   invasive_roots:
   - src: wk
     basis: mapped

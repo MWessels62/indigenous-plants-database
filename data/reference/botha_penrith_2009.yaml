@@ -2,8 +2,9 @@
 source: 'Botha CJ, Penrith M-L (2009) Potential plant poisonings in dogs and cats in southern Africa.
   J. S. Afr. Vet. Assoc. 80(2): 63-74. CC BY 4.0.'
 url: https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
-rules: 'Decision Q03 (b): a genus named in the paper gives Pet toxicity = Mildly toxic (derived, noted)
-  - but only once its passage has been read and the entry marked reviewed. Unreviewed genera are flagged
+rules: 'Decisions Q03 (b) and Q04 (a): a genus named in the paper fills Pet toxicity only once its passage
+  has been read and the entry marked reviewed. Value: ''Toxic'' if the passage describes deaths or severe
+  poisoning in dogs or cats, otherwise ''Mildly toxic''; derived and noted. Unreviewed genera are flagged
   in Notes and left Unknown. Nepeta (catnip) is excluded: the paper describes it as harmless.'
 genera:
   Abrus:
@@ -59,12 +60,14 @@ genera:
     first_mention: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
   Crinum:
     reviewed: true
-    value: Mildly toxic
+    value: Toxic
     quote: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil,
       daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can cause mild
       to severe gastrointestinal signs depending on the amount ingested
-    reviewer_note: 'Genus named only as ''crinum'' in a list of garden lilies; no species given. Decision
-      Q03 (b): genus-level mention = Mildly toxic, derived.'
+    reviewer_note: Genus named only as 'crinum' in a list of garden lilies; no species given. The same
+      passage says severe cases may not recover, so Toxic under Q04 (a).
+    severity_quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal
+      pain, hyperglycaemia and dehydration may be present, and the affected animal may not recover
   Cycas:
     reviewed: false
     first_mention: Liver Cycads • Encephalartos spp., Cycas revoluta, Macrozamia spp., Zamia spp.

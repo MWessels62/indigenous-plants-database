@@ -7,6 +7,7 @@ source_urls:
 - https://pza.sanbi.org/senegalia-caffra
 - https://redlist.sanbi.org/species.php?species=15469-4
 - https://witkoppenwildflower.co.za/senegalia-caffra-acacia-caffra/
+- https://treesa.org/senegalia-caffra/
 notes:
 - 'Name: PlantZAfrica uses Senegalia afra; Senegalia caffra is kept (the name used by the SANBI Red List).'
 - Biomes derived from habitat wording.
@@ -218,6 +219,9 @@ evidence:
   - src: wk
     basis: stated
     quote: 'Thorns: Vicious hooked thorns in pairs or single, just below nodes.'
+  - src: treesa
+    basis: stated
+    quote: It has short, curved, paired spines.
   invasive_roots:
   - src: pza
     basis: stated

@@ -7,6 +7,7 @@ source_urls:
 - https://pza.sanbi.org/vachellia-karroo
 - https://redlist.sanbi.org/species.php?species=15470-13
 - https://witkoppenwildflower.co.za/vachellia-karroo-acacia-karroo/
+- https://treesa.org/vachellia-karroo/
 notes:
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
@@ -234,6 +235,9 @@ evidence:
   - src: wk
     basis: stated
     quote: 'Thorns: Straight, prominent white thorns are paired.'
+  - src: treesa
+    basis: stated
+    quote: Bipinnate Leaves have spinescent stipules and paired white spines.
   invasive_roots:
   - src: wk
     basis: mapped

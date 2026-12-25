@@ -268,8 +268,10 @@ COLUMNS: list[Column] = [
            "genus is named in Botha & Penrith (2009).",
            lookup="pet_toxicity",
            rule="Explicit dog/pet statements only, except (decision Q03) a genus "
-                "named in Botha & Penrith (2009), once its passage is reviewed, "
-                "= Mildly toxic, derived and noted. Otherwise Unknown.",
+                "named in Botha & Penrith (2009), once its passage is reviewed: "
+                "Toxic if it describes deaths or severe poisoning in dogs or "
+                "cats (Q04), else Mildly toxic; derived and noted. Otherwise "
+                "Unknown.",
            required=True, width=130),
     Column("thorns", "Thorns / spines", "Practical & safety", "single",
            "Has thorns, spines or prickles.", lookup="yes_no",

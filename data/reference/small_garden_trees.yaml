@@ -1,0 +1,50 @@
+# Trees recommended in articles on indigenous trees for small / townhouse gardens
+# (decision W18): a listed tree is taken as Invasive roots risk = Low (derived),
+# only where no source gives the roots; an explicit "aggressive" statement wins.
+# Each list was read by hand (list headings only, not warnings in the text).
+# Names as written in the article are kept in "as_written" where they differ.
+articles:
+  - url: https://property24.com/articles/top-10-trees-to-plant-in-small-gardens/20689
+    site: Property24
+    title: Top 10 trees to plant in small gardens (Highveld)
+    trees:
+      Heteropyxis natalensis: "1. Heteropyxis natalensis (Lavender tree)"
+      Kiggelaria africana: "2. Kiggelaria africana (Wild peach)"
+      Buddleja saligna: "3. Buddleja saligna (False olive)"
+      Dais cotinifolia: "4. Dais Cotinifolia (Pompon tree)"
+      Apodytes dimidiata: "5. Apodytes dimidiata (White pear)"
+      Pittosporum viridiflorum: "6. Pittosporum viridiflorum (Cheesewood)"
+      Dombeya rotundifolia: "7. Dombeya rotundifolia (Wild pear)"
+      Indigofera jucunda: "8. Indigofera jacunda (River indigo)"
+      Heteromorpha arborescens: "9. Heteromorpha arborescens var. abyssinica (Parsley tree)"
+      Bolusanthus speciosus: "10. Bolusanthus speciosus (Tree wisteria)"
+  - url: https://property24.com/articles/indigenous-trees-to-plant-in-your-small-garden/29022
+    site: Property24
+    title: Indigenous trees to plant in your small garden
+    trees:
+      Buddleja saligna: "1. False olive - height 3 to 4 metres Buddleja saligna"
+      Dais cotinifolia: "2. Pompon tree"
+      Heteropyxis natalensis: "3. Lavender tree"
+      Apodytes dimidiata: "4. White pear"
+      Indigofera jucunda: "5. River indigo"
+      Bolusanthus speciosus: "6. Tree wisteria"
+  - url: https://home-dzine.co.za/garden/garden-indigenous-trees-small-garden.html
+    site: Home-Dzine
+    title: Indigenous Trees for a Small Garden
+    trees:
+      Buddleja saligna: "False Olive - Height 3 to 4 metres Buddleja saligna"
+      Dais cotinifolia: "Pompon Tree - Height 6 to 8 metres Dais Cotinifolia"
+      Heteropyxis natalensis: "Lavender tree"
+      Apodytes dimidiata: "White Pear"
+      Indigofera jucunda: "River Indigo - Height 2 to 4 metres"
+      Bolusanthus speciosus: "Tree Wisteria"
+  - url: https://estate-living.co.za/news/six-trees-for-small-gardens
+    site: Estate Living
+    title: Six Trees for Small Gardens
+    trees:
+      Heteropyxis natalensis: "(Heteropyxis natalensis, SA Tree No"
+      Combretum kraussii: "(Combretum kraussii, SA Tree No"
+      Noltea africana: "(Noltea africana, SA Tree No"
+      Apodytes dimidiata: "(Apodytes dimidiate, SA Tree No"
+      Burchellia bubalina: "(Burchellia bubalina, SA Tree No"
+      Buddleja saligna: "False olive (Buddleja saligna, SA Tree No: 636)"
