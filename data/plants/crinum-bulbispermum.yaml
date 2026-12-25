@@ -1,18 +1,23 @@
 id: P0007
 botanical_name: Crinum bulbispermum
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/343/Plant/Crinum-bulbispermum
 - https://pza.sanbi.org/crinum-bulbispermum
 - https://redlist.sanbi.org/species.php?species=2087-5
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
 - 'Provinces: Red List used; also listed by other sources: Limpopo (RH); Eastern Cape (RH).'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Height: sources differ (RH ?–0.8 m; PZA ?–1.0 m); widest range used.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Phenanthridine
+  alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil, daffodil; Tulipa
+  – tulip; Amaryllis – amaryllis, crinum; Hyac…”.'
 - Red List assessment date 2016/06/28.
-derived_fields: []
+derived_fields:
+- pet_toxicity
 values:
   botanical_name: Crinum bulbispermum
   synonyms: ''
@@ -47,7 +52,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Mildly toxic
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -166,6 +171,12 @@ evidence:
   - src: pza
     basis: stated
     quote: The sickly-sweet scented flowers are pollinated by insects.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil,
+      daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can cause mild
+      to severe gastrointestinal signs depending on the amount ingested
   nursery:
   - src: rh
     basis: stated

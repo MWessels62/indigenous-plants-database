@@ -263,10 +263,13 @@ COLUMNS: list[Column] = [
     # Practical & safety ---------------------------------------------------
     Column("pet_toxicity", "Pet toxicity (dogs)", "Practical & safety",
            "single",
-           "Screening only, not veterinary advice. Filled only when a source "
-           "explicitly states toxicity (or safety) for dogs.",
+           "Screening only, not veterinary advice. Filled when a source "
+           "explicitly states toxicity (or safety) for dogs, or the plant's "
+           "genus is named in Botha & Penrith (2009).",
            lookup="pet_toxicity",
-           rule="Strict: never derived. Otherwise Unknown.",
+           rule="Explicit dog/pet statements only, except (decision Q03) a genus "
+                "named in Botha & Penrith (2009), once its passage is reviewed, "
+                "= Mildly toxic, derived and noted. Otherwise Unknown.",
            required=True, width=130),
     Column("thorns", "Thorns / spines", "Practical & safety", "single",
            "Has thorns, spines or prickles.", lookup="yes_no",

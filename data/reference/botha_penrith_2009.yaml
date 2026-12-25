@@ -1,0 +1,236 @@
+# Pet-toxicity reference table built from the paper's text (see decisions R07, Q03, Q04).
+source: 'Botha CJ, Penrith M-L (2009) Potential plant poisonings in dogs and cats in southern Africa.
+  J. S. Afr. Vet. Assoc. 80(2): 63-74. CC BY 4.0.'
+url: https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+rules: 'Decision Q03 (b): a genus named in the paper gives Pet toxicity = Mildly toxic (derived, noted)
+  - but only once its passage has been read and the entry marked reviewed. Unreviewed genera are flagged
+  in Notes and left Unknown. Nepeta (catnip) is excluded: the paper describes it as harmless.'
+genera:
+  Abrus:
+    reviewed: false
+    first_mention: 'Plant lectins • Ricinus communis Castor oil plant, kasterolieboom • Abrus precatorius
+      Lucky bean tree, minnie-minnie The castor oil plant is a cosmopolitan Fig. 6: Flowers of Clivia
+      miniata. 0038-2809 Tydskr.S.Afr.vet.Ver. (2009)'
+  Allium:
+    reviewed: false
+    first_mention: Haematopoietic system • Allium cepa, A. sativum Onions, garlic Onions and garlic are
+      common vegetables widely used in human food and therefore available to household pets that are fed
+      table scraps or, more rarely, are fed meals pr
+  Alocasia:
+    reviewed: false
+    first_mention: Araceae • Alocasia and Colocasia spp.
+  Amaryllis:
+    reviewed: false
+    first_mention: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus,
+      jonquil, daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can
+      cause mild to severe gastrointestinal signs
+  Beta:
+    reviewed: false
+    first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
+      Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
+      Opuntia spp. (prickly pear, turksvy).
+  Brunfelsia:
+    reviewed: false
+    first_mention: The list includes Melia azedarach (syringa), Brunfelsia spp. (yesterday, today and
+      tomorrow), Datura stramonium (jimsonweed, stinkblaar), a wide variety of lilies and lily-like plants,
+      cycads, plants that contain soluble oxalates,
+  Cannabis:
+    reviewed: false
+    first_mention: • Cannabis sativa Cannabis, Indian hemp, marijuana, hashish, dagga The plant is an
+      erect annual forb that can grow to a height of several metres, with dark green palmately branched
+      narrow leaves with serrated edges and hairs (Fig.
+  Clivia:
+    reviewed: false
+    first_mention: A popular South African lily, Clivia miniata (clivia) (Fig. 6), contains phenanthridine
+      alkaloids (lycorine, clivonine, clivatine, miniatine, hippeastrine) in the leaves, stems and bulbs
+      and is widely used as a garden or house pla
+  Colocasia:
+    reviewed: false
+    first_mention: Araceae • Alocasia and Colocasia spp.
+  Convallaria:
+    reviewed: false
+    first_mention: Convallaria majalis (lily of the valley) is also sometimes grown, although more commonly
+      in the northern hemisphere.
+  Cotoneaster:
+    reviewed: false
+    first_mention: • Cotoneaster spp., Pyracantha spp.
+  Cotyledon:
+    reviewed: false
+    first_mention: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  Crinum:
+    reviewed: true
+    value: Mildly toxic
+    quote: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil,
+      daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can cause mild
+      to severe gastrointestinal signs depending on the amount ingested
+    reviewer_note: 'Genus named only as ''crinum'' in a list of garden lilies; no species given. Decision
+      Q03 (b): genus-level mention = Mildly toxic, derived.'
+  Cycas:
+    reviewed: false
+    first_mention: Liver Cycads • Encephalartos spp., Cycas revoluta, Macrozamia spp., Zamia spp.
+  Datura:
+    reviewed: false
+    first_mention: The list includes Melia azedarach (syringa), Brunfelsia spp. (yesterday, today and
+      tomorrow), Datura stramonium (jimsonweed, stinkblaar), a wide variety of lilies and lily-like plants,
+      cycads, plants that contain soluble oxalates,
+  Dichapetalum:
+    reviewed: false
+    first_mention: Here, it is interesting to note that there are anecdotal reports of secondary monofluoroacetate
+      poisoning in dogs after ingesting part of the intestinal tract and its content of ruminants that
+      have succumbed as result of gifblaar
+  Dieffenbachia:
+    reviewed: false
+    first_mention: Elephant’s ear • Dieffenbachia spp.
+  Digitalis:
+    reviewed: false
+    first_mention: Digitalis purpurea and D. lanata (foxglove) are woody flowering perennials that bear
+      clusters of purple or white flowers that are sometimes cultivated in gardens.
+  Encephalartos:
+    reviewed: false
+    first_mention: Liver Cycads • Encephalartos spp., Cycas revoluta, Macrozamia spp., Zamia spp.
+  Erythrophleum:
+    reviewed: false
+    first_mention: • Erythrophleum lasianthum Swazi ordeal tree The Swazi ordeal tree (Fig. 10) is a medium
+      to large tree with pinnate leaves, dense spikes of cream or yellowish flowers, and flat brown seed
+      pods; it is described as poisonous55.
+  Euphorbia:
+    reviewed: false
+    first_mention: The list includes Melia azedarach (syringa), Brunfelsia spp. (yesterday, today and
+      tomorrow), Datura stramonium (jimsonweed, stinkblaar), a wide variety of lilies and lily-like plants,
+      cycads, plants that contain soluble oxalates,
+  Ficus:
+    reviewed: false
+    first_mention: 'In the Italian survey house plants were the main causes 0038-2809 Tydskr.S.Afr.vet.Ver.
+      (2009) 80(2): 63–74 of phytotoxicity, with Euphorbia pulcherrima and Ficus spp. predominating.'
+  Hedera:
+    reviewed: false
+    first_mention: • Hedera spp.
+  Hemerocallis:
+    reviewed: false
+    first_mention: Liliaceae • Lilium, Hemerocallis spp.
+  Hyacinthus:
+    reviewed: false
+    first_mention: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus,
+      jonquil, daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can
+      cause mild to severe gastrointestinal signs
+  Iris:
+    reviewed: false
+    first_mention: Irises (Iris spp.) contain irritant resins (irisin, iridin and irigenin) in the rhizomes
+      that can cause vomiting, diarrhoea and colic, with congestion of the gastrointestinal tract, and
+      sometimes also damage to the liver and pancr
+  Kalanchoe:
+    reviewed: false
+    first_mention: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  Laburnum:
+    reviewed: false
+    first_mention: • Laburnum spp Laburnum, golden rain Laburnums are ornamental shrubs that grow to a
+      height of several metres, with small green leaves and pendulous racemes of bright yellow flowers.
+  Lilium:
+    reviewed: false
+    first_mention: Liliaceae • Lilium, Hemerocallis spp.
+  Lonicera:
+    reviewed: false
+    first_mention: Cycad palms, broodboom Cycads are palm-like plants with dark • Lonicera spp.
+  Macadamia:
+    reviewed: false
+    first_mention: • Macadamia integrifolia, M. tetraphylla Macadamia nuts Macadamia nuts (Fig. 3) are
+      produced by trees of the genus Macadamia, which were introduced into South Africa from Australia
+      and are cultivated in the warmer northeastern par
+  Macrozamia:
+    reviewed: false
+    first_mention: Liver Cycads • Encephalartos spp., Cycas revoluta, Macrozamia spp., Zamia spp.
+  Melia:
+    reviewed: false
+    first_mention: The list includes Melia azedarach (syringa), Brunfelsia spp. (yesterday, today and
+      tomorrow), Datura stramonium (jimsonweed, stinkblaar), a wide variety of lilies and lily-like plants,
+      cycads, plants that contain soluble oxalates,
+  Monstera:
+    reviewed: false
+    first_mention: • Monstera deliciosa Delicious monster • Zantedeschia aethiopica Arum lily, varkoor
+      (Fig. 9) The plants belonging to this family are ornamental garden or house plants with attractive
+      foliage and flowers.
+  Narcissus:
+    reviewed: false
+    first_mention: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus,
+      jonquil, daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can
+      cause mild to severe gastrointestinal signs
+  Nerium:
+    reviewed: false
+    first_mention: The most commonly encountered are the ornamental shrubs Nerium oleander (oleander,
+      selonsroos) and Thevetia peruviana (yellow oleander) (Apocynaceae).
+  Opuntia:
+    reviewed: false
+    first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
+      Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
+      Opuntia spp. (prickly pear, turksvy).
+  Ornithogalum:
+    reviewed: false
+    first_mention: Gastrointestinal tract Bulbs and bulb-like plants • Ornithogalum spp.
+  Oxalis:
+    reviewed: false
+    first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
+      Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
+      Opuntia spp. (prickly pear, turksvy).
+  Parthenocissus:
+    reviewed: false
+    first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
+      Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
+      Opuntia spp. (prickly pear, turksvy).
+  Persea:
+    reviewed: false
+    first_mention: • Persea americana Avocado Poisoning by the Hass and Fuerte varieties of avocado has
+      been documented in a wide variety of animals, but only a single suspected case has been reported
+      in dogs32.
+  Philodendron:
+    reviewed: false
+    first_mention: Dumb cane • Philodendron spp.
+  Pyracantha:
+    reviewed: false
+    first_mention: • Cotoneaster spp., Pyracantha spp.
+  Rheum:
+    reviewed: false
+    first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
+      Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
+      Opuntia spp. (prickly pear, turksvy).
+  Rhododendron:
+    reviewed: false
+    first_mention: • Rhododendron spp.
+  Ricinus:
+    reviewed: false
+    first_mention: 'Plant lectins • Ricinus communis Castor oil plant, kasterolieboom • Abrus precatorius
+      Lucky bean tree, minnie-minnie The castor oil plant is a cosmopolitan Fig. 6: Flowers of Clivia
+      miniata. 0038-2809 Tydskr.S.Afr.vet.Ver. (2009)'
+  Solanum:
+    reviewed: false
+    first_mention: Solanaceae • Solanum spp.
+  Spinacia:
+    reviewed: false
+    first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
+      Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
+      Opuntia spp. (prickly pear, turksvy).
+  Taxus:
+    reviewed: false
+    first_mention: • Taxus spp.
+  Thevetia:
+    reviewed: false
+    first_mention: The most commonly encountered are the ornamental shrubs Nerium oleander (oleander,
+      selonsroos) and Thevetia peruviana (yellow oleander) (Apocynaceae).
+  Tulipa:
+    reviewed: false
+    first_mention: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus,
+      jonquil, daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can
+      cause mild to severe gastrointestinal signs
+  Tylecodon:
+    reviewed: false
+    first_mention: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  Vitis:
+    reviewed: false
+    first_mention: Grapes and raisins • Vitis sp.
+  Zamia:
+    reviewed: false
+    first_mention: Liver Cycads • Encephalartos spp., Cycas revoluta, Macrozamia spp., Zamia spp.
+  Zantedeschia:
+    reviewed: false
+    first_mention: • Monstera deliciosa Delicious monster • Zantedeschia aethiopica Arum lily, varkoor
+      (Fig. 9) The plants belonging to this family are ornamental garden or house plants with attractive
+      foliage and flowers.

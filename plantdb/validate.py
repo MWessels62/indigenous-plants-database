@@ -68,10 +68,21 @@ def _structured_check(key: str, quote: str, value, url: str, page_raw: str) -> b
     return None
 
 
+def _pdf_text(path) -> str:
+    from pypdf import PdfReader
+    return " ".join((pg.extract_text() or "") for pg in PdfReader(str(path)).pages)
+
+
 def _quote_in_source(quote: str, url: str, key: str = "", value=None) -> bool | None:
     path = _cache_path(url)
     if not path.exists():
-        return None
+        pdf = path.with_suffix(".bin")
+        if not pdf.exists():
+            return None
+        # PDF sources (e.g. Botha & Penrith 2009): hyphenation and columns
+        # differ, so compare letters only.
+        squash = lambda x: re.sub(r"[^a-z]", "", x.lower())
+        return squash(quote)[:120] in squash(_pdf_text(pdf))
     raw = path.read_text(encoding="utf-8")
     st = _structured_check(key, quote, value, url, raw)
     if st is not None:
@@ -200,7 +211,8 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
         src_url = {"rh": next((u for u in urls if "randomharvest" in u), None),
                    "pza": next((u for u in urls if "pza.sanbi" in u), None),
                    "redlist": next((u for u in urls if "redlist.sanbi" in u), None),
-                   "wk": next((u for u in urls if "witkoppenwildflower" in u), None)}
+                   "wk": next((u for u in urls if "witkoppenwildflower" in u), None),
+                   "botha2009": next((u for u in urls if "jsava" in u), None)}
         ok = bad = skipped = 0
         failures = []
         ev_items = list(rec.get("evidence", {}).items())

@@ -16,6 +16,7 @@ Manual review overrides live in data/overrides/<slug>.yaml and always win
 from __future__ import annotations
 
 import re
+from pathlib import Path
 from dataclasses import dataclass, field
 
 from . import schema
@@ -161,6 +162,7 @@ class Builder:
         self.wkf = self.wk.get("fields", {}) if self.wk else {}
         self.fields: dict[str, Field] = {}
         self.notes: list[str] = []
+        self.extra_urls: list[str] = []
         sec = self.pza.get("sections", {}) if self.pza else {}
         self.pza_text = " ".join(sec.get(k, "") for k in
                                  ("introduction", "description", "distribution",
@@ -200,6 +202,25 @@ class Builder:
                     f"more cautious value {keep} used.")
             cur.value = keep
             cur.note = (cur.note + " " if cur.note else "") + note
+
+    def _pet_reference(self):
+        """Decision Q03 (b): genus named in Botha & Penrith (2009) ->
+        Pet toxicity 'Mildly toxic' (derived), only for reviewed entries;
+        unreviewed genera are flagged and left Unknown."""
+        if self.fields.get("pet_toxicity") and self.fields["pet_toxicity"].value != U:
+            return
+        ref = _pet_table()
+        entry = ref["genera"].get(self.name.split()[0])
+        if not entry:
+            return
+        if not entry.get("reviewed"):
+            self.notes.append("Pet toxicity: genus named in Botha & Penrith (2009), passage not "
+                              "yet reviewed - left Unknown.")
+            return
+        self.extra_urls.append(ref["url"])
+        self.set("pet_toxicity", entry["value"], Evidence("botha2009", "derived", entry["quote"]),
+                 note=("Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, "
+                       f"dogs and cats): “{_short(entry['quote'], 160)}”."))
 
     def _witkoppen(self):
         """Decision R06: Witkoppen fills thorns, invasive roots and
@@ -298,6 +319,7 @@ class Builder:
         b._wildlife()
         b._safety()
         b._witkoppen()
+        b._pet_reference()
         b._nursery()
         b._conservation()
         b._inclusion()
@@ -1139,6 +1161,18 @@ def _first_sentence(text: str) -> str:
     return (m.group(1) if m else text).strip()
 
 
+_PET_TABLE = None
+
+
+def _pet_table() -> dict:
+    global _PET_TABLE
+    if _PET_TABLE is None:
+        import yaml
+        path = Path(__file__).resolve().parents[1] / "data" / "reference" / "botha_penrith_2009.yaml"
+        _PET_TABLE = yaml.safe_load(path.read_text()) if path.exists() else {"genera": {}}
+    return _PET_TABLE
+
+
 KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 
 # Owner decision (review question 3): every frost-tender plant is flagged,
@@ -1150,6 +1184,7 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
     b = Builder(facts, batch_entry)
     fields = b.build()
     urls = [s["url"] for s in (b.rh, b.pza, b.rl, b.wk) if s and s.get("url")]
+    urls += [u for u in b.extra_urls if u not in urls]
     notes = [n if n.rstrip().endswith((".", "”", "”.", ")")) else n.rstrip() + "."
              for n in [f.note for f in fields.values() if f.note] + b.notes]
     if fields["frost"].value == "Tender":

@@ -229,14 +229,17 @@ DECISIONS: list[Decision] = [
              "Water needs, Maintenance, Shape, Biomes, Flowering months",
              "Owner – setup", "Agreed", "2026-12-17"),
     Decision("A03", "Accuracy",
-             "Pet toxicity is never derived: filled only when a source states "
-             "it for dogs or pets. General toxicity mentions are quoted in "
-             "Notes only.",
-             "A wrong 'Non-toxic' could harm a pet.",
-             "All 20 trial rows are Unknown. Combretum erythrophyllum's fruit "
-             "\"reputed to be poisonous\" is quoted in Notes only.",
-             "Pet toxicity (dogs); Notes", "Owner – setup", "Agreed",
-             "2026-12-17"),
+             "Pet toxicity is filled only when a source states it for dogs or "
+             "pets, with one exception (Q03): a genus named in the Botha & "
+             "Penrith (2009) veterinary review gives 'Mildly toxic', derived "
+             "and noted. General toxicity mentions are quoted in Notes only.",
+             "A wrong 'Non-toxic' could harm a pet; the owner accepted "
+             "genus-level evidence from a peer-reviewed dogs-and-cats source.",
+             "1 trial row filled: Crinum bulbispermum = Mildly toxic. The other "
+             "19 are Unknown. Combretum erythrophyllum's \"reputed to be "
+             "poisonous\" is quoted in Notes only.",
+             "Pet toxicity (dogs); Notes", "Owner – review", "Agreed",
+             "2026-12-25"),
     Decision("A04", "Accuracy",
              "Where sources disagree, the most conservative value is used "
              "(lower frost or drought tolerance, slower growth) and the "
@@ -514,14 +517,27 @@ DECISIONS: list[Decision] = [
              "See R06–R08.",
              "Pet toxicity, Spread, Thorns, Maintenance, Invasive roots",
              "Owner – review", "Agreed", "2026-12-25"),
-    Decision("Q03", "Open question",
-             "Can a genus-level statement in a veterinary source (e.g. 'crinum' "
-             "among lilies that can cause gastrointestinal signs in dogs and "
-             "cats) fill Pet toxicity for a species in that genus?",
-             "A03 says Pet toxicity is never derived; applying a genus "
-             "statement to a species is a form of derivation.",
-             "Affects Crinum bulbispermum in the trial, and any later plant "
-             "whose genus the paper names.",
+    Decision("Q03", "Field rules",
+             "A genus named in Botha & Penrith (2009) gives Pet toxicity = "
+             "'Mildly toxic' (derived, noted), but only after the passage has "
+             "been read and the genus marked reviewed in "
+             "data/reference/botha_penrith_2009.yaml. Unreviewed genera are "
+             "flagged in Notes and left Unknown. Catnip (Nepeta) is excluded: "
+             "the paper calls it harmless.",
+             "Review question 11, answer (b). Reviewing each passage avoids "
+             "applying a value nobody has read (the PDF's two-column layout "
+             "makes automatic reading unreliable).",
+             "55 genera listed, 1 reviewed (Crinum). Trial: Crinum bulbispermum "
+             "= Mildly toxic, quote verified against the PDF.",
+             "Pet toxicity (dogs)", "Owner – review", "Agreed", "2026-12-25"),
+    Decision("Q04", "Open question",
+             "For genera the paper describes as potentially fatal to dogs (e.g. "
+             "cycads, Ornithogalum/chinkerinchee, cardiac-glycoside plants), "
+             "should Pet toxicity be 'Toxic' rather than 'Mildly toxic'?",
+             "Under Q03 every named genus gets 'Mildly toxic', which would "
+             "understate risk for these.",
+             "No trial plant affected. To be settled before a batch includes "
+             "such a genus; until then those genera stay unreviewed (Unknown).",
              "Pet toxicity (dogs)", "Claude – proposed", "Open question",
              "2026-12-25"),
     Decision("Q02", "Field rules",
