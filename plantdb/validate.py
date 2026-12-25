@@ -199,7 +199,8 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
         urls = rec.get("source_urls", [])
         src_url = {"rh": next((u for u in urls if "randomharvest" in u), None),
                    "pza": next((u for u in urls if "pza.sanbi" in u), None),
-                   "redlist": next((u for u in urls if "redlist.sanbi" in u), None)}
+                   "redlist": next((u for u in urls if "redlist.sanbi" in u), None),
+                   "wk": next((u for u in urls if "witkoppenwildflower" in u), None)}
         ok = bad = skipped = 0
         failures = []
         ev_items = list(rec.get("evidence", {}).items())

@@ -1,16 +1,18 @@
 id: P0005
 botanical_name: Celtis africana
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/26/Plant/Celtis-africana
 - https://pza.sanbi.org/celtis-africana
 - https://redlist.sanbi.org/species.php?species=3436-1
+- https://witkoppenwildflower.co.za/celtis-africana-2/
 notes:
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 10.0–30.0 m; PZA ?–25.0 m); widest range used.'
 - Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
 - water
@@ -36,8 +38,8 @@ values:
   garden_height_max: 12.0
   height_min: 10.0
   height_max: 30.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 8.0
+  spread_max: 12.0
   shape: Unknown
   growth_rate: Fast
   hedge: Unknown
@@ -51,9 +53,9 @@ values:
   butterfly_species: long-nosed butterfly
   birds: Fruit
   pet_toxicity: Unknown
-  thorns: Unknown
-  invasive_roots: Unknown
-  maintenance: Unknown
+  thorns: N
+  invasive_roots: High
+  maintenance: Low
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -169,6 +171,13 @@ evidence:
   height_max:
   - *id004
   - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 8 – 12 m (–30 m) by 8 – 12 m.'
+  spread_max:
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -200,23 +209,35 @@ evidence:
     basis: stated
     quote: The flowers are pollinated by bees.
   butterfly_host:
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: Celtis africana leaves are browsed by cattle and goats, and are food for the larvae of the
       long-nosed butterfly.
-  - &id007
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id006
   - *id007
+  - *id008
   birds:
   - src: rh
     basis: stated
     quote: It is a host plant to butterflies and moths and many birds relish the larvae of these creatures
       as well as the small yellow berries that are produced prolifica…
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: Low maintenance Feed with organic fertilizer and mulch with compost.'
   nursery:
   - src: rh
     basis: stated

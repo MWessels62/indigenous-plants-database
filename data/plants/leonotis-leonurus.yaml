@@ -1,11 +1,12 @@
 id: P0012
 botanical_name: Leonotis leonurus
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus
 - https://pza.sanbi.org/leonotis-leonurus
 - https://redlist.sanbi.org/species.php?species=1702-15
+- https://witkoppenwildflower.co.za/leonotis-leonurus/
 notes:
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
@@ -14,10 +15,11 @@ notes:
 - 'Water needs derived: “Cover the soil with a thick layer of organic mulch and water well during the
   active growi…”.'
 - 'Height: sources differ (RH ?–2.0 m; PZA 2.0–3.0 m); widest range used.'
+- 'Spread: sources differ (PZA ?–1.5 m; WK 2.0–2.0 m); widest range used.'
 - 'Birds ''Insects'' derived: “However the nectar and pollen is also attractive to honey bees and other
   insects who also…”.'
 - 'Maintenance derived: “Plant in sun or semi-shade and cut back severely after flowering for best results
-  and mas…”.'
+  and mas…”. Maintenance: sources differ (RH → Medium; WK → Low); more cautious value Medium used.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
@@ -44,8 +46,8 @@ values:
   garden_height_max: Unknown
   height_min: 2.0
   height_max: 3.0
-  spread_min: Unknown
-  spread_max: 1.5
+  spread_min: 2.0
+  spread_max: 2.0
   shape: Unknown
   growth_rate: Fast
   hedge: Good
@@ -59,8 +61,8 @@ values:
   butterfly_species: Unknown
   birds: Nectar, Insects
   pet_toxicity: Unknown
-  thorns: Unknown
-  invasive_roots: Unknown
+  thorns: N
+  invasive_roots: Low
   maintenance: Medium
   nursery: Common
   conservation: Least Concern
@@ -173,8 +175,13 @@ evidence:
     basis: stated
     quote: The wild dagga is a fast-growing, soft-woody, robust shrub which grows up to 2-3m tall and
       1.5m wide.
+  - &id007
+    src: wk
+    basis: stated
+    quote: 'Size: 2 m by 2 m.'
   spread_max:
   - *id006
+  - *id007
   growth_rate:
   - src: rh
     basis: mapped
@@ -184,17 +191,17 @@ evidence:
     quote: The wild dagga is a fast-growing, soft-woody, robust shrub which grows up to 2-3m tall and
       1.5m wide.
   hedge:
-  - &id007
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id008
+  - &id009
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id007
   - *id008
+  - *id009
   garden_uses:
   - src: rh
     basis: mapped
@@ -219,19 +226,19 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id009
+  - &id010
     src: pza
     basis: stated
     quote: The seeds, or nutlets in botanical terminology, have an oblique surface at the top that is
       covered by special oil glands that attract ants, which carry off the seeds and in so doing, disperse
       them (Iwarsson, pers.comm.)…
-  - &id010
+  - &id011
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id009
   - *id010
+  - *id011
   birds:
   - src: pza
     basis: stated
@@ -241,11 +248,22 @@ evidence:
     basis: derived
     quote: However the nectar and pollen is also attractive to honey bees and other insects who also visit
       the flowers.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
   maintenance:
   - src: rh
     basis: derived
     quote: Plant in sun or semi-shade and cut back severely after flowering for best results and mass
       flowering the next season.
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance shrub.'
   nursery:
   - src: rh
     basis: stated

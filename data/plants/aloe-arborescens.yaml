@@ -1,11 +1,12 @@
 id: P0002
 botanical_name: Aloe arborescens
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/389/Plant/Aloe-arborescens
 - https://pza.sanbi.org/aloe-arborescens
 - https://redlist.sanbi.org/species.php?species=2206-12
+- https://witkoppenwildflower.co.za/aloe-arborescens-3/
 notes:
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
@@ -22,6 +23,7 @@ notes:
   in winter as w…”.'
 - 'Maintenance derived: “It is fast-growing, and it will tolerate drought and neglect once established.”.'
 - Red List assessment date 2018/10/31.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - birds
 - maintenance
@@ -45,8 +47,8 @@ values:
   garden_height_max: Unknown
   height_min: 2.0
   height_max: 3.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 1.0
+  spread_max: 3.0
   shape: Unknown
   growth_rate: Medium
   hedge: Good
@@ -61,7 +63,7 @@ values:
   birds: Nectar, Insects
   pet_toxicity: Unknown
   thorns: Unknown
-  invasive_roots: Unknown
+  invasive_roots: Low
   maintenance: Low
   nursery: Common
   conservation: Least Concern
@@ -160,6 +162,13 @@ evidence:
   height_max:
   - *id004
   - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 1 – 2 m (up to 4 m) by 1 – 3 m.'
+  spread_max:
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -168,23 +177,23 @@ evidence:
     basis: stated
     quote: It is fast-growing, and it will tolerate drought and neglect once established.
   hedge:
-  - &id006
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id007
+  - &id008
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id008
+  - &id009
     src: pza
     basis: stated
     quote: It is grown mainly as an ornamental or as an accent plant, but is also an excellent and impenetrable
       hedge plant.
   hedge_type:
-  - *id006
   - *id007
   - *id008
+  - *id009
   garden_uses:
   - src: rh
     basis: mapped
@@ -222,10 +231,17 @@ evidence:
     basis: derived
     quote: An attractive Aloe with nectar-rich flowers that provide food for Sunbirds in winter as well
       as attracting insects and thus other birds.
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
   maintenance:
   - src: pza
     basis: derived
     quote: It is fast-growing, and it will tolerate drought and neglect once established.
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
   nursery:
   - src: rh
     basis: stated

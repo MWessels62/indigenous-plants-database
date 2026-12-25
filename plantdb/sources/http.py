@@ -112,3 +112,31 @@ def fetch(url: str, *, use_cache: bool = True, timeout: int = 30) -> str:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(resp.text, encoding="utf-8")
     return resp.text
+
+
+def fetch_bytes(url: str, *, timeout: int = 60) -> bytes:
+    """Binary download (e.g. a PDF) under the same rules as fetch():
+    robots.txt, per-host delay, honest identifier, block on refusal.
+    Cached as <digest>.bin next to the HTML cache."""
+    path = _cache_path(url).with_suffix(".bin")
+    if path.exists():
+        return path.read_bytes()
+    parsed = urlparse(url)
+    host = parsed.netloc
+    if host in _blocked:
+        raise FetchError(f"{host} skipped for this run: {_blocked[host]}")
+    agent = BROWSER_UA if host in BROWSER_UA_HOSTS else USER_AGENT
+    rp = _robots_for(parsed.scheme, host, agent, timeout)
+    delay = MIN_DELAY
+    if rp is not None:
+        if not (rp.can_fetch(USER_AGENT, url) and rp.can_fetch("*", url)):
+            raise FetchError(f"{url} is disallowed by {host}/robots.txt")
+        delay = max(MIN_DELAY, float(rp.crawl_delay("*") or 0))
+    resp = _get(url, host, agent, timeout, delay)
+    if resp.status_code in (403, 429, 503):
+        _blocked[host] = f"HTTP {resp.status_code} on {url}"
+    if resp.status_code != 200:
+        raise FetchError(f"{url} returned HTTP {resp.status_code}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(resp.content)
+    return resp.content

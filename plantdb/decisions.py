@@ -167,6 +167,47 @@ DECISIONS: list[Decision] = [
              "Senegalia afra'. Applies automatically to future batches.",
              "Botanical name, Synonyms, Notes", "Owner – review", "Agreed",
              "2026-12-24"),
+    Decision("R06", "Sources",
+             "Witkoppen Wildflower Nursery (Johannesburg) plant posts are used "
+             "for the gap columns only: spread (from 'Size: ... by X m'), "
+             "thorns, invasive roots and maintenance. Its heights (including "
+             "bracketed figures such as '(–17 m)') are not used, and its "
+             "'Poisonous' line is quoted in Notes only. Where it disagrees with "
+             "another source, the more cautious value is kept and noted.",
+             "Review question 10, answer (a). Named in the brief; fills columns "
+             "the other sources rarely cover. Caveat: the site's homepage "
+             "carries injected betting-site text and has not been updated since "
+             "about 2022; the plant posts read (2018–2021) are clean.",
+             "11 of 20 trial plants have a post. Unknowns fell: spread min "
+             "19→9, spread max 18→9, thorns 18→11, invasive roots 16→8, "
+             "maintenance 17→8. All 53 Witkoppen quotes verified.",
+             "Spread, Thorns, Invasive roots, Maintenance, Notes",
+             "Owner – review", "Agreed", "2026-12-25"),
+    Decision("R07", "Sources",
+             "Pet toxicity source: Botha & Penrith (2009), 'Potential plant "
+             "poisonings in dogs and cats in southern Africa', J. S. Afr. Vet. "
+             "Assoc. 80(2): 63–74 (peer-reviewed; CC BY 4.0, read from the "
+             "journal site; the University of Pretoria repository disallows "
+             "automated access).",
+             "Review question 10, answer (a): the only peer-reviewed southern "
+             "African source on dogs and cats found.",
+             "Of the 20 trial plants only Crinum is mentioned, at genus level "
+             "(\"Amaryllis – amaryllis, crinum\" among garden lilies with "
+             "alkaloids). Its 'dagga' (cannabis) and 'garlic' (Allium) are not "
+             "wild dagga or wild garlic. No Pet toxicity value filled yet – see "
+             "Q03.",
+             "Pet toxicity (dogs)", "Owner – review", "Agreed", "2026-12-25"),
+    Decision("R08", "Sources",
+             "Tree SA (treesa.org) to be added for trees: thorns, roots and "
+             "spread from its summaries.",
+             "Review question 10: add after confirming who runs it. It is a "
+             "personal project by David Becking (botany-trained) since 2014, "
+             "still updated (2026), thanking SANBI-linked botanists (Alice "
+             "Notten, Alice Aubrey, Andrew Hankey, Robert Archer) for ID help. "
+             "One person's work, not an institution's.",
+             "Not yet fetched. Trees only.",
+             "Thorns, Invasive roots, Spread", "Owner – review", "Agreed",
+             "2026-12-25"),
     # Accuracy ---------------------------------------------------------------
     Decision("A01", "Accuracy",
              "Never invent plant data. If a value cannot be found or "
@@ -394,6 +435,30 @@ DECISIONS: list[Decision] = [
              "5 of 20 rows are Unknown.",
              "Native biomes", "Claude – proposed", "In use – not reviewed",
              "2026-12-18"),
+    Decision("W17", "Field rules",
+             "Negated statements are never read as evidence for a value "
+             "('does not have an aggressive root system' is Low, not High; 'no "
+             "thorns' is not thorns), and plant names such as 'hook-thorn' or "
+             "'sweet thorn' do not count as a thorn statement.",
+             "Found while adding Witkoppen: the earlier roots rule misread two "
+             "PlantZAfrica negations.",
+             "Fixed 2 rows already in the Sheet: Buddleja saligna and Searsia "
+             "lancea invasive roots High → Low.",
+             "Invasive roots, Thorns", "Claude – proposed",
+             "In use – not reviewed", "2026-12-25"),
+    Decision("W18", "Field rules",
+             "A tree recommended in an article on indigenous trees for small or "
+             "townhouse gardens, or for planting near walls or paving, is taken "
+             "as Invasive roots risk = Low. This is derived, so it is noted and "
+             "caps the row at Medium; an explicit 'aggressive roots' statement "
+             "from another source still wins (higher risk kept, noted). Each "
+             "article used is listed on the Sources tab.",
+             "Owner's instruction (2026-12-25): such articles imply roots that "
+             "won't damage structures; sources rarely state root behaviour "
+             "directly.",
+             "Not applied yet: articles to be found and listed on the Sources "
+             "tab before use.",
+             "Invasive roots risk", "Owner – request", "Agreed", "2026-12-25"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "
@@ -442,14 +507,23 @@ DECISIONS: list[Decision] = [
              "The plant list was built from alphabet pages (804 plants).",
              "—", "Claude – proposed", "In use – not reviewed", "2026-12-17"),
     # Open questions ---------------------------------------------------------
-    Decision("Q01", "Open question",
-             "Add another reputable source to fill the mostly-Unknown "
-             "columns (pet toxicity, spread, thorns, maintenance, invasive "
-             "roots)?",
-             "Current sources rarely cover these topics.",
-             "Until then these columns stay mostly Unknown (see A01).",
+    Decision("Q01", "Sources",
+             "Extra sources for the mostly-Unknown columns: Witkoppen (R06), "
+             "Botha & Penrith for pet toxicity (R07), Tree SA for trees (R08).",
+             "Review question 10, answer (a), then Tree SA after confirmation.",
+             "See R06–R08.",
              "Pet toxicity, Spread, Thorns, Maintenance, Invasive roots",
-             "Claude – proposed", "Open question", "2026-12-18"),
+             "Owner – review", "Agreed", "2026-12-25"),
+    Decision("Q03", "Open question",
+             "Can a genus-level statement in a veterinary source (e.g. 'crinum' "
+             "among lilies that can cause gastrointestinal signs in dogs and "
+             "cats) fill Pet toxicity for a species in that genus?",
+             "A03 says Pet toxicity is never derived; applying a genus "
+             "statement to a species is a form of derivation.",
+             "Affects Crinum bulbispermum in the trial, and any later plant "
+             "whose genus the paper names.",
+             "Pet toxicity (dogs)", "Claude – proposed", "Open question",
+             "2026-12-25"),
     Decision("Q02", "Field rules",
              "'Insects' is a Birds option: added whenever a source says the "
              "plant attracts insects (food for insect-eating birds). It is "

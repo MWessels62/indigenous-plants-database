@@ -1,11 +1,12 @@
 id: P0020
 botanical_name: Vachellia karroo
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/6/Plant/Acacia-karroo
 - https://pza.sanbi.org/vachellia-karroo
 - https://redlist.sanbi.org/species.php?species=15470-13
+- https://witkoppenwildflower.co.za/vachellia-karroo-acacia-karroo/
 notes:
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
@@ -16,6 +17,7 @@ notes:
 - 'Birds ''Insects'' derived: “The flowers are sweetly scented and are renowned for attracting insects
   which are essenti…”.'
 - Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
 - birds
@@ -42,8 +44,8 @@ values:
   garden_height_max: Unknown
   height_min: 4.0
   height_max: 15.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 5.0
+  spread_max: 7.0
   shape: Rounded
   growth_rate: Fast
   hedge: Good
@@ -58,8 +60,8 @@ values:
   birds: Insects, Nesting
   pet_toxicity: Unknown
   thorns: Y
-  invasive_roots: Unknown
-  maintenance: Unknown
+  invasive_roots: High
+  maintenance: Low
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -160,6 +162,13 @@ evidence:
     quote: 'Size: 4 to 15m'
   height_max:
   - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 5 – 7m by 5 – 7m, may even reach 12 m'
+  spread_max:
+  - *id005
   shape:
   - src: pza
     basis: derived
@@ -169,12 +178,12 @@ evidence:
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id005
+  - &id006
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id005
+  - *id006
   garden_uses:
   - src: rh
     basis: mapped
@@ -198,17 +207,17 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: Caterpillars of 10 species of butterflies are dependant on the tree for survival.
-  - &id007
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id006
   - *id007
+  - *id008
   birds:
   - src: pza
     basis: stated
@@ -222,6 +231,17 @@ evidence:
   - src: pza
     basis: stated
     quote: The thorns were even used by early naturalists to pin the insects they collected!
+  - src: wk
+    basis: stated
+    quote: 'Thorns: Straight, prominent white thorns are paired.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: Aggressive roots, do not plant too near paving, swimming pools, walls or buildings.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden tree.'
   nursery:
   - src: rh
     basis: stated

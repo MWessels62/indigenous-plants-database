@@ -191,8 +191,9 @@ COLUMNS: list[Column] = [
                 "Unknown otherwise.", required=True, width=105),
     Column("spread_min", "Spread min (m)", "Size & form", "number",
            "Lower end of typical mature spread.", units="metres",
-           rule="Copied from sources (whole-plant spread only); widest "
-                "range across sources.", required=True, width=95),
+           rule="Copied from sources (whole-plant spread only), including "
+                "Witkoppen's 'Size: ... by X m'; widest range across sources.",
+           required=True, width=95),
     Column("spread_max", "Spread max (m)", "Size & form", "number",
            "Upper end of typical mature spread.", units="metres",
            rule="Copied from sources.", required=True, width=95),
@@ -269,19 +270,24 @@ COLUMNS: list[Column] = [
            required=True, width=130),
     Column("thorns", "Thorns / spines", "Practical & safety", "single",
            "Has thorns, spines or prickles.", lookup="yes_no",
-           rule="Y if a source mentions thorns/spines/prickles.",
+           rule="Y if a source describes thorns/spines/prickles; N if a "
+                "source says 'No thorns'. Negated sentences and names such as "
+                "'hook-thorn' are not evidence. Sources disagree: Y kept.",
            required=True, width=110),
     Column("invasive_roots", "Invasive roots risk", "Practical & safety",
            "single",
            "Risk of roots damaging walls, paving, pools or pipes.",
            lookup="low_med_high",
-           rule="From explicit source statements about the root system.",
+           rule="From explicit source statements about the root system; "
+                "'not aggressive' = Low, 'aggressive' = High (negations are "
+                "never read as aggressive). Sources disagree: higher risk kept.",
            required=True, width=130),
     Column("maintenance", "Maintenance level", "Practical & safety", "single",
            "Ongoing care needed (pruning, deadheading, watering, tidying).",
            lookup="low_med_high",
            rule="From explicit statements (e.g. 'low maintenance', 'prune "
-                "after flowering'). Derived values noted.",
+                "after flowering'). Derived values noted. Sources disagree: "
+                "higher maintenance kept.",
            required=True, width=120),
     Column("nursery", "Nursery availability (Gauteng)", "Practical & safety",
            "single",

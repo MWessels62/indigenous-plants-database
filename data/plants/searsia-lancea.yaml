@@ -1,11 +1,12 @@
 id: P0015
 botanical_name: Searsia lancea
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea
 - https://pza.sanbi.org/searsia-lancea
 - https://redlist.sanbi.org/species.php?species=5522-71
+- https://witkoppenwildflower.co.za/searsia-lancea/
 notes:
 - 'Provinces: Red List used; also listed by other sources: KwaZulu-Natal (RH).'
 - 'Drought: RH contradicts itself (RH → Medium; RH → Low), so RH is set aside for this field.'
@@ -14,6 +15,7 @@ notes:
 - 'Shape derived: “Searsia (=Rhus) lancea is a very hardy, evergreen, drought resistant tree with a graceful…”.'
 - 'Birds ''Insects'' derived: “The sweetly scented flowers attract bees and other insects to them.”.'
 - Red List assessment date 2018/11/06.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - birds
 - drought
@@ -41,8 +43,8 @@ values:
   garden_height_max: Unknown
   height_min: Unknown
   height_max: 8.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 3.0
+  spread_max: 9.0
   shape: Weeping
   growth_rate: Fast
   hedge: Good
@@ -56,9 +58,9 @@ values:
   butterfly_species: Unknown
   birds: Fruit, Insects
   pet_toxicity: Unknown
-  thorns: Unknown
-  invasive_roots: High
-  maintenance: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -177,6 +179,13 @@ evidence:
     quote: Size up to 8m
   height_max:
   - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 3 – 7 (-12) m by 3 – 9 m.'
+  spread_max:
+  - *id005
   shape:
   - src: rh
     basis: derived
@@ -190,23 +199,23 @@ evidence:
     basis: stated
     quote: The tree can grow up to 80 cm a year and is thus fairly fast growing.
   hedge:
-  - &id005
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
-  - &id006
+  - &id007
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id007
+  - &id008
     src: pza
     basis: stated
     quote: Searsia lancea is suitable for use as a large hedge along the boundaries of properties such
       as farms because of its dense growth habit.
   hedge_type:
-  - *id005
   - *id006
   - *id007
+  - *id008
   garden_uses:
   - src: rh
     basis: mapped
@@ -234,12 +243,12 @@ evidence:
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id008
+  - &id009
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id008
+  - *id009
   birds:
   - src: pza
     basis: stated
@@ -247,11 +256,22 @@ evidence:
   - src: pza
     basis: derived
     quote: The sweetly scented flowers attract bees and other insects to them.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
   invasive_roots:
   - src: pza
     basis: stated
     quote: Searsia lancea does not have an aggressive root system and can be used near paving and tarred
       surfaces.
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden tree.'
   nursery:
   - src: rh
     basis: stated

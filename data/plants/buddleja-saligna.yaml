@@ -1,11 +1,12 @@
 id: P0003
 botanical_name: Buddleja saligna
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/22/Plant/Buddleja-saligna
 - https://pza.sanbi.org/buddleja-saligna
 - https://redlist.sanbi.org/species.php?species=1972-8
+- https://witkoppenwildflower.co.za/buddleja-saligna-2/
 notes:
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
@@ -13,6 +14,7 @@ notes:
 - 'Birds ''Insects'' derived: “The flowers attract insects (especially moths) and therefore insect feeding
   birds such as…”.'
 - Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
 - birds
@@ -39,8 +41,8 @@ values:
   garden_height_max: 5.0
   height_min: 2.0
   height_max: 10.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 3.0
+  spread_max: 5.0
   shape: Unknown
   growth_rate: Fast
   hedge: Good
@@ -54,9 +56,9 @@ values:
   butterfly_species: ''
   birds: Insects
   pet_toxicity: Unknown
-  thorns: Unknown
-  invasive_roots: High
-  maintenance: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -159,6 +161,13 @@ evidence:
   height_max:
   - *id004
   - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 3 – 5 m (–10 m) by 3 – 5 m.'
+  spread_max:
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -167,32 +176,32 @@ evidence:
     basis: stated
     quote: This fast growing tree is an excellent, quick screen plant.
   hedge:
-  - &id006
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Hedge'
   - &id007
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Screen plant - large'
+    quote: 'Garden Uses: Hedge'
   - &id008
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Wind Barrier'
+    quote: 'Garden Uses: Screen plant - large'
   - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id010
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id010
+  - &id011
     src: pza
     basis: stated
     quote: It also makes a very good clipped hedge.
   hedge_type:
-  - *id006
   - *id007
   - *id008
   - *id009
   - *id010
+  - *id011
   garden_uses:
   - src: rh
     basis: mapped
@@ -220,10 +229,21 @@ evidence:
     basis: derived
     quote: The flowers attract insects (especially moths) and therefore insect feeding birds such as robins
       and apalises to the garden.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
   invasive_roots:
   - src: pza
     basis: stated
     quote: The false olive does not have an aggressive root system.
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
   nursery:
   - src: rh
     basis: stated

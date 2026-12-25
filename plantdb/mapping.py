@@ -157,6 +157,8 @@ class Builder:
         self.rh = facts.get("random_harvest") or {}
         self.pza = facts.get("pza") or {}
         self.rl = facts.get("redlist") or {}
+        self.wk = facts.get("witkoppen") or {}
+        self.wkf = self.wk.get("fields", {}) if self.wk else {}
         self.fields: dict[str, Field] = {}
         self.notes: list[str] = []
         sec = self.pza.get("sections", {}) if self.pza else {}
@@ -178,6 +180,52 @@ class Builder:
 
     def pza_ev(self, quote, basis="stated"):
         return Evidence("pza", basis, _short(quote))
+
+    def wk_ev(self, quote, basis="stated"):
+        return Evidence("wk", basis, _short(quote))
+
+    def merge(self, key, label, value, ev, risk_rank):
+        """Add a lower-priority source's value: fills an Unknown; if it
+        disagrees with an existing value, the higher-risk value is kept and
+        the conflict is noted (decision R06)."""
+        cur = self.fields.get(key)
+        if cur is None or cur.value == U:
+            self.set(key, value, ev)
+            return
+        cur.evidence.append(ev)
+        if cur.value != value:
+            keep = max((cur.value, value), key=lambda v: risk_rank.get(v, -1))
+            others = ", ".join(sorted({e.src.upper() for e in cur.evidence if e.src != "wk"}))
+            note = (f"{label}: sources differ ({others} → {cur.value}; WK → {value}); "
+                    f"more cautious value {keep} used.")
+            cur.value = keep
+            cur.note = (cur.note + " " if cur.note else "") + note
+
+    def _witkoppen(self):
+        """Decision R06: Witkoppen fills thorns, invasive roots and
+        maintenance (spread is handled in _size); toxicity is quoted in
+        Notes only, never used for Pet toxicity."""
+        f = self.wkf
+        if not f and not self.wk:
+            return
+        t = _first_sentence(f.get("Thorns", ""))
+        if re.match(r"no thorns", t, re.I):
+            self.merge("thorns", "Thorns", "N", self.wk_ev("Thorns: " + t), {"N": 0, "Y": 1})
+        elif re.search(r"\bthorns?\b|\bspines?\b|\bprickles?\b", t, re.I):
+            self.merge("thorns", "Thorns", "Y", self.wk_ev("Thorns: " + t), {"N": 0, "Y": 1})
+        r = _first_sentence(f.get("Roots", ""))
+        if re.search(r"\bnot (?:aggressive|invasive)|non[- ]?(?:aggressive|invasive)", r, re.I):
+            self.merge("invasive_roots", "Roots", "Low", self.wk_ev("Roots: " + r, "mapped"), LEVEL_RANK)
+        elif re.search(r"aggressive|invasive", r, re.I):
+            self.merge("invasive_roots", "Roots", "High", self.wk_ev("Roots: " + r, "mapped"), LEVEL_RANK)
+        c = f.get("Care", "")
+        cm = re.search(r"[^.]*\blow maintenance\b[^.]*\.?", c, re.I)
+        if cm:
+            self.merge("maintenance", "Maintenance", "Low",
+                       self.wk_ev("Care: " + cm.group(0).strip(), "mapped"), LEVEL_RANK)
+        tox = _first_sentence(f.get("Poisonous", ""))
+        if tox:
+            self.notes.append(f"Toxicity (Witkoppen, not dog-specific): “{_short(tox, 110)}”.")
 
     def text_rule(self, key_pattern, value, basis="derived", skip=None):
         """First matching sentence in PZA then RH -> (value, evidence).
@@ -249,6 +297,7 @@ class Builder:
         b._flowering_count()
         b._wildlife()
         b._safety()
+        b._witkoppen()
         b._nursery()
         b._conservation()
         b._inclusion()
@@ -676,6 +725,20 @@ class Builder:
                      *(e for _, e in garden_heights))
         else:
             self.set("garden_height_max", U)
+        # Decision R06: Witkoppen fills spread only ("... by 3 - 5 m"); its
+        # heights (incl. bracketed exceptional maxima) are not used.
+        size = _first_sentence(self.wkf.get("Size", ""))
+        bm = re.search(r"\b(?:by|x)\s+(.*)$", size)
+        if bm:
+            part = re.sub(r"\s+", " ", bm.group(1))
+            r2 = re.search(rng, part)
+            if r2:
+                spreads.append((*range_m(r2), self.wk_ev("Size: " + size)))
+            else:
+                m1 = re.search(num + unit, part)
+                if m1:
+                    v = to_m(m1.group(1), m1.group(2))
+                    spreads.append((v, v, self.wk_ev("Size: " + size)))
         def combine(items, kmin, kmax, label):
             if not items:
                 self.set(kmin, U)
@@ -945,16 +1008,23 @@ class Builder:
             if p:
                 self.notes.append(f"Toxicity mentioned (not dog-specific): “{_short(p, 110)}”.")
         # Thorns
-        s = _find(r"\bthorns?\b|\bthorny\b|\bspines?\b|\bspiny\b|\bprickles?\b|\bprickly\b", allsent)
+        # plural/adjective forms only: "hook-thorn", "sweet thorn" are names
+        s = _find(r"\bthorns\b|\bthorny\b|\bspines\b|\bspiny\b|\bprickles\b|\bprickly\b",
+                  [x for x in allsent if not re.search(
+                      r"\b(?:no|not|without|never)\b[^.]{0,20}(?:thorn|spin|prickl)|thornless|spineless|unarmed", x, re.I)])
         self.set("thorns", "Y" if s else U,
                  *( [Evidence(src_of(s), "stated", _short(s))] if s else []))
         # Roots
-        s = _find(r"non[- ]?(?:aggressive|invasive) root|roots? (?:are|is) not (?:aggressive|invasive)", allsent)
+        s = _find(r"non[- ]?(?:aggressive|invasive) root|roots? (?:are|is) not (?:aggressive|invasive)|"
+                  r"(?:does|do|has|have)(?: not|n't)(?: have)? (?:an? )?(?:aggressive|invasive) root|"
+                  r"\bno (?:aggressive|invasive) roots?", allsent)
         if s:
             self.set("invasive_roots", "Low", Evidence(src_of(s), "stated", _short(s)))
         else:
             s = _find(r"(?:aggressive|invasive|extensive) roots?|roots?[^.]{0,40}(?:damage|crack|lift)|"
-                      r"(?:not|never) plant[^.]{0,40}(?:near|close to)[^.]{0,30}(?:wall|paving|pool|house|building|foundation|pipe)", allsent)
+                      r"(?:not|never) plant[^.]{0,40}(?:near|close to)[^.]{0,30}(?:wall|paving|pool|house|building|foundation|pipe)",
+                      # a negated statement is never evidence of aggressive roots
+                      [x for x in allsent if not re.search(r"\b(?:not|no|non|never)\b[^.]{0,25}(?:aggressive|invasive)", x, re.I)])
             if s:
                 self.set("invasive_roots", "High", Evidence(src_of(s), "stated", _short(s)))
             else:
@@ -1062,6 +1132,13 @@ def gauteng_nursery_text(nursery_value: str) -> str:
     return "Not found in the Gauteng nursery catalogue checked (Random Harvest)."
 
 
+def _first_sentence(text: str) -> str:
+    """Witkoppen field values run into image captions; keep the first sentence."""
+    text = re.sub(r"\s+([.,])", r"\1", (text or "").strip())
+    m = re.match(r"(.+?\.)(?:\s|$)", text)
+    return (m.group(1) if m else text).strip()
+
+
 KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 
 # Owner decision (review question 3): every frost-tender plant is flagged,
@@ -1072,7 +1149,7 @@ FROST_TENDER_FLAG = "Frost-tender: needs a sheltered spot or winter protection i
 def build_record(facts: dict, batch_entry: dict) -> dict:
     b = Builder(facts, batch_entry)
     fields = b.build()
-    urls = [s["url"] for s in (b.rh, b.pza, b.rl) if s and s.get("url")]
+    urls = [s["url"] for s in (b.rh, b.pza, b.rl, b.wk) if s and s.get("url")]
     notes = [n if n.rstrip().endswith((".", "”", "”.", ")")) else n.rstrip() + "."
              for n in [f.note for f in fields.values() if f.note] + b.notes]
     if fields["frost"].value == "Tender":

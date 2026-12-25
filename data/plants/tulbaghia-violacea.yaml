@@ -1,11 +1,12 @@
 id: P0019
 botanical_name: Tulbaghia violacea
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/363/Plant/Tulbaghia-violacea
 - https://pza.sanbi.org/tulbaghia-violacea
 - https://redlist.sanbi.org/species.php?species=483-viov
+- https://witkoppenwildflower.co.za/tulbaghia-violacea/
 notes:
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
@@ -18,6 +19,7 @@ notes:
 - 'Shape derived: “They grow from fat, tuberous roots which spread to form clumps of plants.”.'
 - 'Conservation: Red List status is for Tulbaghia violacea Harv. subsp. violacea. Red List assessment
   date 2005/10/18.'
+- 'Toxicity (Witkoppen, not dog-specific): “Not Poisonous.”.'
 derived_fields:
 - shape
 - water
@@ -41,8 +43,8 @@ values:
   garden_height_max: Unknown
   height_min: Unknown
   height_max: 0.25
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 0.25
+  spread_max: 0.25
   shape: Clumping
   growth_rate: Fast
   hedge: Unknown
@@ -56,9 +58,9 @@ values:
   butterfly_species: ''
   birds: Unknown
   pet_toxicity: Unknown
-  thorns: Unknown
-  invasive_roots: Unknown
-  maintenance: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
   nursery: Common
   conservation: Least Concern
 evidence:
@@ -148,6 +150,13 @@ evidence:
     quote: Size up to 25cm
   height_max:
   - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 30 cm x 25 cm.'
+  spread_max:
+  - *id005
   shape:
   - src: pza
     basis: derived
@@ -187,6 +196,18 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: Not invasive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden plant.'
   nursery:
   - src: rh
     basis: stated

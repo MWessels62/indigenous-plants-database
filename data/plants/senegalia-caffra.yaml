@@ -1,11 +1,12 @@
 id: P0016
 botanical_name: Senegalia caffra
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/3/Plant/Acacia-caffra
 - https://pza.sanbi.org/senegalia-caffra
 - https://redlist.sanbi.org/species.php?species=15469-4
+- https://witkoppenwildflower.co.za/senegalia-caffra-acacia-caffra/
 notes:
 - 'Name: PlantZAfrica uses Senegalia afra; Senegalia caffra is kept (the name used by the SANBI Red List).'
 - Biomes derived from habitat wording.
@@ -13,6 +14,7 @@ notes:
 - 'Shape derived: “Acacia caffra (=Senegalia caffra) is a very hardy, deciduous, drought resistant, graceful…”.'
 - 'Birds ''Insects'' derived: “Attracts birds and insects to the garden.”.'
 - Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “May cause prussic acid poisoning (geilsiecte) in stock.”.'
 derived_fields:
 - biomes
 - birds
@@ -41,8 +43,8 @@ values:
   garden_height_max: Unknown
   height_min: 3.0
   height_max: 8.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 4.0
+  spread_max: 8.0
   shape: Weeping
   growth_rate: Fast
   hedge: Unknown
@@ -58,7 +60,7 @@ values:
   pet_toxicity: Unknown
   thorns: Y
   invasive_roots: High
-  maintenance: Unknown
+  maintenance: Low
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -167,6 +169,13 @@ evidence:
     quote: Size 3 to 8 m
   height_max:
   - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 5 – 8m (-14) by 4 – 8m'
+  spread_max:
+  - *id005
   shape:
   - src: rh
     basis: derived
@@ -203,14 +212,23 @@ evidence:
     basis: derived
     quote: Attracts birds and insects to the garden.
   thorns:
-  - src: pza
+  - src: rh
     basis: stated
-    quote: Like other Senegalia and Vachellia species the common hook-thorn throws a light shade which
-      allows enough light through to enable lawn to grow beneath.
+    quote: It has a few scattered small hook thorns and fissured, flaking bark which attract Woodpeckers.
+  - src: wk
+    basis: stated
+    quote: 'Thorns: Vicious hooked thorns in pairs or single, just below nodes.'
   invasive_roots:
   - src: pza
     basis: stated
     quote: Avoid planting near paving or buildings as it reportedly has an aggressive root system.
+  - src: wk
+    basis: mapped
+    quote: 'Roots: Quite aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: Plant in sun or partial shade A low maintenance garden tree.'
   nursery:
   - src: rh
     basis: stated

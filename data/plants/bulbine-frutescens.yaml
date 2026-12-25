@@ -1,11 +1,12 @@
 id: P0004
 botanical_name: Bulbine frutescens
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/532/Plant/Bulbine-frutescens
 - https://pza.sanbi.org/bulbine-frutescens
 - https://redlist.sanbi.org/species.php?species=2212-24
+- https://witkoppenwildflower.co.za/bulbine-frutescens-2/
 notes:
 - 'Water needs derived: “This is a popular, waterwise garden plant, especially when planted en masse as
   a ground c…”.'
@@ -14,6 +15,7 @@ notes:
 - 'Birds ''Insects'' derived: “Throughout the year it bears spikes of pretty, star-shaped, yellow or orange
   flowers that…”.'
 - Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - birds
 - shape
@@ -39,8 +41,8 @@ values:
   garden_height_max: Unknown
   height_min: 0.3
   height_max: 0.5
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 0.6
+  spread_max: 0.6
   shape: Spreading
   growth_rate: Fast
   hedge: Unknown
@@ -54,9 +56,9 @@ values:
   butterfly_species: ''
   birds: Insects
   pet_toxicity: Unknown
-  thorns: Unknown
-  invasive_roots: Unknown
-  maintenance: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -153,6 +155,13 @@ evidence:
     quote: 'Size: 30 to 50 cm'
   height_max:
   - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 40 cm by 60 cm.'
+  spread_max:
+  - *id005
   shape:
   - src: rh
     basis: derived
@@ -196,6 +205,18 @@ evidence:
     basis: derived
     quote: Throughout the year it bears spikes of pretty, star-shaped, yellow or orange flowers that attract
       insects.They also make good cut flowers.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: Not invasive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden plant.'
   nursery:
   - src: rh
     basis: stated

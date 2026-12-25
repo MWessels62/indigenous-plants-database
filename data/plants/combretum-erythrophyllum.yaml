@@ -1,11 +1,12 @@
 id: P0006
 botanical_name: Combretum erythrophyllum
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/28/Plant/Combretum-erythrophyllum
 - https://pza.sanbi.org/combretum-erythrophyllum
 - https://redlist.sanbi.org/species.php?species=2039-19
+- https://witkoppenwildflower.co.za/combretum-erythrophyllum-2/
 notes:
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -13,6 +14,7 @@ notes:
 - Red List assessment date 2005/06/30.
 - 'Toxicity mentioned (not dog-specific): “They remain on the tree for a long time and are reputed to
   be poisonous, causing hiccups.”.'
+- 'Toxicity (Witkoppen, not dog-specific): “Seeds, reported by some people as poisonous, causing hiccoughs.”.'
 derived_fields:
 - birds
 values:
@@ -37,8 +39,8 @@ values:
   garden_height_max: Unknown
   height_min: Unknown
   height_max: 12.0
-  spread_min: Unknown
-  spread_max: Unknown
+  spread_min: 6.0
+  spread_max: 9.0
   shape: Unknown
   growth_rate: Fast
   hedge: Unknown
@@ -53,8 +55,8 @@ values:
   birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown
-  invasive_roots: Unknown
-  maintenance: Unknown
+  invasive_roots: Low
+  maintenance: Low
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -140,6 +142,13 @@ evidence:
     quote: Size up to 12m
   height_max:
   - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 6 – 9 m (–12 m) by 6 – 9 m.'
+  spread_max:
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
@@ -171,6 +180,14 @@ evidence:
   - src: rh
     basis: derived
     quote: The flowers attract both birds and insects to the garden.
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
   nursery:
   - src: rh
     basis: stated

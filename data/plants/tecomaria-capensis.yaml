@@ -1,11 +1,12 @@
 id: P0017
 botanical_name: Tecomaria capensis
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/200/Plant/Tecomaria-capensis
 - https://pza.sanbi.org/tecomaria-capensis
 - https://redlist.sanbi.org/species.php?species=718-1
+- https://witkoppenwildflower.co.za/tecomaria-capensis/
 notes:
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
@@ -15,9 +16,11 @@ notes:
 - 'Water needs derived: “It is remarkably tolerant of periods of drought, and is well suited to water-wise
   gardens.”.'
 - 'Height: sources differ (RH ?–3.0 m; PZA 2.0–3.0 m); widest range used.'
+- 'Spread: sources differ (PZA 2.0–3.0 m; WK 3.0–5.0 m); widest range used.'
 - 'Shape derived: “Tecomaria capensis is a hardy, evergreen, fast growing, colourful, rambling shrub has
   att…”.'
 - Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
 - frost
@@ -45,7 +48,7 @@ values:
   height_min: 2.0
   height_max: 3.0
   spread_min: 2.0
-  spread_max: 3.0
+  spread_max: 5.0
   shape: Climbing
   growth_rate: Fast
   hedge: Good
@@ -59,9 +62,9 @@ values:
   butterfly_species: Unknown
   birds: Nectar
   pet_toxicity: Unknown
-  thorns: Unknown
-  invasive_roots: Unknown
-  maintenance: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
   nursery: Common
   conservation: Least Concern
 evidence:
@@ -173,8 +176,13 @@ evidence:
     basis: stated
     quote: Cape honeysuckle is a fast growing, scrambling, multi-stemmed shrub which may grow up to 2-3
       m high and spread more than 2.5 m.
+  - &id007
+    src: wk
+    basis: stated
+    quote: 'Size: 2 – 4 m (–17 m) by 3 – 5 m.'
   spread_max:
   - *id006
+  - *id007
   shape:
   - src: rh
     basis: derived
@@ -189,28 +197,28 @@ evidence:
     quote: Cape honeysuckle is a fast growing, scrambling, multi-stemmed shrub which may grow up to 2-3
       m high and spread more than 2.5 m.
   hedge:
-  - &id007
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Hedge - clipped'
   - &id008
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Screen plant - medium'
+    quote: 'Garden Uses: Hedge - clipped'
   - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id010
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id010
+  - &id011
     src: pza
     basis: stated
     quote: It withstands clipping and can be trained into a neat hedge, or allowed to bush out into a
       more informal hedge.
   hedge_type:
-  - *id007
   - *id008
   - *id009
   - *id010
+  - *id011
   garden_uses:
   - src: rh
     basis: mapped
@@ -237,22 +245,34 @@ evidence:
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id011
+  - &id012
     src: rh
     basis: stated
     quote: 'Butterfly Host Plant: Tecomaria capensis is a larval host plant for more than one species
       of butterfly.'
-  - &id012
+  - &id013
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id011
   - *id012
+  - *id013
   birds:
   - src: pza
     basis: stated
     quote: This species attracts and is pollinated by nectar-feeding birds, especially sunbirds.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
   nursery:
   - src: rh
     basis: stated
