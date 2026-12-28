@@ -1,4 +1,4 @@
-id: ''
+id: P0044
 botanical_name: Geranium incanum
 confidence: Medium
 last_updated: '2026-12-28'
@@ -11,14 +11,11 @@ notes:
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
-- 'Shape derived: “It can be grown in full sun or semi-shade, although it does flower better and form
-  a tigh…”.'
 - 'Birds ''Insects'' derived: “It bears masses of purple flowers nearly all year round that attract insects
   to the garde…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
 - birds
-- shape
 - water
 values:
   botanical_name: Geranium incanum
@@ -42,7 +39,7 @@ values:
   height_max: 0.3
   spread_min: Unknown
   spread_max: Unknown
-  shape: Mat-forming
+  shape: Unknown
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
@@ -150,11 +147,6 @@ evidence:
     quote: Size 30cm
   height_max:
   - *id005
-  shape:
-  - src: pza
-    basis: derived
-    quote: It can be grown in full sun or semi-shade, although it does flower better and form a tighter
-      carpet in full sun.
   growth_rate:
   - src: rh
     basis: mapped

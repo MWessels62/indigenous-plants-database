@@ -1,4 +1,4 @@
-id: ''
+id: P0061
 botanical_name: Salvia africana-lutea
 confidence: Medium
 last_updated: '2026-12-28'
@@ -7,6 +7,10 @@ source_urls:
 - https://pza.sanbi.org/salvia-africana-lutea
 - https://redlist.sanbi.org/species.php?species=1685-4004
 notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; no source checked shows it is
+  native to Gauteng or does well on the Highveld. Available information: Red List distribution: Eastern
+  Cape, Northern Cape, Western Cape (Gauteng not included); PlantZAfrica page lists no horticultural zones.
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Drought: RH contradicts itself (RH → Medium; RH → Low), so no other source decides; its most conservative
   value is used. Drought: sources differ (RH → Medium; RH → Low); conservative value Low used. RH ''Drought
   Hardy'' read as Medium (RH does not define its scale).'
@@ -15,7 +19,6 @@ notes:
   to the garden.”.'
 - 'Maintenance derived: “Prune regularly to keep it in shape.”.'
 - Red List assessment date 2023/08/29.
-- Does not meet the inclusion rule (decision S05); not added to the Sheet.
 derived_fields:
 - birds
 - maintenance
@@ -199,6 +202,6 @@ evidence:
     basis: stated
     quote: 'Status and Criteria: Least Concern'
 inclusion:
-  qualifies: false
-  basis: none
+  qualifies: true
+  basis: unproven
   evidence: []

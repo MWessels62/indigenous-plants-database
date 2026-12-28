@@ -1,4 +1,4 @@
-id: ''
+id: P0033
 botanical_name: Delosperma cooperi
 confidence: Medium
 last_updated: '2026-12-28'
@@ -6,6 +6,10 @@ source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/707/Plant/Delosperma-cooperi
 - https://redlist.sanbi.org/species.php?species=137-38
 notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; no source checked shows it is
+  native to Gauteng or does well on the Highveld. Available information: Red List distribution: Free State
+  (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Many pollinating insects are attracted to the flowers, from regular honey bees to unusual…”.'
 - 'Birds ''Insects'' derived: “In spring and summer, large, glistening, magenta to mauve flowers are borne,
@@ -13,7 +17,6 @@ notes:
 - 'Maintenance derived: “Good ground cover for sandy soils and in rockeries or on embankments, as they
   require ver…”.'
 - Red List assessment date 2006/02/23.
-- Does not meet the inclusion rule (decision S05); not added to the Sheet.
 derived_fields:
 - birds
 - maintenance
@@ -178,6 +181,6 @@ evidence:
     basis: stated
     quote: 'Status and Criteria: Least Concern'
 inclusion:
-  qualifies: false
-  basis: none
+  qualifies: true
+  basis: unproven
   evidence: []

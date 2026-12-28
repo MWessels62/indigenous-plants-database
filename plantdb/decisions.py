@@ -79,8 +79,8 @@ DECISIONS: list[Decision] = [
              "A species qualifies as growing well in Johannesburg if the SANBI "
              "Red List says it is native to Gauteng, or a cited source says "
              "it grows well on the Highveld or in Gauteng gardens (see S06). "
-             "Plants that fail are not added, unless the owner keeps them "
-             "(S07).",
+             "Plants that fail are still kept, marked 'not yet proven' (S08), "
+             "or on the owner's experience (S07).",
              "Review question 4, answer (b): stricter than a nursery-listing "
              "test.",
              "Trial: 14 qualify as Gauteng natives (Red List), 5 via "
@@ -114,6 +114,18 @@ DECISIONS: list[Decision] = [
              "Agapanthus praecox, the one owner exception); all 6 are listed "
              "by Random Harvest.",
              "Notes", "Owner – review", "Agreed", "2026-12-24"),
+    Decision("S08", "Scope",
+             "Plants that meet none of the inclusion routes are still kept, "
+             "with a Notes line starting 'Highveld suitability: NOT YET PROVEN' "
+             "that lists the information available: Red List distribution (or "
+             "why there is none), PlantZAfrica zones (or no page), small-garden "
+             "recommendations, and whether a Gauteng nursery sells it.",
+             "Owner's instruction (2026-12-28): keep all such plants but say "
+             "clearly that their suitability is unproven.",
+             "Batch 2: 9 plants kept this way (e.g. Apodytes dimidiata, "
+             "Dymondia margaretae, Kniphofia praecox). Filter Notes for 'NOT "
+             "YET PROVEN' to find them.",
+             "Notes", "Owner – request", "Agreed", "2026-12-28"),
     # Sources ----------------------------------------------------------------
     Decision("R01", "Sources",
              "Source priority: SANBI PlantZAfrica, then SANBI Red List, then "

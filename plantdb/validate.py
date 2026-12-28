@@ -193,10 +193,10 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
         basis.setdefault(inc["basis"], []).append(rec["botanical_name"])
     labels = {"native": "Gauteng native (Red List)", "sentence": "source sentence",
               "zone4": "PlantZAfrica Zone 4", "owner": "owner exception",
-              "none": "FAIL – not added"}
+              "unproven": "not yet proven (kept, S08)", "none": "FAIL – not added"}
     r.lines.append("Inclusion rule: " + ", ".join(
         f"{labels[k]} {len(v)}" for k, v in basis.items()))
-    for k in ("owner", "none"):
+    for k in ("owner", "unproven", "none"):
         if basis.get(k):
             r.lines.append(f"  {labels[k]}: {', '.join(basis[k])}")
 

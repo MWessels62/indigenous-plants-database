@@ -26,6 +26,7 @@ SECTION_KEYS = {
     "Uses": "uses",
     "Grow": "growing",
     "References": "references",
+    "Commercially grown": "commercial",
     "Credits": "credits",
 }
 ATTRIBUTE_KEYS = ["Plant Type", "SA Distribution", "Soil type",

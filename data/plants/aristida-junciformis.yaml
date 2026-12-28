@@ -1,4 +1,4 @@
-id: ''
+id: P0025
 botanical_name: Aristida junciformis
 confidence: High
 last_updated: '2026-12-28'
@@ -6,9 +6,12 @@ source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/370/Plant/Aristida-junciformis
 - https://redlist.sanbi.org/genus.php?genus=1257
 notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; no source checked shows it is
+  native to Gauteng or does well on the Highveld. Available information: Red List gives no province list
+  (assessed below species level); no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
-- Does not meet the inclusion rule (decision S05); not added to the Sheet.
 derived_fields: []
 values:
   botanical_name: Aristida junciformis
@@ -138,6 +141,6 @@ evidence:
     quote: 'Genus listing: Aristida junciformis Trin. & Rupr. subsp. galpinii (Stapf) De Winter: Least
       Concern; Aristida junciformis Trin. & Rupr. subsp. junciformis: Least Concern'
 inclusion:
-  qualifies: false
-  basis: none
+  qualifies: true
+  basis: unproven
   evidence: []

@@ -84,11 +84,12 @@ for the two SANBI sites (the project owner approved this).
   *Flowering months* (Unknown when the months are Unknown). It is never typed in by hand.
 - **Which plants are included:** the Red List says it is native to Gauteng, or a source
   says it grows well on the Highveld or in Gauteng gardens, or PlantZAfrica lists it for
-  horticultural Zone 4 (Highveld, frost in winter). Plants that fail are never added (the
-  `rows` plan lists them as excluded) and existing rows are never deleted by the script.
-  To keep a plant that fails, on your own experience, create
-  `data/overrides/<plant>.yaml` with `owner_keep: {reason: ...}`. Its Notes will then say
-  no specific Highveld information was found. Every plant without explicit Gauteng
+  horticultural Zone 4 (Highveld, frost in winter). A plant that meets none of these is
+  still kept: its Notes start "Highveld suitability: NOT YET PROVEN" and list what is known
+  (Red List distribution, PlantZAfrica zones, small-garden recommendations, nursery
+  availability) - decision S08. Existing rows are never deleted by the script.
+  If you know from experience that such a plant does well, create
+  `data/overrides/<plant>.yaml` with `owner_keep: {reason: ...}`; its note then says so. Every plant without explicit Gauteng
   information (including Zone 4-only plants) gets a line saying whether Random Harvest,
   a Gauteng nursery, sells it. If PlantZAfrica uses a different name for a plant, that
   name is added as a synonym.

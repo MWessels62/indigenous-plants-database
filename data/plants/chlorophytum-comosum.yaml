@@ -1,4 +1,4 @@
-id: ''
+id: P0029
 botanical_name: Chlorophytum comosum
 confidence: Medium
 last_updated: '2026-12-28'
@@ -11,7 +11,8 @@ notes:
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Drought: RH contradicts itself (RH → High; RH → Low), so RH is set aside for this field.'
-- 'Water needs derived: “Cover with a thin layer of sand and keep moist.”.'
+- 'Water needs derived: “Water regularly and prune back quite severely when it looks scruffy, and it will
+  come bac…”.'
 - 'Height: sources differ (RH ?–0.4 m; PZA ?–1.0 m); widest range used.'
 - 'Spread: sources differ (PZA ?–1.0 m; PZA ?–0.01 m); widest range used.'
 - 'Shape derived: “Perennial evergreen herbs up to 1 m tall and 1 m in diameter from a decumbent (spreading
@@ -130,9 +131,10 @@ evidence:
     basis: mapped
     quote: 'Hardiness - Drought: Needs Watering'
   water:
-  - src: pza
+  - src: rh
     basis: derived
-    quote: Cover with a thin layer of sand and keep moist.
+    quote: Water regularly and prune back quite severely when it looks scruffy, and it will come back
+      beautifully.
   soil:
   - src: rh
     basis: mapped

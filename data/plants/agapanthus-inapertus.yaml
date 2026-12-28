@@ -1,4 +1,4 @@
-id: ''
+id: P0022
 botanical_name: Agapanthus inapertus
 confidence: Medium
 last_updated: '2026-12-28'
@@ -13,7 +13,7 @@ notes:
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Water needs derived: “The deciduous Agapanthus inapertus is ideal for a summer rainfall water-wise
   garden as it…”.'
-- 'Shape derived: “The individual flowers are tubular and pendulous (hence the common name "drooping agapant…”.'
+- 'Shape derived: “It is tall and erect and will form big clumps.”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (5 taxa).'
 derived_fields:
 - shape
@@ -40,7 +40,7 @@ values:
   height_max: 1.5
   spread_min: Unknown
   spread_max: Unknown
-  shape: Weeping
+  shape: Clumping
   growth_rate: Medium
   hedge: Unknown
   hedge_type: Unknown
@@ -146,9 +146,9 @@ evidence:
   height_max:
   - *id005
   shape:
-  - src: pza
+  - src: rh
     basis: derived
-    quote: The individual flowers are tubular and pendulous (hence the common name "drooping agapanthus").
+    quote: It is tall and erect and will form big clumps.
   growth_rate:
   - src: rh
     basis: mapped

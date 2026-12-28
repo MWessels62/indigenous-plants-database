@@ -1,4 +1,4 @@
-id: ''
+id: P0036
 botanical_name: Ehretia rigida
 confidence: Medium
 last_updated: '2026-12-28'
@@ -15,8 +15,6 @@ notes:
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Height: sources differ (RH 2.0–5.0 m; PZA ?–9.0 m); widest range used.'
-- 'Shape derived: “It can be used in an informal hedge, as a security barrier, as a feature or form plant
-  an…”.'
 - 'Birds ''Insects'' derived: “Ehretia rigida is very attractive to birds and insects and is therefore
   a wonderful addit…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
@@ -24,7 +22,6 @@ notes:
 derived_fields:
 - biomes
 - birds
-- shape
 values:
   botanical_name: Ehretia rigida
   synonyms: ''
@@ -49,7 +46,7 @@ values:
   height_max: 9.0
   spread_min: 3.0
   spread_max: 5.0
-  shape: Clumping
+  shape: Unknown
   growth_rate: Fast
   hedge: Good
   hedge_type: Formal, Informal, Screen
@@ -181,11 +178,6 @@ evidence:
     quote: 'Size: 2 – 5 m (–7 m) by 3 – 5 m.'
   spread_max:
   - *id005
-  shape:
-  - src: rh
-    basis: derived
-    quote: It can be used in an informal hedge, as a security barrier, as a feature or form plant and
-      is an important element of bush clumps.
   growth_rate:
   - src: rh
     basis: mapped

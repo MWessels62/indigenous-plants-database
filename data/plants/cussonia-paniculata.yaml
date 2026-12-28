@@ -1,4 +1,4 @@
-id: ''
+id: P0031
 botanical_name: Cussonia paniculata
 confidence: Medium
 last_updated: '2026-12-28'
@@ -12,15 +12,12 @@ notes:
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
-- 'Shape derived: “It grows well in rocky areas and is a lovely element of a bush clump when planted with
-  Ol…”.'
 - 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
 - 'Birds ''Insects'' derived: “The flies and insects are attracted by the flowers'' smelly nectar.”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
 - birds
 - drought
-- shape
 values:
   botanical_name: Cussonia paniculata
   synonyms: ''
@@ -43,7 +40,7 @@ values:
   height_max: 6.0
   spread_min: Unknown
   spread_max: Unknown
-  shape: Clumping
+  shape: Unknown
   growth_rate: Slow
   hedge: Unknown
   hedge_type: Unknown
@@ -145,11 +142,6 @@ evidence:
     quote: Size 4 to 6m
   height_max:
   - *id005
-  shape:
-  - src: rh
-    basis: derived
-    quote: It grows well in rocky areas and is a lovely element of a bush clump when planted with Olea
-      europaea subsp.
   growth_rate:
   - src: rh
     basis: mapped

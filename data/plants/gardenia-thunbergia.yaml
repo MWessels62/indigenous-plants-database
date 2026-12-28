@@ -1,4 +1,4 @@
-id: ''
+id: P0042
 botanical_name: Gardenia thunbergia
 confidence: Medium
 last_updated: '2026-12-28'
@@ -13,7 +13,6 @@ notes:
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
-- 'Shape derived: “The corolla is a 70-120 mm tube with 8 large lobes spreading to ± 80 mm in diameter.”.'
 - 'Birds ''Insects'' derived: “Many insects are attracted to the flowers.”.'
 - Red List assessment date 2005/02/14.
 derived_fields:
@@ -21,7 +20,6 @@ derived_fields:
 - birds
 - drought
 - frost
-- shape
 - water
 values:
   botanical_name: Gardenia thunbergia
@@ -44,8 +42,8 @@ values:
   height_min: 2.0
   height_max: 5.0
   spread_min: Unknown
-  spread_max: 0.08
-  shape: Spreading
+  spread_max: Unknown
+  shape: Unknown
   growth_rate: Slow
   hedge: Good
   hedge_type: Informal, Screen
@@ -178,17 +176,6 @@ evidence:
   height_max:
   - *id004
   - *id005
-  spread_min:
-  - &id006
-    src: pza
-    basis: stated
-    quote: The corolla is a 70-120 mm tube with 8 large lobes spreading to ± 80 mm in diameter.
-  spread_max:
-  - *id006
-  shape:
-  - src: pza
-    basis: derived
-    quote: The corolla is a 70-120 mm tube with 8 large lobes spreading to ± 80 mm in diameter.
   growth_rate:
   - src: rh
     basis: mapped
@@ -197,18 +184,18 @@ evidence:
     basis: stated
     quote: Gardenia thunbergia is easy to grow, although it is slow-growing.
   hedge:
-  - &id007
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - medium'
-  - &id008
+  - &id007
     src: pza
     basis: stated
     quote: It looks good as a specimen plant on a lawn, or as part of an informal hedge or shrubbery,
       or planted beside a pond or a stream.
   hedge_type:
+  - *id006
   - *id007
-  - *id008
   garden_uses:
   - src: rh
     basis: mapped

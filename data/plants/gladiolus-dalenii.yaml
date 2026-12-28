@@ -1,4 +1,4 @@
-id: ''
+id: P0045
 botanical_name: Gladiolus dalenii
 confidence: Medium
 last_updated: '2026-12-28'
@@ -14,13 +14,11 @@ notes:
 - 'Water needs derived: “During the growing season, water well and fertilise, but only with organic, slow
   release …”.'
 - 'Height: sources differ (RH ?–1.5 m; PZA ?–2.0 m); widest range used.'
-- 'Shape derived: “It makes a spectacular show when planted in clumps.”.'
 - 'Birds ''Insects'' derived: “Sunbirds and insects are attracted to the flowers.”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
 derived_fields:
 - biomes
 - birds
-- shape
 - water
 values:
   botanical_name: Gladiolus dalenii
@@ -45,7 +43,7 @@ values:
   height_max: 2.0
   spread_min: Unknown
   spread_max: Unknown
-  shape: Clumping
+  shape: Unknown
   growth_rate: Unknown
   hedge: Unknown
   hedge_type: Unknown
@@ -157,10 +155,6 @@ evidence:
   height_max:
   - *id003
   - *id004
-  shape:
-  - src: rh
-    basis: derived
-    quote: It makes a spectacular show when planted in clumps.
   garden_uses:
   - src: rh
     basis: mapped

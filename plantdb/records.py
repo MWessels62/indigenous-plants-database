@@ -63,8 +63,10 @@ def _owner_keep(rec: dict, ov: dict) -> None:
     """Owner exception (decision S07): keep a plant that fails the inclusion
     rule, saying plainly that the sources give no Highveld information and
     whether a Gauteng nursery sells it."""
-    if rec["inclusion"]["qualifies"]:
+    if rec["inclusion"]["basis"] not in ("none", "unproven"):
         return
+    # the owner's experience replaces the generic "not yet proven" note (S07/S08)
+    rec["notes"] = [n for n in rec["notes"] if not n.startswith("Highveld suitability: NOT YET PROVEN")]
     note = ("Highveld suitability: no specific information in the sources checked "
             "(" + ("not native to Gauteng per the Red List" if rec["values"].get(
                 "highveld_native") == "N" else "Red List distribution not available") +

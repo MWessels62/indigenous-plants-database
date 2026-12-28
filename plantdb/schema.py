@@ -352,9 +352,11 @@ DICTIONARY_NOTES = [
                        "natives get a 'Highveld suitability' line in Notes. Any "
                        "plant without explicit Gauteng information also gets a "
                        "line saying whether a Gauteng nursery (Random Harvest) "
-                       "sells it. The owner can keep a plant that fails; its "
-                       "Notes then say no specific information was found. See the Assumptions & Decisions tab "
-                       "(S05–S07)."),
+                       "sells it. A plant that meets none of these is still "
+                       "kept: its Notes start 'Highveld suitability: NOT YET "
+                       "PROVEN' and list the information available (or the "
+                       "owner's experience). See the Assumptions & Decisions "
+                       "tab (S05–S08)."),
     ("Multi-select", "Multi-select cells hold values separated by a comma "
                      "and a space, e.g. 'Full sun, Partial shade'."),
     ("Nursery availability", "Common = listed by Random Harvest AND described "

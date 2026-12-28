@@ -1,4 +1,4 @@
-id: ''
+id: P0026
 botanical_name: Barleria obtusa
 confidence: Medium
 last_updated: '2026-12-28'
@@ -39,8 +39,8 @@ values:
   garden_height_max: Unknown
   height_min: 0.3
   height_max: 0.75
-  spread_min: 0.02
-  spread_max: 0.03
+  spread_min: Unknown
+  spread_max: Unknown
   shape: Rounded
   growth_rate: Fast
   hedge: Unknown
@@ -156,13 +156,6 @@ evidence:
     quote: Size 30 to 75cm
   height_max:
   - *id004
-  spread_min:
-  - &id005
-    src: pza
-    basis: stated
-    quote: The 20-30 mm wide flower petals are borne on the top part of the branch.
-  spread_max:
-  - *id005
   shape:
   - src: pza
     basis: derived
@@ -171,8 +164,7 @@ evidence:
   growth_rate:
   - src: pza
     basis: stated
-    quote: 3 Take your pick (Barleria) Sept.1994, Farm Week This fast growing, spreading shrublet is a
-      must for rockeries and small gardens.
+    quote: This fast growing, spreading shrublet is a must for rockeries and small gardens.
   garden_uses:
   - src: rh
     basis: mapped
@@ -196,12 +188,12 @@ evidence:
     basis: stated
     quote: The flowers attract butterflies.
   butterfly_host:
-  - &id006
+  - &id005
     src: rh
     basis: stated
     quote: It is a butterfly host plant, as well as being heavily browsed by both stock and game animals.
   butterfly_species:
-  - *id006
+  - *id005
   maintenance:
   - src: rh
     basis: derived

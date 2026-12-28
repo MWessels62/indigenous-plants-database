@@ -42,10 +42,11 @@ CITATION = re.compile(r"\b(?:19|20)\d\d\b.*(?:\d+\(\d+\)|Publications?|Press|Bri
                       r"Plantsman|Journal|Bothalia|Strelitzia|\bet al\b|\beds?\.)", re.I)
 PROPAGATION = re.compile(r"\b(?:sow|sown|sowing|seeds?|seedlings?|cuttings?|germinat\w*|"
                          r"propagat\w*|transplant\w*|black bags?|seed ?trays?|potting|rooting|"
-                         r"hormone|offsets?)\b", re.I)
+                         r"hormone|offsets?)\b|thin layer of (?:sand|soil|compost|potting)", re.I)
 PARTS = re.compile(r"\b(?:flowers?|florets?|spikes?|lea(?:f|ves)|leaflets?|fruits?|seeds?|pods?|"
                    r"bulbs?|corms?|tubers?|petals?|berr(?:y|ies)|capsules?|inflorescences?|"
-                   r"racemes?|stems?|stalks?|thorns?|spines?|roots?|bracts?|cones?)\b", re.I)
+                   r"racemes?|stems?|stalks?|thorns?|spines?|roots?|bracts?|cones?|"
+                   r"corollas?|lobes?|calyx|calyces|anthers?|stamens?|sepals?|tepals?)\b", re.I)
 
 
 def _sentences(*texts: str) -> list[str]:
@@ -165,9 +166,12 @@ class Builder:
         self.notes: list[str] = []
         self.extra_urls: list[str] = []
         sec = self.pza.get("sections", {}) if self.pza else {}
-        self.pza_text = " ".join(sec.get(k, "") for k in
-                                 ("introduction", "description", "distribution",
-                                  "ecology", "growing", "uses", "conservation"))
+        # each section ends with a full stop, so sentences never run across
+        # section boundaries (e.g. a reference list into the next section)
+        self.pza_text = " ".join(
+            (x.rstrip() if x.rstrip().endswith((".", "!", "?")) else x.rstrip() + ".")
+            for x in (sec.get(k, "") for k in ("introduction", "description", "distribution",
+                                               "ecology", "growing", "uses", "conservation")) if x.strip())
         self.pza_sent = _sentences(self.pza_text)
         self.rh_sent = _sentences(self.rh.get("description", ""),
                                   self.rh.get("wildlife", ""),
@@ -751,7 +755,14 @@ class Builder:
 
         def whole_plant(sent, start):
             """True if the size at `start` describes the whole plant, not a
-            flower, leaf, fruit, bulb... (nearest preceding noun decides)."""
+            flower, leaf, fruit, bulb... (nearest preceding noun decides; a part
+            noun right after the size, e.g. "20-30 mm wide flower petals", also
+            rules it out)."""
+            after = sent[start:start + 60]
+            m_after = re.search(r"\b(?:mm|cm|m|metres?)\b([\s\w-]{0,25}?)\b" + PARTS.pattern[2:-2] + r"\b",
+                                after, re.I)
+            if m_after and not re.search(r"\b(?:tall|high|in height)\b", after[:m_after.end()], re.I):
+                return False
             before = sent[:start]
             parts = [m.end() for m in PARTS.finditer(before)]
             if not parts:
@@ -836,25 +847,48 @@ class Builder:
         combine(spreads, "spread_min", "spread_max", "Spread")
 
     def _shape(self):
-        rules = [(r"\bweeping\b|drooping|pendulous", "Weeping"),
+        rules = [(r"\bweeping\b|\bdrooping\b|\bpendulous\b", "Weeping"),
                  (r"mat[- ]forming|forms? (?:a )?(?:dense )?mats?|carpet", "Mat-forming"),
                  (r"\bclimb|scrambl|rambling|twining|creeper", "Climbing"),
                  (r"\bclump|tufted|tussock|forms? (?:dense )?tufts?", "Clumping"),
                  (r"flat[- ]topped|flat top|umbrella|spreading crown|wide[- ]spreading|spreading", "Spreading"),
-                 (r"rounded|round(?:ed)? crown|dome|bushy", "Rounded"),
+                 (r"\brounded\b|\bround(?:ed)? crown|\bdome\b|\bdome-shaped\b|\bbushy\b", "Rounded"),
                  (r"\bupright\b|\berect\b|columnar", "Upright")]
         rh_desc = _sentences(self.rh.get("description", ""))
         desc = _sentences(self.pza.get("sections", {}).get("description", ""))
         parts = re.compile(r"flower|spike|lea(?:f|ves)|branchlet|inflorescence|raceme|panicle|"
-                           r"seed|pod|fruit|head|petal|stamen|catkin|stem|stalk|root|rhizome", re.I)
+                           r"seed|pod|fruit|head|petal|stamen|catkin|stem|stalk|root|rhizome|"
+                           r"corolla|lobe|tip|margin|apex|blade|corm", re.I)
+        whole = re.compile(r"\s*(?:\w+\s+){0,2}?(?:crown|canopy|habit|form|tree|shrub|plants?|bush|growth|clumps? of plants)\b", re.I)
+        # "an element of a bush clump", "planted in clumps": planting, not habit
+        not_habit = re.compile(r"(?:bush|forest|tree)\s+clumps?|(?:planted|grown|plant them)\s+in\s+clumps?|"
+                               r"\bin\s+(?:bush\s+)?clumps\b", re.I)
+
+        common = [c.strip().lower() for c in str(self.fields.get("common_en").value
+                  if self.fields.get("common_en") else "").split(";") if c.strip()]
 
         def form_find(pat, sents):
             """First sentence where pat describes the whole plant, not a part
-            ("pendulous flower spikes" is not a weeping plant)."""
+            ("pendulous flower spikes", "the flowers are … pendulous", "lobes
+            spreading" are not plant forms) or a planting style."""
             for sent in sents:
                 for m in re.finditer(pat, sent, re.I):
-                    if not parts.search(sent[m.end():m.end() + 30]):
-                        return sent
+                    if re.search(r"common name|known as|called", sent[max(0, m.start() - 40):m.start()], re.I):
+                        continue
+                    # the plant's own common name ("the drooping agapanthus is ...")
+                    if any(sent[m.start():].lower().startswith(cn) for cn in common if len(cn.split()) > 1):
+                        continue
+                    if whole.match(sent[m.end():m.end() + 40]):
+                        if not_habit.search(sent[max(0, m.start() - 25):m.end() + 15]):
+                            continue
+                        return sent      # "rounded crown", "clumps of plants"
+                    if parts.search(sent[m.end():m.end() + 30]):
+                        continue
+                    if parts.search(sent[max(0, m.start() - 40):m.start()]):
+                        continue
+                    if not_habit.search(sent[max(0, m.start() - 25):m.end() + 15]):
+                        continue
+                    return sent
             return None
 
         for pat, val in rules:
@@ -1199,7 +1233,39 @@ def _inclusion_method(self):
         self.inclusion = {"qualifies": True, "basis": "zone4",
                           "evidence": [Evidence("pza", "stated", "Horticultural zones: " + zone)]}
         return
-    self.inclusion = {"qualifies": False, "basis": "none", "evidence": []}
+    # Decision S08: no Highveld evidence -> kept, marked "not yet proven"
+    self.inclusion = {"qualifies": True, "basis": "unproven", "evidence": []}
+
+
+UNPROVEN_PREFIX = "Highveld suitability: NOT YET PROVEN"
+
+
+def unproven_note(b, fields) -> str:
+    """Decision S08: say plainly that suitability is unproven and list the
+    information that is available."""
+    info = []
+    prov = b.rl.get("provinces", "")
+    if prov:
+        info.append(f"Red List distribution: {prov} (Gauteng not included)")
+    elif b.rl:
+        info.append("Red List gives no province list (assessed below species level)")
+    else:
+        info.append("not found on the SANBI Red List")
+    zones = b.pza.get("zones", []) if b.pza else None
+    if b.pza and zones:
+        info.append("PlantZAfrica zones: " + ", ".join(z.split()[0] + " " + z.split()[1] for z in zones)
+                    + " (not Zone 4, Highveld)")
+    elif b.pza:
+        info.append("PlantZAfrica page lists no horticultural zones")
+    else:
+        info.append("no PlantZAfrica page")
+    arts = sorted({a["site"] for a in _small_garden_table()
+                   for n in a["trees"] if n in [b.name, *b.synonyms]})
+    if arts:
+        info.append("recommended for small gardens by " + ", ".join(arts))
+    return (f"{UNPROVEN_PREFIX} – kept at the owner's request; no source checked shows it is "
+            "native to Gauteng or does well on the Highveld. Available information: "
+            + "; ".join(info) + ". " + gauteng_nursery_text(fields["nursery"].value))
 
 
 def gauteng_nursery_text(nursery_value: str) -> str:
@@ -1273,6 +1339,8 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
                           "performs in Gauteng; PlantZAfrica lists it for Zone 4 (summer "
                           "rainfall Karoo and Highveld, frost in winter). "
                           + gauteng_nursery_text(fields["nursery"].value))
+    elif inc["basis"] == "unproven":
+        notes.insert(pos, unproven_note(b, fields))
     derived = sorted(k for k, f in fields.items()
                      if any(e.basis == "derived" for e in f.evidence))
     conflicts = [n for n in notes if "sources differ" in n or "contradicts itself" in n]

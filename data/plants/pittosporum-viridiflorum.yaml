@@ -1,4 +1,4 @@
-id: ''
+id: P0058
 botanical_name: Pittosporum viridiflorum
 confidence: Low
 last_updated: '2026-12-28'
@@ -11,14 +11,11 @@ notes:
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Height: sources differ (RH 3.0–10.0 m; PZA ?–4.0 m); widest range used.'
-- 'Shape derived: “A beautiful garden tree, which can be grown in sun or semi-shade, and can be used in
-  fore…”.'
 - 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
 - Red List assessment date 2005/06/30.
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
-- shape
 values:
   botanical_name: Pittosporum viridiflorum
   synonyms: ''
@@ -43,7 +40,7 @@ values:
   height_max: 10.0
   spread_min: 3.0
   spread_max: 5.0
-  shape: Clumping
+  shape: Unknown
   growth_rate: Medium
   hedge: Good
   hedge_type: Informal, Screen
@@ -155,11 +152,6 @@ evidence:
     quote: 'Size: 3 – 8 m (–12 m) by 3 – 5 m.'
   spread_max:
   - *id006
-  shape:
-  - src: rh
-    basis: derived
-    quote: A beautiful garden tree, which can be grown in sun or semi-shade, and can be used in forest
-      and bush clumps as well as being used as a hedge plant.
   growth_rate:
   - src: rh
     basis: mapped

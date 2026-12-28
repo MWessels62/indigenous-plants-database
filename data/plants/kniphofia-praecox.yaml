@@ -1,18 +1,18 @@
-id: ''
+id: P0052
 botanical_name: Kniphofia praecox
 confidence: Low
 last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/615/Plant/Kniphofia-praecox
 notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; no source checked shows it is
+  native to Gauteng or does well on the Highveld. Available information: not found on the SANBI Red List;
+  no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - Water needs derived from RH 'Water Plants' category.
-- 'Shape derived: “The long, strap-like leaves are folded in a clump and are quite hard.”.'
 - 'Birds ''Insects'' derived: “These attract insects and butterflies as well as Sunbirds to the garden.”.'
-- Does not meet the inclusion rule (decision S05); not added to the Sheet.
 derived_fields:
 - birds
 - plant_type
-- shape
 - water
 values:
   botanical_name: Kniphofia praecox
@@ -36,7 +36,7 @@ values:
   height_max: 1.0
   spread_min: Unknown
   spread_max: Unknown
-  shape: Clumping
+  shape: Unknown
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
@@ -105,10 +105,6 @@ evidence:
     quote: 'Size: up to 1m'
   height_max:
   - *id001
-  shape:
-  - src: rh
-    basis: derived
-    quote: The long, strap-like leaves are folded in a clump and are quite hard.
   growth_rate:
   - src: rh
     basis: mapped
@@ -151,6 +147,6 @@ evidence:
     basis: stated
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/615/Plant/Kniphofia-praecox'
 inclusion:
-  qualifies: false
-  basis: none
+  qualifies: true
+  basis: unproven
   evidence: []

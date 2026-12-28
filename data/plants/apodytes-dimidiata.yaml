@@ -1,4 +1,4 @@
-id: ''
+id: P0024
 botanical_name: Apodytes dimidiata
 confidence: Low
 last_updated: '2026-12-28'
@@ -10,10 +10,13 @@ source_urls:
 - https://home-dzine.co.za/garden/garden-indigenous-trees-small-garden.html
 - https://estate-living.co.za/news/six-trees-for-small-gardens
 notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; no source checked shows it is
+  native to Gauteng or does well on the Highveld. Available information: Red List gives no province list
+  (assessed below species level); no PlantZAfrica page; recommended for small gardens by Estate Living,
+  Home-Dzine, Property24. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Birds ''Insects'' derived: “The flowers attract many pollinating insects to the garden.”.'
 - 'Invasive roots derived: recommended for small gardens (Estate Living, Home-Dzine, Property24).'
 - 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
-- Does not meet the inclusion rule (decision S05); not added to the Sheet.
 derived_fields:
 - birds
 - invasive_roots
@@ -166,6 +169,6 @@ evidence:
     basis: stated
     quote: 'Genus listing: Apodytes dimidiata E.Mey. ex Arn. subsp. dimidiata: Least Concern'
 inclusion:
-  qualifies: false
-  basis: none
+  qualifies: true
+  basis: unproven
   evidence: []

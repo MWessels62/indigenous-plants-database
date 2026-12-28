@@ -1,4 +1,4 @@
-id: ''
+id: P0059
 botanical_name: Polygala myrtifolia
 confidence: Medium
 last_updated: '2026-12-28'
@@ -7,6 +7,10 @@ source_urls:
 - https://pza.sanbi.org/polygala-myrtifolia
 - https://redlist.sanbi.org/genus.php?genus=3614
 notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; no source checked shows it is
+  native to Gauteng or does well on the Highveld. Available information: Red List gives no province list
+  (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -16,7 +20,6 @@ notes:
 - 'Maintenance derived: “A tough shrub suitable for coastal gardens, fynbos gardens, low maintenance and
   water-wis…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
-- Does not meet the inclusion rule (decision S05); not added to the Sheet.
 derived_fields:
 - biomes
 - maintenance
@@ -262,6 +265,6 @@ evidence:
     quote: 'Genus listing: Polygala myrtifolia L. var. myrtifolia: Least Concern; Polygala myrtifolia
       L. var. pinifolia (Lam. ex Poir.) Paiva: Least Concern'
 inclusion:
-  qualifies: false
-  basis: none
+  qualifies: true
+  basis: unproven
   evidence: []
