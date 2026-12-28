@@ -261,8 +261,10 @@ class Builder:
             return
         sents = [x.strip() for x in re.split(r"(?<=[.;])\s+", summ) if x.strip()]
         yes = [x for x in sents if re.search(r"\bspines?\b|\bthorns?\b|spinescent|\bprickles?\b", x, re.I)
-               and not re.search(r"\black(?:s|ing)? (?:spines|thorns)|\bno (?:spines|thorns)\b|without (?:spines|thorns)", x, re.I)]
-        no = [x for x in sents if re.search(r"\bunarmed\b|thornless|spineless|\black(?:s|ing)? (?:spines|thorns)\b", x, re.I)
+               and not re.search(r"\black(?:s|ing)? (?:spines|thorns)|\bno (?:spines|thorns)\b|without (?:spines|thorns)|"
+                                 r"(?:spines|thorns)[^.]{0,20}\b(?:absent|lacking)\b", x, re.I)]
+        no = [x for x in sents if re.search(r"\bunarmed\b|thornless|spineless|\black(?:s|ing)? (?:spines|thorns)\b|"
+                                            r"(?:spines|thorns)[^.]{0,20}\b(?:absent|lacking)\b", x, re.I)
               and not re.search(r"\bstipules?\b", x, re.I)]
         rank = {"N": 0, "Y": 1}
         if yes:
@@ -337,7 +339,7 @@ class Builder:
                             if kept is not cands else
                             "no other source decides; its most conservative value is used."))
         low = min(kept, key=lambda c: rank[c[0]])
-        if len({c[0] for c in kept}) > 1:
+        if len({c[0] for c in kept}) > 1 and kept is not cands or (len({c[0] for c in kept}) > 1 and not selfc):
             notes.append(f"{label}: sources differ (" + "; ".join(
                 f"{c[1].src.upper()} → {c[0]}" for c in kept) + f"); {pick} value {low[0]} used.")
         # Deciding evidence first, set-aside evidence after (still cited).
@@ -383,13 +385,13 @@ class Builder:
 
     def _synonyms(self):
         syns = [s for s in self.synonyms if s.lower() != self.name.lower()
-                and not s.endswith((" Blue", " White", " Yellow"))]
+                and not s.endswith(COLOUR_FORMS)]
         m = re.search(r"\(=\s*([A-Z][a-z]+ [a-z-]+)\s*\)", self.rh.get("description", ""))
         if m and m.group(1) != self.name and m.group(1) not in syns:
             syns.append(m.group(1))
         for alt in (self.rh.get("matched_name"), self.pza.get("matched_name")):
             if alt and alt != self.name and alt not in syns and \
-                    not alt.endswith((" Blue", " White", " Yellow")):
+                    not alt.endswith(COLOUR_FORMS):
                 syns.append(alt)
         ev = [Evidence("batch", "stated", s) for s in syns]
         note = ""
@@ -405,6 +407,8 @@ class Builder:
 
     def _family(self):
         fam = (self.pza.get("family") or "").strip()
+        if not re.fullmatch(r"[A-Z][a-z]+(?:aceae|ae)", fam):
+            fam = ""        # e.g. "Common names:" when the page has no Family line
         if fam:
             self.set("family", fam, self.pza_ev("Family: " + fam))
         elif self.rh.get("family"):
@@ -437,7 +441,13 @@ class Builder:
         cn = self.pza.get("common_names", "")
         for part in re.findall(r"([^,()]+?)\s*\(([^)]+)\)", cn):
             names, lang = part[0].strip(), self._lang(part[1])
-            for n in re.split(r"\s+or\s+|;", names):
+            parts = re.split(r"\s+or\s+|;", names)
+            # "White or common arum lily": a one-word alternative shares the
+            # head noun, so keep the phrase whole rather than invent a name
+            words = [len(x.split()) for x in parts if x.strip()]
+            if len(parts) > 1 and min(words) == 1 and max(words) > 1:
+                parts = re.split(r";", names)
+            for n in parts:
                 if n.strip():
                     by_lang.setdefault(lang, []).append(n.strip())
         if cn:
@@ -758,6 +768,8 @@ class Builder:
             flower, leaf, fruit, bulb... (nearest preceding noun decides; a part
             noun right after the size, e.g. "20-30 mm wide flower petals", also
             rules it out)."""
+            if PARTS.match(sent.strip()):      # "Roots fleshy ... 10 mm in diameter"
+                return False
             after = sent[start:start + 60]
             m_after = re.search(r"\b(?:mm|cm|m|metres?)\b([\s\w-]{0,25}?)\b" + PARTS.pattern[2:-2] + r"\b",
                                 after, re.I)
@@ -828,6 +840,11 @@ class Builder:
                 if m1:
                     v = to_m(m1.group(1), m1.group(2))
                     spreads.append((v, v, self.wk_ev("Size: " + size)))
+        # Plausibility floor: a "plant" spread under 5 cm or height under 3 cm
+        # is a flower/fruit size whose noun was in an earlier sentence
+        # ("They are very small, about 3 mm in diameter").
+        spreads = [i for i in spreads if (i[1] is None or i[1] >= 0.05)]
+        heights = [i for i in heights if (i[1] is None or i[1] >= 0.03)]
         def combine(items, kmin, kmax, label):
             if not items:
                 self.set(kmin, U)
@@ -1123,7 +1140,8 @@ class Builder:
         # plural/adjective forms only: "hook-thorn", "sweet thorn" are names
         s = _find(r"\bthorns\b|\bthorny\b|\bspines\b|\bspiny\b|\bprickles\b|\bprickly\b",
                   [x for x in allsent if not re.search(
-                      r"\b(?:no|not|without|never)\b[^.]{0,20}(?:thorn|spin|prickl)|thornless|spineless|unarmed", x, re.I)])
+                      r"\b(?:no|not|without|never)\b[^.]{0,20}(?:thorn|spin|prickl)|thornless|spineless|unarmed|"
+                      r"(?:thorns|spines|prickles)[^.]{0,20}\b(?:absent|lacking)\b", x, re.I)])
         self.set("thorns", "Y" if s else U,
                  *( [Evidence(src_of(s), "stated", _short(s))] if s else []))
         # Roots
@@ -1259,12 +1277,17 @@ def unproven_note(b, fields) -> str:
         info.append("PlantZAfrica page lists no horticultural zones")
     else:
         info.append("no PlantZAfrica page")
+    if "Gauteng" in str(fields["provinces"].value) and "gauteng" not in prov.lower():
+        others = sorted({e.src.upper() for e in fields["provinces"].evidence if e.src != "redlist"})
+        info.append("Gauteng is listed in its distribution by " + ("/".join(others) or "other sources")
+                    + " (not confirmed by the Red List)")
     arts = sorted({a["site"] for a in _small_garden_table()
                    for n in a["trees"] if n in [b.name, *b.synonyms]})
     if arts:
         info.append("recommended for small gardens by " + ", ".join(arts))
-    return (f"{UNPROVEN_PREFIX} – kept at the owner's request; no source checked shows it is "
-            "native to Gauteng or does well on the Highveld. Available information: "
+    return (f"{UNPROVEN_PREFIX} – kept at the owner's request; the SANBI Red List does not "
+            "confirm it as native to Gauteng and no source checked says it does well on the "
+            "Highveld. Available information: "
             + "; ".join(info) + ". " + gauteng_nursery_text(fields["nursery"].value))
 
 
@@ -1306,6 +1329,9 @@ def _pet_table() -> dict:
         _PET_TABLE = yaml.safe_load(path.read_text()) if path.exists() else {"genera": {}}
     return _PET_TABLE
 
+
+COLOUR_FORMS = (" Blue", " White", " Yellow", " Pink", " Red", " Orange", " Purple",
+                " Mauve", " Cream", " Lilac", " Apricot")
 
 KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 

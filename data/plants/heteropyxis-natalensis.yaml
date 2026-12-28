@@ -10,7 +10,6 @@ source_urls:
 notes:
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 4.0–8.0 m; PZA 4.0–7.0 m); widest range used.'
-- 'Spread: sources differ (PZA ?–0.003 m; WK 3.0–5.0 m); widest range used.'
 - 'Shape derived: “The lavender tree has drooping foliage.”.'
 - 'Birds ''Insects'' derived: “It bears small clusters of yellowish, sweetly scented flowers, from September
   to March, w…”.'
@@ -148,16 +147,11 @@ evidence:
   - *id005
   spread_min:
   - &id006
-    src: pza
-    basis: stated
-    quote: They are very small, about 3 mm in diameter, and are borne in branched terminal clusters.
-  - &id007
     src: wk
     basis: stated
     quote: 'Size: 4 – 8 m (–12 m) by 3 – 5 m.'
   spread_max:
   - *id006
-  - *id007
   shape:
   - src: pza
     basis: derived

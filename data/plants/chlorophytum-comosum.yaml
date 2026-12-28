@@ -14,7 +14,6 @@ notes:
 - 'Water needs derived: “Water regularly and prune back quite severely when it looks scruffy, and it will
   come bac…”.'
 - 'Height: sources differ (RH ?–0.4 m; PZA ?–1.0 m); widest range used.'
-- 'Spread: sources differ (PZA ?–1.0 m; PZA ?–0.01 m); widest range used.'
 - 'Shape derived: “Perennial evergreen herbs up to 1 m tall and 1 m in diameter from a decumbent (spreading
   …”.'
 - 'Maintenance derived: “Water regularly and prune back quite severely when it looks scruffy, and it will
@@ -168,13 +167,8 @@ evidence:
     basis: stated
     quote: Perennial evergreen herbs up to 1 m tall and 1 m in diameter from a decumbent (spreading horizontally
       at first but then growing upwards) rhizome up to 150 mm l…
-  - &id007
-    src: pza
-    basis: stated
-    quote: Roots fleshy and tapering at both sides (fusiform), succulent, up to 10 mm in diameter.
   spread_max:
   - *id006
-  - *id007
   shape:
   - src: pza
     basis: derived

@@ -494,6 +494,27 @@ DECISIONS: list[Decision] = [
              "Buddleja saligna and Dombeya rotundifolia are listed, and both "
              "already had Low from explicit statements, so no values changed.",
              "Invasive roots risk", "Owner – request", "Agreed", "2026-12-25"),
+    Decision("W19", "Field rules",
+             "Rule fixes from the batch 2 audit: a size followed by a plant part "
+             "('20-30 mm wide flower petals'), in a sentence about a part "
+             "('Roots fleshy…'), or below 5 cm spread / 3 cm height is not a "
+             "plant size; shape words must be whole words ('dome' ≠ "
+             "'domesticated'), and 'bush clump', 'planted in clumps', the "
+             "plant's own common name and leaf/flower descriptions are not "
+             "habit; 'thorns are absent' means no thorns; seed-covering advice "
+             "is propagation; a PlantZAfrica 'Family' must be a family name; "
+             "nursery colour forms are not synonyms; 'White or common arum "
+             "lily' is one name.",
+             "Applying the trial-tuned rules to 50 new plants exposed these "
+             "errors; each was traced to its source sentence and fixed in the "
+             "rule, not by hand.",
+             "Fixed before writing, e.g. Barleria spread 0.02–0.03 m removed, "
+             "arum lily family 'Common names:' → Araceae, Diospyros thorns "
+             "Y → N. All 3,028 evidence quotes in 70 records verified; the "
+             "Sheet checked cell-for-cell against the records.",
+             "Sizes, Shape / form, Thorns, Water needs, Family, Synonyms, "
+             "Common names", "Claude – proposed", "In use – not reviewed",
+             "2026-12-28"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

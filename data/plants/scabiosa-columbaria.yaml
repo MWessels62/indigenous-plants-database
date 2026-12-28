@@ -21,7 +21,7 @@ derived_fields:
 - shape
 values:
   botanical_name: Scabiosa columbaria
-  synonyms: Scabiosa columbaria Pink
+  synonyms: ''
   family: Dipsacaceae
   common_en: Wild Scabiosa
   common_af: bitterbos
@@ -66,10 +66,6 @@ evidence:
   - src: batch
     basis: stated
     quote: Scabiosa columbaria
-  synonyms:
-  - src: batch
-    basis: stated
-    quote: Scabiosa columbaria Pink
   family:
   - src: pza
     basis: stated

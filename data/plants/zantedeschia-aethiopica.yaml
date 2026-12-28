@@ -28,8 +28,8 @@ derived_fields:
 values:
   botanical_name: Zantedeschia aethiopica
   synonyms: ''
-  family: 'Common names:'
-  common_en: White; common arum lily
+  family: Araceae
+  common_en: White or common arum lily; Common Arum Lily
   common_af: wit varkoor
   common_other: ihlukwe (Zulu); intebe (Xhosa)
   plant_type: Bulb
@@ -72,9 +72,9 @@ evidence:
     basis: stated
     quote: Zantedeschia aethiopica
   family:
-  - src: pza
+  - src: rh
     basis: stated
-    quote: 'Family: Common names:'
+    quote: Family ARACEAE
   common_en:
   - &id001
     src: pza

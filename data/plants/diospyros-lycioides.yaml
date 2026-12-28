@@ -20,7 +20,6 @@ notes:
   and…”.'
 - 'Birds ''Insects'' derived: “Its most attractive features are its smooth bark, blue-green leaves, fragrant
   flowers and…”.'
-- 'Thorns: sources differ (WK → N; TREESA → Y); more cautious value Y used.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (4 taxa).'
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
@@ -65,7 +64,7 @@ values:
   butterfly_species: ''
   birds: Fruit, Insects
   pet_toxicity: Unknown
-  thorns: Y
+  thorns: N
   invasive_roots: Low
   maintenance: Low
   nursery: Specialist
