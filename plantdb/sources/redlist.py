@@ -178,3 +178,33 @@ def get(name: str, candidate_url: str | None,
     except FetchError:
         pass
     return None
+
+
+def search_candidate(name: str, synonyms: list[str] | None = None) -> str | None:
+    """Find a starting page for get() through the site's own species search
+    (search.php?sppsearch=..., first results page only). An exact species
+    match gives its species page; otherwise any taxon of the same genus
+    gives the genus listing, which get() then searches. None if not found."""
+    from urllib.parse import quote_plus
+    from .http import FetchError
+    for cand in [name, *(synonyms or [])]:
+        parts = cand.split()
+        if len(parts) < 2:
+            continue
+        genus = parts[0]
+        for query in (" ".join(parts[:2]), genus):
+            try:
+                page = fetch(BASE + "search.php?sppsearch=" + quote_plus(query))
+            except FetchError:
+                return None
+            items = [(u, re.sub(r"<[^>]+>|\s+", " ", htmllib.unescape(t)).strip())
+                     for u, t in re.findall(r"<a href='(species\.php\?species=[^']+)'[^>]*>(.*?)</a>", page, re.S)]
+            exact = [u for u, t in items if re.match(re.escape(" ".join(parts[:2])) + r"\b", t)
+                     and not INFRA.search(t)]
+            if exact:
+                return BASE + exact[0]
+            same_genus = [u for u, t in items if t.startswith(genus + " ")]
+            if same_genus:
+                gid = re.search(r"species=(\d+)-", same_genus[0]).group(1)
+                return BASE + f"genus.php?genus={gid}"
+    return None

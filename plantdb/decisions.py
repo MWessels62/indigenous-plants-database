@@ -212,6 +212,19 @@ DECISIONS: list[Decision] = [
              "margins have spines\"). None of the 10 summaries mentions roots or "
              "spread.",
              "Thorns, Invasive roots", "Owner – review", "Agreed", "2026-12-25"),
+    Decision("R09", "Sources",
+             "From batch 2, each species' Red List page is found with the Red "
+             "List site's own species search (first results page): an exact "
+             "species match gives its page; otherwise the genus listing is "
+             "searched. Web searches are no longer needed.",
+             "Cheaper and more reliable than one web search per species; same "
+             "polite-fetch rules (robots.txt, 10 s between requests).",
+             "Species assessed only at subspecies level (e.g. Ziziphus "
+             "mucronata) get their status from the genus listing but no "
+             "province list, so the 'Gauteng native' route cannot apply; they "
+             "can still qualify via a Highveld sentence or Zone 4.",
+             "Conservation status, Native provinces, Highveld native",
+             "Claude – proposed", "In use – not reviewed", "2026-12-28"),
     # Accuracy ---------------------------------------------------------------
     Decision("A01", "Accuracy",
              "Never invent plant data. If a value cannot be found or "

@@ -56,7 +56,8 @@ def cmd_fetch(args) -> int:
             facts["treesa"] = treesa.get(name, syns)
             status.append("TreeSA " + ("ok" if facts["treesa"] else "no page"))
         if "redlist" in wanted:
-            facts["redlist"] = redlist.get(name, sp.get("redlist"), syns)
+            cand = sp.get("redlist") or redlist.search_candidate(name, syns)
+            facts["redlist"] = redlist.get(name, cand, syns)
             status.append("RedList " + (facts["redlist"]["status"] or "?")
                           if facts["redlist"] else "RedList not found")
         path.write_text(json.dumps(facts, indent=1, ensure_ascii=False))
