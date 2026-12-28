@@ -103,7 +103,9 @@ def get(name: str, synonyms: list[str] | None = None) -> dict | None:
         url = BASE + slug(candidate)
         try:
             page = fetch(url)
-        except FetchError:
+        except FetchError as exc:
+            if not exc.missing:
+                raise
             continue
         if "Plant Attributes" not in page and "Family:" not in page:
             continue

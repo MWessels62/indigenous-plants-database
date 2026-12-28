@@ -34,35 +34,51 @@ def slugify(name: str) -> str:
 
 def cmd_fetch(args) -> int:
     from .sources import pza, random_harvest, redlist, treesa, witkoppen
+    from .sources.http import FetchError
 
     batch = yaml.safe_load(Path(args.batch).read_text())
     wanted = set(args.sources.split(","))
     FACTS_DIR.mkdir(parents=True, exist_ok=True)
+    failed = 0
+
+    def red_list(sp, name, syns):
+        cand = sp.get("redlist") or redlist.search_candidate(name, syns)
+        return redlist.get(name, cand, syns)
+
+    sources = [  # flag, facts key, label, text when absent, getter
+        ("rh", "random_harvest", "RH", "not listed", lambda sp, n, s: random_harvest.get(n, s)),
+        ("pza", "pza", "PZA", "no page", lambda sp, n, s: pza.get(n, s)),
+        ("wk", "witkoppen", "WK", "no post", lambda sp, n, s: witkoppen.get(n, s)),
+        ("treesa", "treesa", "TreeSA", "no page", lambda sp, n, s: treesa.get(n, s)),
+        ("redlist", "redlist", "RedList", "not found", red_list),
+    ]
     for sp in batch["species"]:
         name, syns = sp["name"], sp.get("synonyms", [])
         path = FACTS_DIR / f"{slugify(name)}.json"
         facts = json.loads(path.read_text()) if path.exists() else {"name": name}
+        errors = facts.pop("fetch_errors", {})
         status = []
-        if "rh" in wanted:
-            facts["random_harvest"] = random_harvest.get(name, syns)
-            status.append("RH " + ("ok" if facts["random_harvest"] else "not listed"))
-        if "pza" in wanted:
-            facts["pza"] = pza.get(name, syns)
-            status.append("PZA " + ("ok" if facts["pza"] else "no page"))
-        if "wk" in wanted:
-            facts["witkoppen"] = witkoppen.get(name, syns)
-            status.append("WK " + ("ok" if facts["witkoppen"] else "no post"))
-        if "treesa" in wanted:
-            facts["treesa"] = treesa.get(name, syns)
-            status.append("TreeSA " + ("ok" if facts["treesa"] else "no page"))
-        if "redlist" in wanted:
-            cand = sp.get("redlist") or redlist.search_candidate(name, syns)
-            facts["redlist"] = redlist.get(name, cand, syns)
-            status.append("RedList " + (facts["redlist"]["status"] or "?")
-                          if facts["redlist"] else "RedList not found")
+        for flag, key, label, absent, getter in sources:
+            if flag not in wanted:
+                continue
+            errors.pop(key, None)
+            try:
+                facts[key] = getter(sp, name, syns)
+            except FetchError as exc:
+                # A refusal or outage is not evidence that a page is absent.
+                errors[key] = str(exc)
+                status.append(f"{label} ERROR ({exc})")
+                continue
+            ok = (facts[key].get("status") or "?") if key == "redlist" and facts[key] else "ok"
+            status.append(f"{label} " + (ok if facts[key] else absent))
+        if errors:
+            facts["fetch_errors"] = errors
+            failed += 1
         path.write_text(json.dumps(facts, indent=1, ensure_ascii=False))
         print(f"{name:28s} " + " | ".join(status), flush=True)
-    return 0
+    if failed:
+        print(f"FETCH ERRORS for {failed} plant(s): re-run this command before building.")
+    return 1 if failed else 0
 
 
 def cmd_reparse(args) -> int:
@@ -86,6 +102,11 @@ def cmd_reparse(args) -> int:
 def cmd_build(args) -> int:
     from .records import build
     batch = yaml.safe_load(Path(args.batch).read_text())
+    paths = [FACTS_DIR / f"{slugify(sp['name'])}.json" for sp in batch["species"]]
+    bad = [p.stem for p in paths if p.exists() and json.loads(p.read_text()).get("fetch_errors")]
+    if bad:
+        print("Not building: these plants have fetch errors, re-run fetch first: " + ", ".join(bad))
+        return 1
     for sp in batch["species"]:
         rec = build(sp)
         unk = [k for k, v in rec["values"].items() if v == "Unknown"]
@@ -94,8 +115,8 @@ def cmd_build(args) -> int:
 
 
 def cmd_add(args) -> int:
-    cmd_fetch(args)
-    cmd_build(args)
+    if cmd_fetch(args) or cmd_build(args):
+        return 1
     return cmd_check(args)
 
 

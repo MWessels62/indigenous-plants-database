@@ -250,6 +250,9 @@ class Builder:
             # Decision Q04 (a): deaths/severe poisoning described -> Toxic
             ev.append(Evidence("botha2009", "derived", entry["severity_quote"]))
             note += f" Severity: “{_short(entry['severity_quote'], 160)}”."
+        if entry.get("caveat_quote"):
+            ev.append(Evidence("botha2009", "derived", entry["caveat_quote"]))
+            note += f" The paper adds: “{_short(entry['caveat_quote'], 160)}”."
         self.set("pet_toxicity", entry["value"], *ev, note=note)
 
     def _treesa(self):

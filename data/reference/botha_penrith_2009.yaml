@@ -41,10 +41,15 @@ genera:
       erect annual forb that can grow to a height of several metres, with dark green palmately branched
       narrow leaves with serrated edges and hairs (Fig.
   Clivia:
-    reviewed: false
-    first_mention: A popular South African lily, Clivia miniata (clivia) (Fig. 6), contains phenanthridine
-      alkaloids (lycorine, clivonine, clivatine, miniatine, hippeastrine) in the leaves, stems and bulbs
-      and is widely used as a garden or house pla
+    reviewed: true
+    value: Toxic
+    quote: Clivia miniata (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine,
+      miniatine, hippeastrine) in the leaves, stems and bulbs
+    severity_quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal
+      pain, hyperglycaemia and dehydration may be present, and the affected animal may not recover
+    caveat_quote: widely used as a garden or house plant, but rarely causes poisoning
+    reviewer_note: Named to species. Same alkaloid group and passage as crinum, whose severe cases may not
+      recover, so Toxic under Q04 (a); the paper's 'rarely causes poisoning' is quoted in Notes.
   Colocasia:
     reviewed: false
     first_mention: Araceae • Alocasia and Colocasia spp.
@@ -56,8 +61,13 @@ genera:
     reviewed: false
     first_mention: • Cotoneaster spp., Pyracantha spp.
   Cotyledon:
-    reviewed: false
-    first_mention: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+    reviewed: true
+    value: Toxic
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+    severity_quote: Toxicity is generally high, with small amounts of plants ingested being able to induce
+      severe illness.
+    reviewer_note: Named to genus. The same passage says death may be almost immediate, or occur up to 2 days
+      after the onset of clinical signs, so Toxic under Q04 (a).
   Crinum:
     reviewed: true
     value: Toxic
@@ -122,8 +132,13 @@ genera:
       that can cause vomiting, diarrhoea and colic, with congestion of the gastrointestinal tract, and
       sometimes also damage to the liver and pancr
   Kalanchoe:
-    reviewed: false
-    first_mention: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+    reviewed: true
+    value: Toxic
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+    severity_quote: Toxicity is generally high, with small amounts of plants ingested being able to induce
+      severe illness.
+    reviewer_note: Named to genus. The same passage says death may be almost immediate, or occur up to 2 days
+      after the onset of clinical signs, so Toxic under Q04 (a).
   Laburnum:
     reviewed: false
     first_mention: • Laburnum spp Laburnum, golden rain Laburnums are ornamental shrubs that grow to a

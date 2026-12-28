@@ -191,8 +191,9 @@ def get(name: str, candidate_url: str | None,
         genus = re.search(r"species=(\d+)-", candidate_url)
         if genus:
             return from_genus(f"{BASE}genus.php?genus={genus.group(1)}")
-    except FetchError:
-        pass
+    except FetchError as exc:
+        if not exc.missing:
+            raise
     return None
 
 
@@ -211,7 +212,9 @@ def search_candidate(name: str, synonyms: list[str] | None = None) -> str | None
         for query in (" ".join(parts[:2]), genus):
             try:
                 page = fetch(BASE + "search.php?sppsearch=" + quote_plus(query))
-            except FetchError:
+            except FetchError as exc:
+                if not exc.missing:
+                    raise
                 return None
             items = [(u, re.sub(r"<[^>]+>|\s+", " ", htmllib.unescape(t)).strip())
                      for u, t in re.findall(r"<a href='(species\.php\?species=[^']+)'[^>]*>(.*?)</a>", page, re.S)]

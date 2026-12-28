@@ -34,7 +34,9 @@ def get(name: str, synonyms: list[str] | None = None) -> dict | None:
         url = BASE + slug(cand) + "/"
         try:
             page = fetch(url)
-        except FetchError:
+        except FetchError as exc:
+            if not exc.missing:
+                raise
             continue
         facts = parse(page, url)
         # the page must be about this plant, not a redirect or search page

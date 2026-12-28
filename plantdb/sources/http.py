@@ -37,8 +37,20 @@ _robots: dict[str, RobotFileParser | None] = {}
 _blocked: dict[str, str] = {}   # host -> reason; no further requests this run
 
 
+# PlantZAfrica answers 403 with this title for a page that is not published.
+# That is about one page, not a refusal by the site.
+UNPUBLISHED = "Content not yet published"
+MISSING_TTL = 30 * 86400   # re-check missing pages after 30 days
+
+
 class FetchError(RuntimeError):
-    pass
+    """A page could not be fetched. `missing` is True only when the site said
+    this page does not exist (404/410) or is not published; anything else
+    (refusal, outage, timeout) must never be read as "no page"."""
+
+    def __init__(self, message: str, *, missing: bool = False):
+        super().__init__(message)
+        self.missing = missing
 
 
 def _cache_path(url: str) -> Path:
@@ -52,6 +64,8 @@ def _get(url: str, host: str, agent: str, timeout: int, delay: float) -> request
         time.sleep(wait)
     try:
         return requests.get(url, headers={"User-Agent": agent}, timeout=timeout)
+    except requests.RequestException as exc:
+        raise FetchError(f"{url}: {type(exc).__name__}") from exc
     finally:
         _last_request[host] = time.monotonic()
 
@@ -87,6 +101,9 @@ def fetch(url: str, *, use_cache: bool = True, timeout: int = 30) -> str:
     path = _cache_path(url)
     if use_cache and path.exists():
         return path.read_text(encoding="utf-8")
+    marker = path.with_suffix(".missing")
+    if use_cache and marker.exists() and time.time() - marker.stat().st_mtime < MISSING_TTL:
+        raise FetchError(f"{url}: {marker.read_text()} (cached)", missing=True)
 
     parsed = urlparse(url)
     host = parsed.netloc
@@ -103,6 +120,12 @@ def fetch(url: str, *, use_cache: bool = True, timeout: int = 30) -> str:
             raise FetchError(f"{url} is disallowed by {host}/robots.txt")
         delay = max(MIN_DELAY, float(rp.crawl_delay("*") or 0))
     resp = _get(url, host, agent, timeout, delay)
+    unpublished = resp.status_code == 403 and UNPUBLISHED in resp.text
+    if resp.status_code in (404, 410) or unpublished:
+        reason = UNPUBLISHED if unpublished else f"HTTP {resp.status_code}"
+        marker.parent.mkdir(parents=True, exist_ok=True)
+        marker.write_text(reason)
+        raise FetchError(f"{url}: {reason}", missing=True)
     if resp.status_code in (403, 429, 503):
         # Refused or overloaded: stop asking this host for the rest of the run.
         _blocked[host] = f"HTTP {resp.status_code} on {url}"
