@@ -1,0 +1,68 @@
+# Batch 3: 50 candidate species, DRAFT FOR OWNER REVIEW (2026-12-28).
+# Same approach as batch 2: chosen from Random Harvest's catalogue (every
+# name or synonym has a catalogue page), mixed across plant types, none
+# already in the Sheet. Adds the first climbers and more succulents, plus the
+# remaining small-garden-article trees (decision W18).
+# Candidates that meet no inclusion route are kept and marked NOT YET PROVEN
+# (decision S08).
+# synonyms: other names to try (Random Harvest often uses older names).
+# redlist: found by the Red List site's own search at fetch time (R09).
+batch: batch-03
+species:
+  # Trees (14)
+  - {name: Combretum molle, synonyms: [], redlist: null}
+  - {name: Combretum kraussii, synonyms: [Combretum krausii], redlist: null}
+  - {name: Cussonia spicata, synonyms: [], redlist: null}
+  - {name: Ilex mitis, synonyms: [], redlist: null}
+  - {name: Indigofera jucunda, synonyms: [Indigofera frutescens], redlist: null}
+  - {name: Heteromorpha arborescens, synonyms: [Heteromorpha trifoliata abyssinica, Heteromorpha arborescens var. abyssinica], redlist: null}
+  - {name: Noltea africana, synonyms: [], redlist: null}
+  - {name: Vachellia robusta, synonyms: [Acacia robusta subsp robusta, Acacia robusta], redlist: null}
+  - {name: Vachellia xanthophloea, synonyms: [Acacia xanthophloea], redlist: null}
+  - {name: Pappea capensis, synonyms: [], redlist: null}
+  - {name: Schotia brachypetala, synonyms: [], redlist: null}
+  - {name: Podocarpus henkelii, synonyms: [Afrocarpus henkelii], redlist: null}
+  - {name: Calodendrum capense, synonyms: [], redlist: null}
+  - {name: Dovyalis caffra, synonyms: [], redlist: null}
+  # Shrubs (12)
+  - {name: Buddleja salviifolia, synonyms: [], redlist: null}
+  - {name: Bauhinia galpinii, synonyms: [], redlist: null}
+  - {name: Carissa bispinosa, synonyms: [], redlist: null}
+  - {name: Calpurnia aurea, synonyms: [], redlist: null}
+  - {name: Dodonaea viscosa var. angustifolia, synonyms: [Dodonaea viscosa angustifolia, Dodonaea angustifolia], redlist: null}
+  - {name: Diospyros whyteana, synonyms: [], redlist: null}
+  - {name: Euclea crispa, synonyms: [], redlist: null}
+  - {name: Mackaya bella, synonyms: [], redlist: null}
+  - {name: Ochna serrulata, synonyms: [], redlist: null}
+  - {name: Plectranthus ecklonii, synonyms: [], redlist: null}
+  - {name: Searsia dentata, synonyms: [Rhus dentata], redlist: null}
+  - {name: Turraea obtusifolia, synonyms: [], redlist: null}
+  # Climbers (3)
+  - {name: Clematis brachiata, synonyms: [], redlist: null}
+  - {name: Jasminum multipartitum, synonyms: [], redlist: null}
+  - {name: Rhoicissus tridentata, synonyms: [], redlist: null}
+  # Succulents (7)
+  - {name: Aloe ferox, synonyms: [], redlist: null}
+  - {name: Aloe marlothii, synonyms: [], redlist: null}
+  - {name: Cotyledon orbiculata, synonyms: [], redlist: null}
+  - {name: Crassula multicava, synonyms: [], redlist: null}
+  - {name: Crassula ovata, synonyms: [], redlist: null}
+  - {name: Kalanchoe thyrsiflora, synonyms: [], redlist: null}
+  - {name: Portulacaria afra, synonyms: [], redlist: null}
+  # Groundcovers and perennials (7)
+  - {name: Artemisia afra, synonyms: [], redlist: null}
+  - {name: Asparagus densiflorus, synonyms: [Asparagus densiflorus Sprengeri], redlist: null}
+  - {name: Dietes bicolor, synonyms: [], redlist: null}
+  - {name: Dimorphotheca ecklonis, synonyms: [Osteospermum ecklonis], redlist: null}
+  - {name: Gerbera jamesonii, synonyms: [], redlist: null}
+  - {name: Haplocarpha scaposa, synonyms: [], redlist: null}
+  - {name: Strelitzia reginae, synonyms: [], redlist: null}
+  # Grasses (3)
+  - {name: Melinis nerviglumis, synonyms: [], redlist: null}
+  - {name: Heteropogon contortus, synonyms: [], redlist: null}
+  - {name: Harpochloa falx, synonyms: [], redlist: null}
+  # Bulbs (4)
+  - {name: Boophone disticha, synonyms: [], redlist: null}
+  - {name: Clivia miniata, synonyms: [], redlist: null}
+  - {name: Crocosmia aurea, synonyms: [], redlist: null}
+  - {name: Nerine bowdenii, synonyms: [], redlist: null}
