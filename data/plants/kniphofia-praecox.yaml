@@ -1,0 +1,156 @@
+id: ''
+botanical_name: Kniphofia praecox
+confidence: Low
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/615/Plant/Kniphofia-praecox
+notes:
+- Water needs derived from RH 'Water Plants' category.
+- 'Shape derived: “The long, strap-like leaves are folded in a clump and are quite hard.”.'
+- 'Birds ''Insects'' derived: “These attract insects and butterflies as well as Sunbirds to the garden.”.'
+- Does not meet the inclusion rule (decision S05); not added to the Sheet.
+derived_fields:
+- birds
+- plant_type
+- shape
+- water
+values:
+  botanical_name: Kniphofia praecox
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Garden Red Hot Poker
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Unknown
+  biomes: Unknown
+  highveld_native: Unknown
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: High
+  soil: Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: May, Jun, Jul, Aug
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia praecox
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Garden Red Hot Poker'
+  plant_type:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  height_max:
+  - *id001
+  shape:
+  - src: rh
+    basis: derived
+    quote: The long, strap-like leaves are folded in a clump and are quite hard.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: These attract insects and butterflies as well as Sunbirds to the garden.
+  butterfly_host:
+  - &id002
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id002
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Nectar Plant: Excellent nectar plant for bees, other pollinating insects and Sunbirds'
+  - src: rh
+    basis: derived
+    quote: These attract insects and butterflies as well as Sunbirds to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/615/Plant/Kniphofia-praecox'
+inclusion:
+  qualifies: false
+  basis: none
+  evidence: []

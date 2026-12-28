@@ -1,0 +1,214 @@
+id: ''
+botanical_name: Dymondia margaretae
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/265/Plant/Dymondia-margaretae
+- https://pza.sanbi.org/dymondia-margaretae
+- https://redlist.sanbi.org/species.php?species=3070-1
+notes:
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “It handles light or limited pedestrian traffic and survives with lower water
+  consumption …”.'
+- 'Shape derived: “It is fast-growing, forming a dense, spreading, flat mat of growth, which completely
+  cove…”.'
+- Red List assessment date 2006/11/20.
+- Does not meet the inclusion rule (decision S05); not added to the Sheet.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Dymondia margaretae
+  synonyms: ''
+  family: Asteraceae
+  common_en: silver carpet; Vlei Daisy
+  common_af: tapytmadeliefie
+  common_other: Unknown
+  plant_type: Groundcover
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.05
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery, Pond edge
+  flower_colour: Yellow
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dymondia margaretae
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: carpet daisy, silver carpet (Eng.); tapytmadeliefie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Vlei Daisy'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Dymondia margaretae is an evergreen perennial, 50 mm high and with a creeping, much-branched
+      rhizome, at or just below the surface.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Potberg Sandstone Fynbos, De Hoop Limestone Fynbos, Potberg Ferricrete Fynbos,
+      Agulhas Sand Fynbos'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is tolerant of light frost and is drought resistant.
+  - src: pza
+    basis: mapped
+    quote: It is tolerant of light frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It handles light or limited pedestrian traffic and survives with lower water consumption than
+      grass, making it an excellent water-wise alternative.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: rh
+    basis: stated
+    quote: Good marsh-side plant as it can take periods of damp or soggy soil.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 5cm
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: It is fast-growing, forming a dense, spreading, flat mat of growth, which completely covers
+      the surface.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is fast-growing, forming a dense, spreading, flat mat of growth, which completely covers
+      the surface.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: stated
+    quote: It is often used as a filler between pavers and railway sleepers, a border for pathways or
+      a lawn substitute in sunny courtyards.
+  - src: pza
+    basis: stated
+    quote: In areas of high rainfall it should be grown on a generous slope or raised rockery to improve
+      drainage.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/265/Plant/Dymondia-margaretae'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
+inclusion:
+  qualifies: false
+  basis: none
+  evidence: []

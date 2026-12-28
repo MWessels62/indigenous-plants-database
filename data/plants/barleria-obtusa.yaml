@@ -1,0 +1,224 @@
+id: ''
+botanical_name: Barleria obtusa
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/245/Plant/Barleria-obtusa
+- https://pza.sanbi.org/barleria-obtusa
+- https://redlist.sanbi.org/species.php?species=3909-56
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “From about one metre as a low bushy plant in the open, whilst shady conditions encourage
+  …”.'
+- 'Maintenance derived: “Prune back hard after flowering to keep it in shape and encourage flowering the
+  next seas…”.'
+- Red List assessment date 2006/01/19.
+derived_fields:
+- biomes
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Barleria obtusa
+  synonyms: ''
+  family: Acanthaceae
+  common_en: barleria; Bush violet
+  common_af: bosviooltjie
+  common_other: idololenkonyane (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.75
+  spread_min: 0.02
+  spread_max: 0.03
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Barleria obtusa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Acanthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bush violet, barleria (Eng.); bosviooltjie (Afr.); idololenkonyane (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bush violet, barleria; Bosviooltjie; idololenkonyane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: stated
+    quote: Barleria obtusa is a hardy, evergreen, small, drought resistant, herbaceous shrublet that tends
+      to sprawl.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows quite commonly on hills, in bush and along forest margins in subtropical regions.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: pza
+    basis: stated
+    quote: obtusa is a summer rainfall subject and can grow in a wide range of soils, it thrives in the
+      Western Cape winter rainfall region but requires well drained soil…
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 30 to 75cm
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: The 20-30 mm wide flower petals are borne on the top part of the branch.
+  spread_max:
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: From about one metre as a low bushy plant in the open, whilst shady conditions encourage long
+      sprawling branches which reach a height of two metres.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: 3 Take your pick (Barleria) Sept.1994, Farm Week This fast growing, spreading shrublet is a
+      must for rockeries and small gardens.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: This shrublet can be planted in mixed borders and banks.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers attract butterflies.
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: It is a butterfly host plant, as well as being heavily browsed by both stock and game animals.
+  butterfly_species:
+  - *id006
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune back hard after flowering to keep it in shape and encourage flowering the next season.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/245/Plant/Barleria-obtusa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

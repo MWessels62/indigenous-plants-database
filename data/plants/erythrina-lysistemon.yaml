@@ -1,0 +1,229 @@
+id: ''
+botanical_name: Erythrina lysistemon
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/48/Plant/Erythrina-lysistemon
+- https://pza.sanbi.org/erythrina-lysistemon
+- https://redlist.sanbi.org/species.php?species=341-24
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 3.0–6.0 m; PZA ?–10.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- 'Birds ''Insects'' derived: “The flowers produce abundant nectar that attracts many nectar-feeding birds
+  and insects, …”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Erythrina lysistemon does contain a large number of alkaloids
+  that are known to be highly toxic, but its use …”.'
+derived_fields:
+- biomes
+- birds
+- drought
+values:
+  botanical_name: Erythrina lysistemon
+  synonyms: ''
+  family: Fabaceae
+  common_en: lucky bean tree; Common Coral Tree
+  common_af: kanniedood; Gewone Koraalboom
+  common_other: umsinsi (Zulu); Mokhupya (Northern Sotho); mokhungwane (Sotho); mophete (Tsw); Mophêyhê
+    (Tswana); muvhale (Venda); umsintsi (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Orange, Red
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Erythrina lysistemon
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common coral tree, lucky bean tree (E), gewone koraalboom, kanniedood (A), umsintsi
+      (X), muvhale (V), mophete (Tsw), mokhungwane (Sotho), umsinsi…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Common Coral Tree; Gewone Koraalboom; Muvhale; Mophêyhê; Umsinsi; Mokhupya'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in scrub forest, wooded kloofs, dry woodlands, dry savannah, koppie slopes and coastal
+      dune bush and also in high rainfall areas.
+  - src: pza
+    basis: derived
+    quote: It grows in scrub forest, wooded kloofs, dry woodlands, dry savannah, koppie slopes and coastal
+      dune bush and also in high rainfall areas.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: derived
+    quote: It is fairly drought-tolerant, but performs better if given water during summer.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 6m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This is a stocky, thickset tree that often branches low down and usually grows up to 10 m in
+      height, occasionally reaching 12 m.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Erythrina lysistemon is a fast-growing, undemanding tree.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: pza
+    basis: stated
+    quote: Truncheons are made from part of or even an entire branch which is left to dry and heal for
+      a few days, then planted into a pot filled with sand or even direct…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers produce abundant nectar that attracts many nectar-feeding birds and insects, which
+      attract the insect-feeding birds as well.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The flowers produce abundant nectar that attracts many nectar-feeding birds and insects, which
+      attract the insect-feeding birds as well.
+  - src: pza
+    basis: stated
+    quote: Birds such as barbets and woodpeckers nest in the trunks of dead trees, and swarms of bees
+      often inhabit hollow trunks.
+  - src: pza
+    basis: derived
+    quote: The flowers produce abundant nectar that attracts many nectar-feeding birds and insects, which
+      attract the insect-feeding birds as well.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Short, hooked prickles are sparsely and randomly scattered on the trunk and branches.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/48/Plant/Erythrina-lysistemon'
+  - src: pza
+    basis: stated
+    quote: It is a handsome tree at any time of the year, and its dazzling flowers have made it one of
+      the best known and widely grown South African trees.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

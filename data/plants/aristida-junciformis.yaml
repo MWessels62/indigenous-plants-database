@@ -1,0 +1,143 @@
+id: ''
+botanical_name: Aristida junciformis
+confidence: High
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/370/Plant/Aristida-junciformis
+- https://redlist.sanbi.org/genus.php?genus=1257
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- Does not meet the inclusion rule (decision S05); not added to the Sheet.
+derived_fields: []
+values:
+  botanical_name: Aristida junciformis
+  synonyms: ''
+  family: Unknown
+  common_en: Unknown
+  common_af: Unknown
+  common_other: nGongoni grass (Zulu)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery, Pond edge
+  flower_colour: White
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aristida junciformis
+  common_other:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: nGongoni grass'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal, Free State,
+      Eastern Cape, Western Cape Biome:Grassland Habitat:Damp grassland, …'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size up to 60cm
+  height_max:
+  - *id002
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/370/Plant/Aristida-junciformis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Aristida junciformis Trin. & Rupr. subsp. galpinii (Stapf) De Winter: Least
+      Concern; Aristida junciformis Trin. & Rupr. subsp. junciformis: Least Concern'
+inclusion:
+  qualifies: false
+  basis: none
+  evidence: []

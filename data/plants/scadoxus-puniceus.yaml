@@ -1,0 +1,211 @@
+id: ''
+botanical_name: Scadoxus puniceus
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/482/Plant/Scadoxus-puniceus
+- https://pza.sanbi.org/scadoxus-puniceus
+- https://redlist.sanbi.org/species.php?species=2089-5
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “Water regularly in summer and keep reasonably dry in winter.”.'
+- 'Shape derived: “They are held erect clasping at the base to form a pseudostem (false stem) which has
+  red/…”.'
+- Red List assessment date 2004/06/30.
+- 'Toxicity mentioned (not dog-specific): “As within many of the closely related amaryllids, this bulb
+  is poisonous and deaths have been reported follow…”.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Scadoxus puniceus
+  synonyms: Haemanthus puniceus
+  family: Amaryllidaceae
+  common_en: Snake lily; Paint Brush
+  common_af: Rooikwas; Poeierkwas
+  common_other: umgola (Zulu); Umphompho (Zulu)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jul, Aug, Sep, Oct
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Scadoxus puniceus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Haemanthus puniceus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Paintbrush lily, Snake lily (E), Rooikwas (Afr), isisphompho, umgola (Z)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Poeierkwas; Paint Brush; Umphompho'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Growing naturally in shady areas in coastal bush, ravines and forest, it can be found in the
+      northern provinces, Free State, KwaZulu Natal and the Eastern Cape…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water regularly in summer and keep reasonably dry in winter.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 30 to 40cm'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: They are held erect clasping at the base to form a pseudostem (false stem) which has red/purple
+      speckled scale leaves at the base.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is slow-growing and will take 4-5 years before flowering.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep, Oct'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Sunbirds, weavers and other nectivorous birds feed on the nectar produced by the flowers.
+  - src: pza
+    basis: stated
+    quote: Ripe berries eaten by birds / monkeys.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/482/Plant/Scadoxus-puniceus'
+  - src: pza
+    basis: stated
+    quote: A popular garden subject, the paintbrush lily has been in cultivation in Holland since early
+      18th century.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

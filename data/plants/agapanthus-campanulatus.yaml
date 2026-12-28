@@ -1,0 +1,212 @@
+id: ''
+botanical_name: Agapanthus campanulatus
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/726/Plant/Agapanthus-campanulatus
+- https://pza.sanbi.org/agapanthus-campanulatus
+- https://redlist.sanbi.org/genus.php?genus=481
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “To get the best out of Agapanthus campanulatus, feed generously every spring
+  and water we…”.'
+- 'Height: sources differ (RH ?–1.0 m; PZA 0.4–1.0 m); widest range used.'
+- 'Shape derived: “Agapanthus campanulatus is a very hardy, deciduous, clump forming perennial with green
+  to…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Agapanthus campanulatus
+  synonyms: ''
+  family: Agapanthaceae
+  common_en: bell agapanthus
+  common_af: bloulelie
+  common_other: ubani (Zulu); leta-laphofu (Sotho); leta-laphofu (Ss); ugebeleweni (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container
+  flower_colour: Blue
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Agapanthus campanulatus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Agapanthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bell agapanthus (E), bloulelie (A), ugebeleweni (X), ubani (Z), leta-laphofu
+      (SS)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bell Agapanthus; Bloulelie; leta-laphofu; ubani; ugebeleweni'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, KwaZulu Natal, Free State, Eastern Cape, Mpumalanga Biome:Grassland
+      Habitat:Moist grassland on rocky slopes'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Agapanthus campanulatus is found growing in colonies in moist grassland, moist slopes, valley
+      bottoms, drainage lines, damp cliffs and on rocky slopes up to 24…
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: To get the best out of Agapanthus campanulatus, feed generously every spring and water well
+      during spring and summer.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  - &id006
+    src: pza
+    basis: stated
+    quote: It is a clump-forming perennial, growing 0.4 to 1 m tall.
+  height_max:
+  - *id005
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Agapanthus campanulatus is a very hardy, deciduous, clump forming perennial with green to grey-green,
+      strap-shaped leaves produced on a stem-like base.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: campanulatus is ideal for mass displays and makes a good groundcover in light shade under trees
+      or planted in clumps in the herbaceous border.
+  - src: pza
+    basis: stated
+    quote: campanulatus is ideal for mass displays and makes a good groundcover in light shade under trees
+      or planted in clumps in the herbaceous border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/726/Plant/Agapanthus-campanulatus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Agapanthus campanulatus F.M.Leight. subsp. campanulatus: Least Concern; Agapanthus
+      campanulatus F.M.Leight. subsp. patens (F.M.Leight.) F.M.Leight.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

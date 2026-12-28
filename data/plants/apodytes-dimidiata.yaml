@@ -1,0 +1,171 @@
+id: ''
+botanical_name: Apodytes dimidiata
+confidence: Low
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/15/Plant/Apodytes-dimidiata
+- https://redlist.sanbi.org/genus.php?genus=941
+- https://property24.com/articles/top-10-trees-to-plant-in-small-gardens/20689
+- https://property24.com/articles/indigenous-trees-to-plant-in-your-small-garden/29022
+- https://home-dzine.co.za/garden/garden-indigenous-trees-small-garden.html
+- https://estate-living.co.za/news/six-trees-for-small-gardens
+notes:
+- 'Birds ''Insects'' derived: “The flowers attract many pollinating insects to the garden.”.'
+- 'Invasive roots derived: recommended for small gardens (Estate Living, Home-Dzine, Property24).'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+- Does not meet the inclusion rule (decision S05); not added to the Sheet.
+derived_fields:
+- birds
+- invasive_roots
+values:
+  botanical_name: Apodytes dimidiata
+  synonyms: ''
+  family: Icacinaceae
+  common_en: White Pear
+  common_af: Witpeer
+  common_other: Umdakane (Zulu); Tshiphopho-madi (Venda)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Apodytes dimidiata
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ICACINACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Witpeer; White Pear; Tshiphopho-madi; Umdakane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Mpumalanga, Limpopo, Natal, Eastern Cape, Western Cape Biome:Forest Habitat:Along
+      rivers and streams, Evergreen Forest, Forested Ravines'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 5 to 10m
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The flowers attract many pollinating insects to the garden.
+  birds:
+  - src: rh
+    basis: stated
+    quote: They are followed by very decorative bunches of black berries with a fleshy red ‘cap’ that
+      attract birds to the garden.
+  - src: rh
+    basis: derived
+    quote: The flowers attract many pollinating insects to the garden.
+  invasive_roots:
+  - src: https://property24.com/articles/top-10-trees-to-plant-in-small-gardens/20689
+    basis: derived
+    quote: 5. Apodytes dimidiata (White pear)
+  - src: https://property24.com/articles/indigenous-trees-to-plant-in-your-small-garden/29022
+    basis: derived
+    quote: 4. White pear
+  - src: https://home-dzine.co.za/garden/garden-indigenous-trees-small-garden.html
+    basis: derived
+    quote: White Pear
+  - src: https://estate-living.co.za/news/six-trees-for-small-gardens
+    basis: derived
+    quote: (Apodytes dimidiate, SA Tree No
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/15/Plant/Apodytes-dimidiata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Apodytes dimidiata E.Mey. ex Arn. subsp. dimidiata: Least Concern'
+inclusion:
+  qualifies: false
+  basis: none
+  evidence: []

@@ -10,7 +10,7 @@
 batch: batch-02
 species:
   # Trees (16)
-  - {name: Olea europaea subsp. africana, synonyms: [Olea europaea africana, Olea africana], redlist: null}
+  - {name: Olea europaea subsp. africana, synonyms: [Olea europaea africana, Olea africana, Olea europaea subsp. cuspidata], redlist: null}
   - {name: Searsia pyroides, synonyms: [Rhus pyroides], redlist: null}
   - {name: Searsia leptodictya, synonyms: [Rhus leptodictya], redlist: null}
   - {name: Ziziphus mucronata, synonyms: [], redlist: null}
@@ -36,7 +36,7 @@ species:
   - {name: Diospyros lycioides, synonyms: [], redlist: null}
   - {name: Gardenia thunbergia, synonyms: [], redlist: null}
   - {name: Burchellia bubalina, synonyms: [], redlist: null}
-  - {name: Salvia africana-lutea, synonyms: [Salvia africana lutea], redlist: null}
+  - {name: Salvia africana-lutea, synonyms: [Salvia africana lutea, Salvia aurea], redlist: null}
   - {name: Pavetta gardeniifolia, synonyms: [Pavetta gardenifolia], redlist: null}
   # Groundcovers and perennials (10)
   - {name: Gazania krebsiana, synonyms: [], redlist: null}

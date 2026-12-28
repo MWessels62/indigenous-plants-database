@@ -1,0 +1,260 @@
+id: ''
+botanical_name: Leucosidea sericea
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/70/Plant/Leucosidea-sericea
+- https://pza.sanbi.org/leucosidea-sericea
+- https://redlist.sanbi.org/species.php?species=3442-1
+- https://witkoppenwildflower.co.za/leucosidea-sericea-2/
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Requires regular watering or plant in damp areas to keep it looking good.”.'
+- 'Height: sources differ (RH 2.0–9.0 m; PZA ?–7.0 m); widest range used.'
+- 'Spread: sources differ (PZA ?–5.0 m; WK 5.0–6.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The flowers attract many insects with their pollen and nectar.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Leucosidea sericea
+  synonyms: ''
+  family: Rosaceae
+  common_en: oldwood
+  common_af: ouhout
+  common_other: umtshitshi (Zulu); mosino (Northern Sotho); munyonga-tshifumbu (Venda); umyityi (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 9.0
+  spread_min: 5.0
+  spread_max: 6.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature
+  flower_colour: Yellow, Green
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Leucosidea sericea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rosaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: oldwood (Eng.); ouhout (Afr.); umtshitshi (Zulu); isidwadwa, umyityi (Xhosa);
+      mosino (N. Sotho); munyonga-tshifumbu (Venda)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Oldwood; Ouhout; Munyonga-Tshifumbu; Umtshitshi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Along rivers and streams, Forest margin, Forested Ravines
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Leucosidea sericea is a frost-resistant evergreen tree, which makes it an ideal species to
+      use to protect less frost-hardy plants during winter.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: Requires regular watering or plant in damp areas to keep it looking good.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 9m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The ouhout is often a straggly shrub or a dense, small, evergreen tree, which grows up to 7
+      m tall and 5 m wide.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: The ouhout is often a straggly shrub or a dense, small, evergreen tree, which grows up to 7
+      m tall and 5 m wide.
+  - &id007
+    src: wk
+    basis: stated
+    quote: 'Size: 3- 5 m (–10m) by 5 – 6 m (-9m) Flowers: Tiny flowers are borne in profusion on spikes
+      on the ends of the branches.'
+  spread_max:
+  - *id006
+  - *id007
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Because it is fast-growing, it can be used to establish an evergreen canopy relatively quickly,
+      while slower-growing trees can be used around it and ultimately…
+  hedge:
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id011
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id008
+  - *id009
+  - *id010
+  - *id011
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id012
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id012
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract many insects with their pollen and nectar.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden shrub or small tree.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/70/Plant/Leucosidea-sericea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

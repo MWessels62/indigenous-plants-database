@@ -1,0 +1,267 @@
+id: ''
+botanical_name: Polygala myrtifolia
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/180/Plant/Polygala-myrtifolia
+- https://pza.sanbi.org/polygala-myrtifolia
+- https://redlist.sanbi.org/genus.php?genus=3614
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “A tough shrub suitable for coastal gardens, fynbos gardens, low maintenance and
+  water-wis…”.'
+- 'Height: sources differ (RH 1.0–4.0 m; PZA 0.6–1.8 m); widest range used.'
+- 'Maintenance derived: “A tough shrub suitable for coastal gardens, fynbos gardens, low maintenance and
+  water-wis…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- Does not meet the inclusion rule (decision S05); not added to the Sheet.
+derived_fields:
+- biomes
+- maintenance
+- water
+values:
+  botanical_name: Polygala myrtifolia
+  synonyms: ''
+  family: Polygalaceae
+  common_en: september bush
+  common_af: langelede; Bloukappie; Septemberbossie; Augustusbossie; Blouertjie
+  common_other: Uchwasha (Zulu); umabalabala (Xhosa); Ulopesi (Xhosa); Ulapesi (Xhosa); uchwasha (Zul)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.6
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Polygala myrtifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Polygalaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: september bush (Eng.); septemberbossie, augustusbossie, blouertjie, langelede
+      (Afr.); ulopesi, ulapesi, umabalabala (Xho.); uchwasha (Zul.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: September Bush; Bloukappie, Septemberbossie, Augustusbossie, Blouertjie,
+      Langelede; Ulopesi, Ulapesi, Umabalabala; Uchwasha'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, KwaZulu Natal, Eastern Cape, Western Cape, Northern Cape'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Along this wide distribution area changing from winter to summer rainfall, it is commonly found
+      growing on dunes, rocky slopes, in forests, along streams, in s…
+  - src: pza
+    basis: derived
+    quote: Along this wide distribution area changing from winter to summer rainfall, it is commonly found
+      growing on dunes, rocky slopes, in forests, along streams, in s…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: A tough shrub suitable for coastal gardens, fynbos gardens, low maintenance and water-wise
+      gardens.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: In the new garden it is excellent as a fast growing windbreak, hedge and colourful shrub able
+      to grow in most soil types from full sun to semi-shade.
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 1 to 4m
+  - &id004
+    src: pza
+    basis: stated
+    quote: An evergreen shrub, the most common forms reach about 0.6 to 1.8 m in height with a few upright-growing
+      stems and slender branches densely covered with leaves …
+  height_max:
+  - *id003
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: In the new garden it is excellent as a fast growing windbreak, hedge and colourful shrub able
+      to grow in most soil types from full sun to semi-shade.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: pza
+    basis: stated
+    quote: In the new garden it is excellent as a fast growing windbreak, hedge and colourful shrub able
+      to grow in most soil types from full sun to semi-shade.
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Attracts Carpenter Bees to the garden.
+  birds:
+  - src: rh
+    basis: stated
+    quote: The seeds are relished by laughing doves and other seed-eating birds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: A tough shrub suitable for coastal gardens, fynbos gardens, low maintenance and water-wise
+      gardens.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/180/Plant/Polygala-myrtifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Polygala myrtifolia L. var. myrtifolia: Least Concern; Polygala myrtifolia
+      L. var. pinifolia (Lam. ex Poir.) Paiva: Least Concern'
+inclusion:
+  qualifies: false
+  basis: none
+  evidence: []

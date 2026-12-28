@@ -1,0 +1,218 @@
+id: ''
+botanical_name: Crinum macowanii
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/346/Plant/Crinum-macowanii
+- https://pza.sanbi.org/crinum-macowanii
+- https://redlist.sanbi.org/species.php?species=2087-19
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “The beautiful pale to dark pink flowers have a crimson line on the petals and black
+  anthe…”.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Phenanthridine
+  alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil, daffodil; Tulipa
+  – tulip; Amaryllis – amaryllis, crinum; Hyac…”. Severity: “in severe cases ataxia, collapse, hypothermia,
+  hypotension, bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and
+  the affected…”.'
+- Red List assessment date 2016/06/28.
+- 'Toxicity mentioned (not dog-specific): “The bulbs contain toxic alkaloids, and should be used with
+  caution.”.'
+derived_fields:
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Crinum macowanii
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: Cape coast lily; River Lily
+  common_af: Sabielelie; Rivierlelie
+  common_other: umduze (Zulu); umnduze (Zulu); intelezi (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Pond edge
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crinum macowanii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: river crinum, river lily, common vlei-lily, Sabie crinum, Cape coast lily (Eng.);
+      rivierlelie, boslelie, Sabielelie (Afr.); intelezi (isiXhosa); …'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: River Lily; Rivierlelie; umnduze; intelezi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 50 cm to 1 m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: The beautiful pale to dark pink flowers have a crimson line on the petals and black anthers
+      in their centre This outstanding plant also has attractive knobbly …
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: This plant is fast growing and long-lived.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: beside a stream, river or pond or on the edges of a vlei and is ideal for wet parts of a garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Crinum macowanii flowers are tubular, white and strongly sweet-scented, particularly in the
+      evening, which indicates that it is probably pollinated by a moth.
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil,
+      daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can cause mild
+      to severe gastrointestinal signs depending on the amount ingested
+  - src: botha2009
+    basis: derived
+    quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
+      hyperglycaemia and dehydration may be present, and the affected animal may not recover
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/346/Plant/Crinum-macowanii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

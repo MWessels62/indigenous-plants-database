@@ -1,0 +1,258 @@
+id: ''
+botanical_name: Pittosporum viridiflorum
+confidence: Low
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/83/Plant/Pittosporum-viridiflorum
+- https://pza.sanbi.org/pittosporum-viridiflorum
+- https://redlist.sanbi.org/species.php?species=3479-11
+- https://witkoppenwildflower.co.za/pittosporum-viridiflorum/
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Height: sources differ (RH 3.0–10.0 m; PZA ?–4.0 m); widest range used.'
+- 'Shape derived: “A beautiful garden tree, which can be grown in sun or semi-shade, and can be used in
+  fore…”.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Pittosporum viridiflorum
+  synonyms: ''
+  family: Pittosporaceae
+  common_en: White Cape Beech; Cheesewood
+  common_af: Witboekenhout; Kasuur
+  common_other: Umphushane (Zulu); Umfusamvu (Zulu); Kgalagangwe (Northern Sotho); Mosetlela (Ss); Nkasur
+    (Ts); Mutanzwakhamelo (Venda); Mulondwane (Venda); Umgqwengqwe (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 10.0
+  spread_min: 3.0
+  spread_max: 5.0
+  shape: Clumping
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: White, Cream, Yellow
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pittosporum viridiflorum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Pittosporaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cheesewood, White Cape Beech (E), Kasuur, Witboekenhout (A), umVusamvu, Umkhwenkwe,
+      Umphushamvu, Umphushane (Z), Kgalagangwe (NS), Mosetlela (SS)…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cheesewood; Kasuur; Mulondwane; Umfusamvu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Pittosporum viridiflorum grows in tall forest and in scrub on the forest margin, kloofs and
+      on stream banks.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Pittosporum viridiflorum can withstand some frost and cold and is fairly drought- resistant,
+      but prefers well-drained soils and a reasonable amount of water.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 10m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Pittosporum viridiflorum varies in size from a shrub of about 4m in height to a large forest
+      tree of up to 30m.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 3 – 8 m (–12 m) by 3 – 5 m.'
+  spread_max:
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: A beautiful garden tree, which can be grown in sun or semi-shade, and can be used in forest
+      and bush clumps as well as being used as a hedge plant.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Seeds should germinate in 8-12 weeks and the fast growing seedlings should be bagged up when
+      they have two leaves.
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: rh
+    basis: stated
+    quote: A beautiful garden tree, which can be grown in sun or semi-shade, and can be used in forest
+      and bush clumps as well as being used as a hedge plant.
+  hedge_type:
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  butterfly_host:
+  - &id011
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id011
+  birds:
+  - src: pza
+    basis: stated
+    quote: Not only does it have fragrant flowers to scent the evening garden, it is also colourful when
+      in fruit and attracts birds to the garden.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It is hardy, neat and undemanding and makes is an ideal plant for a small, town house garden
+      as it does not have a aggressive root system.
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/83/Plant/Pittosporum-viridiflorum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

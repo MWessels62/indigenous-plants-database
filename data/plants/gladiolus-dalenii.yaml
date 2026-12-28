@@ -1,0 +1,225 @@
+id: ''
+botanical_name: Gladiolus dalenii
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/553/Plant/Gladiolus-dalenii
+- https://pza.sanbi.org/gladiolus-dalenii
+- https://redlist.sanbi.org/genus.php?genus=1549
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “During the growing season, water well and fertilise, but only with organic, slow
+  release …”.'
+- 'Height: sources differ (RH ?–1.5 m; PZA ?–2.0 m); widest range used.'
+- 'Shape derived: “It makes a spectacular show when planted in clumps.”.'
+- 'Birds ''Insects'' derived: “Sunbirds and insects are attracted to the flowers.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Gladiolus dalenii
+  synonyms: ''
+  family: Iridaceae
+  common_en: sword lily; African Gladiolus
+  common_af: wildeswaardlelie; Papegaai-gladiolus
+  common_other: udwendweni (Zulu); isidwi esibomvu (Zulu); sidvwana (Siswati); khahla-e-kholo (Sotho);
+    khala-e-kholo (Sotho)
+  plant_type: Bulb, Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus dalenii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: African gladiolus, parrot lily, sword lily (Eng.); papegaaigladiolus, wildeswaardlelie
+      (Afr.); khahla-e-kholo (Sesotho); sidvwana (siSwati); isid…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Papegaai-gladiolus; African Gladiolus; isidwi esibomvu; khala-e-kholo'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, N. West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, N. Cape, E.
+      Cape'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found in open grassland, woodland and scrub and in rocky areas, often among rocks along
+      streams, at altitudes up to 2500 m.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: During the growing season, water well and fertilise, but only with organic, slow release fertiliser.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1,5m'
+  - &id004
+    src: pza
+    basis: stated
+    quote: It grows up to 2 m tall.
+  height_max:
+  - *id003
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: It makes a spectacular show when planted in clumps.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: Gladiolus dalenii grows in the summer rainfall regions of the Eastern Cape north of East London
+      to southern KwaZulu-Natal, from the coast to as far inland as t…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Sunbirds and insects are attracted to the flowers.
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  birds:
+  - src: pza
+    basis: stated
+    quote: It is pollinated by sunbirds, which are attracted by the copious nectar produced by the flowers.
+  - src: rh
+    basis: derived
+    quote: Sunbirds and insects are attracted to the flowers.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/553/Plant/Gladiolus-dalenii'
+  - src: pza
+    basis: stated
+    quote: Gladiolus dalenii and other Gladiolus species are popular garden plants, cultivated in Europe
+      for more than 250 years and renowned for their striking, colourfu…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Gladiolus dalenii Van Geel subsp. dalenii: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

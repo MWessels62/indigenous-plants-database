@@ -1,0 +1,205 @@
+id: ''
+botanical_name: Burchellia bubalina
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/129/Plant/Burchellia-bubalina
+- https://pza.sanbi.org/burchellia-bubalina
+- https://redlist.sanbi.org/species.php?species=1401-1
+- https://estate-living.co.za/news/six-trees-for-small-gardens
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 1.5–3.0 m; PZA ?–8.0 m); widest range used.'
+- 'Shape derived: “It grows naturally in forests, forest margins, rocky outcrops and bush clumps in montane
+  …”.'
+- 'Birds ''Insects'' derived: “The flowers have copious nectar which attracts, birds, butterflies and
+  other insects.”.'
+- 'Invasive roots derived: recommended for small gardens (Estate Living).'
+- Red List assessment date 2005/06/30.
+- Does not meet the inclusion rule (decision S05); not added to the Sheet.
+derived_fields:
+- birds
+- frost
+- invasive_roots
+- shape
+values:
+  botanical_name: Burchellia bubalina
+  synonyms: ''
+  family: Rubiaceae
+  common_en: wild pomegranate
+  common_af: wildegranaat
+  common_other: isiGolwane (Zulu); maHlosana (Sw); iThobankomo (Xhosa); umfincane (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 1.5
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Orange, Red
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Burchellia bubalina
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rubiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild pomegranate (Eng.); wildegranaat (Afr.); iThobankomo (X), isiGolwane (Z);
+      maHlosana (Sw)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Pomegranate; Wildegranaat; isigolwane; umfincane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: derived
+    quote: Young plants must be protected from frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1.5 to 3m
+  - &id005
+    src: pza
+    basis: stated
+    quote: bubalina is a shrub or a small tree that grows up to 8 m tall.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: It grows naturally in forests, forest margins, rocky outcrops and bush clumps in montane grasslands.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The wild pomegranate is an attractive ornamental shrub/tree that is also used to attract nectar-feeding
+      birds.
+  - src: rh
+    basis: derived
+    quote: The flowers have copious nectar which attracts, birds, butterflies and other insects.
+  invasive_roots:
+  - src: https://estate-living.co.za/news/six-trees-for-small-gardens
+    basis: derived
+    quote: (Burchellia bubalina, SA Tree No
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/129/Plant/Burchellia-bubalina'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: false
+  basis: none
+  evidence: []

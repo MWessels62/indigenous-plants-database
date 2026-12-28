@@ -1,0 +1,243 @@
+id: ''
+botanical_name: Euryops pectinatus
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/151/Plant/Euryops-pectinatus
+- https://pza.sanbi.org/euryops-pectinatus
+- https://redlist.sanbi.org/genus.php?genus=3048
+- https://witkoppenwildflower.co.za/euryops-pectinatus/
+notes:
+- 'Highveld suitability (PZA): “It is completely frost hardy and as such is ideal for the Highveld garden.”.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Water well in winter as this is its main growing season.”.'
+- 'Height: sources differ (RH ?–1.0 m; PZA ?–1.5 m); widest range used.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “The flowers attract butterflies and insects to the garden.It makes a particularly
+  beautif…”.'
+- 'Maintenance derived: “Cut off dead flowerheads after flowering and prune the bush back lightly.”. Maintenance:
+  sources differ (PZA → Medium; WK → Low); more cautious value Medium used.'
+- 'Toxicity (Witkoppen, not dog-specific): “May be poisonous if eaten.”.'
+- 'Conservation: Red List subspecies differ – Euryops pectinatus (L.) Cass. subsp. lobulatus B.Nord.:
+  Vulnerable; Euryops pectinatus (L.) Cass. subsp. pectinatus: Least Concern.'
+derived_fields:
+- birds
+- flowering_months
+- maintenance
+- water
+values:
+  botanical_name: Euryops pectinatus
+  synonyms: ''
+  family: Asteraceae
+  common_en: golden daisy bush
+  common_af: wolharpuisbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: 0.75
+  spread_max: 1.5
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Border, Screen, Feature, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euryops pectinatus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: woolly resin bush, golden euryops, golden daisy bush (Eng.), wolharpuisbos (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Golden Daisy Bush; Wolharpuisbos'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Northern Cape, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is completely frost hardy and as such is ideal for the Highveld garden.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: Water well in winter as this is its main growing season.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Euryops pectinatus is a shrub up to 1.5 m in height and has distinctive soft, grey-green foliage.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 1 – 1.5 m by 75 cm – 1.5 m.'
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is fast growing and flowers freely, provided it is planted in a full sun position.
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: rh
+    basis: stated
+    quote: The flowers attract butterflies and insects to the garden.It makes a particularly beautiful,
+      informal hedge.
+  hedge_type:
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: It makes an excellent shrub border or mixed perennial backdrop.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Sporadic/All year'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract butterflies and insects to the garden.It makes a particularly beautiful,
+      informal hedge.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Cut off dead flowerheads after flowering and prune the bush back lightly.
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/151/Plant/Euryops-pectinatus'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It is completely frost hardy and as such is ideal for the Highveld garden.

@@ -1,0 +1,236 @@
+id: ''
+botanical_name: Zantedeschia aethiopica
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/330/Plant/Zantedeschia-aethiopica
+- https://pza.sanbi.org/zantedeschia-aethiopica
+- https://redlist.sanbi.org/species.php?species=3626-1
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- Water needs derived from RH 'Water Plants' category.
+- 'Shape derived: “Zantedeschia aethiopica is a very hardy, evergreen, clump-forming perennial with big,
+  hea…”.'
+- 'Birds ''Insects'' derived: “The flowers of Zantedeschia aethiopica are faintly scented and this attracts
+  various craw…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Zantedeschia
+  aethiopica Arum lily, varkoor”. Severity: “Swelling and oedema of the oral mucous membranes are often
+  evident and in a severe fatal case extensive mucosal necrosis with acute respiratory distress was re…”.'
+- 'Maintenance derived: “Zantedeschia aethiopica requires little care, and as it is clump forming and
+  sets seed re…”.'
+- Red List assessment date 2018/01/03.
+derived_fields:
+- birds
+- maintenance
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Zantedeschia aethiopica
+  synonyms: ''
+  family: 'Common names:'
+  common_en: White; common arum lily
+  common_af: wit varkoor
+  common_other: ihlukwe (Zulu); intebe (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos, Succulent Karoo, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: High
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Pond edge
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Zantedeschia aethiopica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Common names:'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: White or common arum lily (English); wit varkoor (Afrikaans); intebe (Xhosa)
+      ihlukwe (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Common Arum Lily; wit varkoor; intebe; ihlukwe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Grassland, Indian Ocean Coastal Belt, Savanna, Succulent
+      Karoo'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 30 to 45cm'
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Zantedeschia aethiopica is a very hardy, evergreen, clump-forming perennial with big, heart-shaped
+      leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is fast growing and likes very rich, well-drained conditions.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers of Zantedeschia aethiopica are faintly scented and this attracts various crawling
+      insects and bees which are responsible for pollinating the flower…
+  birds:
+  - src: pza
+    basis: stated
+    quote: It rots away when these are ripe, and the succulent yellow berries attract birds, which are
+      responsible for seed dispersal.
+  - src: pza
+    basis: derived
+    quote: The flowers of Zantedeschia aethiopica are faintly scented and this attracts various crawling
+      insects and bees which are responsible for pollinating the flower…
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Zantedeschia aethiopica Arum lily, varkoor
+  - src: botha2009
+    basis: derived
+    quote: Swelling and oedema of the oral mucous membranes are often evident and in a severe fatal case
+      extensive mucosal necrosis with acute respiratory distress was reported
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Zantedeschia aethiopica requires little care, and as it is clump forming and sets seed readily,
+      it will spread.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/330/Plant/Zantedeschia-aethiopica'
+  - src: rh
+    basis: stated
+    quote: This popular garden plant looks great in a cottage garden, in and around a pond, or planted
+      en masse under trees.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

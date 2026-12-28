@@ -1,0 +1,249 @@
+id: ''
+botanical_name: Kiggelaria africana
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/68/Plant/Kiggelaria-africana
+- https://pza.sanbi.org/kiggelaria-africana
+- https://redlist.sanbi.org/species.php?species=3663-1
+- https://treesa.org/kiggelaria-africana/
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+values:
+  botanical_name: Kiggelaria africana
+  synonyms: ''
+  family: Achariaceae
+  common_en: Wild Peach
+  common_af: wildeperske
+  common_other: uMunwe (Zulu); Monepenepe (Northern Sotho); Lekgatsi (Sotho); Muphatavhafu (Venda); mufhata-vhufa
+    (Venda); umKokoko (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 13.0
+  spread_min: Unknown
+  spread_max: 13.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container
+  flower_colour: Cream, Green
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Acraea horta butterfly
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kiggelaria africana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Achariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild peach, wildeperske (Afr.), umKokoko (Xhosa), uMunwe (Zulu), Monepenepe
+      (North Sotho), Lekgatsi (South Sotho), Muphatavhafu (Venda)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Peach; Wildeperske; mufhata-vhufa, Muphatavhafu; umunwe; umKokoko;
+      Monepenepe; Lekgatsi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Kiggelaria africana is found in coastal and inland forests (where it can reach 20 m), in bushveld
+      and woodland, along streams and on rocky hillsides-'koppies'.
+  - src: pza
+    basis: derived
+    quote: Kiggelaria africana is found in coastal and inland forests (where it can reach 20 m), in bushveld
+      and woodland, along streams and on rocky hillsides-'koppies'.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Reasonably frost-hardy, it likes a moderate amount of water, and a place in the sun.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 4 to 13m
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: It makes an excellent screen, forms an effective windbreak, or develops into a large and wide-spreading
+      shade tree (11 m high x 13 m wide) with a non-aggressiv…
+  spread_max:
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: With good conditions, young plants grow fast and flower when two years old.
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: Propagate it from seed or cuttings-set out young plants when 30 cm tall to prevent them from
+      becoming pot bound.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id007
+    src: pza
+    basis: stated
+    quote: Caterpillars of the Acraea horta butterfly (and A.
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  - *id008
+  birds:
+  - src: rh
+    basis: stated
+    quote: Cuckoos, which prey on the larva of the butterflies, are attracted to the garden as well as
+      other birds that feed on the seeds.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This unarmed dioecious shrub/ Tree has grey smooth bark and is up to 2om high.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It makes an excellent screen, forms an effective windbreak, or develops into a large and wide-spreading
+      shade tree (11 m high x 13 m wide) with a non-aggressiv…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/68/Plant/Kiggelaria-africana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

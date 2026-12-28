@@ -1,0 +1,221 @@
+id: ''
+botanical_name: Geranium incanum
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/277/Plant/Geranium-incanum
+- https://pza.sanbi.org/geranium-incanum
+- https://redlist.sanbi.org/genus.php?genus=1978
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “It can be grown in full sun or semi-shade, although it does flower better and form
+  a tigh…”.'
+- 'Birds ''Insects'' derived: “It bears masses of purple flowers nearly all year round that attract insects
+  to the garde…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Geranium incanum
+  synonyms: ''
+  family: Geraniaceae
+  common_en: Carpet Geranium
+  common_af: Bergtee
+  common_other: tlako (Sotho); Malko (Tswana); Tlako (Xhosa)
+  plant_type: Groundcover, Perennial
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery, Pond edge
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Geranium incanum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Geraniaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Carpet Geranium (English); Horlosies, Vrouetee, Bergtee, (Afrikaans); ngope-sethsoha,
+      tlako (Sotho).'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Carpet Geranium; Bergtee; Tlako; Malko'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Eastern Cape, Western Cape'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Western Cape'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 30cm
+  height_max:
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: It can be grown in full sun or semi-shade, although it does flower better and form a tighter
+      carpet in full sun.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: The Carpet Geranium can be used very effectively on banks or as a colourful border plant, it
+      is also very attractive when allowed to trail over retaining walls…
+  - src: rh
+    basis: stated
+    quote: 'Medicinal: This plant is used in traditional medicine Landscaping: Good groundcover Beautiful
+      flowering plant for groundcovers Lovely planted next to a water f…'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It bears masses of purple flowers nearly all year round that attract insects to the garden.
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  birds:
+  - src: rh
+    basis: derived
+    quote: It bears masses of purple flowers nearly all year round that attract insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/277/Plant/Geranium-incanum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Geranium incanum Burm.f. var. incanum: Least Concern; Geranium incanum Burm.f.
+      var. multifidum (Sweet) Hilliard & B.L.Burtt: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

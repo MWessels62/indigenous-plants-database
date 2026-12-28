@@ -1,0 +1,264 @@
+id: ''
+botanical_name: Searsia leptodictya
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/96/Plant/Searsia-leptodictya
+- https://pza.sanbi.org/searsia-leptodictya
+- https://redlist.sanbi.org/species.php?species=5522-74
+- https://witkoppenwildflower.co.za/searsia-leptodictya/
+notes:
+- Biomes partly derived from habitat wording (Forest).
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “Searsia (=Rhus) leptodictya is a very hardy, evergreen, drought resistant, small, decorat…”.'
+- Red List assessment date 2018/11/06.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Searsia leptodictya
+  synonyms: Rhus leptodictya
+  family: Anacardiaceae
+  common_en: rock karee; Mountain Karree
+  common_af: klipkaree; Bergkarree
+  common_other: Mohlwehlwe (Northern Sotho); inHlangushane (Siswati); Motšhotlwane (Tswana); Mushakaladza
+    (Venda)
+  plant_type: Tree, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 4.0
+  spread_min: 4.0
+  spread_max: 5.0
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature
+  flower_colour: Green
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia leptodictya
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Rhus leptodictya
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Anacardiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mountain karee, rock karee ( Eng. ); bergkaree, klipkaree (Afr.); inHlangushane
+      (siSwati); Mohlwehlwe (Northern Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Mountain Karree; Bergkarree; Mushakaladza; Motšhotlwane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
+  - src: pza
+    basis: derived
+    quote: The mountain karee grows naturally in a variety of habitat types including woodland, forest
+      margins and bushveld.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The mountain karee is an essential 'bird-garden' tree, which also makes a good frost-hardy,
+      and drought-tolerant shade tree.
+  - src: pza
+    basis: mapped
+    quote: It is frost resistant and also fairly drought resistant which is demonstrated by the fact that
+      the Witwatersrand lies within its distribution and here the wint…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: pza
+    basis: stated
+    quote: Although the mountain karee is able to survive drought and frost in most types of soil (well-drained
+      is best) it would encourage a larger, more stately specime…
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 4m
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 4- 5 m (– 9 m) by 4 – 5 m (- 8 m).'
+  spread_max:
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Searsia (=Rhus) leptodictya is a very hardy, evergreen, drought resistant, small, decorative
+      tree with a drooping crown of bright green foliage.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: leptodictya grows quickly (apparently up to 1 m per year) which is part of its popularity as
+      a cultivated plant.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr'
+  butterfly_host:
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id009
+  birds:
+  - src: rh
+    basis: stated
+    quote: These are followed by bunches of edible fruit which attract birds to the garden.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It is commonly used as a street tree as it does not have an aggressive root system.
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden tree.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/96/Plant/Searsia-leptodictya'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

@@ -1,0 +1,222 @@
+id: ''
+botanical_name: Heteropyxis natalensis
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/64/Plant/Heteropyxis-natalensis
+- https://pza.sanbi.org/heteropyxis-natalensis
+- https://redlist.sanbi.org/species.php?species=2949-3
+- https://witkoppenwildflower.co.za/heteropyxis-natalensis/
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 4.0–8.0 m; PZA 4.0–7.0 m); widest range used.'
+- 'Spread: sources differ (PZA ?–0.003 m; WK 3.0–5.0 m); widest range used.'
+- 'Shape derived: “The lavender tree has drooping foliage.”.'
+- 'Birds ''Insects'' derived: “It bears small clusters of yellowish, sweetly scented flowers, from September
+  to March, w…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Heteropyxis natalensis
+  synonyms: ''
+  family: Heteropyxidaceae
+  common_en: Lavender Tree
+  common_af: Laventelboom
+  common_other: iNkunzi (Zulu); iNkhuza (Zulu); Mudedede (Venda)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 8.0
+  spread_min: 3.0
+  spread_max: 5.0
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Cream, Yellow
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Heteropyxis natalensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Heteropyxidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Lavender Tree, Laventelboom (A), iNkunzi (Z)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Lavender Tree; Laventelboom; Mudedede; iNkhuza'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: Sow the seeds in well-drained moist soil and cover them with a thin layer of compost.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 4 to 8m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This is a small to medium deciduous tree that grows 4-7 m up to about 10 metres tall.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: They are very small, about 3 mm in diameter, and are borne in branched terminal clusters.
+  - &id007
+    src: wk
+    basis: stated
+    quote: 'Size: 4 – 8 m (–12 m) by 3 – 5 m.'
+  spread_max:
+  - *id006
+  - *id007
+  shape:
+  - src: pza
+    basis: derived
+    quote: The lavender tree has drooping foliage.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: They germinate easilyand the young plants are relatively quick growing.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: It bears small clusters of yellowish, sweetly scented flowers, from September to March, which
+      attract butterflies and other insects.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/64/Plant/Heteropyxis-natalensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

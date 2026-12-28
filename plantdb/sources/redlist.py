@@ -74,8 +74,24 @@ def genus_taxa(genus_page: str, name: str) -> list[dict]:
     return out
 
 
+def _core(label: str) -> str:
+    """Taxon name without authors: 'Vachellia sieberiana (DC.) Kyal. & Boatwr.
+    var. woodii (Burtt Davy) ...' -> 'vachellia sieberiana var woodii'."""
+    label = re.sub(r"\([^)]*\)", " ", htmllib.unescape(label))
+    toks = label.split()
+    keep = toks[:1] + [t for t in toks[1:] if re.fullmatch(r"[a-z][a-z-]*\.?", t)
+                       and t not in ("ex", "de", "van", "der", "von", "&")]
+    return _norm(" ".join(keep))
+
+
 def find_in_genus(genus_page: str, name: str) -> str | None:
-    """URL of the species-level entry for name, if the genus lists one."""
+    """URL of the entry for name, if the genus lists one: the species-level
+    entry, or for a subspecies/variety name the matching infraspecific entry
+    (authors in the middle of the label are ignored)."""
+    if INFRA.search(name + " "):
+        base = " ".join(name.split()[:2])
+        hit = [t for t in genus_taxa(genus_page, base) if t["url"] and _core(t["label"]) == _core(name)]
+        return hit[0]["url"] if hit else None
     sp = [t for t in genus_taxa(genus_page, name) if not t["infraspecific"] and t["url"]]
     return sp[0]["url"] if sp else None
 

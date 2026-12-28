@@ -1,0 +1,277 @@
+id: ''
+botanical_name: Halleria lucida
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/60/Plant/Halleria-lucida
+- https://pza.sanbi.org/halleria-lucida
+- https://redlist.sanbi.org/species.php?species=1097-2
+- https://witkoppenwildflower.co.za/halleria-lucida/
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 2.0–12.0 m; PZA ?–20.0 m); widest range used.'
+- 'Shape derived: “Halleria lucida is a hardy, evergreen, small to medium sized tree with attractive foliage…”.'
+- 'Birds ''Insects'' derived: “When in flower the tree buzzes with life – both birds (especially Sunbirds)
+  and insects a…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Halleria lucida
+  synonyms: ''
+  family: Stilbaceae
+  common_en: white olive; Tree-Fuchia
+  common_af: witolyfhout; Notsung
+  common_other: umbinza (Zulu); lebetsa (Sotho); Leloetsi (Sotho); murevhe (Venda); umbinza (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 20.0
+  spread_min: 2.0
+  spread_max: 5.0
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Yellow, Orange, Red, Pink
+  flowering_months: Apr, May, Jun, Jul, Aug
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Nectar, Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Halleria lucida
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Stilbaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: tree fuchsia, white olive (Eng.), notsung, witolienhout, witolyfhout (Afr.),
+      umbinza (isiXhosa), indomela, umbinza (isiZulu), lebetsa (Sesotho), …'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Tree-Fuchia; Notsung; Murevhe; Leloetsi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Halleria lucida is found in coastal and karroid scrub, deep evergreen forest, forest margins,
+      forested ravines, rocky mountain slopes, near rivers and on strea…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 12 m
+  - &id005
+    src: pza
+    basis: stated
+    quote: In the more exposed situations it is generally a stocky or shrubby tree that reaches a height
+      of 2-5 m but in well watered, protected situations it can reach u…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 3 – 6 m by 2 – 5 m May grow to 12 m in wetter, warmer areas and up to 20 m in forests.'
+  spread_max:
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Halleria lucida is a hardy, evergreen, small to medium sized tree with attractive foliage and
+      a graceful drooping habit.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is fast growing, and performs best in well-drained nutrient-rich loam with water provided
+      all year round although it tolerates periods of drought.
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: pza
+    basis: stated
+    quote: It is suitable for use as an informal hedge, and can be planted in a large container.
+  hedge_type:
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: pza
+    basis: stated
+    quote: It is suitable for use as an informal hedge, and can be planted in a large container.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id011
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id011
+  birds:
+  - src: pza
+    basis: stated
+    quote: The nectar-rich flowers attract sunbirds and other nectar-feeding birds that pollinate the
+      flowers.
+  - src: pza
+    basis: stated
+    quote: The fruits are eaten by fruit-eating birds, that then disperse the seeds that are in the jelly-like
+      flesh of the fruits.
+  - src: rh
+    basis: derived
+    quote: When in flower the tree buzzes with life – both birds (especially Sunbirds) and insects are
+      attracted to the copious amounts of nectar.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/60/Plant/Halleria-lucida'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

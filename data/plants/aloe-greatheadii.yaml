@@ -1,0 +1,175 @@
+id: ''
+botanical_name: Aloe greatheadii
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/520/Plant/Aloe-greatheadii
+- https://redlist.sanbi.org/species.php?species=2206-4012
+notes:
+- 'Provinces: Red List used; also listed by other sources: North West (RH); KwaZulu-Natal (RH).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Birds ''Insects'' derived: “Pale-pink to bright-red, attractive flowers are arranged on a branched
+  flowering stem in …”.'
+- Red List assessment date 2018/10/03.
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Aloe greatheadii
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Unknown
+  common_af: Kleinaalwyn/grasaalwyn
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow, Orange, Pink
+  flowering_months: Jun, Jul
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe greatheadii
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_af:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Kleinaalwyn/grasaalwyn'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
+  - src: redlist
+    basis: stated
+    quote: It occurs in rocky outcrops in grasslands, but further north it tends to grow on termitaria.
+      Populations on deep turf soil are also not uncommon.
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: 20 to 30cm'
+  height_max:
+  - *id002
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Pale-pink to bright-red, attractive flowers are arranged on a branched flowering stem in June
+      and July and attract insects and Sunbirds.
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Good nectar plant: It attracts insects and Sunbirds to the garden'
+  - src: rh
+    basis: derived
+    quote: Pale-pink to bright-red, attractive flowers are arranged on a branched flowering stem in June
+      and July and attract insects and Sunbirds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/520/Plant/Aloe-greatheadii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'

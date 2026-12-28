@@ -1,0 +1,232 @@
+id: ''
+botanical_name: Chlorophytum comosum
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/867/Plant/Chlorophytum-comosum
+- https://pza.sanbi.org/chlorophytum-comosum
+- https://redlist.sanbi.org/species.php?species=4117-10
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Drought: RH contradicts itself (RH → High; RH → Low), so RH is set aside for this field.'
+- 'Water needs derived: “Cover with a thin layer of sand and keep moist.”.'
+- 'Height: sources differ (RH ?–0.4 m; PZA ?–1.0 m); widest range used.'
+- 'Spread: sources differ (PZA ?–1.0 m; PZA ?–0.01 m); widest range used.'
+- 'Shape derived: “Perennial evergreen herbs up to 1 m tall and 1 m in diameter from a decumbent (spreading
+  …”.'
+- 'Maintenance derived: “Water regularly and prune back quite severely when it looks scruffy, and it will
+  come bac…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Chlorophytum comosum
+  synonyms: ''
+  family: Agavaceae
+  common_en: spider plant; Hen-and-chickens
+  common_af: hen-en-kuikens; Hen-met-kuikens
+  common_other: iphamba (Zulu); ujejane (Xhosa)
+  plant_type: Groundcover
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Pond edge
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chlorophytum comosum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Agavaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: hen-and-chickens, spider plant (Eng.); hen-en-kuikens (Afr.); iphamba (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Hen-and-chickens; Hen-met-kuikens; iphamba; ujejane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: pza
+    basis: derived
+    quote: Cover with a thin layer of sand and keep moist.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: It grows on a variety of soils (volcanic or sedimentary) derived from sandstone, shale, dolorite
+      or granite.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 40cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Perennial evergreen herbs up to 1 m tall and 1 m in diameter from a decumbent (spreading horizontally
+      at first but then growing upwards) rhizome up to 150 mm l…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Perennial evergreen herbs up to 1 m tall and 1 m in diameter from a decumbent (spreading horizontally
+      at first but then growing upwards) rhizome up to 150 mm l…
+  - &id007
+    src: pza
+    basis: stated
+    quote: Roots fleshy and tapering at both sides (fusiform), succulent, up to 10 mm in diameter.
+  spread_max:
+  - *id006
+  - *id007
+  shape:
+  - src: pza
+    basis: derived
+    quote: Perennial evergreen herbs up to 1 m tall and 1 m in diameter from a decumbent (spreading horizontally
+      at first but then growing upwards) rhizome up to 150 mm l…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Seedlings grow fast and are best planted out as soon as they are big enough to handle.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The small white flowers are rather insignificant and are pollinated by insects.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Water regularly and prune back quite severely when it looks scruffy, and it will come back
+      beautifully.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/867/Plant/Chlorophytum-comosum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

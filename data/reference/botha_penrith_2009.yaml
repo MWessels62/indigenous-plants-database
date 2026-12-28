@@ -233,7 +233,11 @@ genera:
     reviewed: false
     first_mention: Liver Cycads • Encephalartos spp., Cycas revoluta, Macrozamia spp., Zamia spp.
   Zantedeschia:
-    reviewed: false
-    first_mention: • Monstera deliciosa Delicious monster • Zantedeschia aethiopica Arum lily, varkoor
-      (Fig. 9) The plants belonging to this family are ornamental garden or house plants with attractive
-      foliage and flowers.
+    reviewed: true
+    value: Toxic
+    quote: Zantedeschia aethiopica Arum lily, varkoor
+    severity_quote: Swelling and oedema of the oral mucous membranes are often evident and in a severe
+      fatal case extensive mucosal necrosis with acute respiratory distress was reported
+    reviewer_note: Named at species level in the Araceae section (calcium oxalate raphides, 'highly irritant
+      effect on mucous membranes'). The section reports a severe fatal case but also says 'Most animals
+      recover uneventfully'. Toxic under Q04 (a).

@@ -1,0 +1,241 @@
+id: ''
+botanical_name: Pavetta gardeniifolia
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/859/Plant/Pavetta-gardenifolia
+- https://pza.sanbi.org/pavetta-gardeniifolia
+- https://redlist.sanbi.org/genus.php?genus=1446
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Water well in summer.”.'
+- 'Height: sources differ (RH 2.0–4.0 m; PZA ?–4.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The flowers attract a whole host of birds including sunbirds and insects
+  that feast on th…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Pavetta gardeniifolia
+  synonyms: Pavetta gardenifolia
+  family: Rubiaceae
+  common_en: Christmas bride's bush
+  common_af: kersbruidsbos
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: 2.0
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen
+  flower_colour: White, Cream
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Nectar, Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pavetta gardeniifolia
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Pavetta gardenifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rubiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Christmas bride''s bush, Christmas bush, kersbruidsbos (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Christmas bride''s bush; Kersbruidsbos'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Fairly frost-hardy and pest-free, this Pavetta likes a moderate amount of water, sun or even
+      a little shade (in nature, it often grows in the shade of larger t…
+  water:
+  - src: pza
+    basis: derived
+    quote: Water well in summer.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 2 to 4 m'
+  - &id004
+    src: pza
+    basis: stated
+    quote: Usually a deciduous shrub (3 m high x 2 m wide), Pavetta gardeniifolia may occasionally develop
+      into a small tree up to 4 m high.
+  height_max:
+  - *id003
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: Usually a deciduous shrub (3 m high x 2 m wide), Pavetta gardeniifolia may occasionally develop
+      into a small tree up to 4 m high.
+  spread_max:
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: Relatively slow-growing, neat and compact, it seems to prefer a light, well-drained soil enriched
+      with plenty of leaf mould (and then some more) and/or lots of…
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: pza
+    basis: stated
+    quote: Use it in an informal mixed border, a small townhouse garden, or in a natural rock garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: Masses of attractive creamy-white nectar-rich flowers hang from branches of glossy dark green
+      foliage and their sweet fragrance fills the air at Christmas time…
+  - src: rh
+    basis: stated
+    quote: The black fruits that follow are edible and attract fruit eating birds.
+  - src: rh
+    basis: derived
+    quote: The flowers attract a whole host of birds including sunbirds and insects that feast on the
+      nectar.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/859/Plant/Pavetta-gardenifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Pavetta gardeniifolia A.Rich. var. gardeniifolia: Least Concern; Pavetta gardeniifolia
+      A.Rich. var. subtomentosa K.Schum.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

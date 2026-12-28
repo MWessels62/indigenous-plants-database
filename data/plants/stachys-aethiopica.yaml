@@ -1,0 +1,237 @@
+id: ''
+botanical_name: Stachys aethiopica
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/459/Plant/Stachys-aethiopica
+- https://pza.sanbi.org/stachys-aethiopica
+- https://redlist.sanbi.org/species.php?species=1683-1
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “It is water wise, but not fully drought tolerant.”.'
+- 'Height: sources differ (RH 0.25–0.35 m; PZA ?–0.5 m); widest range used.'
+- 'Shape derived: “Stachys aethiopica is a very hardy, evergreen, spreading groundcover with beautiful
+  pale …”.'
+- 'Birds ''Insects'' derived: “They attract a myriad of tiny insects to the garden which provide food
+  for lizards and fr…”.'
+- Red List assessment date 2005/06/30.
+- Does not meet the inclusion rule (decision S05); not added to the Sheet.
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Stachys aethiopica
+  synonyms: ''
+  family: Lamiaceae
+  common_en: wild sage; African Stachys
+  common_af: katpisbossie
+  common_other: Bokhatha (Sotho); likhobe-tsa-balisana (Sso)
+  plant_type: Groundcover, Perennial
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Stachys aethiopica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: African stachys, wild sage (Eng.); katbossie, katpisbossie (Afr.);bokhatha,
+      bolae-ba-litaola, likhobe-tsa-balisana (SSo.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Katpisbossie; African Stachys; Bokhatha'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Habitats include scrubland, grassland, fynbos and coastal forest, at altitudes of 5–2 438 m.
+  - src: pza
+    basis: derived
+    quote: Habitats include scrubland, grassland, fynbos and coastal forest, at altitudes of 5–2 438 m.
+  - src: pza
+    basis: derived
+    quote: Habitats include scrubland, grassland, fynbos and coastal forest, at altitudes of 5–2 438 m.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is water wise, but not fully drought tolerant.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 25 to 35cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: Strongly aromatic, herbaceous, perennial groundcover, sprawling up to 500 mm high and spreading
+      indefinitely.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Stachys aethiopica is a very hardy, evergreen, spreading groundcover with beautiful pale green
+      almost quilted leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Fast growing once established and long lived for an herbaceous perennial.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: stated
+    quote: Plant in sun or semi-shade, in well-drained soil in hanging baskets, along borders or in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: They attract a myriad of tiny insects to the garden which provide food for lizards and frogs.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/459/Plant/Stachys-aethiopica'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: false
+  basis: none
+  evidence: []

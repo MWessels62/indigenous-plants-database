@@ -1,0 +1,202 @@
+id: ''
+botanical_name: Melinis repens
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/473/Plant/Melinis-repens
+- https://pza.sanbi.org/melinis-repens
+- https://redlist.sanbi.org/genus.php?genus=1164
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Melinis repens is a hardy, tufted, weakly perennial grass with greyish green leaves.”.'
+- 'Maintenance derived: “An attractive, yet hardy tufted grass, which requires little maintenance for
+  a showy disp…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- maintenance
+- shape
+values:
+  botanical_name: Melinis repens
+  synonyms: Rhynchelytrum repens
+  family: Poaceae
+  common_en: Natal red top; Natal Redtop
+  common_af: bergrooigras; Natalse Rooipluim
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec
+  flowering_count: 10
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Melinis repens
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Rhynchelytrum repens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Natal red top (Eng.); bergrooigras (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Natalse Rooipluim; Natal Redtop'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Eastern
+      Cape, Northern Cape, Western Cape Biome:Grassland'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Disturbed areas, grassland and bushveld
+  - src: rh
+    basis: derived
+    quote: Disturbed areas, grassland and bushveld
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size up to 40cm
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Melinis repens is a hardy, tufted, weakly perennial grass with greyish green leaves.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds eat the seeds and use the plant for nesting material.
+  - src: pza
+    basis: stated
+    quote: Birds eat the seeds and use the plant for nesting material.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: An attractive, yet hardy tufted grass, which requires little maintenance for a showy display
+      in spring and summer.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/473/Plant/Melinis-repens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Melinis repens (Willd.) Zizka subsp. grandiflora (Hochst.) Zizka: Least Concern;
+      Melinis repens (Willd.) Zizka subsp. repens: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,288 @@
+id: ''
+botanical_name: Diospyros lycioides
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/139/Plant/Diospyros-lycioides
+- https://pza.sanbi.org/diospyros-lycioides
+- https://redlist.sanbi.org/genus.php?genus=3697
+- https://witkoppenwildflower.co.za/diospyros-lycioides-guerkei/
+- https://treesa.org/diospyros-lycioides/
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “For best results in your own garden add lots of compost, mulch and feed with
+  slow-release…”.'
+- 'Height: sources differ (RH 2.0–7.0 m; PZA ?–5.0 m); widest range used.'
+- 'Shape derived: “It is a deciduous to evergreen shrub to medium tree up to 5 m tall with an open crown
+  and…”.'
+- 'Birds ''Insects'' derived: “Its most attractive features are its smooth bark, blue-green leaves, fragrant
+  flowers and…”.'
+- 'Thorns: sources differ (WK → N; TREESA → Y); more cautious value Y used.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (4 taxa).'
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Diospyros lycioides
+  synonyms: ''
+  family: Ebenaceae
+  common_en: monkey plum; Bluebush; star-apple
+  common_af: bloubos; Karoobloubos
+  common_other: Umbulwa (Zulu); Mtloumana (Northern Sotho); Umcafudane (Siswati); Monkga-nku (Sotho);
+    Umcafudane (Swati); Lethanyu (Tswana); Muthala (Venda); Lethanyu (Venda); Umbhongisa (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 7.0
+  spread_min: 2.0
+  spread_max: 4.0
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container, Rockery
+  flower_colour: White, Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diospyros lycioides
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Ebenaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bluebush, star-apple, monkey plum (Eng.); bloubos (Afr.); Muthala (Venda); Lethanyu
+      (Tswana); Monkga-nku (Southern Sotho); Mtloumana (Northern So…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bluebush, star-apple, monkey plum; Karoobloubos; Lethanyu; Umbulwa; Monkga-nku;
+      Mtloumana; Umbhongisa; Umcafudane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
+      Cape, Eastern Cape, Western Cape'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Almost all types of habitat from Bushveld and forest margins to grassland.
+  - src: rh
+    basis: derived
+    quote: Almost all types of habitat from Bushveld and forest margins to grassland.
+  - src: rh
+    basis: derived
+    quote: Almost all types of habitat from Bushveld and forest margins to grassland.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: For best results in your own garden add lots of compost, mulch and feed with slow-release 3:1:5
+      fertilizer and water regularly.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 2 to 7m
+  - &id004
+    src: pza
+    basis: stated
+    quote: It is a deciduous to evergreen shrub to medium tree up to 5 m tall with an open crown and drooping
+      branches.
+  height_max:
+  - *id003
+  - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 2 -4 m ( –7m) by 2 – 4 m Stem and Bark : Single or muti-stemmed.'
+  spread_max:
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: It is a deciduous to evergreen shrub to medium tree up to 5 m tall with an open crown and drooping
+      branches.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The bluebush is a slow to fast-growing plant, depending on the climate.
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id007
+    src: pza
+    basis: stated
+    quote: Use it as a hedge or screening plant.
+  hedge_type:
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Its most attractive features are its smooth bark, blue-green leaves, fragrant flowers and colourful
+      fruits that attract many birds and insects.
+  - src: pza
+    basis: derived
+    quote: Its most attractive features are its smooth bark, blue-green leaves, fragrant flowers and colourful
+      fruits that attract many birds and insects.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  - src: treesa
+    basis: stated
+    quote: Milky sap & thorns are absent.
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden shrub or small tree.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/139/Plant/Diospyros-lycioides'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Diospyros lycioides Desf. subsp. guerkei (Kuntze) De Winter: Least Concern;
+      Diospyros lycioides Desf. subsp. lycioides: Least Concern; Diospyros lycioides Desf. subsp. nitens
+      (Harv. ex Hiern) De Winter: Least Concern; Diospyros lycioides Desf. subsp. sericea (Bernh.) De
+      Winter: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
