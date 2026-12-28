@@ -1,0 +1,66 @@
+# Batch 2: 50 candidate species, DRAFT FOR OWNER REVIEW (2026-12-28).
+# Chosen from Random Harvest's catalogue (every name has a catalogue page),
+# mixed across plant types, favouring well-known Highveld garden plants and
+# the trees recommended in the small-garden articles (decision W18).
+# The inclusion rule (decisions S05-S07) still decides: candidates that are
+# not Gauteng natives (Red List), have no Highveld statement and no
+# PlantZAfrica Zone 4 tag are not added unless the owner keeps them.
+# synonyms: other names to try (Random Harvest often uses older names).
+# redlist: candidate Red List page, to be looked up before fetching.
+batch: batch-02
+species:
+  # Trees (16)
+  - {name: Olea europaea subsp. africana, synonyms: [Olea europaea africana, Olea africana], redlist: null}
+  - {name: Searsia pyroides, synonyms: [Rhus pyroides], redlist: null}
+  - {name: Searsia leptodictya, synonyms: [Rhus leptodictya], redlist: null}
+  - {name: Ziziphus mucronata, synonyms: [], redlist: null}
+  - {name: Erythrina lysistemon, synonyms: [], redlist: null}
+  - {name: Cussonia paniculata, synonyms: [], redlist: null}
+  - {name: Halleria lucida, synonyms: [], redlist: null}
+  - {name: Ehretia rigida, synonyms: [], redlist: null}
+  - {name: Leucosidea sericea, synonyms: [], redlist: null}
+  - {name: Vachellia sieberiana var. woodii, synonyms: [Acacia sieberiana woodii, Acacia sieberiana], redlist: null}
+  - {name: Heteropyxis natalensis, synonyms: [], redlist: null}
+  - {name: Dais cotinifolia, synonyms: [], redlist: null}
+  - {name: Kiggelaria africana, synonyms: [], redlist: null}
+  - {name: Apodytes dimidiata, synonyms: [], redlist: null}
+  - {name: Pittosporum viridiflorum, synonyms: [], redlist: null}
+  - {name: Bolusanthus speciosus, synonyms: [], redlist: null}
+  # Shrubs (11)
+  - {name: Freylinia tropica, synonyms: [], redlist: null}
+  - {name: Polygala myrtifolia, synonyms: [], redlist: null}
+  - {name: Barleria obtusa, synonyms: [], redlist: null}
+  - {name: Grewia occidentalis, synonyms: [], redlist: null}
+  - {name: Euryops pectinatus, synonyms: [], redlist: null}
+  - {name: Rhamnus prinoides, synonyms: [], redlist: null}
+  - {name: Diospyros lycioides, synonyms: [], redlist: null}
+  - {name: Gardenia thunbergia, synonyms: [], redlist: null}
+  - {name: Burchellia bubalina, synonyms: [], redlist: null}
+  - {name: Salvia africana-lutea, synonyms: [Salvia africana lutea], redlist: null}
+  - {name: Pavetta gardeniifolia, synonyms: [Pavetta gardenifolia], redlist: null}
+  # Groundcovers and perennials (10)
+  - {name: Gazania krebsiana, synonyms: [], redlist: null}
+  - {name: Scabiosa columbaria, synonyms: [Scabiosa columbaria Blue, Scabiosa columbaria Pink], redlist: null}
+  - {name: Chlorophytum comosum, synonyms: [], redlist: null}
+  - {name: Pelargonium sidoides, synonyms: [], redlist: null}
+  - {name: Geranium incanum, synonyms: [], redlist: null}
+  - {name: Dymondia margaretae, synonyms: [], redlist: null}
+  - {name: Felicia amelloides, synonyms: [], redlist: null}
+  - {name: Stachys aethiopica, synonyms: [], redlist: null}
+  - {name: Aloe greatheadii, synonyms: [], redlist: null}
+  - {name: Delosperma cooperi, synonyms: [], redlist: null}
+  # Grasses (5)
+  - {name: Melinis repens, synonyms: [Rhynchelytrum repens], redlist: null}
+  - {name: Aristida junciformis, synonyms: [], redlist: null}
+  - {name: Hyparrhenia hirta, synonyms: [], redlist: null}
+  - {name: Eragrostis gummiflua, synonyms: [], redlist: null}
+  - {name: Setaria megaphylla, synonyms: [], redlist: null}
+  # Bulbs (8)
+  - {name: Agapanthus campanulatus, synonyms: [], redlist: null}
+  - {name: Agapanthus inapertus, synonyms: [], redlist: null}
+  - {name: Crinum macowanii, synonyms: [], redlist: null}
+  - {name: Scadoxus puniceus, synonyms: [Haemanthus puniceus], redlist: null}
+  - {name: Zantedeschia aethiopica, synonyms: [], redlist: null}
+  - {name: Kniphofia praecox, synonyms: [], redlist: null}
+  - {name: Gladiolus dalenii, synonyms: [], redlist: null}
+  - {name: Hypoxis hemerocallidea, synonyms: [], redlist: null}

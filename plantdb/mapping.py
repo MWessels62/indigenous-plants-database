@@ -571,9 +571,13 @@ class Builder:
                         found.append(biome)
                         ev.append(Evidence(src, "derived", _short(s)))
         order = [b for b in schema.LOOKUPS["biome"] if b in found]
-        self.set("biomes", _join(order) if order else U, *ev,
-                 note="" if not found or ev[0].src == "redlist" else
-                 "Biomes derived from habitat wording.")
+        derived = [b for b, e in zip(found, ev) if e.basis == "derived"] if len(found) == len(ev) else []
+        note = ""
+        if any(e.basis == "derived" for e in ev):
+            note = ("Biomes derived from habitat wording." if all(e.basis == "derived" for e in ev)
+                    else "Biomes partly derived from habitat wording"
+                         + (f" ({', '.join(derived)})." if derived else "."))
+        self.set("biomes", _join(order) if order else U, *ev, note=note)
 
     def _highveld(self):
         uses = self.rh_attr.get("Garden Uses", [])
