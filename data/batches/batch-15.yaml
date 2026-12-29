@@ -1,0 +1,52 @@
+# Batch 15: 45 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Part of the full list of Random Harvest catalogue species not yet in the Sheet
+# (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
+# Lowveld species come last. Suitability and native status are checked at fetch
+# time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+batch: batch-15
+species:
+  - {name: Phyllanthus reticulatus, synonyms: [], redlist: null}
+  - {name: Plectroniella armata, synonyms: [], redlist: null}
+  - {name: Psychotria capensis, synonyms: [], redlist: null}
+  - {name: Psydrax obovata, synonyms: [], redlist: null}
+  - {name: Pterocarpus rotundifolius, synonyms: [], redlist: null}
+  - {name: Rauvolfia caffra, synonyms: [], redlist: null}
+  - {name: Rothmannia globosa, synonyms: [], redlist: null}
+  - {name: Ruspolia hypocrateriformis, synonyms: [], redlist: null}
+  - {name: Sansevieria hyacinthoides, synonyms: [], redlist: null}
+  - {name: Sansevieria pearsonii, synonyms: [], redlist: null}
+  - {name: Schrebera alata, synonyms: [], redlist: null}
+  - {name: Sclerochiton apiculatus, synonyms: [], redlist: null}
+  - {name: Sclerochiton kirkii, synonyms: [], redlist: null}
+  - {name: Sclerochiton odoratissimus, synonyms: [], redlist: null}
+  - {name: Senegalia brevispica, synonyms: [Acacia brevispica], redlist: null}
+  - {name: Senegalia schweinfurthii, synonyms: [Acacia schweinfurthii], redlist: null}
+  - {name: Senna petersiana, synonyms: [], redlist: null}
+  - {name: Sesamothamnus lugardii, synonyms: [], redlist: null}
+  - {name: Sideroxylon inerme, synonyms: [], redlist: null}
+  - {name: Spirostachys africana, synonyms: [], redlist: null}
+  - {name: Stenoglottis longifolia, synonyms: [], redlist: null}
+  - {name: Sterculia murex, synonyms: [], redlist: null}
+  - {name: Strelitzia nicolai, synonyms: [], redlist: null}
+  - {name: Streptocarpus formosus, synonyms: [], redlist: null}
+  - {name: Strophanthus speciosus, synonyms: [], redlist: null}
+  - {name: Strychnos madagascariensis, synonyms: [], redlist: null}
+  - {name: Syzygium gerrardii, synonyms: [], redlist: null}
+  - {name: Syzygium guineense, synonyms: [], redlist: null}
+  - {name: Syzygium pondoense, synonyms: [], redlist: null}
+  - {name: Tabernaemontana elegans, synonyms: [], redlist: null}
+  - {name: Teclea gerrardii, synonyms: [], redlist: null}
+  - {name: Teclea natalensis, synonyms: [], redlist: null}
+  - {name: Terminalia phanerophlebia, synonyms: [], redlist: null}
+  - {name: Terminalia sericea, synonyms: [], redlist: null}
+  - {name: Thespesia acutiloba, synonyms: [], redlist: null}
+  - {name: Thunbergia neglecta, synonyms: [], redlist: null}
+  - {name: Tinnea barbata, synonyms: [], redlist: null}
+  - {name: Tinnea rhodesiana, synonyms: [], redlist: null}
+  - {name: Trichilia dregeana, synonyms: [], redlist: null}
+  - {name: Turraea floribunda, synonyms: [], redlist: null}
+  - {name: Vallisneria spiralis, synonyms: [], redlist: null}
+  - {name: Volkameria glabra, synonyms: [], redlist: null}
+  - {name: Warburgia salutaris, synonyms: [], redlist: null}
+  - {name: Wrightia natalensis, synonyms: [], redlist: null}
+  - {name: Xylotheca kraussiana, synonyms: [], redlist: null}

@@ -1,0 +1,57 @@
+# Batch 6: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Part of the full list of Random Harvest catalogue species not yet in the Sheet
+# (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
+# Lowveld species come last. Suitability and native status are checked at fetch
+# time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+batch: batch-06
+species:
+  - {name: Acokanthera oppositifolia, synonyms: [], redlist: null}
+  - {name: Acokanthera rotundata, synonyms: [], redlist: null}
+  - {name: Aeollanthus parvifolius, synonyms: [], redlist: null}
+  - {name: Afrocanthium gilfillanii, synonyms: [], redlist: null}
+  - {name: Afrocanthium inerme, synonyms: [], redlist: null}
+  - {name: Afrocanthium mundianum, synonyms: [], redlist: null}
+  - {name: Afrocarpus elongatus, synonyms: [], redlist: null}
+  - {name: Agapanthus caulescens, synonyms: [], redlist: null}
+  - {name: Agathosma ovata, synonyms: [], redlist: null}
+  - {name: Albuca nelsonii, synonyms: [], redlist: null}
+  - {name: Albuca shawii, synonyms: [], redlist: null}
+  - {name: Allophylus dregeanus, synonyms: [], redlist: null}
+  - {name: Alloteropsis semialata, synonyms: [], redlist: null}
+  - {name: Aloe africana, synonyms: [], redlist: null}
+  - {name: Aloe angelica, synonyms: [], redlist: null}
+  - {name: Aloe boylei, synonyms: [], redlist: null}
+  - {name: Aloe brevifolia, synonyms: [], redlist: null}
+  - {name: Aloe burgersfortensis, synonyms: [], redlist: null}
+  - {name: Aloe castanea, synonyms: [], redlist: null}
+  - {name: Aloe chabaudii, synonyms: [], redlist: null}
+  - {name: Aloe cryptopoda, synonyms: [Aloe cryptopoda wickensii], redlist: null}
+  - {name: Aloe dyeri, synonyms: [], redlist: null}
+  - {name: Aloe fosteri, synonyms: [], redlist: null}
+  - {name: Aloe gariepensis, synonyms: [], redlist: null}
+  - {name: Aloe globuligemma, synonyms: [], redlist: null}
+  - {name: Aloe hardyi, synonyms: [], redlist: null}
+  - {name: Aloe maculata, synonyms: [], redlist: null}
+  - {name: Aloe parvibracteata, synonyms: [], redlist: null}
+  - {name: Aloe petricola, synonyms: [], redlist: null}
+  - {name: Aloe petrophila, synonyms: [], redlist: null}
+  - {name: Aloe reitzii, synonyms: [], redlist: null}
+  - {name: Aloe rupestris, synonyms: [], redlist: null}
+  - {name: Aloe suprafoliata, synonyms: [], redlist: null}
+  - {name: Aloe verecunda, synonyms: [], redlist: null}
+  - {name: Aloe vogtsii, synonyms: [], redlist: null}
+  - {name: Aloiampelos ciliaris, synonyms: [Aloe ciliaris], redlist: null}
+  - {name: Aloiampelos tenuior, synonyms: [Aloe tenuior], redlist: null}
+  - {name: Amaryllis belladonna, synonyms: [], redlist: null}
+  - {name: Anacampseros rufescens, synonyms: [], redlist: null}
+  - {name: Anastrabe integerrima, synonyms: [], redlist: null}
+  - {name: Anchusa capensis, synonyms: [], redlist: null}
+  - {name: Andrachne ovalis, synonyms: [], redlist: null}
+  - {name: Andropogon appendiculatus, synonyms: [], redlist: null}
+  - {name: Andropogon huillensis, synonyms: [], redlist: null}
+  - {name: Andropogon schirensis, synonyms: [], redlist: null}
+  - {name: Anthericum saundersiae, synonyms: [], redlist: null}
+  - {name: Aponogeton distachyos, synonyms: [], redlist: null}
+  - {name: Aptenia cordifolia, synonyms: [], redlist: null}
+  - {name: Arctotheca calendula, synonyms: [], redlist: null}
+  - {name: Arctotis arctoides, synonyms: [], redlist: null}

@@ -1,0 +1,57 @@
+# Batch 7: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Part of the full list of Random Harvest catalogue species not yet in the Sheet
+# (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
+# Lowveld species come last. Suitability and native status are checked at fetch
+# time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+batch: batch-07
+species:
+  - {name: Argyrolobium tomentosum, synonyms: [], redlist: null}
+  - {name: Aristea ecklonii, synonyms: [], redlist: null}
+  - {name: Aristida congesta, synonyms: [Aristida congesta congesta], redlist: null}
+  - {name: Ascolepis capensis, synonyms: [], redlist: null}
+  - {name: Asparagus asparagoides, synonyms: [], redlist: null}
+  - {name: Asparagus laricinus, synonyms: [], redlist: null}
+  - {name: Asparagus plumosus, synonyms: [], redlist: null}
+  - {name: Asparagus transvaalensis, synonyms: [], redlist: null}
+  - {name: Asparagus virgatus, synonyms: [], redlist: null}
+  - {name: Aspilia mossambicensis, synonyms: [], redlist: null}
+  - {name: Babiana hypogea, synonyms: [], redlist: null}
+  - {name: Barleria elegans, synonyms: [], redlist: null}
+  - {name: Barleria greenii, synonyms: [], redlist: null}
+  - {name: Barleria pretoriensis, synonyms: [], redlist: null}
+  - {name: Barleria repens, synonyms: [], redlist: null}
+  - {name: Barleria rotundifolia, synonyms: [], redlist: null}
+  - {name: Bauhinia bowkeri, synonyms: [], redlist: null}
+  - {name: Bauhinia petersiana, synonyms: [], redlist: null}
+  - {name: Bauhinia tomentosa, synonyms: [], redlist: null}
+  - {name: Begonia dregei, synonyms: [], redlist: null}
+  - {name: Begonia homonyma, synonyms: [], redlist: null}
+  - {name: Begonia sutherlandii, synonyms: [Begonia sutherlandii sutherlandii], redlist: null}
+  - {name: Bersama lucens, synonyms: [], redlist: null}
+  - {name: Berula erecta, synonyms: [], redlist: null}
+  - {name: Bowiea volubilis, synonyms: [], redlist: null}
+  - {name: Bowkeria cymosa, synonyms: [], redlist: null}
+  - {name: Buddleja glomerata, synonyms: [], redlist: null}
+  - {name: Bulbine abyssinica, synonyms: [], redlist: null}
+  - {name: Bulbine inflata, synonyms: [], redlist: null}
+  - {name: Bulbine natalensis, synonyms: [], redlist: null}
+  - {name: Buxus macowanii, synonyms: [], redlist: null}
+  - {name: Canthium ciliatum, synonyms: [], redlist: null}
+  - {name: Carissa edulis, synonyms: [], redlist: null}
+  - {name: Carpobrotus muirii, synonyms: [], redlist: null}
+  - {name: Catha edulis, synonyms: [], redlist: null}
+  - {name: Cephalaria zeyheriana, synonyms: [], redlist: null}
+  - {name: Chaetacanthus setiger, synonyms: [], redlist: null}
+  - {name: Chasmanthe floribunda, synonyms: [], redlist: null}
+  - {name: Chionanthus foveolatus, synonyms: [], redlist: null}
+  - {name: Chironia laxa, synonyms: [], redlist: null}
+  - {name: Chironia linoides, synonyms: [], redlist: null}
+  - {name: Chironia palustris, synonyms: [], redlist: null}
+  - {name: Chloris gayana, synonyms: [], redlist: null}
+  - {name: Chlorophytum bowkeri, synonyms: [], redlist: null}
+  - {name: Chlorophytum krookianum, synonyms: [], redlist: null}
+  - {name: Chlorophytum modestum, synonyms: [], redlist: null}
+  - {name: Cineraria saxifraga, synonyms: [], redlist: null}
+  - {name: Clausena anisata, synonyms: [], redlist: null}
+  - {name: Clematopsis scabiosifolia, synonyms: [], redlist: null}
+  - {name: Cleretum bellidiforme, synonyms: [], redlist: null}

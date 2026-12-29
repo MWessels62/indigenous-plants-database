@@ -1,0 +1,57 @@
+# Batch 13: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Part of the full list of Random Harvest catalogue species not yet in the Sheet
+# (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
+# Lowveld species come last. Suitability and native status are checked at fetch
+# time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+batch: batch-13
+species:
+  - {name: Vepris lanceolata, synonyms: [], redlist: null}
+  - {name: Vigna vexillata, synonyms: [], redlist: null}
+  - {name: Virgilia oroboides, synonyms: [], redlist: null}
+  - {name: Wahlenbergia rivularis, synonyms: [], redlist: null}
+  - {name: Watsonia angusta, synonyms: [], redlist: null}
+  - {name: Watsonia borbonica, synonyms: [], redlist: null}
+  - {name: Watsonia pillansii, synonyms: [], redlist: null}
+  - {name: Xerophyta viscosa, synonyms: [], redlist: null}
+  - {name: Zaluzianskya katharinae, synonyms: [], redlist: null}
+  - {name: Zantedeschia pentlandii, synonyms: [], redlist: null}
+  - {name: Zantedeschia rehmannii, synonyms: [], redlist: null}
+  - {name: Ziziphus rivularis, synonyms: [], redlist: null}
+  - {name: Adansonia digitata, synonyms: [], redlist: null}
+  - {name: Adenia digitata, synonyms: [], redlist: null}
+  - {name: Adenium multiflorum, synonyms: [Adenium multiflora], redlist: null}
+  - {name: Albizia adianthifolia, synonyms: [], redlist: null}
+  - {name: Albizia versicolor, synonyms: [], redlist: null}
+  - {name: Allophylus natalensis, synonyms: [], redlist: null}
+  - {name: Azanza garckeana, synonyms: [], redlist: null}
+  - {name: Baphia racemosa, synonyms: [], redlist: null}
+  - {name: Barleria prionitis, synonyms: [Barleria prionitis delagoense], redlist: null}
+  - {name: Boscia albitrunca, synonyms: [], redlist: null}
+  - {name: Brachylaena discolor, synonyms: [], redlist: null}
+  - {name: Buxus natalensis, synonyms: [], redlist: null}
+  - {name: Catophractes alexandri, synonyms: [], redlist: null}
+  - {name: Celtis mildbraedii, synonyms: [], redlist: null}
+  - {name: Chionanthus peglerae, synonyms: [], redlist: null}
+  - {name: Clivia gardenii, synonyms: [], redlist: null}
+  - {name: Clivia nobilis, synonyms: [], redlist: null}
+  - {name: Clivia robusta, synonyms: [], redlist: null}
+  - {name: Coddia rudis, synonyms: [], redlist: null}
+  - {name: Coffea racemosa, synonyms: [], redlist: null}
+  - {name: Combretum bracteosum, synonyms: [], redlist: null}
+  - {name: Combretum imberbe, synonyms: [], redlist: null}
+  - {name: Combretum mossambicensis, synonyms: [], redlist: null}
+  - {name: Commiphora harveyi, synonyms: [], redlist: null}
+  - {name: Commiphora mollis, synonyms: [], redlist: null}
+  - {name: Commiphora neglecta, synonyms: [], redlist: null}
+  - {name: Commiphora pyracanthoides, synonyms: [], redlist: null}
+  - {name: Commiphora woodii, synonyms: [], redlist: null}
+  - {name: Cordia caffra, synonyms: [], redlist: null}
+  - {name: Craibia zimmermannii, synonyms: [], redlist: null}
+  - {name: Crossandra greenstockii, synonyms: [], redlist: null}
+  - {name: Croton sylvaticus, synonyms: [], redlist: null}
+  - {name: Cryptocarya latifolia, synonyms: [], redlist: null}
+  - {name: Cryptocarya transvaalensis, synonyms: [], redlist: null}
+  - {name: Cryptocarya woodii, synonyms: [], redlist: null}
+  - {name: Cussonia sphaerocephala, synonyms: [], redlist: null}
+  - {name: Cussonia thyrsiflora, synonyms: [], redlist: null}
+  - {name: Cussonia zuluensis, synonyms: [], redlist: null}

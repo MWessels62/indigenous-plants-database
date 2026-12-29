@@ -1,0 +1,57 @@
+# Batch 9: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Part of the full list of Random Harvest catalogue species not yet in the Sheet
+# (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
+# Lowveld species come last. Suitability and native status are checked at fetch
+# time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+batch: batch-09
+species:
+  - {name: Elionurus muticus, synonyms: [], redlist: null}
+  - {name: Eragrostis capensis, synonyms: [], redlist: null}
+  - {name: Eragrostis racemosa, synonyms: [], redlist: null}
+  - {name: Erythrina humeana, synonyms: [], redlist: null}
+  - {name: Erythrina zeyheri, synonyms: [], redlist: null}
+  - {name: Erythrophysa transvaalensis, synonyms: [], redlist: null}
+  - {name: Euclea natalensis, synonyms: [], redlist: null}
+  - {name: Eucomis vandermerwii, synonyms: [], redlist: null}
+  - {name: Eucomis zambeziaca, synonyms: [], redlist: null}
+  - {name: Eumorphia prostrata, synonyms: [], redlist: null}
+  - {name: Euphorbia clavarioides, synonyms: [], redlist: null}
+  - {name: Euphorbia ingens, synonyms: [], redlist: null}
+  - {name: Euphorbia lydenburgensis, synonyms: [], redlist: null}
+  - {name: Euphorbia mauritanica, synonyms: [], redlist: null}
+  - {name: Euphorbia pulvinata, synonyms: [], redlist: null}
+  - {name: Euphorbia restricta, synonyms: [], redlist: null}
+  - {name: Euryops tysonii, synonyms: [], redlist: null}
+  - {name: Faucaria tuberculosa, synonyms: [], redlist: null}
+  - {name: Felicia bergeriana, synonyms: [], redlist: null}
+  - {name: Felicia erigeroides, synonyms: [], redlist: null}
+  - {name: Felicia filifolia, synonyms: [], redlist: null}
+  - {name: Ficus abutilifolia, synonyms: [], redlist: null}
+  - {name: Ficus burkei, synonyms: [], redlist: null}
+  - {name: Ficus sur, synonyms: [], redlist: null}
+  - {name: Fingerhutia africana, synonyms: [], redlist: null}
+  - {name: Flueggea virosa, synonyms: [], redlist: null}
+  - {name: Freesia grandiflora, synonyms: [], redlist: null}
+  - {name: Freylinia visseri, synonyms: [], redlist: null}
+  - {name: Gazania rigens, synonyms: [Gazania rigens uniflora], redlist: null}
+  - {name: Geranium caffrum, synonyms: [], redlist: null}
+  - {name: Gibbaeum petrense, synonyms: [], redlist: null}
+  - {name: Gladiolus crassifolius, synonyms: [], redlist: null}
+  - {name: Gladiolus ochroleucus, synonyms: [], redlist: null}
+  - {name: Gloriosa superba, synonyms: [], redlist: null}
+  - {name: Glottiphyllum cruciatum, synonyms: [], redlist: null}
+  - {name: Gomphocarpus fruticosus, synonyms: [], redlist: null}
+  - {name: Gomphocarpus physocarpus, synonyms: [], redlist: null}
+  - {name: Greyia radlkoferi, synonyms: [], redlist: null}
+  - {name: Gymnosporia harveyana, synonyms: [], redlist: null}
+  - {name: Halleria elliptica, synonyms: [], redlist: null}
+  - {name: Helichrysum argyrophyllum, synonyms: [], redlist: null}
+  - {name: Helichrysum crispum, synonyms: [], redlist: null}
+  - {name: Helichrysum splendidum, synonyms: [], redlist: null}
+  - {name: Hereroa acuminata, synonyms: [], redlist: null}
+  - {name: Hermannia saccifera, synonyms: [], redlist: null}
+  - {name: Heteropyxis canescens, synonyms: [], redlist: null}
+  - {name: Hibiscus pedunculatus, synonyms: [], redlist: null}
+  - {name: Hyparrhenia tamba, synonyms: [], redlist: null}
+  - {name: Hypericum revolutum, synonyms: [], redlist: null}
+  - {name: Hypoxis rigidula, synonyms: [], redlist: null}

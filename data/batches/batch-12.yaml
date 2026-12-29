@@ -1,0 +1,57 @@
+# Batch 12: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Part of the full list of Random Harvest catalogue species not yet in the Sheet
+# (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
+# Lowveld species come last. Suitability and native status are checked at fetch
+# time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+batch: batch-12
+species:
+  - {name: Scabiosa africana, synonyms: [], redlist: null}
+  - {name: Schizocarpus nervosus, synonyms: [], redlist: null}
+  - {name: Schoenoplectus corymbosus, synonyms: [], redlist: null}
+  - {name: Schotia afra, synonyms: [], redlist: null}
+  - {name: Sclerocarya birrea, synonyms: [], redlist: null}
+  - {name: Sclerochiton harveyanus, synonyms: [], redlist: null}
+  - {name: Scolopia mundii, synonyms: [], redlist: null}
+  - {name: Scutia myrtina, synonyms: [], redlist: null}
+  - {name: Searsia burchellii, synonyms: [], redlist: null}
+  - {name: Searsia gerrardii, synonyms: [], redlist: null}
+  - {name: Searsia nebulosa, synonyms: [], redlist: null}
+  - {name: Searsia pentherii, synonyms: [], redlist: null}
+  - {name: Seemanaralia gerrardii, synonyms: [], redlist: null}
+  - {name: Selago glomerata, synonyms: [], redlist: null}
+  - {name: Senecio barbetonicus, synonyms: [], redlist: null}
+  - {name: Senecio rhomboideus, synonyms: [], redlist: null}
+  - {name: Senecio serpens, synonyms: [], redlist: null}
+  - {name: Senecio speciosus, synonyms: [], redlist: null}
+  - {name: Senecio vitalis, synonyms: [], redlist: null}
+  - {name: Senegalia ataxacantha, synonyms: [Acacia ataxacantha], redlist: null}
+  - {name: Senegalia hereroensis, synonyms: [Acacia hereroensis], redlist: null}
+  - {name: Senegalia mellifera, synonyms: [Acacia mellifera], redlist: null}
+  - {name: Senegalia nigrescens, synonyms: [Acacia nigrescens], redlist: null}
+  - {name: Senegalia polyacantha, synonyms: [Acacia polyacantha], redlist: null}
+  - {name: Silene bellidioides, synonyms: [], redlist: null}
+  - {name: Sparmannia africana, synonyms: [], redlist: null}
+  - {name: Sporobolus stapfianus, synonyms: [], redlist: null}
+  - {name: Stapelia leendertziae, synonyms: [], redlist: null}
+  - {name: Steganotaenia araliacea, synonyms: [], redlist: null}
+  - {name: Stipa dregeana, synonyms: [], redlist: null}
+  - {name: Strelitzia juncea, synonyms: [], redlist: null}
+  - {name: Syncolostemon densiflorus, synonyms: [], redlist: null}
+  - {name: Syzygium cordatum, synonyms: [], redlist: null}
+  - {name: Talbotia elegans, synonyms: [], redlist: null}
+  - {name: Thorncroftia succulenta, synonyms: [], redlist: null}
+  - {name: Thunbergia atriplicifolia, synonyms: [], redlist: null}
+  - {name: Thunbergia natalensis, synonyms: [], redlist: null}
+  - {name: Trichocladus ellipticus, synonyms: [Trichocladus ellipticus ellipticus], redlist: null}
+  - {name: Tricholaena monachne, synonyms: [], redlist: null}
+  - {name: Trimeria grandifolia, synonyms: [], redlist: null}
+  - {name: Tulbaghia simmleri, synonyms: [], redlist: null}
+  - {name: Typha capensis, synonyms: [], redlist: null}
+  - {name: Vachellia davyi, synonyms: [Acacia davyi], redlist: null}
+  - {name: Vachellia erioloba, synonyms: [Acacia erioloba], redlist: null}
+  - {name: Vachellia gerrardii, synonyms: [Acacia gerrardii], redlist: null}
+  - {name: Vachellia grandicornuta, synonyms: [Acacia grandicornuta], redlist: null}
+  - {name: Vachellia hebeclada, synonyms: [Acacia hebeclada], redlist: null}
+  - {name: Vachellia luederitzii, synonyms: [Acacia luederitzii], redlist: null}
+  - {name: Vachellia nilotica, synonyms: [Acacia nilotica], redlist: null}
+  - {name: Vachellia rehmanniana, synonyms: [Acacia rehmanniana], redlist: null}

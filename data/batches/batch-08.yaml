@@ -1,0 +1,57 @@
+# Batch 8: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Part of the full list of Random Harvest catalogue species not yet in the Sheet
+# (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
+# Lowveld species come last. Suitability and native status are checked at fetch
+# time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+batch: batch-08
+species:
+  - {name: Coleus livingstonei, synonyms: [], redlist: null}
+  - {name: Coleus madagascariensis, synonyms: [Coleus madagascariensis aliciae], redlist: null}
+  - {name: Combretum hereroense, synonyms: [], redlist: null}
+  - {name: Cotula sericea, synonyms: [], redlist: null}
+  - {name: Cotyledon barbeyi, synonyms: [], redlist: null}
+  - {name: Cotyledon velutina, synonyms: [], redlist: null}
+  - {name: Crassula capitella, synonyms: [], redlist: null}
+  - {name: Crassula expansa, synonyms: [], redlist: null}
+  - {name: Crassula falcata, synonyms: [], redlist: null}
+  - {name: Crassula lanuginosa, synonyms: [], redlist: null}
+  - {name: Crassula pellucida, synonyms: [Crassula pellucida marginalis], redlist: null}
+  - {name: Crassula spathulata, synonyms: [], redlist: null}
+  - {name: Crassula swaziensis, synonyms: [], redlist: null}
+  - {name: Crassula tetragona, synonyms: [], redlist: null}
+  - {name: Crinum buphanoides, synonyms: [], redlist: null}
+  - {name: Crinum campanulatum, synonyms: [], redlist: null}
+  - {name: Crinum graminicola, synonyms: [], redlist: null}
+  - {name: Crinum moorei, synonyms: [], redlist: null}
+  - {name: Cunonia capensis, synonyms: [], redlist: null}
+  - {name: Curio rowleyanus, synonyms: [], redlist: null}
+  - {name: Curtisia dentata, synonyms: [], redlist: null}
+  - {name: Cyperus albostriatus, synonyms: [], redlist: null}
+  - {name: Cyperus alternifolius, synonyms: [], redlist: null}
+  - {name: Cyperus laevigatus, synonyms: [], redlist: null}
+  - {name: Cyrtanthus breviflorus, synonyms: [], redlist: null}
+  - {name: Cyrtanthus mackenii, synonyms: [], redlist: null}
+  - {name: Delosperma echinatum, synonyms: [], redlist: null}
+  - {name: Delosperma lavisiae, synonyms: [], redlist: null}
+  - {name: Delosperma lydenbergense, synonyms: [], redlist: null}
+  - {name: Delosperma scabripes, synonyms: [], redlist: null}
+  - {name: Delosperma versicolor, synonyms: [], redlist: null}
+  - {name: Dianthus basuticus, synonyms: [], redlist: null}
+  - {name: Dianthus mooiensis, synonyms: [], redlist: null}
+  - {name: Dianthus namaensis, synonyms: [], redlist: null}
+  - {name: Diascia integerrima, synonyms: [], redlist: null}
+  - {name: Dichrostachys cinerea, synonyms: [], redlist: null}
+  - {name: Dicliptera clinopodia, synonyms: [], redlist: null}
+  - {name: Dioscorea dregeana, synonyms: [], redlist: null}
+  - {name: Diospyros austro-africana, synonyms: [Diospyros austro africana], redlist: null}
+  - {name: Dissotis princeps, synonyms: [], redlist: null}
+  - {name: Dombeya tiliacea, synonyms: [], redlist: null}
+  - {name: Dovyalis lucida, synonyms: [], redlist: null}
+  - {name: Dovyalis rhamnoides, synonyms: [], redlist: null}
+  - {name: Dovyalis zeyheri, synonyms: [], redlist: null}
+  - {name: Drosanthemum hispidum, synonyms: [], redlist: null}
+  - {name: Duvernoia aconitiflora, synonyms: [], redlist: null}
+  - {name: Dyschoriste nova, synonyms: [], redlist: null}
+  - {name: Dyschoriste thunbergiiflora, synonyms: [], redlist: null}
+  - {name: Elegia capensis, synonyms: [], redlist: null}
+  - {name: Elegia tectorum, synonyms: [Chondropetalum tectorum], redlist: null}
