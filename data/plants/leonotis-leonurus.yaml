@@ -1,7 +1,7 @@
 id: P0012
 botanical_name: Leonotis leonurus
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus
 - https://pza.sanbi.org/leonotis-leonurus
@@ -46,7 +46,7 @@ values:
   garden_height_max: Unknown
   height_min: 2.0
   height_max: 3.0
-  spread_min: 2.0
+  spread_min: 1.5
   spread_max: 2.0
   shape: Unknown
   growth_rate: Fast
@@ -209,7 +209,7 @@ evidence:
   - src: pza
     basis: stated
     quote: Smaller species such as Leonotis ocymifolia are useful for smaller gardens or containers where
-      L.
+      L. leonurus becomes to too tall.
   flower_colour:
   - src: pza
     basis: stated
@@ -229,9 +229,10 @@ evidence:
   - &id010
     src: pza
     basis: stated
-    quote: The seeds, or nutlets in botanical terminology, have an oblique surface at the top that is
+    quote: 'The seeds, or nutlets in botanical terminology, have an oblique surface at the top that is
       covered by special oil glands that attract ants, which carry off the seeds and in so doing, disperse
-      them (Iwarsson, pers.comm.)…
+      them (Iwarsson, pers.comm.) The Bush Bronze butterfly ( Cacyreus lingeus Fam: Lycenidae) uses this
+      plant as one of its larval food plants.'
   - &id011
     src: rh
     basis: mapped
@@ -270,8 +271,8 @@ evidence:
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus'
   - src: pza
     basis: stated
-    quote: albiflora Benth, and is still widely cultivated today as an attractive alternative to the orange
-      flowered form.
+    quote: The white flowered from was described as Leonotis leonurus var. albiflora Benth, and is still
+      widely cultivated today as an attractive alternative to the orang…
   conservation:
   - src: redlist
     basis: stated

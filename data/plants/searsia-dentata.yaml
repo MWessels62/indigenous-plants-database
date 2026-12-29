@@ -1,0 +1,248 @@
+id: P0116
+botanical_name: Searsia dentata
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1679/Plant/Searsia-dentata
+- https://pza.sanbi.org/searsia-dentata
+- https://redlist.sanbi.org/species.php?species=5522-29
+notes:
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Young plants need lots of water but once they are established, they do not need
+  much.”.'
+- 'Height: sources differ (RH 1.0–5.0 m; PZA ?–6.0 m); widest range used.'
+- 'Shape derived: “Searsia dentata is a very hardy, deciduous, scrambling shrub or small tree that is
+  extrem…”.'
+- 'Growth rate: RH contradicts itself (RH → Fast; RH → Medium), so RH is set aside for this field.'
+- 'Birds ''Insects'' derived: “The nana berry makes an interesting focal point in the garden; the flowers
+  attract butter…”.'
+- Red List assessment date 2018/11/06.
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Searsia dentata
+  synonyms: Rhus dentata
+  family: Anacardiaceae
+  common_en: nana-berry
+  common_af: nanabessie
+  common_other: inhlokoshiyane (Zulu); umhlalamvubu (Zulu); Umkungu (Ndebele); Lebelebele (Sotho); inhlangushane
+    (Sotho); inKlolo (Xhosa); intlokotshane-yedobo (Xhosa); intlokotshane (Xhosa); incakotshi (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Informal
+  garden_uses: Screen, Container, Rockery
+  flower_colour: Cream, Yellow, Green
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia dentata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Rhus dentata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Anacardiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: nana-berry ( Eng. ); nanabessie (Afr.); inKlolo (Xhosa); Lebelebele (Sotho);
+      Umkungu (Ndebele)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Nana-berry; Nanabessie; inhlangushane; intlokotshane-yedobo, intlokotshane,
+      incakotshi; inhlokoshiyane, umhlalamvubu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Forest, Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Young plants need lots of water but once they are established, they do not need much.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 5m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Searsia dentata is a deciduous shrub to small tree up to 6 m high, with a smooth, greyish brown
+      bark.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Searsia dentata is a very hardy, deciduous, scrambling shrub or small tree that is extremely
+      drought resistant.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Searsia dentata grows rapidly, up to 0.5 m a year.
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: pza
+    basis: stated
+    quote: It can be used as a hedge plant and forms akes a very strong barrier if planted closely.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds eat the ripe fruits.
+  - src: pza
+    basis: derived
+    quote: The nana berry makes an interesting focal point in the garden; the flowers attract butterflies
+      and the attractive fruit brings a host of birds and insects to v…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1679/Plant/Searsia-dentata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

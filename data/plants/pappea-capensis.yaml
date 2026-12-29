@@ -1,0 +1,264 @@
+id: P0110
+botanical_name: Pappea capensis
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/79/Plant/Pappea-capensis
+- https://pza.sanbi.org/pappea-capensis
+- https://redlist.sanbi.org/species.php?species=3842-1
+- https://witkoppenwildflower.co.za/pappea-capensis/
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 3.0–7.0 m; PZA 2.0–8.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The jacket plum has also been recorded as the larval food plant to the
+  caterpillars of th…”.'
+- Red List assessment date 2005/02/14.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Pappea capensis
+  synonyms: ''
+  family: Sapindaceae
+  common_en: bushveld cherry; Jacket Plum
+  common_af: doppruim
+  common_other: indaba (Zulu); Umqhokwane (Zulu); mopsinyugane (Northern Sotho); liletsa (Siswati); gulaswimbi
+    (Tsonga); Tshikavhavhe (Venda); umgqalutye (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 8.0
+  spread_min: 4.0
+  spread_max: 6.0
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature
+  flower_colour: Yellow, Green
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Common hairtail butterfly (Anthene definita definita); Brown playboy butterfly (Virachola
+    antalus); Pearlspotted charaxes (Charaxes jahlusa); Gold-banded forester (Euphaedra neophron)
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pappea capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Sapindaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: jacket plum, Indaba tree, bushveld cherry (Eng.); doppruim (Afr.); umqhokwane,
+      umvuna, indaba (Zulu); ilitye, umgqalutye (Xhosa); mongatane, mops…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Jacket Plum; Doppruim; Tshikavhavhe; Umqhokwane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It naturally occurs in bushveld, riverine thicket, wooded grassland and rocky outcrops in grassland
+      as well as scrub veld and is often found on termite mounds.
+  - src: pza
+    basis: derived
+    quote: It naturally occurs in bushveld, riverine thicket, wooded grassland and rocky outcrops in grassland
+      as well as scrub veld and is often found on termite mounds.
+  - src: rh
+    basis: derived
+    quote: Associated with Termite Mounds, Bushveld, Forest margin, Rocky Outcrops, Woodland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 7m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The jacket plum is a long-lived, hardy, evergreen, small to medium tree with a height of 2-8
+      m.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 6 – 8 m ( –13m) by 4 – 6 m (-10m)'
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is easily cultivated, although slow-growing in colder climates.
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  hedge_type:
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id008
+    src: pza
+    basis: stated
+    quote: 'The jacket plum has also been recorded as the larval food plant to the caterpillars of the
+      following butterflies of southern Africa: Common hairtail butterfly ( Anthene definita definita
+      ) Brown playboy butterfly ( Virachola antalus ) Pearlspotted charaxes ( Charaxes jahlusa ) Gold-banded
+      forester ( Euphaedra neophron ) The sweetly scented flowers attract a wide variety of insects which
+      in turn attract many birds.'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  - *id009
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruit is eaten by various frugivorous birds and animals which in turn distribute the seeds
+      in their droppings.
+  - src: pza
+    basis: stated
+    quote: The dense crown is popular with nesting birds as it provides a concealed and sheltered nesting
+      sites.
+  - src: pza
+    basis: derived
+    quote: 'The jacket plum has also been recorded as the larval food plant to the caterpillars of the
+      following butterflies of southern Africa: Common hairtail butterfly …'
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It is useful as a street tree or for shade in parking lots as it does not have an aggressive
+      root system.
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden shrub or small tree.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/79/Plant/Pappea-capensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

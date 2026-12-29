@@ -7,13 +7,12 @@ source_urls:
 - https://pza.sanbi.org/felicia-amelloides
 - https://redlist.sanbi.org/species.php?species=3052-5
 notes:
-- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Highveld suitability (PZA): “In Pretoria gardens they flower almost throughout the year, with most
+  flowers in spring and early summer.”.'
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
-- 'Height: sources differ (RH ?–0.5 m; PZA ?–1.0 m); widest range used.'
+- 'Height: sources differ (RH ?–0.5 m; PZA 0.3–1.0 m); widest range used.'
 - 'Birds ''Insects'' derived: “Attracts butterflies and insects to the garden.”.'
 - 'Maintenance derived: “It is hardy, fast growing, long-flowering and long-lived, more or less frost-
   and wind-re…”.'
@@ -41,10 +40,10 @@ values:
   water: Unknown
   soil: Well-drained, Sandy, Loamy, Clay
   garden_height_max: Unknown
-  height_min: Unknown
+  height_min: 0.3
   height_max: 1.0
   spread_min: Unknown
-  spread_max: Unknown
+  spread_max: 0.5
   shape: Unknown
   growth_rate: Fast
   hedge: Good
@@ -163,6 +162,14 @@ evidence:
   height_max:
   - *id004
   - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: This felicia is usually a perennial, evergreen shrublet, about 0.3-0.6 x 0.5 m but it can be
+      up to 1 m high.
+  spread_max:
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -172,13 +179,13 @@ evidence:
     quote: It is hardy, fast growing, long-flowering and long-lived, more or less frost- and wind-resistant,
       needs only moderate water and little care.
   hedge:
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: Alternatively, a line of plants can make a low, informal hedge or it can be clipped to make
       an unusual formal one.
   hedge_type:
-  - *id006
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped
@@ -232,8 +239,9 @@ evidence:
     quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: sentence
   evidence:
   - src: pza
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: In Pretoria gardens they flower almost throughout the year, with most flowers in spring and
+      early summer.

@@ -184,8 +184,8 @@ evidence:
     quote: 'Growth Rate: Fast Growing'
   - src: pza
     basis: stated
-    quote: leptodictya grows quickly (apparently up to 1 m per year) which is part of its popularity as
-      a cultivated plant.
+    quote: S. leptodictya grows quickly (apparently up to 1 m per year) which is part of its popularity
+      as a cultivated plant.
   hedge:
   - &id006
     src: rh

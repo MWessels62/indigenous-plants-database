@@ -1,0 +1,228 @@
+id: P0087
+botanical_name: Crassula ovata
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/548/Plant/Crassula-ovata
+- https://pza.sanbi.org/crassula-ovata
+- https://redlist.sanbi.org/species.php?species=3835-276
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Crassula ovata is a wonderful sculptural plant for pots, tubs, rockeries, retaining
+  walls…”.'
+- 'Height: sources differ (RH ?–1.0 m; PZA 1.0–3.0 m); widest range used.'
+- 'Shape derived: “A large well-branched, compact, rounded, evergreen shrub 1 - 3 m tall with glossy,
+  dark g…”.'
+- 'Birds ''Insects'' derived: “The tiny, honey-scented, creamy-white to pink flowers are carried in many
+  rounded inflore…”.'
+- Red List assessment date 2009/07/29.
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Crassula ovata
+  synonyms: ''
+  family: Crassulaceae
+  common_en: pink joy; Money Plant
+  common_af: plakkies; Stoepplantjie
+  common_other: t'karkai (Khoi); umxhalagube (Xhosa)
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Fynbos, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: White, Cream, Pink
+  flowering_months: Apr, May, Jun, Jul, Aug, Sep
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula ovata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: kerky bush, jade plant, pink joy (Eng.); beestebul, kerkij, kerky, plakkies
+      (Afr.); t''karkai (Khoi); umxhalagube (X) (= Crassula argentea, C. por…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Stoepplantjie; Money Plant'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Crassula ovata is a wonderful sculptural plant for pots, tubs, rockeries, retaining walls and
+      gravel gardens and is the ideal plant for a water-wise garden.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A large well-branched, compact, rounded, evergreen shrub 1 - 3 m tall with glossy, dark grey-green,
+      oval, succulent leaves and rounded heads of pink flowers in…
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: A large well-branched, compact, rounded, evergreen shrub 1 - 3 m tall with glossy, dark grey-green,
+      oval, succulent leaves and rounded heads of pink flowers in…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: pza
+    basis: stated
+    quote: Crassula ovata is a wonderful sculptural plant for pots, tubs, rockeries, retaining walls and
+      gravel gardens and is the ideal plant for a water-wise garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun, Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: The tiny, honey-scented, creamy-white to pink flowers are carried in many rounded inflorescences
+      on the plant almost all year round but mainly April to Septemb…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/548/Plant/Crassula-ovata'
+  - src: pza
+    basis: stated
+    quote: This is probably the most commonly grown crassula in South Africa and well-known as a container
+      plant all over the world, both indoors and outdoors.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

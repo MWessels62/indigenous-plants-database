@@ -1,0 +1,238 @@
+id: P0099
+botanical_name: Heteromorpha arborescens
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/62/Plant/Heteromorpha-trifoliata-abyssinica
+- https://pza.sanbi.org/heteromorpha-arborescens
+- https://redlist.sanbi.org/species.php?species=2161-8
+- https://treesa.org/heteromorpha-arborescens/
+- https://property24.com/articles/top-10-trees-to-plant-in-small-gardens/20689
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Birds ''Insects'' derived: “The graceful heads of small, yellowish flowers are borne from January to
+  April and attrac…”.'
+- 'Invasive roots derived: recommended for small gardens (Property24).'
+- 'Maintenance derived: “This small to medium-sized, deciduous tree or straggly shrub is suitable for
+  a small, low…”.'
+- 'Conservation: Red List status is for Heteromorpha arborescens (Spreng.) Cham. & Schltdl. var. abyssinica
+  (Hochst. ex A.Rich.) H.Wolff. Red List assessment date 2005/09/11.'
+derived_fields:
+- biomes
+- birds
+- drought
+- invasive_roots
+- maintenance
+- water
+values:
+  botanical_name: Heteromorpha arborescens
+  synonyms: Heteromorpha trifoliata abyssinica; Heteromorpha arborescens var. abyssinica
+  family: Apiaceae
+  common_en: parsley tree; Common Parsley Tree
+  common_af: pietersieliebos; Gewone Pietersielieboom
+  common_other: umbangadlala (Zulu); Umbangandlala (Zulu); Serethe (Tswana); Muthatha-vhanna (Venda);
+    iyeza-lempambano (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream, Yellow, Green
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Heteromorpha arborescens
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Heteromorpha trifoliata abyssinica
+  - src: batch
+    basis: stated
+    quote: Heteromorpha arborescens var. abyssinica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: parsley tree (Eng.); wildepietersielie, pietersieliebos (Afr.), umbangadlala
+      (Zul.), umbangadlala, umbangandlatho, umbangeza, iyeza-lempambano (X…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Common Parsley Tree; Gewone Pietersielieboom; Muthatha-vhanna; Serethe;
+      Umbangandlala'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in wooded grassland, bushveld and on forest margins.
+  - src: pza
+    basis: derived
+    quote: It occurs in wooded grassland, bushveld and on forest margins.
+  - src: pza
+    basis: derived
+    quote: It occurs in wooded grassland, bushveld and on forest margins.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: derived
+    quote: Once established, the plants are frost and drought resistant, making them ideal for an inland
+      garden.
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 7m
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The graceful heads of small, yellowish flowers are borne from January to April and attract
+      many insects which in turn attract birds.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The graceful heads of small, yellowish flowers are borne from January to April and attract
+      many insects which in turn attract birds.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: Currently updating all! This variable spineless Tree up to 15m high, has distinctive peeling,
+      smooth & papery bronze bark.
+  invasive_roots:
+  - src: https://property24.com/articles/top-10-trees-to-plant-in-small-gardens/20689
+    basis: derived
+    quote: 9. Heteromorpha arborescens var. abyssinica (Parsley tree)
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This small to medium-sized, deciduous tree or straggly shrub is suitable for a small, low-maintenance
+      garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/62/Plant/Heteromorpha-trifoliata-abyssin…'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

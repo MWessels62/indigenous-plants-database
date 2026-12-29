@@ -1,0 +1,247 @@
+id: P0102
+botanical_name: Indigofera jucunda
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/66/Plant/Indigofera-frutescens
+- https://pza.sanbi.org/indigofera-jucunda
+- https://redlist.sanbi.org/species.php?species=357-844
+- https://witkoppenwildflower.co.za/indigofera-jucunda-2/
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 1.0–4.0 m; PZA 2.0–4.0 m); widest range used.'
+- 'Shape derived: “Indigofera jucunda is a graceful shrub or small tree, 2-4 m tall, often scrambling.”.'
+- 'Birds ''Insects'' derived: “The flowers attract many insects and thus birds to the garden.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Indigofera jucunda
+  synonyms: Indigofera frutescens
+  family: Fabaceae
+  common_en: showy indigo; River Indigo
+  common_af: pronkverfbos; Rivierverfbos
+  common_other: isiphungo (Zulu); umsipane (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 4.0
+  spread_min: 2.0
+  spread_max: 3.0
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container
+  flower_colour: Cream, Pink
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Indigofera jucunda
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Indigofera frutescens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: river indigo, showy indigo (Eng.), rivierverfbos, pronkverfbos (Afr.), umsipane
+      (Xhosa), umnukambiba, isiphungo (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: River Indigo; Rivierverfbos'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Indigofera jucunda occurs naturally in riverine forest or scrub and on sandstone outcrops in
+      the Eastern Cape and southern Kwazulu-Natal.
+  - src: rh
+    basis: derived
+    quote: Bushveld, riverine forest and dry forests.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 4m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Indigofera jucunda is a graceful shrub or small tree, 2-4 m tall, often scrambling.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 2 – 4 m (–7 m) by 2 – 3 m.'
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Indigofera jucunda is a graceful shrub or small tree, 2-4 m tall, often scrambling.
+  hedge:
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id008
+    src: rh
+    basis: stated
+    quote: This is also a host plant to butterflies.
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  - *id009
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract many insects and thus birds to the garden.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/66/Plant/Indigofera-frutescens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal'

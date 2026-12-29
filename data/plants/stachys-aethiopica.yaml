@@ -32,7 +32,7 @@ values:
   family: Lamiaceae
   common_en: wild sage; African Stachys
   common_af: katpisbossie
-  common_other: Bokhatha (Sotho); likhobe-tsa-balisana (Sso)
+  common_other: likhobe-tsa-balisana (Sotho); Bokhatha (Sotho)
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
   provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
@@ -53,7 +53,7 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Border, Groundcover, Container, Rockery
-  flower_colour: White, Pink
+  flower_colour: White, Pink, Purple
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
   flowering_count: 12
   pollinators: Y

@@ -1,0 +1,211 @@
+id: P0081
+botanical_name: Clematis brachiata
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/430/Plant/Clematis-brachiata
+- https://pza.sanbi.org/clematis-brachiata
+- https://redlist.sanbi.org/species.php?species=2009-1
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Clematis brachiata is a very hardy, deciduous climber with amazing, sweetly scented,
+  crea…”.'
+- 'Birds ''Insects'' derived: “Many pollinating insects are attracted to the pollen-rich flowers Its many
+  medicinal uses…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Clematis brachiata
+  synonyms: ''
+  family: Ranunculaceae
+  common_en: Traveller's Joy
+  common_af: lemoenbloeisels; Klimop
+  common_other: umdlonzo (Zulu); Inhlabanhlanzi (Zulu); Litinyo-lemamba (Siswati); morara (Sotho); mogau
+    (Tswana); Morarana-oa-mafehlo (Tswana); ityolo (Xhosa)
+  plant_type: Climber
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Feature, Container, Rockery
+  flower_colour: White, Cream, Yellow, Pink
+  flowering_months: Feb, Mar, Apr, May
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Clematis brachiata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Ranunculaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: traveller''s joy, old man''s beard, wild clematis; klimop, lemoenbloeisels (Afr.);
+      ityolo (isiXhosa); morara (S); mogau (T); umdlonzo (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Traveller''s Joy; Klimop; Ityolo; Morarana-oa-mafehlo; Litinyo-lemamba;
+      Inhlabanhlanzi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This beautiful perennial plant is widespread in South Africa and occurs in bushveld in the
+      four northern provinces, also in the Free State, KwaZulu-Natal, the …
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 5m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Clematis brachiata is a very hardy, deciduous climber with amazing, sweetly scented, creamy-white
+      flowers that have a mass of bright yellow fluffy stamens in t…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: Many pollinating insects are attracted to the pollen-rich flowers Its many medicinal uses have
+      earned it the name of traveller’s joy.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/430/Plant/Clematis-brachiata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

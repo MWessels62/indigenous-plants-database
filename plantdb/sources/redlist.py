@@ -226,4 +226,16 @@ def search_candidate(name: str, synonyms: list[str] | None = None) -> str | None
             if same_genus:
                 gid = re.search(r"species=(\d+)-", same_genus[0]).group(1)
                 return BASE + f"genus.php?genus={gid}"
+    # The search does not recognise some genera that are on the site (e.g.
+    # Pappea), so fall back to its browse list of genera by first letter.
+    for genus in dict.fromkeys(c.split()[0] for c in [name, *(synonyms or [])]):
+        try:
+            page = fetch(f"{BASE}genera.php?generalike={genus[0].lower()}")
+        except FetchError as exc:
+            if not exc.missing:
+                raise
+            continue
+        for url, label in re.findall(r"<a href=['\"](genus\.php\?genus=\d+)['\"][^>]*>(.*?)</a>", page, re.S):
+            if re.sub(r"<[^>]+>", "", label).strip() == genus:
+                return BASE + url
     return None

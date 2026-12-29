@@ -1,7 +1,7 @@
 id: P0003
 botanical_name: Buddleja saligna
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/22/Plant/Buddleja-saligna
 - https://pza.sanbi.org/buddleja-saligna
@@ -23,7 +23,7 @@ values:
   botanical_name: Buddleja saligna
   synonyms: ''
   family: Scrophulariaceae
-  common_en: false olive; False-Olive
+  common_en: false olive
   common_af: witolien; Witolienhout
   common_other: iGqeba-elimhlope (Zulu); Igqeba (Zulu); umBatacwepe (Siswati); lelothwane (Sotho); mothlware
     (Tswana); Mothlwaretshogwana (Tswana); unGqeba (Xhosa); Umgqeba (Xhosa)

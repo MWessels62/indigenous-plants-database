@@ -1,0 +1,253 @@
+id: P0109
+botanical_name: Ochna serrulata
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/172/Plant/Ochna-serrulata
+- https://pza.sanbi.org/ochna-serrulata
+- https://redlist.sanbi.org/species.php?species=2925-19
+- https://witkoppenwildflower.co.za/ochna-serrulata/
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 1.0–3.0 m; PZA 1.0–6.0 m); widest range used.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Ochna serrulata
+  synonyms: ''
+  family: Ochnaceae
+  common_en: carnival bush; Small-leaved Plane
+  common_af: fynblaarrooihout
+  common_other: Umbomvane (Zulu); Umbovu (Zulu); iliTye (Xhosa); Ilitiye (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Semi-deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Formal, Informal
+  garden_uses: Border, Screen, Feature, Container
+  flower_colour: Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ochna serrulata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Ochnaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Mickey Mouse bush, small-leaved plane, carnival bush (Eng.); fynblaarrooihout
+      (Afr.); Umbomvane (Zulu); iliTye (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Fynblaarrooihout; Small-leaved Plane; Umbovu; Ilitiye'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species can be found on the margins of evergreen forests as well as in the forest, in
+      scrub forests, on rocky hill slopes, in bushveld and it is common in…
+  - src: pza
+    basis: derived
+    quote: This species can be found on the margins of evergreen forests as well as in the forest, in
+      scrub forests, on rocky hill slopes, in bushveld and it is common in…
+  - src: pza
+    basis: derived
+    quote: This species can be found on the margins of evergreen forests as well as in the forest, in
+      scrub forests, on rocky hill slopes, in bushveld and it is common in…
+  - src: rh
+    basis: derived
+    quote: Bushveld, Forest margin, Grassland, Fynbos
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 3m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ochna serrulata is a small shrub of 1 to 2 m in height, but does occasionally grow up to 6
+      m so it can also be referred to as a small tree.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: It is slow-growing until established.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id008
+    src: pza
+    basis: stated
+    quote: It can be used as a formal or informal hedge, because of its resistance to wind and tolerance
+      of clipping.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: It can also be used as a feature plant or in the mixed border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The ripe fruits are eaten by birds, at Kirstenbosch the Rameron pigeons in particular seem
+      to relish them.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden shrub.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/172/Plant/Ochna-serrulata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

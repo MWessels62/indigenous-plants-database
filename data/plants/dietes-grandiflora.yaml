@@ -1,7 +1,7 @@
 id: P0008
 botanical_name: Dietes grandiflora
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/262/Plant/Dietes-grandiflora
 - https://pza.sanbi.org/dietes-grandiflora
@@ -15,8 +15,8 @@ notes:
   read as Medium (RH does not define its scale).'
 - 'Water needs derived: “However, for best results and most flowers, plant Dietes grandiflora in full
   sun or light…”.'
-- 'Shape derived: “Dietes grandiflora is a very hardy, evergreen, clump-forming plant with sword-shaped
-  leav…”.'
+- 'Shape derived: “Dietes grandiflora is a perennial, evergreen plant which grows up to 1.5 m, forming
+  large…”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
@@ -27,7 +27,7 @@ values:
   synonyms: ''
   family: Iridaceae
   common_en: fairy iris; large wild iris
-  common_af: groot wilde-iris; Groot Wilde Iris
+  common_af: groot wilde-iris
   common_other: isiqungasehlati (Zulu)
   plant_type: Bulb
   leaf_habit: Evergreen
@@ -163,10 +163,9 @@ evidence:
   height_max:
   - *id004
   shape:
-  - src: rh
+  - src: pza
     basis: derived
-    quote: Dietes grandiflora is a very hardy, evergreen, clump-forming plant with sword-shaped leaves
-      arranged in a fan and arising from a rhizome.
+    quote: Dietes grandiflora is a perennial, evergreen plant which grows up to 1.5 m, forming large clumps.
   growth_rate:
   - src: rh
     basis: mapped

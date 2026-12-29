@@ -1,0 +1,219 @@
+id: P0083
+botanical_name: Combretum kraussii
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/29/Plant/Combretum-krausii
+- https://pza.sanbi.org/combretum-kraussii
+- https://redlist.sanbi.org/species.php?species=2039-27
+- https://witkoppenwildflower.co.za/combretum-kraussii-2-2/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld); recommended for small gardens by Estate Living.
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Birds ''Insects'' derived: “It flowers from August to November with small, white, sweetly scented puffball
+  flowers th…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Combretum kraussii
+  synonyms: Combretum krausii
+  family: Combretaceae
+  common_en: forest bushwillow
+  common_af: bosvaderlandswilg; Bosvaderslandwilg
+  common_other: umdubu-wehlathi (Zulu); modlubu (Northern Sotho); umdvubu (Siswati); muvuvhu-wa-thavhani
+    (Venda); ulandile (Xhosa)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 10.0
+  spread_min: 4.0
+  spread_max: 8.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Cream
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Combretum kraussii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Combretum krausii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Combretaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest bushwillow (Eng.), bosvaderlandswilg (Afr.), uhwabhu, umdubu-wehlathi
+      (Zulu), ulandile (Xhosa), imbondvo-lemhlophe, umdvubu (Swazi), modlu…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Bushwillow; Bosvaderslandwilg; umdubuwehlathi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows anywhere from evergreen forest or forest margins to dense woodland.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 4 to 10m
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 5 – 10 m (25) by 4 – 8 m Stem and Bark : In cultivation it is mostly single stemmed,
+      in the wild often multi-stemmed.'
+  spread_max:
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Handsome, quick growing and reasonably cold resistant, this tree is recommended for shady areas
+      in gardens with a mild to warm climate.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: It flowers from August to November with small, white, sweetly scented puffball flowers that
+      attract both birds and insects to the garden.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/29/Plant/Combretum-krausii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,323 @@
+id: P0094
+botanical_name: Dovyalis caffra
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/142/Plant/Dovyalis-caffra
+- https://pza.sanbi.org/dovyalis-caffra
+- https://redlist.sanbi.org/genus.php?genus=3670
+- https://witkoppenwildflower.co.za/dovyalis-caffra/
+- https://treesa.org/dovyalis-caffra/
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Name: PlantZAfrica uses Dovyalis afra; Dovyalis caffra is kept (the name used by the SANBI Red List).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 2.0–5.0 m; PZA 3.0–8.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Fast; PZA → Medium); slower value Medium used.'
+- 'Birds ''Insects'' derived: “Bird Plant: The flowers attract insects which attract many insect eating
+  birds.”.'
+- 'Maintenance derived: “It will grow well in either full sun or light shade, and will also need regular
+  trimming …”. Maintenance: sources differ (PZA → Medium; WK → Low); more cautious value Medium used.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+values:
+  botanical_name: Dovyalis caffra
+  synonyms: Dovyalis afra
+  family: Salicaceae
+  common_en: Kei-apple
+  common_af: Kei-appel
+  common_other: umqokolo (Zulu); amaqokolo (Ndebele); motlhono (Northern Sotho); mukokolo (Shona); motlhôno
+    (Tswana); mutunu (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Border, Screen, Feature, Container
+  flower_colour: Cream, Green
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Low
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dovyalis caffra
+  synonyms:
+  - src: pza
+    basis: stated
+    quote: Dovyalis afra
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Salicaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Kei-apple (Eng.); Kei-appel (Afr.); motlhono (North Sotho); umqokolo (Zulu);
+      amaqokolo (Ndebele); mukokolo (Shona)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Kei-Apple; Kei-Appel; mutunu; motlhôno; umqokolo; motlhono'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape, Western Cape Natural Habitat:
+      Bushveld, Forest margin, Wooded Grassland'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The Kei-apple grows in valley bushveld, dry areas, wooded grassland, on forest edges, from
+      Eastern Cape through KwaZulu-Natal to Swaziland, into Limpopo and Zi…
+  - src: pza
+    basis: derived
+    quote: The Kei-apple grows in valley bushveld, dry areas, wooded grassland, on forest edges, from
+      Eastern Cape through KwaZulu-Natal to Swaziland, into Limpopo and Zi…
+  - src: pza
+    basis: derived
+    quote: The Kei-apple grows in valley bushveld, dry areas, wooded grassland, on forest edges, from
+      Eastern Cape through KwaZulu-Natal to Swaziland, into Limpopo and Zi…
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is an attractive, drought- and frost-resistant tree or shrub.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 2 to 5m
+  - &id006
+    src: pza
+    basis: stated
+    quote: Dovyalis afra is usually 3-5 m in height, but sometimes reaches 8 m with a much branched crown.
+  height_max:
+  - *id005
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is a tree or spiny shrub of moderate growth rate that may be planted close together to form
+      a good hedge.
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id011
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id012
+    src: pza
+    basis: stated
+    quote: It is a tree or spiny shrub of moderate growth rate that may be planted close together to form
+      a good hedge.
+  hedge_type:
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  - *id011
+  - *id012
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: Dovyalis afra can be cultivated as a border or a screen, or used to form an impenetrable hedge
+      around a garden to keep unwanted animals and people out.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id013
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The African Leopard Butterfly larvae feed on plants of the genus Dovyalis.'
+  - &id014
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id013
+  - *id014
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds such as the louries and the black-eyed bulbuls love the fruits of a Dovyalis afra , which
+      are delicious.
+  - src: rh
+    basis: derived
+    quote: 'Bird Plant: The flowers attract insects which attract many insect eating birds.'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: It is a tree or spiny shrub of moderate growth rate that may be planted close together to form
+      a good hedge.
+  - src: wk
+    basis: stated
+    quote: 'Thorns: Many strong, sharp spines up to 6 cm long on young plants.'
+  - src: treesa
+    basis: stated
+    quote: Single long spines are present.
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It will grow well in either full sun or light shade, and will also need regular trimming in
+      order to maintain a good hedge.
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/142/Plant/Dovyalis-caffra'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Dovyalis caffra (Hook.f. & Harv.) Warb.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -9,9 +9,8 @@ source_urls:
 - https://witkoppenwildflower.co.za/grewia-occidentalis/
 - https://treesa.org/grewia-occidentalis/
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Highveld suitability (PZA): “On the Highveld, mainly grows in clumps of bush and rocky places, often
+  in the shade of trees - it occurs naturally in the Witwatersrand National Botanical Gar…”.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 2.0–6.0 m; PZA ?–3.0 m); widest range used.'
@@ -28,8 +27,8 @@ values:
   family: Malvaceae
   common_en: four-corners; Cross-berry
   common_af: kruisbessie
-  common_other: iLalanyathi (Zulu); Iklolo (Zulu); Mogwane (Northern Sotho); Mokukutu (Setsw); umSipane
-    (Siswati); Nsihana (Tsonga); Mokukutu (Tswana); Mulembu (Venda); umNqabaza (Xhosa)
+  common_other: iLalanyathi (Zulu); Iklolo (Zulu); Mogwane (Northern Sotho); umSipane (Siswati); Nsihana
+    (Tsonga); Mokukutu (Tswana); Mulembu (Venda); umNqabaza (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -259,8 +258,9 @@ evidence:
     quote: 'Genus listing: Grewia occidentalis L. var. occidentalis: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: sentence
   evidence:
   - src: pza
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: On the Highveld, mainly grows in clumps of bush and rocky places, often in the shade of trees
+      - it occurs naturally in the Witwatersrand National Botanical Gar…

@@ -1,0 +1,240 @@
+id: P0075
+botanical_name: Bauhinia galpinii
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/123/Plant/Bauhinia-galpinii
+- https://pza.sanbi.org/bauhinia-galpinii
+- https://redlist.sanbi.org/species.php?species=318-8
+notes:
+- 'Other types per sources: Tree.'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “Bauhinia galpinii is a hardy, deciduous, drought and frost resistant rambling shrub
+  or cl…”.'
+- 'Maintenance derived: “This species requires space, even if it is to be regularly pruned, and is not
+  suitable fo…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- maintenance
+- shape
+values:
+  botanical_name: Bauhinia galpinii
+  synonyms: ''
+  family: Fabaceae
+  common_en: Pride of De Kaap
+  common_af: Vlam-van-die-Vlakte
+  common_other: umvangatane (Zulu); mutswiriri (Venda)
+  plant_type: Climber, Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container, Pond edge
+  flower_colour: Red
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Brown Playboy; Orange Barred Playboy
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bauhinia galpinii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Pride of De Kaap (Eng); Vlam-van-die-Vlakte (Afr).'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Pride-of-de-Kaap; Vlam-van-die-Vlakte; mutswiriri; umvangatane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is much more widespread, however, and can be found right across the moister bushveld areas
+      of the country.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is hardy to drought and moderate frost, but may need protection from frost in the first
+      two or three years after planting.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 2m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Bauhinia galpinii is a hardy, deciduous, drought and frost resistant rambling shrub or climber
+      with bi-lobed leaves that look like butterfly wings.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: After germinating the seedlings grow quickly and should be transferred into individual containers
+      while they are still young.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id008
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Both the Brown Playboy and the Orange Barred Playboy butterfly larvae
+      feed on the seeds of Bauhinia galpinii.'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  - *id009
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This species requires space, even if it is to be regularly pruned, and is not suitable for
+      the small garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/123/Plant/Bauhinia-galpinii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

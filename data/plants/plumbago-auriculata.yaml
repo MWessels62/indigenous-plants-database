@@ -1,7 +1,7 @@
 id: P0014
 botanical_name: Plumbago auriculata
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/178/Plant/Plumbago-auriculata-Blue
 - https://pza.sanbi.org/plumbago-auriculata
@@ -26,7 +26,7 @@ values:
   family: Plumbaginaceae
   common_en: plumbago; Leadwort
   common_af: blousyselbos
-  common_other: umasheleshele (Zulu); umabophe (Zulu); umabophe (Xhosa Zulu)
+  common_other: umabophe (Zulu); umasheleshele (Zulu); umabophe (Xhosa)
   plant_type: Climber, Shrub
   leaf_habit: Evergreen
   provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
@@ -241,7 +241,7 @@ evidence:
     basis: stated
     quote: Plumbago is visited by butterflies and is one of the larval foods plant for the common blue
       butterfly ( Cyclyrius pirithous ) which is apparently fairly common in gardens as a result of the
-      popularity of plumbago as a g…
+      popularity of plumbago as a garden plant.
   - &id010
     src: rh
     basis: mapped

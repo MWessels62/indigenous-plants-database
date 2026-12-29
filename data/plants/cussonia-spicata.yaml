@@ -1,0 +1,255 @@
+id: P0089
+botanical_name: Cussonia spicata
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/38/Plant/Cussonia-spicata
+- https://pza.sanbi.org/cussonia-spicata
+- https://redlist.sanbi.org/species.php?species=4012-9
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: PZA contradicts itself (PZA → Hardy; PZA → Moderate), so PZA is set aside for this field.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 3.0–10.0 m; PZA ?–15.0 m); widest range used.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+values:
+  botanical_name: Cussonia spicata
+  synonyms: ''
+  family: Araliaceae
+  common_en: Cabbage Tree
+  common_af: kiepersol
+  common_other: umsenge (Zulu); motshetshe (Northern Sotho); umsenge (Sotho); Musenzke (Venda); umsenge
+    (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: White, Green
+  flowering_months: Apr, May, Jun
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cussonia spicata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Araliaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: cabbage-tree, common cabbage tree; kiepersol (Afr); umsenge(S, Z & Xh.); motshetshe
+      (NS)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cabbage Tree; Kiepersol; Musenzke; Umsenge; Umsenge'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Forest margins, wooded grassland, Bushveld and rocky outcrops
+  - src: rh
+    basis: derived
+    quote: Forest margins, wooded grassland, Bushveld and rocky outcrops
+  - src: rh
+    basis: derived
+    quote: Forest margins, wooded grassland, Bushveld and rocky outcrops
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: The species is variable depending on origin, some forms being more frost tolerant than others.
+  - src: pza
+    basis: mapped
+    quote: The more resistant forms may tolerate a moderate degree of frost but will require protection
+      when young.
+  - src: pza
+    basis: mapped
+    quote: Other forms which originate in sub-tropical areas on the KwaZulu-Natal & Eastern Cape coast
+      will not tolerate even a mild degree of frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 10m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The cabbage-tree is an attractive, quick growing, relatively long lived tree which can attain
+      a height of 15m.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The cabbage-tree is an attractive, quick growing, relatively long lived tree which can attain
+      a height of 15m.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: It is the host plant to Charaxes butterflies and emperor moths.
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: rh
+    basis: stated
+    quote: The fruits that turn black when ripe attract birds.
+  invasive_roots:
+  - src: rh
+    basis: stated
+    quote: Good container plant or garden subject, but do not plant close to walls as it has aggressive,
+      fleshy, swollen roots.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/38/Plant/Cussonia-spicata'
+  - src: pza
+    basis: stated
+    quote: The cabbage-tree is a strikingly beautiful garden tree which is widely cultivated both locally
+      and abroad for its striking evergreen foliage.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

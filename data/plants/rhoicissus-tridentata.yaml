@@ -1,0 +1,291 @@
+id: P0114
+botanical_name: Rhoicissus tridentata
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/601/Plant/Rhoicissus-tridentata
+- https://pza.sanbi.org/rhoicissus-tridentata
+- https://redlist.sanbi.org/species.php?species=4094-4001
+notes:
+- 'Other types per sources: Tree.'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “This is a drought tolerant plant, so it will be a good subject in a waterwise
+  garden.”.'
+- 'Height: sources differ (RH 1.0–3.0 m; PZA ?–3.0 m); widest range used.'
+- 'Shape derived: “Rhoicissus tridentata is a very hardy, deciduous, fast-growing, drought-resistant,
+  vigoro…”.'
+- 'Birds ''Insects'' derived: “The flowers attract insects, such as flies, bees, butterflies and sunbirds,
+  which will as…”.'
+- Red List assessment date 2008/01/15.
+- 'Toxicity mentioned (not dog-specific): “The tuberous roots are reported to be poisonous if eaten.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Rhoicissus tridentata
+  synonyms: ''
+  family: Vitaceae
+  common_en: wild grape; Bushmans Grape
+  common_af: wildedruif; Bosmansdruif
+  common_other: umthwazi (Zulu); isinwasi (Zulu); morara-oa-thaba (Sotho); lumbu (Tsonga); murumbula-mbudzana
+    (Venda); uchithibhunga (Xhosa); isaoni (Xhosa)
+  plant_type: Climber, Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: 1.5
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Groundcover, Screen, Container, Rockery
+  flower_colour: Yellow, Green
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rhoicissus tridentata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Vitaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: northern Bushman’s grape, bitter grape, wild grape (Eng.); noordelike boesmansdruif,
+      bitterdruif, droog-my-keel, wildedruif (Afr.); isaqoni, umnx…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bushmans Grape; Bosmansdruif; isinwasi; isaoni'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in a variety of habitats, but is mostly found in savanna or open grassy woodland,
+      forest margins and rocky outcrops.
+  - src: pza
+    basis: derived
+    quote: It occurs in a variety of habitats, but is mostly found in savanna or open grassy woodland,
+      forest margins and rocky outcrops.
+  - src: rh
+    basis: derived
+    quote: Bare steep areas, among boulders, Bushclumps, coastal dunes, Forest margin, Koppies, Rocky
+      Outcrops, Stony slopes, Wooded Grassland, Woodland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This is a drought tolerant plant, so it will be a good subject in a waterwise garden.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 3m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Rhoicissus tridentata is a deciduous, scrambling, shrubby creeper, that has tendrils and can
+      grow up to 3 m high; spreading up to 1.5 m, it also occasionally g…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Rhoicissus tridentata is a deciduous, scrambling, shrubby creeper, that has tendrils and can
+      grow up to 3 m high; spreading up to 1.5 m, it also occasionally g…
+  spread_max:
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Rhoicissus tridentata is a very hardy, deciduous, fast-growing, drought-resistant, vigorous
+      climber or scrambling shrub with attractive, dark-green foliage tha…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This shrubby climber has many features that make it an ideal garden subject; it is fast growing,
+      hardy, drought tolerant and deciduous, with decorative leaves,…
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - src: pza
+    basis: stated
+    quote: It can also be used as an indoor plant, as well as a groundcover in shady patios and under
+      pergolas.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id009
+    src: pza
+    basis: stated
+    quote: The leaves are eaten by caterpillars of the Silver-striped Hawkmoth and also browsed by game.
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id009
+  - *id010
+  birds:
+  - src: pza
+    basis: stated
+    quote: This shrubby climber has many features that make it an ideal garden subject; it is fast growing,
+      hardy, drought tolerant and deciduous, with decorative leaves,…
+  - src: pza
+    basis: derived
+    quote: The flowers attract insects, such as flies, bees, butterflies and sunbirds, which will assist
+      in pollination.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/601/Plant/Rhoicissus-tridentata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

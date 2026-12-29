@@ -8,8 +8,8 @@ source_urls:
 - https://redlist.sanbi.org/species.php?species=1947-4004
 notes:
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
-- 'Shape derived: “africana is a neatly shaped evergreen tree with a dense spreading crown (9 x 12 m)
-  of glo…”.'
+- 'Shape derived: “Olea europaea subsp. africana is a neatly shaped evergreen tree with a dense spreading
+  cr…”.'
 - 'Birds ''Insects'' derived: “Wildlife Garden Tree: Flowers attract insects for pollen and nectar.”.'
 - 'Conservation: Red List status is for Olea europaea L. subsp. cuspidata (Wall. ex G.Don) Cif.. Red List
   assessment date 2023/12/13.'
@@ -23,8 +23,8 @@ values:
   family: Oleaceae
   common_en: African Olive
   common_af: olienhout
-  common_other: Umnqumo (Zulu); mohlware (Nsotho Ssotho); motlhware (Tswana); mutlhwari (Venda); Mutwari
-    (Venda); umnquma (Zulu Xhosa Swati)
+  common_other: umnquma (Zulu); Umnqumo (Zulu); mohlware (Nsotho Ssotho); umnquma (Siswati); motlhware
+    (Tswana); mutlhwari (Venda); Mutwari (Venda); umnquma (Xhosa)
   plant_type: Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -158,8 +158,8 @@ evidence:
   shape:
   - src: pza
     basis: derived
-    quote: africana is a neatly shaped evergreen tree with a dense spreading crown (9 x 12 m) of glossy
-      grey-green to dark-green foliage.
+    quote: Olea europaea subsp. africana is a neatly shaped evergreen tree with a dense spreading crown
+      (9 x 12 m) of glossy grey-green to dark-green foliage.
   growth_rate:
   - src: rh
     basis: mapped

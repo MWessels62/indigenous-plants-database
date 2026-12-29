@@ -1,0 +1,211 @@
+id: P0119
+botanical_name: Vachellia robusta
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/645/Plant/Acacia-robusta-subsp-robusta
+- https://redlist.sanbi.org/genus.php?genus=15470
+- https://witkoppenwildflower.co.za/vachellia-robusta-subsp-robusta/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
+  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “Pollinators: Butterflies and bees, as well as many other important pollinating
+  insects ar…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- birds
+values:
+  botanical_name: Vachellia robusta
+  synonyms: Acacia robusta subsp robusta; Acacia robusta
+  family: Fabaceae
+  common_en: Splendid Acacia
+  common_af: Enkeldoring
+  common_other: umngamanzi (Zulu); mokhu (Tswana); muvumba-ngwena (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 6.0
+  height_max: 12.0
+  spread_min: 3.0
+  spread_max: 5.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: White
+  flowering_months: Jul, Aug, Sep, Oct
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: High
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia robusta
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia robusta subsp robusta
+  - src: batch
+    basis: stated
+    quote: Acacia robusta
+  family:
+  - src: rh
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Splendid Acacia; Enkeldoring; mokhu; muvumba-ngwena; umngamanzi'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: North West, Gauteng, Mpumalanga, KwaZulu Natal'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: It is not fussy and will grow in most soil types.
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: 6 to 12m'
+  height_max:
+  - *id002
+  spread_min:
+  - &id003
+    src: wk
+    basis: stated
+    quote: 'Size: 4 – 6 m by 3 – 5m, may reach 10 m'
+  spread_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep, Oct'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It attracts bees and butterflies.
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Pollinators: Butterflies and bees, as well as many other important pollinating insects are
+      attracted to the flowers of the Splendid Thorn'
+  thorns:
+  - src: rh
+    basis: stated
+    quote: The white sweetly-scented puffball flowers are clustered above the thorns and appear in profusion
+      from July to October.
+  - src: wk
+    basis: stated
+    quote: 'Thorns: Long (4-6 but up to 10 cm) straight white thorns in pairs.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: Aggressive roots, do not plant too near paving, swimming pools, walls or buildings..'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden tree.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/645/Plant/Acacia-robusta-subsp-robusta'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Vachellia robusta (Burch.) Kyal. & Boatwr. subsp. clavigera (E.Mey.) & Kyal.
+      & Boatwr.: Least Concern; Vachellia robusta (Burch.) Kyal. & Boatwr. subsp. robusta: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

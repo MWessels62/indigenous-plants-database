@@ -147,8 +147,8 @@ evidence:
     quote: 'Soil: Sandy Soil'
   - src: pza
     basis: stated
-    quote: obtusa is a summer rainfall subject and can grow in a wide range of soils, it thrives in the
-      Western Cape winter rainfall region but requires well drained soil…
+    quote: Although B. obtusa is a summer rainfall subject and can grow in a wide range of soils, it thrives
+      in the Western Cape winter rainfall region but requires well …
   height_min:
   - &id004
     src: rh

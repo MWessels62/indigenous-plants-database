@@ -7,9 +7,7 @@ source_urls:
 - https://pza.sanbi.org/cussonia-paniculata
 - https://redlist.sanbi.org/genus.php?genus=4012
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Highveld suitability (PZA): “It is commonly found near Johannesburg and Pretoria.”.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
@@ -203,8 +201,8 @@ evidence:
       paniculata Eckl. & Zeyh. subsp. sinuata (Reyneke & Kok) De Winter: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: sentence
   evidence:
   - src: pza
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: It is commonly found near Johannesburg and Pretoria.

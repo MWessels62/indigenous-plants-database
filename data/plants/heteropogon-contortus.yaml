@@ -1,0 +1,241 @@
+id: P0100
+botanical_name: Heteropogon contortus
+confidence: High
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/378/Plant/Heteropogon-contortus
+- https://pza.sanbi.org/heteropogon-contortus
+- https://redlist.sanbi.org/species.php?species=1314-1
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- Red List assessment date 2020/02/20.
+derived_fields: []
+values:
+  botanical_name: Heteropogon contortus
+  synonyms: ''
+  family: Poaceae
+  common_en: spear grass; Tanglehead
+  common_af: assegaaigras
+  common_other: isitupe (Zulu); seloka (Sotho); makurwane (Tswana)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Succulent Karoo
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.9
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container
+  flower_colour: Unknown
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Heteropogon contortus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: tanglehead, spear grass (Eng.); pylgras, assegaaigras (Afr.); isitupe (IsiZulu);
+      makurwane (Setswana); selokana, seloka (Sesotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Spear Grass, Tanglehead; Assegaaigras; Isitupe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Andesite Mountain Bushveld, Winburg Grassy Shrubland, Central Free State Grassland,
+      Bloemfontein Dry Grassland, Besemkaree Koppies Shrubland, Xhariep Karroid Grassland, Upper Karoo
+      Hardeveld, Northern Upper Karoo, Eastern Upper Karoo, Aliwal North Dry Grassland, Carletonville
+      Dolomite Grassland, Klerksdorp Thornveld, Marikana Thornveld, Gauteng Shale Mountain Bushveld, Mooi
+      River Highland Grassland, Central Sandy Bushveld, Vaal-Vet Sandy Grassland, Springbokvlakte Thornveld,
+      Western Sandy Bushveld, Waterberg Mountain Bushveld, Pondoland-Ugu Sandstone Coastal Sourveld, Karoo
+      Escarpment Grassland, Sekhukhune Montane Grassland, Southern Karoo Riviere, Sekhukhune Plains Bushveld,
+      Sekhukhune Mountain Bushveld, Highveld Alluvial Vegetation, Dwaalboom Thornveld, Drakensberg Foothill
+      Moist Grassland, KaNgwane Montane Grassland, Paulpietersburg Moist Grassland, Wakkerstroom Montane
+      Grassland, Amersfoort Highveld Clay Grassland, Eastern Highveld Grassland, Eastern Free State Clay
+      Grassland, Steenkampsberg Montane Grassland, Rand Highveld Grassland, Eastern Free State Sandy Grassland,
+      Basotho Montane Shrubland, Frankfort Highveld Grassland, Soweto Highveld Grassland, Bloemfontein
+      Karroid Shrubland, Egoli Granite Grassland, Midlands Mistbelt Grassland, East Griqualand Grassland,
+      Zastron Moist Grassland, Mthatha Moist Grassland, Tsomo Grassland, Queenstown Thornveld, Tarkastad
+      Montane Shrubland, Western Free State Clay Grassland, Low Escarpment Moist Grassland, Northern KwaZulu-Natal
+      Moist Grassland, KwaZulu-Natal Highland Thornveld, Income Sandy Grassland, Lesotho Highland Basalt
+      Grassland, Tsakane Clay Grassland, Kimberley Thornveld, Upper Gariep Alluvial Vegetation, Granite
+      Lowveld, Swaziland Sour Bushveld, Escarpment Arid Thicket, Amathole Montane Grassland, Kuruman Thornveld,
+      Stormberg Plateau Grassland, Ghaap Plateau Vaalbosveld, Northern Zululand Sourveld, Vaalbos Rocky
+      Shrubland, Schweizer-Reneke Bushveld, Stella Bushveld, Koranna-Langeberg Mountain Bushveld, Southern
+      Drakensberg Highland Grassland, Kuruman Mountain Bushveld, Gold Reef Mountain Bushveld, Eastern
+      Valley Bushveld, Schmidtsdrif Thornveld, Olifantshoek Plains Thornveld, Moot Plains Bushveld, Bhisho
+      Thornveld, Thukela Thornveld, Phalaborwa-Timbavati Mopaneveld, Lowveld Rugged Mopaneveld, Kouga
+      Grassy Sandstone Fynbos, Northern Drakensberg Highland Grassland, Limpopo Ridge Bushveld, Dry Coast
+      Hinterland Grassland, Zululand Lowveld, South Eastern Coastal Thornveld, Moist Coast Hinterland
+      Grassland, Tsitsikamma Sandstone Fynbos, Bedford Dry Grassland, Gabbro Grassy Bushveld, Musina Mopane
+      Bushveld, Albany Valley Thicket, Kouga Sandstone Fynbos, Lower Gariep Broken Veld, Northern Free
+      State Shrubland, Doubledrift Karroid Thicket, Southern KwaZulu-Natal Moist Grassland, Suurberg Quartzite
+      Fynbos, Dwarsberg-Swartruggens Mountain Bushveld, Mafikeng Bushveld, Ohrigstad Mountain Bushveld,
+      Gamka Karoo, Drakensberg-Amathole Afromontane Fynbos, Soutpansberg Mountain Bushveld, Makhado Sweet
+      Bushveld, Madikwe Dolomite Bushveld, Western Highveld Sandy Grassland, Makatini Clay Thicket, Sundays
+      Mesic Thicket, Grahamstown Grassland Thicket, Western Maputaland Clay Bushveld, Fish Valley Thicket,
+      Polokwane Plateau Bushveld, Vredefort Dome Granite Grassland, Sundays Arid Thicket, Canca Limestone
+      Fynbos, Grootrivier Quartzite Fynbos, South Outeniqua Sandstone Fynbos, Kango Conglomerate Fynbos,
+      Algoa Sandstone Fynbos, South Langeberg Sandstone Fynbos, North Langeberg Sandstone Fynbos, North
+      Swartberg Sandstone Fynbos, North Outeniqua Sandstone Fynbos, Overberg Sandstone Fynbos, South Swartberg
+      Sandstone Fynbos, Kogelberg Sandstone Fynbos, South Kammanassie Sandstone Fynbos, Peninsula Sandstone
+      Fynbos, Grass Ridge Bontveld, Albany Alluvial Vegetation, Lower Gariep Alluvial Vegetation, Cape
+      Lowland Alluvial Vegetation, Hamburg Dune Thicket, Thorndale Forest Thicket, Sundays Valley Thicket,
+      Oudshoorn Karroid Thicket, Nanaga Savanna Thicket, Mons Ruber Fynbos Thicket, Knysna Sand Fynbos,
+      Hartenbos Dune Thicket, KwaZulu-Natal Coastal Belt Thornveld, Goukamma Dune Thicket, Fish Arid Thicket,
+      Escarpment Valley Thicket, Escarpment Mesic Thicket, Elands Forest Thicket, Eastern Gwarrieveld,
+      Crossroads Grassland Thicket, Buffels Valley Thicket, Buffels Mesic Thicket, Baviaans Valley Thicket,
+      Kasouga Dune Thicket, Cape Flats Sand Fynbos, Garden Route Shale Fynbos, Montagu Shale Fynbos, Greyton
+      Shale Fynbos, Cape Winelands Shale Fynbos, Peninsula Shale Fynbos, Suurberg Shale Fynbos, Garden
+      Route Granite Fynbos, Peninsula Granite Fynbos, Boland Granite Fynbos, Elim Ferricrete Fynbos, Subtropical
+      Alluvial Vegetation, Agulhas Sand Fynbos, KwaZulu-Natal Coastal Belt Grassland, Swartland Silcrete
+      Renosterveld, Swellendam Silcrete Fynbos, Northern Escarpment Quartzite Sourveld, Eastern Coastal
+      Shale Band Vegetation, Eastern Inland Shale Band Vegetation, Central Coastal Shale Band Vegetation,
+      Central Inland Shale Band Vegetation, Swartland Alluvium Fynbos, Breede Alluvium Fynbos, Agulhas
+      Limestone Fynbos, Albertinia Sand Fynbos, Pilanesberg Mountain Bushveld, Malelane Mountain Bushveld,
+      Pretoriuskop Sour Bushveld, Makuleke Sandy Bushveld, Gordonia Duneveld, Kuruman Vaalbosveld, Postmasburg
+      Thornveld, Kathu Bushveld, Western Little Karoo, Norite Koppies Bushveld, Northern Lebombo Bushveld,
+      Zeerust Thornveld, Poung Dolomite Mountain Bushveld, Mamabolo Mountain Bushveld, Limpopo Sweet Bushveld,
+      Roodeberg Bushveld, Loskop Thornveld, Lydenburg Thornveld, Molopo Bushveld, Gravelotte Rocky Bushveld,
+      KwaZulu-Natal Sandstone Sourveld, KwaZulu-Natal Hinterland Thornveld, Thukela Valley Bushveld, Mopane
+      Gabbro Shrubland, Tsende Mopaneveld, Mopane Basalt Shrubland, Cathedral Mopane Bushveld, Kaalrug
+      Mountain Bushveld, Tzaneen Sour Bushveld, Barberton Serpentine Sourveld, Tshokwane-Hlane Basalt
+      Lowveld, Delagoa Lowveld, Nwambyia-Pumbe Sandy Bushveld, Western Maputaland Sandy Bushveld, Tembe
+      Sandy Bushveld, Lebombo Summit Sourveld, Southern Lebombo Bushveld, Prince Albert Succulent Karoo,
+      Legogote Sour Bushveld, Uniondale Shale Renosterveld, uKhahlamba Basalt Grassland, Amathole Mistbelt
+      Grassland, Groot Brak Dune Strandveld, Swartland Shale Renosterveld, Breede Shale Renosterveld,
+      Montagu Shale Renosterveld, Matjiesfontein Shale Renosterveld, Loskop Mountain Bushveld, Langkloof
+      Shale Renosterveld, Albany Mesic Thicket, Mossel Bay Shale Renosterveld, Eastern Ruens Shale Renosterveld,
+      Central Ruens Shale Renosterveld, Western Ruens Shale Renosterveld, Peninsula Shale Renosterveld,
+      Kango Limestone Renosterveld, Swartland Granite Renosterveld, Humansdorp Shale Renosterveld, Northern
+      Zululand Mistbelt Grassland, Eastern Little Karoo, Little Karoo Quartz Vygieveld, Western Upper
+      Karoo, Eastern Lower Karoo, Bushmanland Basin Shrubland, Kalahari Karroid Shrubland, Bushmanland
+      Arid Grassland, Barberton Montane Grassland, Mabela Sandy Grassland, Senqu Montane Shrubland, Long
+      Tom Pass Montane Grassland, Waterberg-Magaliesberg Summit Sourveld, Soutpansberg Summit Sourveld,
+      Strydpoort Summit Sourveld, Wolkberg Dolomite Grassland, Woodbush Granite Grassland, Northern Escarpment
+      Dolomite Grassland, Ruens Silcrete Renosterveld, Ithala Quartzite Sourveld'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 30 to 90cm
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/378/Plant/Heteropogon-contortus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

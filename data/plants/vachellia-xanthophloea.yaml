@@ -1,0 +1,237 @@
+id: P0120
+botanical_name: Vachellia xanthophloea
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/11/Plant/Acacia-xanthophloea
+- https://pza.sanbi.org/vachellia-xanthophloea
+- https://redlist.sanbi.org/species.php?species=15470-37
+- https://witkoppenwildflower.co.za/vachellia-xanthophloea/
+- https://treesa.org/vachellia-xanthophloea/
+notes:
+- 'Highveld suitability (PZA): “This tree can tolerate moderate frost and can often be seen in cultivation
+  in the cooler areas on the highveld such as certain parts of Johannesburg and Pretor…”.'
+- 'Water needs derived: “It is fairly hardy (protect from frost when young) but as it is a natural indicator
+  of wa…”.'
+- 'Height: sources differ (RH ?–30.0 m; PZA 15.0–25.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Insects such as bees are attracted by the yellow colour and sweet scent
+  of the flowers an…”.'
+- 'Thorns: “The long straight white thorns are arranged in pairs and although they are very significant
+  on young trees th…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Vachellia xanthophloea
+  synonyms: Acacia xanthophloea
+  family: Fabaceae
+  common_en: Fever tree
+  common_af: Koorsboom
+  common_other: umHlosinga (Zulu); mooka-kwena (Northern Sotho); nkelenga (Tsonga); More o mossetlha (Tswana);
+    munzhelenga (Venda); Muunga-gwena (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 15.0
+  height_max: 30.0
+  spread_min: 10.0
+  spread_max: 16.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge
+  flower_colour: Yellow
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: High
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia xanthophloea
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia xanthophloea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Fever tree (English), Koorsboom (Afrikaans), mooka-kwena (Northern Sotho), umHlosinga
+      (Zulu), nkelenga (Tsonga), munzhelenga (Venda).'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Fever Tree; Koorsboom; More o mossetlha; Muunga-gwena; Umhlosinga'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: This tree can tolerate moderate frost and can often be seen in cultivation in the cooler areas
+      on the highveld such as certain parts of Johannesburg and Pretor…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: It is fairly hardy (protect from frost when young) but as it is a natural indicator of water
+      it requires regular watering all year round especially whilst youn…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 30m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The fever tree is an attractive, semi-deciduous to deciduous tree approximately 15 to 25 meters
+      tall and has an open, rounded to spreading or flattish crown wh…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 8 – 12 m by 10 – 16 m, but may grow as high as 30 m.'
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: This tree is popular amongst birds for nest building as the thorns add extra protection against
+      predators such as snakes.
+  - src: pza
+    basis: derived
+    quote: Insects such as bees are attracted by the yellow colour and sweet scent of the flowers and
+      perform a pollination role.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The long straight white thorns are arranged in pairs and although they are very significant
+      on young trees they often become barely noticeable on mature specim…
+  - src: wk
+    basis: stated
+    quote: 'Thorns: Paired thorns are straight, strong and white.'
+  - src: treesa
+    basis: stated
+    quote: Small bipinnate Leaves have paired straight, white and spinescent stipules.
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The tap root is not aggressive, but the lateral roots may well lift paving..'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden tree.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/11/Plant/Acacia-xanthophloea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: This tree can tolerate moderate frost and can often be seen in cultivation in the cooler areas
+      on the highveld such as certain parts of Johannesburg and Pretor…

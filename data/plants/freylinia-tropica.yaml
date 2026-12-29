@@ -17,6 +17,7 @@ notes:
   value N used.'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 1.0–3.0 m; PZA ?–2.0 m); widest range used.'
 - 'Shape derived: “Freylina tropica is a very hardy, evergreen, slender shrub that has spreading branches,
   s…”.'
 - 'Birds ''Insects'' derived: “Attracts insects and butterflies to the garden.”.'
@@ -54,7 +55,7 @@ values:
   hedge: Good
   hedge_type: Formal, Informal, Screen
   garden_uses: Screen, Container
-  flower_colour: White, Blue
+  flower_colour: White, Purple, Blue
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
   flowering_count: 12
   pollinators: Y
@@ -159,16 +160,21 @@ evidence:
     src: rh
     basis: stated
     quote: Size 1 to 3m
+  - &id005
+    src: pza
+    basis: stated
+    quote: It is fairly fast growing and reaches a height of about 2m with 1m spread.
   height_max:
   - *id004
+  - *id005
   spread_min:
-  - &id005
+  - &id006
     src: wk
     basis: stated
     quote: 'Size: 2 – 3 m (7m) by 1 – 2 m Flowers: The flowers are tubular (1cm) with 5 spreading lobes
       (“petals”).'
   spread_max:
-  - *id005
+  - *id006
   shape:
   - src: rh
     basis: derived
@@ -182,38 +188,38 @@ evidence:
     basis: stated
     quote: It is fairly fast growing and reaches a height of about 2m with 1m spread.
   hedge:
-  - &id006
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Hedge - clipped'
   - &id007
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Hedge'
+    quote: 'Garden Uses: Hedge - clipped'
   - &id008
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Screen plant - large'
+    quote: 'Garden Uses: Hedge'
   - &id009
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Screen plant - medium'
+    quote: 'Garden Uses: Screen plant - large'
   - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id011
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id011
+  - &id012
     src: rh
     basis: stated
     quote: It makes a good screen plant and can be clipped into a formal hedge or used in an informal
       hedge.
   hedge_type:
-  - *id006
   - *id007
   - *id008
   - *id009
   - *id010
   - *id011
+  - *id012
   garden_uses:
   - src: rh
     basis: mapped

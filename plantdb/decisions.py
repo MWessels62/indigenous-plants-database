@@ -126,6 +126,19 @@ DECISIONS: list[Decision] = [
              "Dymondia margaretae, Kniphofia praecox). Filter Notes for 'NOT "
              "YET PROVEN' to find them.",
              "Notes", "Owner – request", "Agreed", "2026-12-28"),
+    Decision("S09", "Scope",
+             "The 'source sentence' route also accepts wording that shows a "
+             "plant growing on the Highveld or in Gauteng: 'proven to be', "
+             "'grows best', 'in cultivation', 'commonly found', 'seen on', or "
+             "flowering in Pretoria gardens. A bare distribution list naming "
+             "Gauteng still does not count.",
+             "The first wording list missed clear statements, e.g. Noltea: 'On "
+             "the highveld, it has proven to be frost resistant'. All 9 "
+             "sentences accepted were read one by one.",
+             "7 Zone 4 plants now quote a Highveld sentence in Notes instead, "
+             "e.g. Vachellia xanthophloea, Cussonia paniculata, Felicia "
+             "amelloides. No plant was added or dropped.",
+             "Notes", "Claude – proposed", "In use – not reviewed", "2026-12-28"),
     # Sources ----------------------------------------------------------------
     Decision("R01", "Sources",
              "Source priority: SANBI PlantZAfrica, then SANBI Red List, then "
@@ -237,6 +250,19 @@ DECISIONS: list[Decision] = [
              "can still qualify via a Highveld sentence or Zone 4.",
              "Conservation status, Native provinces, Highveld native",
              "Claude – proposed", "In use – not reviewed", "2026-12-28"),
+    Decision("R10", "Sources",
+             "A page counts as missing only if the site says so (not found, or "
+             "'not yet published'). Any refusal, outage or timeout is an error: "
+             "the plant is not built until the page has been fetched. If the "
+             "Red List search does not know a genus, the site's genus index is "
+             "used.",
+             "In batch 3 a PlantZAfrica 'not yet published' page was misread as "
+             "a block, so later plants looked as if they had no page.",
+             "49 of 50 batch 3 plants have a PlantZAfrica page (only Vachellia "
+             "robusta is unpublished). The 7 earlier 'no page' plants were "
+             "re-checked and are genuinely missing.",
+             "Source URLs, all sourced columns", "Claude – proposed",
+             "In use – not reviewed", "2026-12-28"),
     # Accuracy ---------------------------------------------------------------
     Decision("A01", "Accuracy",
              "Never invent plant data. If a value cannot be found or "
@@ -515,6 +541,24 @@ DECISIONS: list[Decision] = [
              "Sizes, Shape / form, Thorns, Water needs, Family, Synonyms, "
              "Common names", "Claude – proposed", "In use – not reviewed",
              "2026-12-28"),
+    Decision("W20", "Field rules",
+             "Rule fixes from the batch 3 audit. Roots: 'may well lift paving' "
+             "means High even if the tap root is mild; 'extensive roots' alone "
+             "is not evidence. Sizes: 'height x spread' and 'climbs to' are "
+             "read, trunk and flowerhead sizes ignored, and a larger maximum "
+             "in the same sentence widens the range. Sentences about another "
+             "species, a mistletoe, a companion plant or a named form are "
+             "ignored, as are denials. 'Protect young plants from frost' means "
+             "Moderate. Mauve/Lilac maps to Purple.",
+             "Reading all 50 new plants against their source sentences exposed "
+             "these errors; each was fixed in the rule, not by hand.",
+             "Fever tree roots Low → High before writing. Earlier rows "
+             "corrected too, e.g. Vachellia sieberiana var. woodii frost Hardy "
+             "→ Moderate, Heteropyxis height 8 → 10 m. All 5,279 evidence "
+             "quotes in 120 records verified.",
+             "Invasive roots, Sizes, Shape / form, Frost, Birds, Butterfly "
+             "host, Flower colour, Common names", "Claude – proposed",
+             "In use – not reviewed", "2026-12-28"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "
@@ -594,6 +638,16 @@ DECISIONS: list[Decision] = [
              "passage says \"in severe cases … the affected animal may not "
              "recover\".",
              "Pet toxicity (dogs)", "Owner – review", "Agreed", "2026-12-25"),
+    Decision("Q05", "Field rules",
+             "Clivia, Cotyledon and Kalanchoe are set to Toxic for dogs from "
+             "the Botha & Penrith (2009) review, under rule Q04. For Clivia the "
+             "Notes also quote the paper that it 'rarely causes poisoning'.",
+             "The paper describes severe poisoning for these genera; its "
+             "milder remark on Clivia is shown so the rating can be judged.",
+             "Clivia miniata, Cotyledon orbiculata and Kalanchoe thyrsiflora "
+             "are Toxic.",
+             "Pet toxicity (dogs)", "Claude – proposed", "In use – not reviewed",
+             "2026-12-28"),
     Decision("Q02", "Field rules",
              "'Insects' is a Birds option: added whenever a source says the "
              "plant attracts insects (food for insect-eating birds). It is "

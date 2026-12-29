@@ -1,0 +1,238 @@
+id: P0118
+botanical_name: Turraea obtusifolia
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/800/Plant/Turraea-obtusifolia
+- https://pza.sanbi.org/turraea-obtusifolia
+- https://redlist.sanbi.org/species.php?species=957-5
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- 'Water needs derived: “Plant in sun or semi-shade in well-drained soil and water well in summer.”.'
+- 'Shape derived: “Turraea obtusifolia is a hardy, semi-evergreen to briefly-deciduous scrambling shrub
+  or s…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “All parts of this plant are poisonous.”.'
+derived_fields:
+- biomes
+- drought
+- shape
+- water
+values:
+  botanical_name: Turraea obtusifolia
+  synonyms: ''
+  family: Meliaceae
+  common_en: Small Honeysuckle Tree
+  common_af: kleinkamperfoelieboom
+  common_other: uswazi (Zulu); amazulu (Zulu); phukutswa (Tswana)
+  plant_type: Shrub
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Climbing
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Turraea obtusifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Meliaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: small honeysuckle tree, lesser honeysuckle tree, (Eng.); kleinkamperfoelieboom
+      (Afr.); amazulu, ikhambi-lomsinga [roots], ikunzi [roots], ikunzi …'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Small Honeysuckle Tree; Kleinkamperfoelieboom; phukutswa; amazulu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Variably deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Turraea obtusifolia is found in coastal forest, bushveld, coastal dunes and rocky outcrops
+      on the east coast in the Eastern Cape, KwaZulu-Natal and Mozambique …
+  - src: pza
+    basis: derived
+    quote: Turraea obtusifolia is found in coastal forest, bushveld, coastal dunes and rocky outcrops
+      on the east coast in the Eastern Cape, KwaZulu-Natal and Mozambique …
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: derived
+    quote: It needs water in summer but will tolerate drought during winter.
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in sun or semi-shade in well-drained soil and water well in summer.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 3m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A semi-evergreen shrub or small tree, 1-3 x 1 m.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: A semi-evergreen shrub or small tree, 1-3 x 1 m.
+  spread_max:
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Turraea obtusifolia is a hardy, semi-evergreen to briefly-deciduous scrambling shrub or small
+      tree.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: It is quite quick to get going from seed but is slow-growing and long-lived.
+  hedge:
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: Use it as an ornamental shrub in the garden or a specimen in a container.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers are completely unscented during the day, slightly fragrant at night, and are pollinated
+      by moths.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/800/Plant/Turraea-obtusifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

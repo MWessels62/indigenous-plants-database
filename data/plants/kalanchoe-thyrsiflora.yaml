@@ -1,0 +1,213 @@
+id: P0104
+botanical_name: Kalanchoe thyrsiflora
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/560/Plant/Kalanchoe-thyrsiflora
+- https://pza.sanbi.org/kalanchoe-thyrsiflora
+- https://redlist.sanbi.org/species.php?species=3823-33
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–0.6 m; PZA 0.8–1.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The flowers will attract many pollinating insects to the garden.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
+  Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
+  with small amounts of plants ingested being able to induce severe illness.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Please note that this plant is toxic to sheep and can have
+  harmful effects on people, and should be used with…”.'
+derived_fields:
+- biomes
+- birds
+- pet_toxicity
+- water
+values:
+  botanical_name: Kalanchoe thyrsiflora
+  synonyms: ''
+  family: Crassulaceae
+  common_en: bird’s brandy; Northern white lady; Flapjack plant; Flipping pancakes
+  common_af: voëlbrandewyn; Geelplakkie; Meelplakkie; Plakkie
+  common_other: utshwala benyoni (Zulu); serilile (Sotho); utywala bentaka (Xhosa)
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.6
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Feb, Mar, Apr, May, Jun
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kalanchoe thyrsiflora
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: white lady, bird’s brandy (Eng.); geelplakkie, meelplakkie, plakkie, voëlbrandewyn
+      (Afr.); serilile (Southern Sotho); utshwala benyoni (Zulu); ut…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Geelplakkie, Meelplakkie, Plakkie, Voëlbrandewyn; Northern white lady,
+      Flapjack plant, Flipping pancakes'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species prefers grassland and bushveld habitats, usually in rocky situations or exposed
+      slopes and hilltops.
+  - src: pza
+    basis: derived
+    quote: This species prefers grassland and bushveld habitats, usually in rocky situations or exposed
+      slopes and hilltops.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 60cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Plants stand about 0.8–1 m high at the end of the summer growing season, when they send up
+      their elongated flower stalks to present the dense inflorescences, w…
+  height_max:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May, Jun'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers will attract many pollinating insects to the garden.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  - src: botha2009
+    basis: derived
+    quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
+      illness.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/560/Plant/Kalanchoe-thyrsiflora'
+  - src: pza
+    basis: stated
+    quote: Horticulturally this species is less popular than the commonly cultivated Kalanchoe luciae
+      with which it is regularly confused, but they can be told apart as f…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

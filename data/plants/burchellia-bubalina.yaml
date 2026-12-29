@@ -150,7 +150,7 @@ evidence:
   - &id005
     src: pza
     basis: stated
-    quote: bubalina is a shrub or a small tree that grows up to 8 m tall.
+    quote: B. bubalina is a shrub or a small tree that grows up to 8 m tall.
   height_max:
   - *id004
   - *id005

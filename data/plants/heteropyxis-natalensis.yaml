@@ -9,7 +9,7 @@ source_urls:
 - https://witkoppenwildflower.co.za/heteropyxis-natalensis/
 notes:
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
-- 'Height: sources differ (RH 4.0–8.0 m; PZA 4.0–7.0 m); widest range used.'
+- 'Height: sources differ (RH 4.0–8.0 m; PZA 4.0–10.0 m); widest range used.'
 - 'Shape derived: “The lavender tree has drooping foliage.”.'
 - 'Birds ''Insects'' derived: “It bears small clusters of yellowish, sweetly scented flowers, from September
   to March, w…”.'
@@ -38,7 +38,7 @@ values:
   soil: Sandy, Loamy, Moist
   garden_height_max: Unknown
   height_min: 4.0
-  height_max: 8.0
+  height_max: 10.0
   spread_min: 3.0
   spread_max: 5.0
   shape: Weeping

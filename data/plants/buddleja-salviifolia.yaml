@@ -1,0 +1,259 @@
+id: P0077
+botanical_name: Buddleja salviifolia
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/128/Plant/Buddleja-salviifolia
+- https://pza.sanbi.org/buddleja-salviifolia
+- https://redlist.sanbi.org/species.php?species=1972-9
+- https://witkoppenwildflower.co.za/buddleja-salviifolia/
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 3.0–8.0 m; PZA ?–4.0 m); widest range used.'
+- 'Shape derived: “Buddleja salviifolia is a semi-evergreen bushy shrub that grows up to 4m high under
+  favor…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Buddleja salviifolia flowers attracts many insects such as bees, butterflies
+  and birds.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous Buddleja salviifolia flowers provide food to
+  Honey Bees during late winter and early spring.”.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- frost
+- shape
+- water
+values:
+  botanical_name: Buddleja salviifolia
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: mountain sage; Sagewood
+  common_af: saliehout
+  common_other: mupambati (Zulu); ilothane (Zulu); mupambati (Shona); umbataewepe (Siswati); lelothwane
+    (Sotho); mupambati (Tswana); mudiaţholana (Venda); igqange (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 8.0
+  spread_min: 3.0
+  spread_max: 4.0
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen
+  flower_colour: White, Cream, Purple
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: High
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Buddleja salviifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sagewood, butterfly bush, mountain sage (Eng.); saliehout (Afr.); ewanci, ilotana,
+      igqange (Xhosa); igwangi, iloshane, ilothane, ilotshane, mupam…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Sagewood; Saliehout; mudiaţholana; igqange; ilothane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows naturally in forest margins, rocky hillsides and along stream banks on the escarpment.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: derived
+    quote: Young plants must be protected from frost for the first season whereas well established sagewood
+      can withstand frost and drought.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Sagewood grows easily in any soil, but adding compost will give better results.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 8m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Buddleja salviifolia is a semi-evergreen bushy shrub that grows up to 4m high under favorable
+      conditions.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 3 – 4 m (–8 m) by 3 – 4 m.'
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Buddleja salviifolia is a semi-evergreen bushy shrub that grows up to 4m high under favorable
+      conditions.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id008
+    src: pza
+    basis: stated
+    quote: If pruned often, it makes an excellent hedge.
+  hedge_type:
+  - *id007
+  - *id008
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: rh
+    basis: stated
+    quote: Plant in well-drained soil as a windbreak or as part of a mixed border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Buddleja salviifolia flowers attracts many insects such as bees, butterflies and birds.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No Thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are quite aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/128/Plant/Buddleja-salviifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

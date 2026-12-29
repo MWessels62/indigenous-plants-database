@@ -1,0 +1,189 @@
+id: P0107
+botanical_name: Nerine bowdenii
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/861/Plant/Nerine-bowdenii
+- https://pza.sanbi.org/nerine-bowdenii
+- https://redlist.sanbi.org/species.php?species=2078-4
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes partly derived from habitat wording (Forest).
+- 'Water needs derived: “They also require regular watering.”.'
+- Red List assessment date 2005/07/13.
+- 'Toxicity mentioned (not dog-specific): “Members of the family Amaryllidaceae contain toxic alkaloid
+  compounds and all parts of this plant should be r…”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Nerine bowdenii
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: large pink nerine
+  common_af: grootpienknerina
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.7
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery, Pond edge
+  flower_colour: White, Pink
+  flowering_months: Feb, Mar, Apr
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nerine bowdenii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large pink nerine (Eng.); grootpienknerina (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Large Pink Nerine; Grootpienknerina'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Midlands Mistbelt Grassland, Drakensberg Foothill Moist Grassland, uKhahlamba
+      Basalt Grassland, Drakensberg Afroalpine Heathland'
+  - src: redlist
+    basis: stated
+    quote: Subalpine grassland and Drakensberg-Amathole Afromontane Fynbos, in cool moist pockets of cliffs
+      and steep slopes where deep humic soils accumulate.
+  - src: pza
+    basis: derived
+    quote: Very little information was recorded about the habitat where this subspecies was originally
+      found in the Eastern Cape, but its habitat in southern KwaZulu-Nata…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: They also require regular watering.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 70cm'
+  height_max:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: stated
+    quote: Nerine bowdenii is an outstanding choice for garden beds, herbaceous borders, rock garden pockets
+      and containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/861/Plant/Nerine-bowdenii'
+  - src: pza
+    basis: stated
+    quote: Nerine bowdenii has no known medicinal or magical uses, but cultivars of this plant are widely
+      grown as bedding plants and for their cut flowers, especially in…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

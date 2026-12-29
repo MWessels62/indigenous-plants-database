@@ -1,0 +1,206 @@
+id: P0082
+botanical_name: Clivia miniata
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/339/Plant/Clivia-miniata
+- https://pza.sanbi.org/clivia-miniata
+- https://redlist.sanbi.org/genus.php?genus=2081
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: RH contradicts itself (RH → Moderate; RH → Hardy), so RH is set aside for this field.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “It sends out side shoots to form quite large clumps.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Clivia miniata
+  (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine, miniatine, hippeastrine)
+  in the leaves, stems and bulbs”. Severity: “in severe cases ataxia, collapse, hypothermia, hypotension,
+  bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and the affected…”.
+  The paper adds: “widely used as a garden or house plant, but rarely causes poisoning”.'
+- 'Conservation: Red List subspecies differ – Clivia miniata (Lindl.) Regel var. citrina Watson: Data
+  Deficient (DDT); Clivia miniata (Lindl.) Regel var. miniata: Vulnerable.'
+derived_fields:
+- biomes
+- pet_toxicity
+- shape
+values:
+  botanical_name: Clivia miniata
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: bush lily
+  common_af: boslelie
+  common_other: umayime (Zulu); ubuhlungu beyma (Zulu); umayima (Xhosa)
+  plant_type: Bulb, Perennial
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow, Orange
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Clivia miniata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bush lily (Eng.); boslelie (Afr.); umayime (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bush Lily; Boslelie; ubuhlungu beyma; umayima'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Mpumalanga, KwaZulu Natal, Eastern Cape'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The wild bush lily grows in the forests of Kwazulu-Natal, Eastern Cape, Mpumalanga and Swaziland.
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Deep'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The bush lily is frost-tender and may be damaged if in a position that is exposed, especially
+      to cold winds.
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 30 to 40cm
+  height_max:
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: It sends out side shoots to form quite large clumps.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Birds relish the berries.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Clivia miniata (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine,
+      miniatine, hippeastrine) in the leaves, stems and bulbs
+  - src: botha2009
+    basis: derived
+    quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
+      hyperglycaemia and dehydration may be present, and the affected animal may not recover
+  - src: botha2009
+    basis: derived
+    quote: widely used as a garden or house plant, but rarely causes poisoning
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/339/Plant/Clivia-miniata'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

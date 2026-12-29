@@ -1,0 +1,176 @@
+id: P0073
+botanical_name: Artemisia afra
+confidence: Low
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/946/Plant/Artemisia-afra
+- https://pza.sanbi.org/artemisia-afra
+- https://redlist.sanbi.org/genus.php?genus=3166
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Artemisia afra grows in thick, bushy, slightly untidy clumps, usually with tall stems
+  up …”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Artemisia afra
+  synonyms: ''
+  family: Asteraceae
+  common_en: African wormwood; Wild Wormwood
+  common_af: wilde-als
+  common_other: mhlonyane (Zulu); zengana (Sotho); lengana (Tswana); umhlonyane (Xhosa)
+  plant_type: Shrub, Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Cream, Yellow
+  flowering_months: Mar, Apr, May
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Artemisia afra
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild wormwood, African wormwood (Eng.); wilde-als (Afr.); umhlonyane (isiXhosa);
+      mhlonyane (isiZulu); lengana (Tswana); zengana (Southern Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wilde-als; Wild Wormwood; umhlonyane; mhlonyane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id003
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, North West, Northern
+      Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In the wild it grows at altitudes between 20-2 440 m on damp slopes, along streamsides and
+      forest margins.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 2 m'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Artemisia afra grows in thick, bushy, slightly untidy clumps, usually with tall stems up to
+      2 m high, but sometimes as low as 0.6 m.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Fast-growing, established shrubs are very tough and will slowly spread to form thicker clumps.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Mar, Apr, May'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/946/Plant/Artemisia-afra'
+  - src: pza
+    basis: stated
+    quote: Many of the exotic artemisias are popular garden plants.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Artemisia afra Jacq. ex Willd. var. afra: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -62,6 +62,7 @@ The full list, with access dates and status, is in the Sheet's **Sources** tab.
 - There is at least 10 seconds between requests to the same site.
 - Every page is cached, so re-runs don't re-fetch.
 - If a site refuses requests, fetching from it stops for that run.
+- A page counts as missing only when the site says so. Any refusal, outage or timeout is reported as an error, and that plant isn't built until a later fetch succeeds.
 
 SANBI's firewall rejects non-browser clients, so a standard browser identifier is used
 for the two SANBI sites (the project owner approved this).

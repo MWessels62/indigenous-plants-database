@@ -1,0 +1,241 @@
+id: P0074
+botanical_name: Asparagus densiflorus
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/753/Plant/Asparagus-densiflorus-Sprengeri
+- https://pza.sanbi.org/asparagus-densiflorus
+- https://redlist.sanbi.org/species.php?species=728-36
+notes:
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 0.25–0.3 m; PZA ?–0.6 m); widest range used.'
+- 'Shape derived: “Asparagus densiflorus ‘Sprengeri '' is a hardy, evergreen, drought- resistant, scrambling,…”.'
+- 'Thorns: “A. densiflorus has only very small, hardly noticeable spines and is an excellent garden plant.”.'
+- 'Maintenance derived: “To rejuvenate the plants, they can be cut back after flowering.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- maintenance
+- shape
+values:
+  botanical_name: Asparagus densiflorus
+  synonyms: Asparagus densiflorus Sprengeri
+  family: Asparagaceae
+  common_en: basket asparagus; Asparagus Fern
+  common_af: smaragsiervaring; Katstert-aspersie
+  common_other: uvelabahleke (Zulu); isiqobola (Zulu)
+  plant_type: Groundcover, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Asparagus densiflorus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Asparagus densiflorus Sprengeri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asparagaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: asparagus fern, emerald fern, basket asparagus (Eng.); smaragsiervaring (Afr.);
+      isiqobola, umgcagcazane, uvelabahleke (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Asparagus Fern; Katstert-aspersie; isiqobola'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: Asparagus densiflorus grows in most soils and is fairly drought tolerant, but does much better
+      in soil which is rich in organic matter and is watered regularly.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 25 to 30cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: '''Sprengeri and ''Flagstaff'' form long, arching branches of up to 1 m in length and can reach
+      a height of 60 cm, while ''Mazeppa'' forms a very compact dark green …'
+  - &id006
+    src: pza
+    basis: stated
+    quote: It grows to a height of 60 cm with long, soft branches arising from a central point to form
+      a very ornamental plant, looking equally good in a container, as a …
+  height_max:
+  - *id004
+  - *id005
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Asparagus densiflorus ‘Sprengeri ' is a hardy, evergreen, drought- resistant, scrambling, perennial.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: stated
+    quote: A beautiful plant for a dense border in shady areas and makes a good container plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The berries are attractive to birds and may be spread by them.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: A. densiflorus has only very small, hardly noticeable spines and is an excellent garden plant.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: To rejuvenate the plants, they can be cut back after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/753/Plant/Asparagus-densiflorus-Sprengeri'
+  - src: pza
+    basis: stated
+    quote: Asparagus densiflorus is used in traditional medicine in South Africa and is a popular garden
+      plant with many cultivars.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

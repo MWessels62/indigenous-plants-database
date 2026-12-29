@@ -1,0 +1,252 @@
+id: P0115
+botanical_name: Schotia brachypetala
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/791/Plant/Schotia-brachypetala
+- https://pza.sanbi.org/schotia-brachypetala
+- https://redlist.sanbi.org/species.php?species=306-4
+- https://witkoppenwildflower.co.za/schotia-brachypetala/
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 3.0–16.0 m; PZA ?–12.0 m); widest range used.'
+- 'Shape derived: “Schotia brachypetala is a handsome, medium to large tree with a wide-spreading, densely
+  b…”.'
+- 'Birds ''Insects'' derived: “A handsome tree with a wide-spreading, rounded crown, and bright red, nectar-filled
+  flowe…”.'
+- Red List assessment date 2008/01/15.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- frost
+- shape
+values:
+  botanical_name: Schotia brachypetala
+  synonyms: ''
+  family: Fabaceae
+  common_en: African walnut; Weeping Boerbean
+  common_af: huilboerboon
+  common_other: uvovovo (Zulu); Umgxamu (Zulu); molope (Northern Sotho); uvovovo (Siswati); nwavilombe
+    (Tsonga); umutwa (Tswana); Molope (Tswana); mutanswa (Venda); Mulubi (Venda); ishimnumyane (Xhosa)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 16.0
+  spread_min: 9.0
+  spread_max: 15.0
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Red
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Giant Charaxes (Charaxes castor flavasciatus); Blue charaxes (Charaxes bohemani);
+    Foxy charaxes (Charaxes jasius subsp. saturnus)
+  birds: Nectar, Seed, Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Schotia brachypetala
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: weeping boer-bean, tree fuchsia, African walnut (Eng.); huilboerboon (Afr.);
+      umfofofo, umgxam, ishimnumyane (Xhosa), ihluze, umgxamu, uvovovo (Zu…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Weeping Boerbean; Huilboerboon; Mulubi; Molope; Umgxamu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Schotia brachypetala occurs in warm dry areas in bushveld, deciduous woodland and scrub forest
+      most often on the banks of rivers and streams or on old termite …
+  - src: pza
+    basis: derived
+    quote: Schotia brachypetala occurs in warm dry areas in bushveld, deciduous woodland and scrub forest
+      most often on the banks of rivers and streams or on old termite …
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: derived
+    quote: It is half-hardy to frost, and young plants require protection, but a well-established tree
+      in a protected spot, should be able to withstand a winter minimum o…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 16m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: On heavy soils in colder climates it can be quite slow, but in warm, frost-free areas in deep
+      sandy soil with plenty of water in summer, it is surprisingly fas…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 7 – 15 m (25) by 9 – 15 m Flowers: Densely clustered, showy, deep red flowers on older
+      branches and stems.'
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Schotia brachypetala is a handsome, medium to large tree with a wide-spreading, densely branched,
+      rounded crown.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The Weeping Boerboon is the larval host plant of a number of butterfly
+      species, namely: Giant Charaxes (Charaxes castor flavasciatus),large Blue charaxes (Charaxes bohemani)
+      and the Foxy charaxes (Charaxes jasius subsp. saturnus).'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  - *id008
+  birds:
+  - src: pza
+    basis: stated
+    quote: This irregularity is of value to the nectar feeding birds, and ensures a longer feeding season.
+  - src: pza
+    basis: stated
+    quote: Starlings, monkeys and baboons eat the flowers, monkeys eat the seeds, birds eat the aril on
+      the seeds and the leaves are browsed by game and black rhino also …
+  - src: pza
+    basis: derived
+    quote: A handsome tree with a wide-spreading, rounded crown, and bright red, nectar-filled flowers
+      in spring and early summer that attract many birds and insects; it …
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/791/Plant/Schotia-brachypetala'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

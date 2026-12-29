@@ -1,0 +1,243 @@
+id: P0108
+botanical_name: Noltea africana
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/75/Plant/Noltea-africana
+- https://pza.sanbi.org/noltea-africana
+- https://redlist.sanbi.org/species.php?species=4060-1
+- https://treesa.org/noltea-africana/
+- https://estate-living.co.za/news/six-trees-for-small-gardens
+notes:
+- 'Highveld suitability (PZA): “On the highveld, it has proven to be frost resistant, bringing much needed
+  green to the brown winters.”.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Noltea africana is a shrub or small bushy tree, that grows 2–6 m tall, depending on
+  the c…”.'
+- 'Birds ''Insects'' derived: “This is a useful tree for encouraging wildlife into the garden; the flowers
+  attract butte…”.'
+- 'Invasive roots derived: recommended for small gardens (Estate Living).'
+- Red List assessment date 2018/11/08.
+derived_fields:
+- birds
+- invasive_roots
+- shape
+values:
+  botanical_name: Noltea africana
+  synonyms: ''
+  family: Rhamnaceae
+  common_en: soap dogwood; Soap Glossy-leaf; Soap Bush
+  common_af: seepbos; Seepblinkblaar
+  common_other: umaluleka (Zulu); Umahlahlakwa (Zulu); umglindi (Xhosa); Umkhuthuhla (Xhosa); Amaluleka
+    (Xhosa); Iphalode (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: White, Purple
+  flowering_months: Aug, Sep
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Noltea africana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rhamnaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: soap glossy-leaf, noltea, soap bush, soap dogwood (Eng.); seepblinkblaar, seepbos
+      (Afr.); umkhuthuhla, amaluleka, iphalode, umglindi (isiXhosa), …'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Soap Dogwood, Soap Glossy-leaf, Soap Bush; Seepblinkblaar, Seepbos; Umkhuthuhla,
+      Amaluleka, Iphalode, Umglindi; Umahlahlakwa, Umaluleka'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Fynbos, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: On the highveld, it has proven to be frost resistant, bringing much needed green to the brown
+      winters.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 6m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Noltea africana is a shrub or small bushy tree, that grows 2–6 m tall, depending on the climate
+      and condition of the area.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Noltea africana is a shrub or small bushy tree, that grows 2–6 m tall, depending on the climate
+      and condition of the area.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Noltea africana is a fast-growing, small tree; it grows well in sunny and semi-shaded areas
+      and makes a good garden plant for formal and informal gardens, and …
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: This is a useful tree for encouraging wildlife into the garden; the flowers attract butterflies,
+      bees and other pollinating insects, and birds take shelter and…
+  - src: pza
+    basis: derived
+    quote: This is a useful tree for encouraging wildlife into the garden; the flowers attract butterflies,
+      bees and other pollinating insects, and birds take shelter and…
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This glabrous, small, evergreen shrub or small, unarmed Tree is usually up to 4m high.
+  invasive_roots:
+  - src: https://estate-living.co.za/news/six-trees-for-small-gardens
+    basis: derived
+    quote: (Noltea africana, SA Tree No
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/75/Plant/Noltea-africana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: On the highveld, it has proven to be frost resistant, bringing much needed green to the brown
+      winters.

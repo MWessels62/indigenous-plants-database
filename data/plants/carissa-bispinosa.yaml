@@ -1,0 +1,296 @@
+id: P0080
+botanical_name: Carissa bispinosa
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/131/Plant/Carissa-bispinosa
+- https://pza.sanbi.org/carissa-bispinosa
+- https://redlist.sanbi.org/species.php?species=984-2
+- https://treesa.org/carissa-bispinosa/
+notes:
+- 'Other types per sources: Tree.'
+- 'Provinces: Red List used; also listed by other sources: Northern Cape (RH).'
+- Biomes partly derived from habitat wording.
+- 'Frost: PZA contradicts itself (PZA → Moderate; PZA → Tender), so PZA is set aside for this field.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “This species is only occasionally tree-like (up to 5 m) and is more often a dense bush
+  or…”.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- 'Birds ''Insects'' derived: “Plants produce attractive flowers that may attract birds, insects (especially
+  butterflies…”.'
+- Red List assessment date 2023/08/11.
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Carissa bispinosa
+  synonyms: ''
+  family: Apocynaceae
+  common_en: forest num-num
+  common_af: bosnoemnoem
+  common_other: isabetha (Zulu); morokolo (Tswana); murungulu (Venda)
+  plant_type: Shrub, Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Border, Screen, Feature, Container
+  flower_colour: White, Pink
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Carissa bispinosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apocynaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest num-num (Eng.); bosnoemnoem (Afr.); isibethankunzi, isabetha (Zul.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Numnum; Bosnoemnoem; murungulu; morokolo'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Algoa Sandstone Fynbos, Goukamma Dune Thicket, Mons Ruber Fynbos Thicket,
+      Saltaire Karroid Thicket, Sundays Arid Thicket, Vanstadens Forest Thicket, Cape Lowland Alluvial
+      Vegetation, Southern Karoo Riviere, Muscadel Riviere, Maputaland Coastal Belt, Pondoland-Ugu Sandstone
+      Coastal Sourveld, Knysna Sand Fynbos, Agulhas Sand Fynbos, Albany Bontveld, South Swartberg Sandstone
+      Fynbos, Bhisho Thornveld, Scarp Forest, Northern Coastal Forest, Ruens Silcrete Renosterveld, Eastern
+      Ruens Shale Renosterveld, Northern Drakensberg Highland Grassland, uKhahlamba Basalt Grassland,
+      Drakensberg Foothill Moist Grassland, Mooi River Highland Grassland, Gamka Karoo, Eastern Little
+      Karoo, Lebombo Summit Sourveld, Zululand Coastal Thornveld, KwaZulu-Natal Sandstone Sourveld, Potberg
+      Ferricrete Fynbos'
+  - src: rh
+    basis: derived
+    quote: Forest, scrub forest and Bushveld
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: They can be grown in gardens that have moderate frost, but the rate of growth is much slower
+      in areas where winters are cold.
+  - src: pza
+    basis: mapped
+    quote: Plants are moderately drought-resistant but rather frost-tender and therefore best suited to
+      the warmer parts of the interior and coastal plains as they are ve…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 2m
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: This species is only occasionally tree-like (up to 5 m) and is more often a dense bush or rambling
+      shrub in wooded spots or scrub.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Carissa bispinosa is a fast-growing, medium-sized, evergreen shrub.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: pza
+    basis: stated
+    quote: Carissas are attractive, ornamental shrubs and make excellent hedges.
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: They can also be used as ornamental plants in an informal border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Clusters of pretty, white, scented flowers appear from August to January followed by small,
+      attractive, red, edible fruits that attract birds to the garden.
+  - src: rh
+    basis: stated
+    quote: It attracts birds to the garden with its fruits and also safe nesting opportunities.
+  - src: pza
+    basis: derived
+    quote: Plants produce attractive flowers that may attract birds, insects (especially butterflies)
+      and even monkeys to your garden.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Spines are once- or twice-forked, rarely single, and are sometimes even absent.
+  - src: treesa
+    basis: stated
+    quote: With its Y-shaped spines, this shrub or small evergreen Tree may reach 4m high.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/131/Plant/Carissa-bispinosa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

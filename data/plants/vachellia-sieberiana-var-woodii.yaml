@@ -9,6 +9,7 @@ source_urls:
 - https://treesa.org/vachellia-sieberiana/
 notes:
 - Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Shape derived: “The Acacia sieberiana woodii (=Vachellia sieberiana) is a hardy (protect from frost
@@ -20,6 +21,7 @@ notes:
 derived_fields:
 - biomes
 - birds
+- frost
 - shape
 values:
   botanical_name: Vachellia sieberiana var. woodii
@@ -35,7 +37,7 @@ values:
   biomes: Grassland
   highveld_native: Y
   sun: Full sun, Partial shade
-  frost: Hardy
+  frost: Moderate
   drought: Medium
   water: Unknown
   soil: Well-drained, Sandy, Loamy, Clay
@@ -131,6 +133,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: derived
+    quote: Protect young plants from frost.
   drought:
   - src: rh
     basis: mapped

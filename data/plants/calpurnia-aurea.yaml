@@ -1,0 +1,241 @@
+id: P0079
+botanical_name: Calpurnia aurea
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/23/Plant/Calpurnia-aurea
+- https://pza.sanbi.org/calpurnia-aurea
+- https://redlist.sanbi.org/genus.php?genus=378
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–4.0 m; PZA 2.0–4.0 m; PZA 2.0–15.0 m); widest range used.'
+- 'Maintenance derived: “To keep it small and/or bushy and more floriferous, prune lightly to shape after
+  flowerin…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- biomes
+- frost
+- maintenance
+- water
+values:
+  botanical_name: Calpurnia aurea
+  synonyms: ''
+  family: Fabaceae
+  common_en: Cape laburnum; Calpurnia
+  common_af: Natalse geelkeur; Geelkeur
+  common_other: umLalandlovana (Zulu); Umkhiphampethu (Zulu); Muhalika (Venda); umSitshana (Xhosa); Idywadi
+    (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen, Feature, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Calpurnia aurea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common calpurnia, calpurnia, wild laburnum, Natal laburnum, Cape laburnum (E);
+      geelkeurboom, geelkeur, Natalse geelkeur (A); inDloli, umSitshana …'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Calpurnia; Geelkeur; Muhalika; Idywadi; Umkhiphampethu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Gauteng, Mpumalanga, KwaZulu Natal, Eastern Cape Habitat:Along rivers
+      and streams'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found growing in forest, on forest margins and in clearings, on hill sides or on the
+      edge of woody kloofs and in bushveld.
+  - src: pza
+    basis: derived
+    quote: It is found growing in forest, on forest margins and in clearings, on hill sides or on the
+      edge of woody kloofs and in bushveld.
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: derived
+    quote: Protect young plants from frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: up to 4m'
+  - &id006
+    src: pza
+    basis: stated
+    quote: A multi-stemmed shrub or a small graceful slender evergreen tree 2-4 m tall with a light, open
+      crown.
+  - &id007
+    src: pza
+    basis: stated
+    quote: In forests it can be a 9 to 15 m tree while in the open it is more often a shrub or small tree
+      2 to 4 m tall.
+  height_max:
+  - *id005
+  - *id006
+  - *id007
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It's fast-growing and flowers when young, an excellent shrub or small tree for the garden.
+  hedge:
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: Grow it as the backdrop for a herbaceous border, in groups for a mass display.
+  - src: pza
+    basis: stated
+    quote: It can also be planted as a specimen plant on its own in the lawn or a rockery.
+  - src: pza
+    basis: stated
+    quote: Calpurnia is an ideal small tree for a small suburban garden, or for a tub in an urban courtyard.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Flowers are visited by carpenter bees and many other insects.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: To keep it small and/or bushy and more floriferous, prune lightly to shape after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/23/Plant/Calpurnia-aurea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Calpurnia aurea (Aiton) Benth. subsp. aurea: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

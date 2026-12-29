@@ -1,7 +1,7 @@
 id: P0001
 botanical_name: Agapanthus praecox
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/233/Plant/Agapanthus-praecox-Blue
 - https://pza.sanbi.org/agapanthus-praecox
@@ -12,6 +12,7 @@ notes:
   grows well in Joburg. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–0.6 m; PZA 0.8–1.0 m; PZA 0.3–0.6 m); widest range used.'
 - 'Birds ''Insects'' derived: “They attract insects and birds to the garden, and also have many medicinal
   and magical us…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
@@ -35,8 +36,8 @@ values:
   water: Unknown
   soil: Well-drained, Sandy, Loamy, Clay
   garden_height_max: Unknown
-  height_min: Unknown
-  height_max: 0.6
+  height_min: 0.3
+  height_max: 1.0
   spread_min: Unknown
   spread_max: Unknown
   shape: Unknown
@@ -125,8 +126,8 @@ evidence:
     quote: 'Hardiness - Frost: Frost Hardy'
   - src: pza
     basis: mapped
-    quote: praecox will tolerate light frost, but is hardy only in the milder parts of the Northern Hemisphere,
-      like the southwest of England and in the Mediterranean.
+    quote: A. praecox will tolerate light frost, but is hardy only in the milder parts of the Northern
+      Hemisphere, like the southwest of England and in the Mediterranean.
   drought:
   - src: rh
     basis: mapped
@@ -149,8 +150,25 @@ evidence:
     src: rh
     basis: stated
     quote: Size up to 60cm
+  - &id006
+    src: pza
+    basis: stated
+    quote: It is generally 0.8 to 1 m tall and flowers in mid to late summer (December - February).
+  - &id007
+    src: pza
+    basis: stated
+    quote: occurs in Eastern Cape and southern KwaZulu-Natal and is also generally 0.8 to 1 m tall and
+      flowers in mid to late summer (December - February).
+  - &id008
+    src: pza
+    basis: stated
+    quote: occurs in the southeastern Western Cape and Eastern Cape, is smaller than the other two, only
+      300 to 600 mm tall, and starts flowering earlier, from early to l…
   height_max:
   - *id005
+  - *id006
+  - *id007
+  - *id008
   growth_rate:
   - src: rh
     basis: mapped
@@ -172,8 +190,8 @@ evidence:
       as a backdrop to the herbaceous border, whereas the smaller ones …
   - src: pza
     basis: stated
-    quote: 500 mm, flower stalks up to 800 mm tall, bright blue flowers in summer, very floriferous all
-      summer, full sun or partial shade, good ground cover.
+    quote: Agapanthus praecox subsp. minimus 'Adelaide' leaves approx. 500 mm, flower stalks up to 800
+      mm tall, bright blue flowers in summer, very floriferous all summer…
   flower_colour:
   - src: pza
     basis: stated

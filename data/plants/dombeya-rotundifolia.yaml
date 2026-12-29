@@ -1,7 +1,7 @@
 id: P0009
 botanical_name: Dombeya rotundifolia
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/43/Plant/Dombeya-rotundifolia
 - https://pza.sanbi.org/dombeya-rotundifolia
@@ -50,7 +50,7 @@ values:
   flowering_count: 3
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Unknown
+  butterfly_species: Ragged Skipper (Caprona pillaana)
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Unknown

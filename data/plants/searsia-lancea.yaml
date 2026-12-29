@@ -1,7 +1,7 @@
 id: P0015
 botanical_name: Searsia lancea
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea
 - https://pza.sanbi.org/searsia-lancea
@@ -12,6 +12,7 @@ notes:
 - 'Drought: RH contradicts itself (RH → Medium; RH → Low), so RH is set aside for this field.'
 - 'Water needs derived: “Drought tolerance High: The karee is an excellent shade tree especially in hot
   regions su…”.'
+- 'Height: sources differ (RH ?–8.0 m; PZA ?–7.0 m); widest range used.'
 - 'Shape derived: “Searsia (=Rhus) lancea is a very hardy, evergreen, drought resistant tree with a graceful…”.'
 - 'Birds ''Insects'' derived: “The sweetly scented flowers attract bees and other insects to them.”.'
 - Red List assessment date 2018/11/06.
@@ -177,15 +178,21 @@ evidence:
     src: rh
     basis: stated
     quote: Size up to 8m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The karee is a small- to medium-sized evergreen tree that usually grows to a height of 7 m
+      and a width of 7 m but can be larger depending on environmental fact…
   height_max:
   - *id004
+  - *id005
   spread_min:
-  - &id005
+  - &id006
     src: wk
     basis: stated
     quote: 'Size: 3 – 7 (-12) m by 3 – 9 m.'
   spread_max:
-  - *id005
+  - *id006
   shape:
   - src: rh
     basis: derived
@@ -199,23 +206,23 @@ evidence:
     basis: stated
     quote: The tree can grow up to 80 cm a year and is thus fairly fast growing.
   hedge:
-  - &id006
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
-  - &id007
+  - &id008
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id008
+  - &id009
     src: pza
     basis: stated
     quote: Searsia lancea is suitable for use as a large hedge along the boundaries of properties such
       as farms because of its dense growth habit.
   hedge_type:
-  - *id006
   - *id007
   - *id008
+  - *id009
   garden_uses:
   - src: rh
     basis: mapped
@@ -243,12 +250,12 @@ evidence:
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id009
+  - &id010
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id009
+  - *id010
   birds:
   - src: pza
     basis: stated

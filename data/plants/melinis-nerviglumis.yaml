@@ -1,0 +1,200 @@
+id: P0106
+botanical_name: Melinis nerviglumis
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/380/Plant/Melinis-nerviglumis
+- https://pza.sanbi.org/melinis-nerviglumis
+- https://redlist.sanbi.org/species.php?species=1164-8
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Melinis nerviglumis is a very hardy, semi-deciduous, dense, tufted, perennial grass
+  with …”.'
+- 'Birds ''Insects'' derived: “Wildlife garden plant: The seeds attract seed-eating birds as well as a
+  number of small i…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Melinis nerviglumis
+  synonyms: ''
+  family: Poaceae
+  common_en: bristle-leaved red-top grass; Bristle Leaved Red Top
+  common_af: ferweelgras; Steekblaarblinkgras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.35
+  height_max: 0.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Nov, Dec
+  flowering_count: 11
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Seed, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Melinis nerviglumis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bristle-leaved red-top grass (Eng.); ferweelgras (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Steekblaarblinkgras; Bristle Leaved Red Top'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 35 to 80cm
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Melinis nerviglumis is a very hardy, semi-deciduous, dense, tufted, perennial grass with beautiful
+      grey leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: This pretty, tufted grass with its bluish leaves and shining pink inflorescences is an attractive
+      addition to any border or wild garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Pink'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Wildlife garden plant: The seeds attract seed-eating birds as well as a number of small insects.'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  birds:
+  - src: rh
+    basis: stated
+    quote: The gorgeous plumes of shiny fluffy pink to red seeds appear all year round and attract small
+      seed eating birds.
+  - src: pza
+    basis: stated
+    quote: Birds make use of the fluffy seed heads as nesting material.
+  - src: rh
+    basis: derived
+    quote: 'Wildlife garden plant: The seeds attract seed-eating birds as well as a number of small insects.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/380/Plant/Melinis-nerviglumis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

@@ -140,8 +140,8 @@ evidence:
     quote: 'Soil: Well-drained'
   - src: pza
     basis: stated
-    quote: clavata , which grows in open grassland and marshes in KwaZulu-Natal, Lesotho, eastern Free
-      State, Mpumalanga, Gauteng, Limpopo Province, North West Province a…
+    quote: Eucomis robusta, E. clavata , which grows in open grassland and marshes in KwaZulu-Natal, Lesotho,
+      eastern Free State, Mpumalanga, Gauteng, Limpopo Province, N…
   height_min:
   - &id004
     src: rh

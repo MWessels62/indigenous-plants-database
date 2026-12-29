@@ -1,7 +1,7 @@
 id: P0019
 botanical_name: Tulbaghia violacea
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-28'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/363/Plant/Tulbaghia-violacea
 - https://pza.sanbi.org/tulbaghia-violacea
@@ -16,7 +16,7 @@ notes:
   read as Medium (RH does not define its scale).'
 - 'Water needs derived: “An excellent groundcover for difficult areas as it can thrive in very poor soils
   and with…”.'
-- 'Shape derived: “They grow from fat, tuberous roots which spread to form clumps of plants.”.'
+- 'Shape derived: “Tulbaghia violacea is a very hardy, evergreen, tuft forming bulbous plant, with semi-succ…”.'
 - 'Conservation: Red List status is for Tulbaghia violacea Harv. subsp. violacea. Red List assessment
   date 2005/10/18.'
 - 'Toxicity (Witkoppen, not dog-specific): “Not Poisonous.”.'
@@ -158,9 +158,10 @@ evidence:
   spread_max:
   - *id005
   shape:
-  - src: pza
+  - src: rh
     basis: derived
-    quote: They grow from fat, tuberous roots which spread to form clumps of plants.
+    quote: Tulbaghia violacea is a very hardy, evergreen, tuft forming bulbous plant, with semi-succulent,
+      strap-like, grey-green leaves that are garlic scented when brui…
   growth_rate:
   - src: rh
     basis: mapped

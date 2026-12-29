@@ -146,7 +146,8 @@ evidence:
   - &id005
     src: pza
     basis: stated
-    quote: grows along the ground) herb that grows up to 0.6m high.
+    quote: Plectranthus ciliatus is a procumbent to decumbent (i.e. grows along the ground) herb that
+      grows up to 0.6m high.
   height_max:
   - *id004
   - *id005
@@ -191,7 +192,8 @@ evidence:
     basis: stated
     quote: 'Butterfly Host Plant: Plectranthus ciliatus is a host plant to a number of South African Butterfly
       species: Bush Bronze, Mocker Blue, Eyed Pansy, Garden Inspector, the March Commodor and the African
-      Leaf Commodor Please…'
+      Leaf Commodor Please don''t spray your plants with insecticide when you see that the leaves are
+      being eaten - this will mean the hungry caterpillars will not mature to become beautiful butterflies.'
   - &id007
     src: rh
     basis: mapped

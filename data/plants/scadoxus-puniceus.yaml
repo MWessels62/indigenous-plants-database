@@ -10,14 +10,11 @@ notes:
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Water needs derived: “Water regularly in summer and keep reasonably dry in winter.”.'
-- 'Shape derived: “They are held erect clasping at the base to form a pseudostem (false stem) which has
-  red/…”.'
 - Red List assessment date 2004/06/30.
 - 'Toxicity mentioned (not dog-specific): “As within many of the closely related amaryllids, this bulb
   is poisonous and deaths have been reported follow…”.'
 derived_fields:
 - biomes
-- shape
 - water
 values:
   botanical_name: Scadoxus puniceus
@@ -42,7 +39,7 @@ values:
   height_max: 0.4
   spread_min: Unknown
   spread_max: Unknown
-  shape: Upright
+  shape: Unknown
   growth_rate: Slow
   hedge: Unknown
   hedge_type: Unknown
@@ -151,11 +148,6 @@ evidence:
     quote: 'Size: 30 to 40cm'
   height_max:
   - *id004
-  shape:
-  - src: pza
-    basis: derived
-    quote: They are held erect clasping at the base to form a pseudostem (false stem) which has red/purple
-      speckled scale leaves at the base.
   growth_rate:
   - src: pza
     basis: stated

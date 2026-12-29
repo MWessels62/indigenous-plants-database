@@ -1,0 +1,245 @@
+id: P0072
+botanical_name: Aloe marlothii
+confidence: Medium
+last_updated: '2026-12-28'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/14/Plant/Aloe-marlothii
+- https://pza.sanbi.org/aloe-marlothii
+- https://redlist.sanbi.org/genus.php?genus=2206
+- https://witkoppenwildflower.co.za/aloe-marlothii-2/
+- https://treesa.org/aloe-marlothii/
+notes:
+- 'Highveld suitability (RH): “This is the typical, tall, standard Aloe seen on rocky ridges on the Highveld.”.'
+- 'Other types per sources: Tree.'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 2.0–5.0 m; PZA 2.0–4.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Insects: Many species of bees attracted by the pollen and nectar Birds:
+  Nectar rich flowe…”.'
+- 'Maintenance derived: “Aloe marlothii will grow easily and with very little care in most South African
+  gardens a…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+values:
+  botanical_name: Aloe marlothii
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: flat-flowered aloe; Mopane Aloe
+  common_af: bergalwyn; Bergaalwyn
+  common_other: umhlaba (Zulu); Tshikhopa (Zulu); Mokgopha (Xhosa)
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: 1.5
+  spread_max: 3.0
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow, Orange, Red
+  flowering_months: May, Jun, Jul, Aug
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe marlothii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mountain aloe, flat-flowered aloe (Eng.); bergalwyn (Afr.); inhlaba, umhlaba
+      (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Mopane Aloe; Bergaalwyn; Mokgopha; Tshikhopa'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal Biome:Grassland,
+      Thicket Habitat:Grassland, Rugged Mountainsides'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found mainly in bushveld vegetation along mountainous areas, rocky terrain and slopes
+      where temperatures are warmer and frost infrequent.
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 2 to 5m
+  - &id006
+    src: pza
+    basis: stated
+    quote: Aloe marlothii is a large, perennial, succulent, single-stemmed aloe, usually 2-4 m tall (occasionally
+      up to 6 m), with old dried leaves remaining on the stem …
+  height_max:
+  - *id005
+  - *id006
+  spread_min:
+  - &id007
+    src: wk
+    basis: stated
+    quote: 'Size: 1 – 4 m ( – 6m) by 1.5 – 3 m.'
+  spread_max:
+  - *id007
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: Use a nursery seed tray, pot or any container with drainage holes.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The flowers of A. marlothii are rich in nectar and provide an important source of energy for
+      sunbirds.
+  - src: rh
+    basis: derived
+    quote: 'Insects: Many species of bees attracted by the pollen and nectar Birds: Nectar rich flowers
+      attract many birds, particularly sunbirds'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Leaves are large, broad and succulent, light green to greyish green to blue-green, up to 1500
+      x 250 mm, having a broad base tapering to a sharp point, covered …
+  - src: wk
+    basis: stated
+    quote: 'Thorns: Short spines on the leaves.'
+  - src: treesa
+    basis: stated
+    quote: Succulent long, narrowing and amplexicaul Leaves have spines over margins and blades.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Aloe marlothii will grow easily and with very little care in most South African gardens and
+      is recommended for gardens where the species occurs naturally.
+  - src: wk
+    basis: mapped
+    quote: 'Care: Mostly a low maintenance garden plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/14/Plant/Aloe-marlothii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Aloe marlothii A.Berger subsp. marlothii: Least Concern; Aloe marlothii A.Berger
+      subsp. orientalis Glen & D.S.Hardy: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: rh
+    basis: stated
+    quote: This is the typical, tall, standard Aloe seen on rocky ridges on the Highveld.
