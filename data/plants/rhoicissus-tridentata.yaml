@@ -254,16 +254,11 @@ evidence:
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
   - &id009
-    src: pza
-    basis: stated
-    quote: The leaves are eaten by caterpillars of the Silver-striped Hawkmoth and also browsed by game.
-  - &id010
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
   - *id009
-  - *id010
   birds:
   - src: pza
     basis: stated

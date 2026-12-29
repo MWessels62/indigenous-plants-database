@@ -1,7 +1,7 @@
 id: P0020
 botanical_name: Vachellia karroo
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/6/Plant/Acacia-karroo
 - https://pza.sanbi.org/vachellia-karroo
@@ -12,8 +12,6 @@ notes:
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
-- 'Water needs derived: “However, for best performance, water well and deeply (shallow, frequent sprinklings
-  only …”.'
 - 'Shape derived: “Vachellia karroo has a rounded crown, branching fairly low down on the trunk.”.'
 - 'Birds ''Insects'' derived: “The flowers are sweetly scented and are renowned for attracting insects
   which are essenti…”.'
@@ -23,7 +21,6 @@ derived_fields:
 - biomes
 - birds
 - shape
-- water
 values:
   botanical_name: Vachellia karroo
   synonyms: Acacia karroo
@@ -40,7 +37,7 @@ values:
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Medium
-  water: Medium
+  water: Unknown
   soil: Well-drained, Sandy, Loamy
   garden_height_max: Unknown
   height_min: 4.0
@@ -141,11 +138,6 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Drought resistant'
-  water:
-  - src: pza
-    basis: derived
-    quote: However, for best performance, water well and deeply (shallow, frequent sprinklings only encourage
-      shallow root growth) until established.
   soil:
   - src: rh
     basis: mapped

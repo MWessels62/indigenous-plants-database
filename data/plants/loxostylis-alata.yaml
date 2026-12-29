@@ -1,0 +1,211 @@
+id: P0150
+botanical_name: Loxostylis alata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/71/Plant/Loxostylis-alata
+- https://pza.sanbi.org/loxostylis-alata
+- https://redlist.sanbi.org/species.php?species=868-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Western Cape (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Birds ''Insects'' derived: “Pollinating Insects: Attract pollinating insects to the garden.”.'
+- Red List assessment date 2016/06/28.
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Loxostylis alata
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: Tigerwood; Tarwood
+  common_af: Tierhout; Teerhout
+  common_other: Isibara (Zulu); Isibara (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Loxostylis alata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Anacardiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Wild Pepper Tree, Tarwood, Tigerwood (Eng.), Wildepeperboom, Breekhout, Tederhout,
+      Teerhout, Tierhout (Afr.), Isibara (Zulu), Isibara (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Tarwood; Teerhout; Isibara'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: pza
+    basis: mapped
+    quote: This is a fast growing tree and it will tolerate mild frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 5 to 8 m
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This is a fast growing tree and it will tolerate mild frost.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Pollinating Insects: Attract pollinating insects to the garden.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/71/Plant/Loxostylis-alata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

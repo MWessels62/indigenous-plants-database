@@ -1,0 +1,202 @@
+id: P0147
+botanical_name: Kniphofia ensifolia
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1383/Plant/Kniphofia-ensifolia-ensifolia
+- https://pza.sanbi.org/kniphofia-ensifolia
+- https://redlist.sanbi.org/genus.php?genus=2207
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Plant in full sun, water well or grow in marshy conditions, and will benefit
+  from well co…”.'
+- 'Birds ''Insects'' derived: “Insects are also attracted by the nectar and they in turn attract insectivorous
+  birds to …”.'
+- 'Conservation: Red List subspecies differ – Kniphofia ensifolia Baker subsp. autumnalis Codd: Endangered;
+  Kniphofia ensifolia Baker subsp. ensifolia: Least Concern.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Kniphofia ensifolia
+  synonyms: Kniphofia ensifolia ensifolia
+  family: Asphodelaceae
+  common_en: torch lily
+  common_af: vuurpyl
+  common_other: Unknown
+  plant_type: Bulb, Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Eastern Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Loamy, Clay, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: White, Cream, Red, Green
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia ensifolia
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Kniphofia ensifolia ensifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: torch lily (Eng.); vuurpyl (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Torch Lily; Vuurpyl'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, Free State, Limpopo, North West'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, North West, Northern
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The torch lily occurs mainly in grassland along streams.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in full sun, water well or grow in marshy conditions, and will benefit from well composted
+      soil.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: Kniphofia ensifolia is found growing naturally along watercourses usually in marshy soil where
+      water is abundant, it enjoys wet feet, although in cultivation i…
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: to 1m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Insects are also attracted by the nectar and they in turn attract insectivorous birds to the
+      garden.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The flowers are rich in sweet nectar which is relished by nectiferous birds especially sunbirds.
+  - src: pza
+    basis: derived
+    quote: Insects are also attracted by the nectar and they in turn attract insectivorous birds to the
+      garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1383/Plant/Kniphofia-ensifolia-ensifolia'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

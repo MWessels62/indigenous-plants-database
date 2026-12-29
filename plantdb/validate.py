@@ -89,6 +89,7 @@ def _quote_in_source(quote: str, url: str, key: str = "", value=None) -> bool | 
         return st
     page = _norm(raw)
     q = quote.rstrip("…")
+    q = q.removeprefix("Drought tolerance High: ")   # derived from the label after it
     # Structured quotes are "Label: value"; check the value part.
     if ":" in q and len(q.split(":", 1)[0]) < 40:
         q = q.split(":", 1)[1]

@@ -1,0 +1,233 @@
+id: P0145
+botanical_name: Hesperantha coccinea
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/628/Plant/Hesperantha-coccinea
+- https://pza.sanbi.org/hesperantha-coccinea
+- https://redlist.sanbi.org/species.php?species=1533-86
+notes:
+- Water needs derived from RH 'Water Plants' category.
+- 'Height: sources differ (RH 0.3–0.6 m; PZA 0.4–0.6 m); widest range used.'
+- 'Shape derived: “If left for a few years, it forms large clumps and is a sight to behold.”.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- 'Birds ''Insects'' derived: “It attracts insects to the garden and is a butterfly host plant.”.'
+- 'Maintenance derived: “This attractive garden subject is a frost-hardy, low-maintenance plant and will
+  seed itse…”.'
+- Red List assessment date 2021/05/25.
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Hesperantha coccinea
+  synonyms: Schizostylis coccinea
+  family: Iridaceae
+  common_en: crimson flag; Scarlet river lily
+  common_af: rooirivierlelie
+  common_other: khahlana (Sotho)
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: High
+  soil: Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: White, Red, Pink
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hesperantha coccinea
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Schizostylis coccinea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: scarlet river lily, crimson flag (Eng.); rooirivierlelie (Afr.); khahlana (Sesotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Rooirivierlelie; Scarlet river lily, crimson flag; khahlana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Grassland, Savanna'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: This attractive garden subject is a frost-hardy, low-maintenance plant and will seed itself
+      around the wetter areas of your garden.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: stated
+    quote: It is always found growing near water, on streambanks, in seeps an on the edge of marshes.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 30 to 60cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A clump-forming plant, 400-600 mm tall, with long narrow leaves and a rhizomatous rootstock.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: If left for a few years, it forms large clumps and is a sight to behold.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: The scarlet river lily is fast growing and can be propagated easily from seed or by splitting
+      the clumps.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: It should be grown in full sun in compost-enriched soil and ideally should be planted at the
+      edge of a pond or in some other area where the roots are constantl…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: It attracts insects to the garden and is a butterfly host plant.
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: rh
+    basis: derived
+    quote: It attracts insects to the garden and is a butterfly host plant.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This attractive garden subject is a frost-hardy, low-maintenance plant and will seed itself
+      around the wetter areas of your garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/628/Plant/Hesperantha-coccinea'
+  - src: pza
+    basis: stated
+    quote: Hesperantha coccinea is a popular garden plant in the United Kingdom and Europe.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

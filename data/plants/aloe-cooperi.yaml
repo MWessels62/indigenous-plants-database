@@ -1,0 +1,192 @@
+id: P0122
+botanical_name: Aloe cooperi
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/392/Plant/Aloe-cooperi
+- https://pza.sanbi.org/aloe-cooperi
+- https://redlist.sanbi.org/species.php?species=2206-4009
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “In warm areas the leaves remain evergreen but in cold climates they die back
+  in winter an…”.'
+- Red List assessment date 2014/07/21.
+- 'Water needs: RH contradicts itself (''Water Plants'' and ''Drought Resistant''), so RH is set aside
+  for this field.'
+derived_fields:
+- water
+values:
+  botanical_name: Aloe cooperi
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Cooper's Aloe
+  common_af: Unknown
+  common_other: isiPhukutwane (Zulu); isiputumane (Zulu)
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Wet / marshy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery, Pond edge
+  flower_colour: Cream, Yellow, Orange, Pink, Green
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe cooperi
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cooper''s Aloe (Eng.); isiPutumane, isiPhukutwane (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cooper’s Aloe; isiputumane'
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: In warm areas the leaves remain evergreen but in cold climates they die back in winter and
+      for this reason it is also regarded as a good waterwise garden plant…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: rh
+    basis: stated
+    quote: It grows solitary or in small groups and thrives in a variety of soil types and unusually for
+      an Aloe, grows in marshy places.
+  - src: rh
+    basis: stated
+    quote: It grows solitary or in small groups and thrives in a variety of soil types and unusually for
+      an Aloe, grows in marshy places.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 40 to 50cm
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Dec'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Cooper's aloe also attracts nectar feeding birds such as sunbirds and makes a striking addition
+      to a flower bed.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/392/Plant/Aloe-cooperi'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,7 +1,7 @@
 id: P0026
 botanical_name: Barleria obtusa
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/245/Plant/Barleria-obtusa
 - https://pza.sanbi.org/barleria-obtusa
@@ -9,6 +9,7 @@ source_urls:
 notes:
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 0.3–0.75 m; PZA ?–2.0 m); widest range used.'
 - 'Shape derived: “From about one metre as a low bushy plant in the open, whilst shady conditions encourage
   …”.'
 - 'Maintenance derived: “Prune back hard after flowering to keep it in shape and encourage flowering the
@@ -38,7 +39,7 @@ values:
   soil: Sandy, Loamy, Adaptable
   garden_height_max: Unknown
   height_min: 0.3
-  height_max: 0.75
+  height_max: 2.0
   spread_min: Unknown
   spread_max: Unknown
   shape: Rounded
@@ -154,8 +155,14 @@ evidence:
     src: rh
     basis: stated
     quote: Size 30 to 75cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: From about one metre as a low bushy plant in the open, whilst shady conditions encourage long
+      sprawling branches which reach a height of two metres.
   height_max:
   - *id004
+  - *id005
   shape:
   - src: pza
     basis: derived
@@ -188,12 +195,12 @@ evidence:
     basis: stated
     quote: The flowers attract butterflies.
   butterfly_host:
-  - &id005
+  - &id006
     src: rh
     basis: stated
     quote: It is a butterfly host plant, as well as being heavily browsed by both stock and game animals.
   butterfly_species:
-  - *id005
+  - *id006
   maintenance:
   - src: rh
     basis: derived

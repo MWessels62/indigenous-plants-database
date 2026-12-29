@@ -1,0 +1,216 @@
+id: P0166
+botanical_name: Senegalia galpinii
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/5/Plant/Acacia-galpinii
+- https://pza.sanbi.org/senegalia-galpinii
+- https://redlist.sanbi.org/species.php?species=15469-6
+- https://treesa.org/senegalia-galpinii/
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Birds ''Insects'' derived: “Like most Acacias it will attract a myriad of wildlife to the garden including
+  the insect…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Senegalia galpinii
+  synonyms: Acacia galpinii
+  family: Fabaceae
+  common_en: monkey-thorn
+  common_af: apiesdoring
+  common_other: Molopa (Northern Sotho); Mokgapa (Sotho); Tshikwalo (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 25.0
+  height_max: 30.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Feature
+  flower_colour: White, Cream, Yellow
+  flowering_months: Sep, Oct
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia galpinii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia galpinii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: monkey-thorn (Eng.), Tshikwalo (Tshivenda), apiesdoring (Afr.), Molopa (North
+      Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Apiesdoring; Monkey-Thorn; Mokgapa; Tshikwalo; Molopa'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Monkey-thorn grows naturally in open, wooded grassland, open woodland and often near streams.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Although it is frost-tolerant, severe frost often kills off tender young branches.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 25 to 30m
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is fast-growing and can reach 25-30 m.
+  hedge:
+  - &id005
+    src: rh
+    basis: stated
+    quote: It has large, black, hooked thorns that make it an ideal addition to a security hedge.
+  hedge_type:
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Many birds often prefer nesting in this tree as it provides protection.
+  - src: rh
+    basis: derived
+    quote: Like most Acacias it will attract a myriad of wildlife to the garden including the insect eating
+      Fairy Flycatcher.
+  thorns:
+  - src: rh
+    basis: stated
+    quote: It has large, black, hooked thorns that make it an ideal addition to a security hedge.
+  - src: treesa
+    basis: stated
+    quote: Single trunk has single thorns on a swollen base.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Do not plant it too close to buildings as it has extensive roots.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/5/Plant/Acacia-galpinii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

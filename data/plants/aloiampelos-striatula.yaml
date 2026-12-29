@@ -1,0 +1,177 @@
+id: P0125
+botanical_name: Aloiampelos striatula
+confidence: Low
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/528/Plant/Aloe-striatula
+- https://redlist.sanbi.org/species.php?species=15459-9
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed
+  in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Aloe striatula is a very hardy, robust, shrub-like, scrambling Aloe that has attractive,
+  …”.'
+- 'Birds ''Insects'' derived: “It flowers from November to March and attracts insects and Sunbirds to
+  the garden.”.'
+- Red List assessment date 2020/01/30.
+- 'Height: RH''s “Size: 7 to 1m” is not a valid range (probably a typing error), so it is not used.'
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Aloiampelos striatula
+  synonyms: Aloe striatula
+  family: Asphodelaceae
+  common_en: Basuto Kraal Aloe
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Screen, Feature, Container, Rockery
+  flower_colour: Orange
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloiampelos striatula
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Aloe striatula
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Basuto Kraal Aloe'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  shape:
+  - src: rh
+    basis: derived
+    quote: Aloe striatula is a very hardy, robust, shrub-like, scrambling Aloe that has attractive, smooth,
+      glossy, dark-green, curved leaves, carried on sturdy stems.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id002
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  hedge_type:
+  - *id002
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It flowers from November to March and attracts insects and Sunbirds to the garden.
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Good nectar plant: its flowers attract Sunbirds and insects to the garden'
+  - src: rh
+    basis: derived
+    quote: It flowers from November to March and attracts insects and Sunbirds to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/528/Plant/Aloe-striatula'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

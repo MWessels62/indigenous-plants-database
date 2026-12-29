@@ -1,7 +1,7 @@
 id: P0058
 botanical_name: Pittosporum viridiflorum
 confidence: Low
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/83/Plant/Pittosporum-viridiflorum
 - https://pza.sanbi.org/pittosporum-viridiflorum
@@ -22,8 +22,8 @@ values:
   family: Pittosporaceae
   common_en: White Cape Beech; Cheesewood
   common_af: Witboekenhout; Kasuur
-  common_other: Umphushane (Zulu); Umfusamvu (Zulu); Kgalagangwe (Northern Sotho); Mosetlela (Ss); Nkasur
-    (Ts); Mutanzwakhamelo (Venda); Mulondwane (Venda); Umgqwengqwe (Xhosa)
+  common_other: Umphushane (Zulu); Umfusamvu (Zulu); Kgalagangwe (Northern Sotho); Mosetlela (Sotho);
+    Nkasur (Tsonga); Mutanzwakhamelo (Venda); Mulondwane (Venda); Umgqwengqwe (Xhosa)
   plant_type: Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western

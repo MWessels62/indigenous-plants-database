@@ -1,0 +1,225 @@
+id: P0155
+botanical_name: Olinia emarginata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/78/Plant/Olinia-emarginata
+- https://pza.sanbi.org/olinia-emarginata
+- https://redlist.sanbi.org/species.php?species=2944-2
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Plant in full sun and water well.”.'
+- 'Shape derived: “It can be a single- or multi-stemmed tree, with glossy green foliage which forms a
+  nice r…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Olinia emarginata
+  synonyms: ''
+  family: Oliniaceae
+  common_en: mountain hard pear
+  common_af: berghardpeer; Berghardepeer
+  common_other: Uqudu (Zulu)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Pink
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Olinia emarginata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Oliniaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mountain hard pear (Eng.); berghardpeer (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Mountain Hard Pear; Berghardepeer; Uqudu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in mountain forests, in kloofs and gullies, in protected wooded ravines and riverine
+      fringes, and occasionally on rocky hill slopes in high-altitude g…
+  - src: pza
+    basis: derived
+    quote: It grows in mountain forests, in kloofs and gullies, in protected wooded ravines and riverine
+      fringes, and occasionally on rocky hill slopes in high-altitude g…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: This tree is fast-growing and frost-tolerant.
+  - src: pza
+    basis: mapped
+    quote: Olinia emarginata can withstand frost, but not drought.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in full sun and water well.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 5m
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: It can be a single- or multi-stemmed tree, with glossy green foliage which forms a nice round
+      crown.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This tree is fast-growing and frost-tolerant.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Many species of fruit-eating birds relish the ripe fruits.
+  invasive_roots:
+  - src: rh
+    basis: stated
+    quote: As the roots are non-aggressive it can be used in a small garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/78/Plant/Olinia-emarginata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

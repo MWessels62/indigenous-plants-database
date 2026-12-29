@@ -1,7 +1,7 @@
 id: P0084
 botanical_name: Combretum molle
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1135/Plant/Combretum-molle
 - https://pza.sanbi.org/combretum-molle
@@ -10,6 +10,7 @@ source_urls:
 notes:
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–12.0 m; PZA ?–13.0 m); widest range used.'
 - 'Shape derived: “The rounded crown of rough, velvety leaves start of light pink to a coppery orange,
   matur…”.'
 - 'Birds ''Insects'' derived: “The flowers are in dense axillary spikes with greenish yellow colour, strongly
@@ -138,19 +139,24 @@ evidence:
     quote: 'Soil: Well-drained'
   height_min:
   - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: to 12m'
+  - &id005
     src: pza
     basis: stated
     quote: Velvet bush willow is a small to medium-sized evergreen deciduous trees that grows up to 13
       m high, with rounded crown.
   height_max:
   - *id004
+  - *id005
   spread_min:
-  - &id005
+  - &id006
     src: wk
     basis: stated
     quote: 'Size: 4 – 6 m (–10 m) by 4 – 6 m.'
   spread_max:
-  - *id005
+  - *id006
   shape:
   - src: rh
     basis: derived

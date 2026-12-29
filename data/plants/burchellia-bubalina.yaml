@@ -1,7 +1,7 @@
 id: P0028
 botanical_name: Burchellia bubalina
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/129/Plant/Burchellia-bubalina
 - https://pza.sanbi.org/burchellia-bubalina
@@ -30,7 +30,7 @@ values:
   family: Rubiaceae
   common_en: wild pomegranate
   common_af: wildegranaat
-  common_other: isiGolwane (Zulu); maHlosana (Sw); iThobankomo (Xhosa); umfincane (Xhosa)
+  common_other: isiGolwane (Zulu); maHlosana (Siswati); iThobankomo (Xhosa); umfincane (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape

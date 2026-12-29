@@ -1,0 +1,201 @@
+id: P0137
+botanical_name: Eucomis comosa
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/351/Plant/Eucomis-comosa
+- https://pza.sanbi.org/eucomis-comosa
+- https://redlist.sanbi.org/species.php?species=3790-4002
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–1.0 m; PZA ?–1.2 m); widest range used.'
+- Red List assessment date 2016/06/28.
+derived_fields: []
+values:
+  botanical_name: Eucomis comosa
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: slender pineapple flower
+  common_af: pynappellelie; Krulkoppie
+  common_other: ubuhlungu-becanti (Zulu); ubuhlungu-becanti (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Feature, Container, Rockery
+  flower_colour: Cream, Red, Pink
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eucomis comosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: slender pineapple flower (Eng.); krulkoppie, pynappellelie (Afr.); ubuhlungu-becanti
+      (Zul. and Xho.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Slender Pineapple Flower; Krulkoppie'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 1m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Eucomis comosa is a deciduous, summer-growing bulb, that grows up to 1.2 m tall, including
+      the flower stalk.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: It can also be used as a border plant or planted en masse adding a different look to the garden.
+  - src: pza
+    basis: stated
+    quote: E. comosa can be planted in pockets in rockeries in semi-shade or full sun.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The sweet smell of E. comosa flowers attracts Pompilid wasps and bees, which visit to feed
+      on nectar and pollen resulting in pollination.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/351/Plant/Eucomis-comosa'
+  - src: pza
+    basis: stated
+    quote: This is one of the sweet-scented species in the genus Eucomis , which is one of the reasons
+      why it is such a popular garden plant.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

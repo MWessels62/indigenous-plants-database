@@ -1,0 +1,196 @@
+id: P0129
+botanical_name: Cenchrus ciliaris
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/474/Plant/Cenchrus-ciliaris
+- https://pza.sanbi.org/cenchrus-ciliaris
+- https://redlist.sanbi.org/species.php?species=1268-3
+notes:
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–1.0 m; PZA 0.6–1.0 m); widest range used.'
+- 'Shape derived: “Cenchrus ciliaris is a tufted, shrubby perennial grass with bright green to blue-green
+  le…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+values:
+  botanical_name: Cenchrus ciliaris
+  synonyms: ''
+  family: Poaceae
+  common_en: foxtail buffalo grass; Blue Buffalo Grass
+  common_af: bloubuffelgras
+  common_other: Unknown
+  plant_type: Grass, Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.6
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow, Purple
+  flowering_months: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cenchrus ciliaris
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: foxtail buffalo grass (Eng.); bloubuffelgras (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bloubuffelgras; Blue Buffalo Grass'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: It grows in all types of soil, but mostly in sandy soil and other well-drained soil types.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 1m
+  - &id005
+    src: pza
+    basis: stated
+    quote: A tufted perennial grass, 60-100 cm high.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Cenchrus ciliaris is a tufted, shrubby perennial grass with bright green to blue-green leaves
+      that are up to a metre long.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: This is a great addition to a wildlife garden as it is palatable, leaves make good nesting
+      material for weaver birds and other finches, seeds attract seed-eati…
+  - src: rh
+    basis: stated
+    quote: This is a great addition to a wildlife garden as it is palatable, leaves make good nesting
+      material for weaver birds and other finches, seeds attract seed-eati…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/474/Plant/Cenchrus-ciliaris'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

@@ -1,0 +1,166 @@
+id: P0126
+botanical_name: Aristaloe aristata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/504/Plant/Aloe-aristata
+- https://redlist.sanbi.org/species.php?species=15462-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Northern Cape (Gauteng not included);
+  no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “It suckers freely and can create quite large clumps which are attractive in containers,
+  r…”.'
+- Red List assessment date 2018/10/17.
+derived_fields:
+- shape
+values:
+  botanical_name: Aristaloe aristata
+  synonyms: Aloe aristata
+  family: Asphodelaceae
+  common_en: Guinea Fowl Aloe
+  common_af: Unknown
+  common_other: umathithibala (Zulu); sereleli (Sotho)
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Free State, KwaZulu-Natal, Eastern Cape, Northern Cape
+  biomes: Grassland, Forest, Nama-Karoo
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 0.05
+  height_max: 0.1
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Orange
+  flowering_months: Nov, Dec
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aristaloe aristata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Aloe aristata
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Guinea Fowl Aloe; sereleli; umathithibala'
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Northern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Nama Karoo'
+  - src: redlist
+    basis: stated
+    quote: Its habitat is variable. In the Karoo it is found in hot, dry sandy areas, but elsewhere in
+      the range it also occurs in deep shade in riverine forest, as well …
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 5 to 10cm'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: It suckers freely and can create quite large clumps which are attractive in containers, rockeries
+      or retaining walls.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/504/Plant/Aloe-aristata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,219 @@
+id: P0148
+botanical_name: Lessertia frutescens
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/695/Plant/Sutherlandia-frutescens
+- https://pza.sanbi.org/lessertia-frutescens
+- https://redlist.sanbi.org/genus.php?genus=269
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–0.5 m; PZA 0.5–1.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “They attract Sunbirds and insects to the garden.”.'
+- 'Maintenance derived: “Prune regularly to encourage it to bush out.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields:
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Lessertia frutescens
+  synonyms: Sutherlandia frutescens
+  family: Fabaceae
+  common_en: balloon pea; sutherlandia; cancer bush
+  common_af: hoenderbelletjie; Kankerbos; blaasbossie; blaas-ertjie; eendjies; gansiekeurtjie; klappers
+  common_other: umnwele (Zulu); umnwele (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Orange, Red
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lessertia frutescens
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Sutherlandia frutescens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sutherlandia, cancer bush, balloon pea (Eng.); umnwele(Xhosa & Zulu); kankerbos,
+      blaasbossie, blaas-ertjie, eendjies, gansiekeurtjie, klappers, h…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Kankerbos, blaasbossie, blaas-ertjie, eendjies, gansiekeurtjie, klappers,
+      hoenderbelletjie; sutherlandia, cancer bush, balloon pea; umnwele'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Mpumalanga, KwaZulu Natal, Free State, Northern Cape, Eastern Cape, Western
+      Cape Habitat:Arid areas between rocks'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga, Northern Cape, Western
+      Cape'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: It is a tough, hardy plant that does well in full sun and tolerates all soil types.
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: to 50cm'
+  - &id006
+    src: pza
+    basis: stated
+    quote: Lessertia frutescens is an attractive, small, soft-wooded shrublet, 0.5 to 1 m in height.
+  height_max:
+  - *id005
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Lessertia frutescens is fast growing and easy to grow, but short-lived as a garden subject.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: It makes interesting temporary filler in the mixed border, rockery or shrubbery, especially
+      if it is planted in groups or en masse .
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They attract Sunbirds and insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: They attract Sunbirds and insects to the garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune regularly to encourage it to bush out.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/695/Plant/Sutherlandia-frutescens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Lessertia frutescens (L.) Goldblatt & J.C.Manning subsp. frutescens: Least
+      Concern; Lessertia frutescens (L.) Goldblatt & J.C.Manning subsp. microphylla (Burch. ex DC.) J.C.Manning
+      & Boatwr.: Least Concern; Lessertia frutescens (L.) Goldblatt & J.C.Manning subsp. speciosa (E.Phillips
+      & R.A.Dyer) J.C.Manning & Boatwr.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

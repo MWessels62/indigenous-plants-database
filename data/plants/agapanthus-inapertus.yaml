@@ -1,7 +1,7 @@
 id: P0022
 botanical_name: Agapanthus inapertus
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/230/Plant/Agapanthus-inapertus
 - https://pza.sanbi.org/agapanthus-inapertus
@@ -24,7 +24,7 @@ values:
   family: Agapanthaceae
   common_en: drooping agapanthus
   common_af: bloulelie
-  common_other: Hlakahla (Zulu); hlakahla (Sw)
+  common_other: Hlakahla (Zulu); hlakahla (Siswati)
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Northern Cape

@@ -1,7 +1,7 @@
 id: P0116
 botanical_name: Searsia dentata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1679/Plant/Searsia-dentata
 - https://pza.sanbi.org/searsia-dentata
@@ -39,7 +39,7 @@ values:
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Medium
-  water: Medium
+  water: Low
   soil: Well-drained, Loamy
   garden_height_max: Unknown
   height_min: 1.0

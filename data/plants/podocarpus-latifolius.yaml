@@ -1,0 +1,192 @@
+id: P0159
+botanical_name: Podocarpus latifolius
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/686/Plant/Afrocarpus-latifolius
+- https://pza.sanbi.org/podocarpus-latifolius
+- https://redlist.sanbi.org/species.php?species=3778-5
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Podocarpus latifolius
+  synonyms: Afrocarpus latifolius
+  family: Podocarpaceae
+  common_en: real yellowwood
+  common_af: opregte geelhout
+  common_other: umsonti (Zulu); mogobagoba (Northern Sotho); monaunyau (Northern Sotho); muhovho-hovho
+    (Venda); umkhomba (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 20.0
+  height_max: 30.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Podocarpus latifolius
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Afrocarpus latifolius
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Podocarpaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: real yellowwood ( Eng. ); opregte geelhout (Afr.); umkhomba (Xhosa); mogobagoba
+      (Northern Sotho); muhovho-hovho ( Venda ); umsonti (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Opregte Geelhout; Real Yellowwood; muhovho-hovho; umKhomba; monaunyau;
+      umsonti'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The real yellowwood grows naturally in mountainous areas and forests in the southern, eastern
+      and northern parts of South Africa, extending into Zimbabwe and f…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The real yellowwood is slow-growing, but very long-lived and it is able to withstand some frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 20 to 30m'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: Podocarpus latifolius is a slow-growing, usually large, evergreen tree, which grows to between
+      20 and 30 m in height.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Food for Wildlife: Fruit is readily eaten by many bird and mammal species.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/686/Plant/Afrocarpus-latifolius'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, Western Cape'

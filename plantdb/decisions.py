@@ -559,6 +559,26 @@ DECISIONS: list[Decision] = [
              "Invasive roots, Sizes, Shape / form, Frost, Birds, Butterfly "
              "host, Flower colour, Common names", "Claude – proposed",
              "In use – not reviewed", "2026-12-28"),
+    Decision("W21", "Field rules",
+             "Rule fixes from the batch 4 audit. Frost: tender only when young, "
+             "or hurt only by severe frost, means Moderate. Water: advice for "
+             "seedlings, cuttings or plants 'until established' is not the "
+             "plant's need; a 'Water Plants' tag is set aside if the same "
+             "nursery says 'Drought Resistant' and another source says "
+             "water-wise. Roots: 'do not plant close to the house' counts only "
+             "if the sentence is about roots. Thorns: 'lacks the spines' means "
+             "no thorns. Sizes: planting distances and hole sizes are ignored; "
+             "'3.5 x 1.5 m', 'occasionally reaching 5 m' and 'four metres "
+             "wide' are read. Moths do not count as butterflies.",
+             "Reading all 50 new plants against their source sentences exposed "
+             "these errors; each was fixed in the rule, not by hand.",
+             "Fixed before writing, e.g. Gymnosporia roots High (a sentence "
+             "about its smell) → Unknown, Aloe striata thorns Y → N. Earlier "
+             "rows corrected too, e.g. Rhamnus prinoides height 4.5 → 8 m, "
+             "Erythrina lysistemon 10 → 12 m.",
+             "Frost, Water needs, Invasive roots, Thorns, Sizes, Shape / form, "
+             "Butterfly host, Birds, Biomes, Common names", "Claude – proposed",
+             "In use – not reviewed", "2026-12-29"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

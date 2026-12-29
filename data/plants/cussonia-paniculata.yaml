@@ -1,7 +1,7 @@
 id: P0031
 botanical_name: Cussonia paniculata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/35/Plant/Cussonia-paniculata
 - https://pza.sanbi.org/cussonia-paniculata
@@ -22,7 +22,7 @@ values:
   family: Araliaceae
   common_en: mountain cabbage tree; Karoo Cabbage Tree
   common_af: bergkiepersol; Karookiepersol
-  common_other: umsengembuzi (Zulu); umsenge (X Sw)
+  common_other: umsengembuzi (Zulu); umsenge (Siswati); umsenge (Xhosa)
   plant_type: Tree
   leaf_habit: Semi-deciduous
   provinces: KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
@@ -47,8 +47,8 @@ values:
   flowering_months: Jan, Feb, Mar
   flowering_count: 3
   pollinators: Y
-  butterfly_host: Y
-  butterfly_species: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
   birds: Fruit, Seed, Insects
   pet_toxicity: Unknown
   thorns: Unknown
@@ -172,14 +172,6 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
-  butterfly_host:
-  - &id006
-    src: rh
-    basis: stated
-    quote: It is a host to the emperor moth larvae and the flowers are insect pollinated which also attracts
-      birds.
-  butterfly_species:
-  - *id006
   birds:
   - src: rh
     basis: stated

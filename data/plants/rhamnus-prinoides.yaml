@@ -1,7 +1,7 @@
 id: P0060
 botanical_name: Rhamnus prinoides
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/184/Plant/Rhamnus-prinoides
 - https://pza.sanbi.org/rhamnus-prinoides
@@ -10,6 +10,7 @@ source_urls:
 notes:
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–8.0 m; PZA ?–4.5 m); widest range used.'
 - 'Shape derived: “Rhamnus prinoides is a very hardy, evergreen, very fast growing, large shrub or scramblin…”.'
 - 'Birds ''Insects'' derived: “The small inconspicuous greenish-yellow flowers are borne all year round
   and attract inse…”.'
@@ -25,7 +26,7 @@ values:
   common_en: Glossy-leaf; African Dogwood; Camdeboo Stinkwood
   common_af: Camdeboostinkhout; Blinkblaar
   common_other: umHlinye (Zulu); umGilindi (Zulu); uNyenye (Zulu); liNyenye (Siswati); Mofifi (Sotho);
-    Mofifi (Ss); liNyenye (Sw); Umlindi (Xhosa); umGlindi (Xhosa)
+    Umlindi (Xhosa); umGlindi (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -39,7 +40,7 @@ values:
   soil: Well-drained, Sandy, Loamy, Adaptable
   garden_height_max: Unknown
   height_min: Unknown
-  height_max: 4.5
+  height_max: 8.0
   spread_min: Unknown
   spread_max: Unknown
   shape: Climbing
@@ -155,11 +156,16 @@ evidence:
     quote: It is tough and frost resistant and grows well in most soils.
   height_min:
   - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: to 8m'
+  - &id005
     src: pza
     basis: stated
     quote: A dense shrub or a small tree that grows up to 4,5 m high.
   height_max:
   - *id004
+  - *id005
   shape:
   - src: rh
     basis: derived
@@ -170,32 +176,32 @@ evidence:
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id005
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Hedge'
   - &id006
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Screen plant - large'
+    quote: 'Garden Uses: Hedge'
   - &id007
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Wind Barrier'
+    quote: 'Garden Uses: Screen plant - large'
   - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id009
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id009
+  - &id010
     src: pza
     basis: stated
     quote: It is evergreen and is good for small gardens and hedges, especially in cold areas.
   hedge_type:
-  - *id005
   - *id006
   - *id007
   - *id008
   - *id009
+  - *id010
   garden_uses:
   - src: rh
     basis: mapped
@@ -216,17 +222,17 @@ evidence:
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id010
+  - &id011
     src: rh
     basis: stated
     quote: It is also a host plant to the Forest-king Charaxes butterfly.
-  - &id011
+  - &id012
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id010
   - *id011
+  - *id012
   birds:
   - src: pza
     basis: stated

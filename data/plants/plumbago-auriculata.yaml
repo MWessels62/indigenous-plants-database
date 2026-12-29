@@ -1,7 +1,7 @@
 id: P0014
 botanical_name: Plumbago auriculata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/178/Plant/Plumbago-auriculata-Blue
 - https://pza.sanbi.org/plumbago-auriculata
@@ -14,6 +14,7 @@ notes:
   read as Medium (RH does not define its scale).'
 - 'Water needs derived: “Water well in summer and less in winter to give it a resting period for best
   results.”.'
+- 'Height: sources differ (RH ?–2.0 m; PZA ?–3.0 m); widest range used.'
 - 'Shape derived: “Plumbago auriculata blue is a hardy, scrambling, much branched, evergreen shrub.”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
@@ -39,9 +40,9 @@ values:
   soil: Well-drained, Sandy, Loamy, Adaptable
   garden_height_max: Unknown
   height_min: Unknown
-  height_max: 2.0
+  height_max: 3.0
   spread_min: Unknown
-  spread_max: Unknown
+  spread_max: 3.0
   shape: Climbing
   growth_rate: Fast
   hedge: Good
@@ -52,7 +53,7 @@ values:
   flowering_count: 12
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: common blue butterfly
+  butterfly_species: Common blue butterfly (Cyclyrius pirithous)
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Unknown
@@ -174,8 +175,20 @@ evidence:
     src: rh
     basis: stated
     quote: Size Up to 2m
+  - &id005
+    src: pza
+    basis: stated
+    quote: In nature P lumbago auriculata is a scrambling shrub, about 3 m x 3 m.
   height_max:
   - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: In nature P lumbago auriculata is a scrambling shrub, about 3 m x 3 m.
+  spread_max:
+  - *id006
   shape:
   - src: rh
     basis: derived
@@ -189,27 +202,27 @@ evidence:
     quote: It is fast growing, drought resistant and rewarding and will grow in any soil, but will perform
       best if planted with plenty of compost.
   hedge:
-  - &id005
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id006
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
-  - &id007
+  - &id009
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id008
+  - &id010
     src: pza
     basis: stated
     quote: Plumbago makes a very good informal or formal hedge as it responds well to pruning.
   hedge_type:
-  - *id005
-  - *id006
   - *id007
   - *id008
+  - *id009
+  - *id010
   garden_uses:
   - src: rh
     basis: mapped
@@ -236,19 +249,19 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id009
+  - &id011
     src: pza
     basis: stated
     quote: Plumbago is visited by butterflies and is one of the larval foods plant for the common blue
       butterfly ( Cyclyrius pirithous ) which is apparently fairly common in gardens as a result of the
       popularity of plumbago as a garden plant.
-  - &id010
+  - &id012
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id009
-  - *id010
+  - *id011
+  - *id012
   nursery:
   - src: rh
     basis: stated

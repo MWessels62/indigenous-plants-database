@@ -1,0 +1,194 @@
+id: P0132
+botanical_name: Croton gratissimus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/31/Plant/Croton-gratissimus
+- https://pza.sanbi.org/croton-gratissimus
+- https://redlist.sanbi.org/genus.php?genus=583
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 2.0–10.0 m; PZA ?–20.0 m); widest range used.'
+- 'Shape derived: “It is a slender tree with fine, drooping foliage and a crown which spreads upwards
+  in a ''…”.'
+- 'Growth rate: sources differ (RH → Fast; PZA → Slow); slower value Slow used.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- 'Toxicity mentioned (not dog-specific): “Although the plant is believed to be toxic, it is an important
+  stock food in Namibia.”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Croton gratissimus
+  synonyms: ''
+  family: Euphorbiaceae
+  common_en: Lavender Fever Berry
+  common_af: Laventelkoorsbessie
+  common_other: umahlabekufeni (Zulu); moologa (Tswana); mufhorola (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Cream, Yellow
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Croton gratissimus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Euphorbiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bergboegoe, ilabele, inkubathi, isikhumampuphu, korannaboegoe, lavender croton,
+      lavender fever berry, laventelbos, laventelkoorsbessie, maloga'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Lavender Fever Berry; Laventelkoorsbessie; mufhorola; moologa; umahlabekufeni'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal, Northern Cape
+      Biome:Thicket Habitat:Woodland'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern Cape'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 2 to 10m
+  - &id006
+    src: pza
+    basis: stated
+    quote: C. gratissimus is a shrub or a small tree that may reach 10 m in height in South Africa, but
+      can grow to 20 m tall further north in Africa.
+  height_max:
+  - *id005
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: It is a slender tree with fine, drooping foliage and a crown which spreads upwards in a 'V'-shape
+      with drooping terminal branches.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Saplings are slow growing at first but the growth rate increases, as the plants get older.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/31/Plant/Croton-gratissimus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Croton gratissimus Burch. var. gratissimus: Least Concern; Croton gratissimus
+      Burch. var. subgratissimus (Prain) Burtt Davy: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

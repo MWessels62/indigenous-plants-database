@@ -1,0 +1,247 @@
+id: P0160
+botanical_name: Podranea ricasoliana
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/599/Plant/Podranea-ricasoliana
+- https://pza.sanbi.org/podranea-ricasoliana
+- https://redlist.sanbi.org/species.php?species=719-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Provinces: Red List used; also listed by other sources: KwaZulu-Natal (PZA/RH).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 1.0–None m; PZA 3.0–10.0 m); widest range used.'
+- 'Shape derived: “Podranea ricasoliana is a hardy, evergreen scrambler or climber with lush, bright,
+  compou…”.'
+- 'Birds ''Insects'' derived: “The masses of gorgeous, large, scented, lilac-pink flowers are borne in
+  loose clusters on…”.'
+- 'Maintenance derived: “It will need pruning to be kept neat; to keep it down to shrub size it should
+  be pruned b…”.'
+- Red List assessment date 2007/10/24.
+derived_fields:
+- birds
+- frost
+- maintenance
+- shape
+values:
+  botanical_name: Podranea ricasoliana
+  synonyms: ''
+  family: Bignoniaceae
+  common_en: pink trumpet vine; Port St. John's Creeper
+  common_af: Port St Johns klimop; Pondolandklimop
+  common_other: Unknown
+  plant_type: Climber
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Groundcover, Screen, Container
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Common
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Podranea ricasoliana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Bignoniaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Port St Johns creeper, pink trumpet vine (Eng.); Port St Johns klimop (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Port St. John''s Creeper; Pondolandklimop'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Scarp Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: derived
+    quote: Young plants require protection from frost, and if an established plant is cut down by frost,
+      it should resprout in the spring.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: Restaurants and hotels on the French Riviera, the Balearic Isles and coastal Italian cities
+      like Sorrento grow Podranea ricasoliana in large clay pots, trainin…
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1m or as tall as its support'
+  - &id005
+    src: pza
+    basis: stated
+    quote: It sends up many tall strong stems — 3 to 5 m up to 10+ m high if left unchecked — that have
+      long spreading branches with a graceful arching habit.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Podranea ricasoliana is a hardy, evergreen scrambler or climber with lush, bright, compound
+      leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Podranea ricasoliana is fast-growing and easy in cultivation.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: It is ideal for an informal hedge or planted against a wall or a fence to create a screen.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - src: pza
+    basis: stated
+    quote: It is a useful rambling ground cover for an embankment as the stems root wherever they touch
+      the soil, forming large, swollen water- and soil-holding root clum…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers are often visited by carpenter bees ( Xylocopa species).
+  birds:
+  - src: rh
+    basis: derived
+    quote: The masses of gorgeous, large, scented, lilac-pink flowers are borne in loose clusters on and
+      off throughout the year.The flowers attract insects to the garden.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It will need pruning to be kept neat; to keep it down to shrub size it should be pruned back
+      hard every year.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/599/Plant/Podranea-ricasoliana'
+  - src: pza
+    basis: stated
+    quote: It has become such a widely grown garden plant in all the warmer parts of the world that it
+      may prove difficult to find its real origin.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

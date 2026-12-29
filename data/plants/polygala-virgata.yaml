@@ -1,0 +1,238 @@
+id: P0161
+botanical_name: Polygala virgata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/694/Plant/Polygala-virgata
+- https://pza.sanbi.org/polygala-virgata
+- https://redlist.sanbi.org/genus.php?genus=3614
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 1.5–2.0 m; PZA 1.5–2.5 m; PZA 1.5–2.0 m); widest range used.'
+- 'Shape derived: “Polygala virgata is an erect, evergreen shrub and grows to a height of 1,5 to 2,5 m.”.'
+- 'Birds ''Insects'' derived: “The shrub is a buzz with bees, insects and bumblebees attracted to the
+  bright purple mage…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields:
+- biomes
+- birds
+- drought
+- shape
+values:
+  botanical_name: Polygala virgata
+  synonyms: ''
+  family: Polygalaceae
+  common_en: Purple Broom
+  common_af: Bloukappie; Persbesem
+  common_other: Ithethe (Zulu); Ea moru (Ndebele); Hlokoa leleue (Sotho)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 1.5
+  height_max: 2.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Oct, Nov, Dec
+  flowering_count: 10
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Polygala virgata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Polygalaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Purple Broom (Eng.); Persboom, Bloukappie (Afr.); Ea moru (Nd); Hlokoa leleue
+      (Sotho); Ithethe (Z)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Persbesem; Purple Broom'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Gauteng, Mpumalanga, Free State, Northern Cape, Eastern Cape, Western
+      Cape'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in sandstone, clay or limestone slopes and along forest margins.
+  - src: rh
+    basis: derived
+    quote: Forest margin, Grassland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Once established in the garden will tolerate drought, wind and some frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: derived
+    quote: Once established in the garden will tolerate drought, wind and some frost.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 1.5 to 2m'
+  - &id004
+    src: pza
+    basis: stated
+    quote: Polygala virgata is an erect, evergreen shrub and grows to a height of 1,5 to 2,5 m.
+  - &id005
+    src: pza
+    basis: stated
+    quote: It grows to a height of 1,5 - 2m.
+  height_max:
+  - *id003
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Polygala virgata is an erect, evergreen shrub and grows to a height of 1,5 to 2,5 m.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Polygala virgata is a fast growing, hardy shrub and can be grown in any garden in South Africa.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: With its beautiful sprays of flowers it will be an accent plant in a shrubby garden or rockery.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The shrub is a buzz with bees, insects and bumblebees attracted to the bright purple magenta
+      flowers.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/694/Plant/Polygala-virgata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Polygala virgata Thunb. var. decora (Sond.) Harv.: Least Concern; Polygala
+      virgata Thunb. var. speciosa (Sims) Harv.: Least Concern; Polygala virgata Thunb. var. virgata:
+      Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

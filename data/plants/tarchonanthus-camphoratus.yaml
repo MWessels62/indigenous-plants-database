@@ -1,0 +1,219 @@
+id: P0168
+botanical_name: Tarchonanthus camphoratus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/199/Plant/Tarchonanthus-camphoratus
+- https://pza.sanbi.org/tarchonanthus-camphoratus
+- https://redlist.sanbi.org/species.php?species=3210-2
+notes:
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (PZA/RH).'
+- Biomes partly derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–5.0 m; PZA 2.0–9.0 m); widest range used.'
+- Red List assessment date 2018/11/07.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Tarchonanthus camphoratus
+  synonyms: ''
+  family: Asteraceae
+  common_en: camphor bush
+  common_af: wildekanferbos
+  common_other: igqeba emlimhlophe (Zulu); mofahlana (Sotho); mofathla (Tswana); moologa (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, North West, Free State, Northern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 9.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: White
+  flowering_months: Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tarchonanthus camphoratus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: camphor bush (E), moologa (V), mofahlana (S.Sotho), igqeba emlimhlophe (Z),
+      wildekanferbos (A), mofathla (T)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: wildekanferbos; camphor bush; moologa; mofahlana; igqeba emlimhlophe;
+      mofathla'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Limpopo, Northern Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna'
+  - src: pza
+    basis: derived
+    quote: Tarchonanthus camphoratus is widely distributed in a variety of habitats, including thickets
+      of bushveld, grassland, forest and semi-desert, in the northern pa…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Tarchonanthus camphoratus grows from 2-9 m high.
+  height_max:
+  - *id004
+  - *id005
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: It is also an excellent tree for creating tall hedges or windbreaks in coastal gardens and
+      for binding sand dunes.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov'
+  butterfly_host:
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id010
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/199/Plant/Tarchonanthus-camphoratus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Limpopo, Northern Cape, North West'

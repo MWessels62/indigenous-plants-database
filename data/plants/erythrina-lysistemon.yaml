@@ -1,7 +1,7 @@
 id: P0038
 botanical_name: Erythrina lysistemon
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/48/Plant/Erythrina-lysistemon
 - https://pza.sanbi.org/erythrina-lysistemon
@@ -10,7 +10,7 @@ notes:
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
-- 'Height: sources differ (RH 3.0–6.0 m; PZA ?–10.0 m); widest range used.'
+- 'Height: sources differ (RH 3.0–6.0 m; PZA ?–12.0 m); widest range used.'
 - 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
 - 'Birds ''Insects'' derived: “The flowers produce abundant nectar that attracts many nectar-feeding birds
   and insects, …”.'
@@ -41,7 +41,7 @@ values:
   soil: Well-drained, Sandy, Loamy
   garden_height_max: Unknown
   height_min: 3.0
-  height_max: 10.0
+  height_max: 12.0
   spread_min: Unknown
   spread_max: Unknown
   shape: Unknown

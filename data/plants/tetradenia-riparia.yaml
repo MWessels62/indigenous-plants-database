@@ -1,0 +1,233 @@
+id: P0169
+botanical_name: Tetradenia riparia
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/898/Plant/Tetradenia-riparia
+- https://pza.sanbi.org/tetradenia-riparia
+- https://redlist.sanbi.org/species.php?species=1655-4
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “It prefers water in summer but not as much in winter, thus making it a good water-wise
+  pl…”.'
+- 'Height: sources differ (RH ?–2.0 m; PZA ?–5.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Tetradenia riparia is associated with a moth ( Trichoplusia molybdina )
+  of the predominat…”.'
+- 'Maintenance derived: “It should be pruned back hard after flowering to keep it neat and promote flowering.”.'
+- Red List assessment date 2016/07/01.
+derived_fields:
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Tetradenia riparia
+  synonyms: ''
+  family: Lamiaceae
+  common_en: ginger bush; Misty Plume Bush
+  common_af: watersalie; Gemmerbos
+  common_other: ibozane (Zulu); iBoza (Zulu)
+  plant_type: Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Savanna, Forest, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container, Rockery
+  flower_colour: White, Pink, Purple
+  flowering_months: May, Jun, Jul
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Bush Bronze butterfly (Cacyreus lingeus)
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tetradenia riparia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: misty plume bush, ginger bush (English); gemmerbos, watersalie (Afrikaans);
+      iboza, ibozane (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Ginger Bush, Misty Plume Bush; Gemmerbos; iBoza'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: It prefers water in summer but not as much in winter, thus making it a good water-wise plant
+      for summer rainfall areas, especially the bushveld regions.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Up to 2m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: The ginger bush is a tall, aromatic shrub up to 3 m in height, occasionally reaching 5 m.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This is a rewarding garden plant which is fast growing (up to 80 cm per year) and which will
+      flower in its first year.
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: The flowers may be spoiled by this so it is a good idea to plant the ginger bush in a warm
+      spot such as against a north-facing wall or on a succulent rockery.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Tetradenia riparia is associated with a moth ( Trichoplusia molybdina ) of the predominately
+      night-flying Noctuid family, but the flowers also attract other in…
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The Bush Bronze butterfly (Cacyreus lingeus) uses Tetradenia riparia
+      as one of its larval food plants.'
+  butterfly_species:
+  - *id007
+  birds:
+  - src: pza
+    basis: derived
+    quote: Tetradenia riparia is associated with a moth ( Trichoplusia molybdina ) of the predominately
+      night-flying Noctuid family, but the flowers also attract other in…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It should be pruned back hard after flowering to keep it neat and promote flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/898/Plant/Tetradenia-riparia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

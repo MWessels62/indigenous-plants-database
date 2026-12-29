@@ -1,0 +1,228 @@
+id: P0163
+botanical_name: Rhoicissus tomentosa
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/600/Plant/Rhoicissus-tomentosa
+- https://pza.sanbi.org/rhoicissus-tomentosa
+- https://redlist.sanbi.org/species.php?species=4094-14
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng not included);
+  PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random
+  Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–20.0 m; PZA 3.0–7.0 m); widest range used.'
+- 'Shape derived: “Rhoicissus tomentose is a hardy, evergreen, robust, woody climber with rough, greyish-bro…”.'
+- 'Maintenance derived: “This robust climber will cover a pergola, can be trained up and over walls or
+  planted in …”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “The tuberous rootstock is poisonous and is used in traditional
+  medicine The roots boiled in milk are given to…”.'
+derived_fields:
+- biomes
+- maintenance
+- shape
+values:
+  botanical_name: Rhoicissus tomentosa
+  synonyms: ''
+  family: Vitaceae
+  common_en: wild vine; Common Forest Grape
+  common_af: Bobbejaantou; Bosdruif
+  common_other: isiNwazi (Zulu); isiNwati (Siswati); Moaparo (Sotho); Makhulu-wa-khundwi (Venda); khundwi
+    (Venda); iDiliya (Xhosa)
+  plant_type: Climber
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container, Rockery
+  flower_colour: Cream, Green
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct
+  flowering_count: 10
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rhoicissus tomentosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Vitaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild grape, bush grape, African grape, forest Grape, monkey rope, wild vine
+      (Eng.); Bosdruif, Wildedruif, Bostou, Bobbejaantou (Afrikaans), isaQo…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Common Forest Grape; Bosdruif; khundwi; moaparo; isinwazi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is almost always associated with forest and grows in riverine fringes where it clambers
+      over trees and bushes.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 20m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Usually a woody climber, or liane, with rope-like stems reaching the tops of 20 m high trees
+      and looping from one to the other, occasionally forming a small tr…
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Rhoicissus tomentose is a hardy, evergreen, robust, woody climber with rough, greyish-brown
+      bark.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits are eaten by birds and mammals and the leaves are browsed by game.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: This robust climber will cover a pergola, can be trained up and over walls or planted in a
+      container and pruned regularly to keep it bushy and show off its won…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/600/Plant/Rhoicissus-tomentosa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

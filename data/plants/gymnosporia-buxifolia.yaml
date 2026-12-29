@@ -1,0 +1,292 @@
+id: P0142
+botanical_name: Gymnosporia buxifolia
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/59/Plant/Gymnosporia-buxifolia
+- https://pza.sanbi.org/gymnosporia-buxifolia
+- https://redlist.sanbi.org/species.php?species=1883-5
+- https://treesa.org/gymnosporia-buxifolia/
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Water regularly until well established, then reduce water until the plant is
+  thoroughly h…”.'
+- 'Height: sources differ (RH 2.0–6.0 m; PZA ?–7.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “They have an unpleasant foetid to sickly sweet smell that attracts many
+  insects.”.'
+- 'Maintenance derived: “Unless you require fast growth, this shrub will need no more attention, other
+  than an occ…”.'
+- Red List assessment date 2005/10/08.
+- 'Toxicity mentioned (not dog-specific): “Use with caution as this plant is reputed to be toxic.”.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Gymnosporia buxifolia
+  synonyms: Maytenus heterophylla
+  family: Celastraceae
+  common_en: stinking spike-thorn; Common Spikethorn
+  common_af: lemoendoring; Gewone Pendoring
+  common_other: usala (Zulu); Ongqwangane (Zulu); sephatwa (Northern Sotho); sihlangu lesimnyama (Siswati);
+    motlhonu (Tswana); tshiphandwa (Venda); umhlongwe (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Nama-Karoo
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Border, Screen, Feature
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gymnosporia buxifolia
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Maytenus heterophylla
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Celastraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: spikethorn, common spikethorn, stinking spike-thorn (Eng.); gewone pendoring,
+      pendoring, stinkdoring, lemoendoring (Afr.); ingqwangane, ubangalal…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Common Spikethorn; Gewone Pendoring; Tshiphandwa; Motlhonu; Ongqwangane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Its natural habitat is in grasslands, fynbos, Nama-karoo, forests, thickets and savanna-bushveld.
+  - src: pza
+    basis: derived
+    quote: Its natural habitat is in grasslands, fynbos, Nama-karoo, forests, thickets and savanna-bushveld.
+  - src: pza
+    basis: derived
+    quote: Its natural habitat is in grasslands, fynbos, Nama-karoo, forests, thickets and savanna-bushveld.
+  - src: pza
+    basis: derived
+    quote: Its natural habitat is in grasslands, fynbos, Nama-karoo, forests, thickets and savanna-bushveld.
+  - src: pza
+    basis: derived
+    quote: Its natural habitat is in grasslands, fynbos, Nama-karoo, forests, thickets and savanna-bushveld.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is frost hardy and drought resistant and is a tough pioneer species, useful on exposed sites
+      and to create shade for slower-growing trees.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water regularly until well established, then reduce water until the plant is thoroughly hardened
+      and water wise.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 6m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Gymnosporia buxifolia takes the form of a large shrub of about 3 m high, or a small, weather-beaten,
+      evergreen tree, up to 7 m tall.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: It can be pruned to form a dense, spiny, evergreen hedge.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: It may be grown as a backdrop to the mixed border, and is showy in flower.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: They have an unpleasant foetid to sickly sweet smell that attracts many insects.
+  butterfly_host:
+  - &id010
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Listed as a buttterfly host plant'
+  butterfly_species:
+  - *id010
+  birds:
+  - src: rh
+    basis: stated
+    quote: The fruit and flowers attract birds and a myriad of insects to the garden.
+  - src: pza
+    basis: stated
+    quote: Insect-eating birds will forage for insects in the foliage and eat insects attracted to the
+      flowers; it also provides nesting sites for birds and shelter for o…
+  - src: pza
+    basis: derived
+    quote: They have an unpleasant foetid to sickly sweet smell that attracts many insects.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: It can be pruned to form a dense, spiny, evergreen hedge.
+  - src: treesa
+    basis: stated
+    quote: Stems have single sharp spines.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Unless you require fast growth, this shrub will need no more attention, other than an occasional
+      pruning if necessary; it is a low-maintenance plant.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/59/Plant/Gymnosporia-buxifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

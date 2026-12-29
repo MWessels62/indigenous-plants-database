@@ -1,0 +1,217 @@
+id: P0167
+botanical_name: Sutera cordata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/326/Plant/Sutera-cordata
+- https://pza.sanbi.org/chaenostoma-cordatum
+- https://redlist.sanbi.org/species.php?species=1031-83
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “It also makes a stunning hanging basket and container plant but does need regular
+  waterin…”.'
+- 'Height: sources differ (RH 0.1–0.15 m; PZA ?–0.3 m); widest range used.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- water
+values:
+  botanical_name: Sutera cordata
+  synonyms: Chaenostoma cordatum
+  family: Scrophulariaceae
+  common_en: Trailing phlox
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Groundcover, Perennial
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.3
+  spread_min: 0.3
+  spread_max: 0.5
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sutera cordata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Chaenostoma cordatum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Trailing phlox (Eng.)'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Trailing Phlox'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  - src: pza
+    basis: mapped
+    quote: It is sensitive to frost and not particularly drought tolerant.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: It also makes a stunning hanging basket and container plant but does need regular watering
+      especially when growing in full sun.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: (Use a plastic bag to make a mini-greenhouse if you have no mist unit.) C. cordatum requires
+      a free draining soil and is adaptable to sun and shade.
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size 10 to 15cm
+  - &id003
+    src: pza
+    basis: stated
+    quote: This evergreen, perennial herb varies in height from ground-hugging to about 300 mm.
+  height_max:
+  - *id002
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Spread is approximately 300-500 mm.
+  spread_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The fine textured leaves, the white flowers borne virtually all-year round and its broad range
+      of habitats make this quick-growing perennial an extremely usefu…
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: This prostrate species with its white flowers and unmistakable yellow centre is most likely
+      to be pollinated by bees.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/326/Plant/Sutera-cordata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

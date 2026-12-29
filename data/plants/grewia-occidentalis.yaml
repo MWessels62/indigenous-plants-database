@@ -241,6 +241,9 @@ evidence:
     basis: stated
     quote: The unarmed shrub or small Tree is up 6m high.
   invasive_roots:
+  - src: pza
+    basis: stated
+    quote: The root system is not aggressive and can therefore be planted near buildings and paving.
   - src: wk
     basis: mapped
     quote: 'Roots: The roots are not aggressive.'

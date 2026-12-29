@@ -1,0 +1,215 @@
+id: P0135
+botanical_name: Eragrostis superba
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/677/Plant/Eragrostis-superba
+- https://pza.sanbi.org/eragrostis-superba
+- https://redlist.sanbi.org/species.php?species=1367-98
+notes:
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Height: sources differ (RH 0.35–0.4 m; PZA ?–1.0 m); widest range used.'
+- Red List assessment date 2020/02/18.
+derived_fields:
+- water
+values:
+  botanical_name: Eragrostis superba
+  synonyms: ''
+  family: Poaceae
+  common_en: flat-seed love grass; Saw-tooth Love Grass
+  common_af: bosluissaadgras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.35
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Green, Brown
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eragrostis superba
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: saw-tooth love grass, flat-seed love grass (Eng.); bosluissaadgras (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Saw-tooth Love Grass, flat-seed love grass; bosluissaadgras'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Dwaalboom Thornveld, Schweizer-Reneke Bushveld, Kimberley Thornveld, Phalaborwa-Timbavati
+      Mopaneveld, Ghaap Plateau Vaalbosveld, Western Sandy Bushveld, Springbokvlakte Thornveld, Gold Reef
+      Mountain Bushveld, Central Sandy Bushveld, Zululand Lowveld, Rand Highveld Grassland, Granite Lowveld,
+      Central Free State Grassland, Western Free State Clay Grassland, Carletonville Dolomite Grassland,
+      Bloemfontein Dry Grassland, Vaal-Vet Sandy Grassland, Winburg Grassy Shrubland, Highveld Alluvial
+      Vegetation, Roodeberg Bushveld, Pilanesberg Mountain Bushveld, Polokwane Plateau Bushveld, Marikana
+      Thornveld, Zeerust Thornveld, Klerksdorp Thornveld, Moot Plains Bushveld, Sekhukhune Plains Bushveld,
+      Ohrigstad Mountain Bushveld, Vredefort Dome Granite Grassland, Soutpansberg Mountain Bushveld, Loskop
+      Thornveld, Limpopo Sweet Bushveld, Waterberg Mountain Bushveld, Western Highveld Sandy Grassland,
+      Dwarsberg-Swartruggens Mountain Bushveld, Northern Upper Karoo, Income Sandy Grassland, Eastern
+      Free State Clay Grassland, Sekhukhune Montane Grassland, Bloemfontein Karroid Shrubland, Makhado
+      Sweet Bushveld, Tembe Sandy Bushveld, Delagoa Lowveld, Sekhukhune Mountain Bushveld, Mafikeng Bushveld,
+      Makatini Clay Thicket, Western Maputaland Clay Bushveld, Western Maputaland Sandy Bushveld, Northern
+      Zululand Sourveld, Swaziland Sour Bushveld, Musina Mopane Bushveld, Limpopo Ridge Bushveld, Pretoriuskop
+      Sour Bushveld, Molopo Bushveld, Stella Bushveld, Vaalbos Rocky Shrubland, Cathedral Mopane Bushveld,
+      Schmidtsdrif Thornveld, Lowveld Rugged Mopaneveld, Muzi Palm Veld and Wooded Grassland, Crocodile
+      Gorge Mountain Bushveld, Tshokwane-Hlane Basalt Lowveld, Legogote Sour Bushveld, Gravelotte Rocky
+      Bushveld, Tzaneen Sour Bushveld, Besemkaree Koppies Shrubland, Lydenburg Thornveld, Subtropical
+      Alluvial Vegetation, Maputaland Coastal Belt, Tsende Mopaneveld, Gabbro Grassy Bushveld, Loskop
+      Mountain Bushveld, Upper Gariep Alluvial Vegetation, Kuruman Vaalbosveld, Makuleke Sandy Bushveld,
+      Mamabolo Mountain Bushveld, Malelane Mountain Bushveld, Kaalrug Mountain Bushveld, Barberton Serpentine
+      Sourveld, KwaZulu-Natal Highland Thornveld, Nwambyia-Pumbe Sandy Bushveld, Northern Escarpment Quartzite
+      Sourveld, Andesite Mountain Bushveld, Gauteng Shale Mountain Bushveld, Zululand Coastal Thornveld,
+      Ithala Quartzite Sourveld, Soweto Highveld Grassland, Basotho Montane Shrubland, Maputaland Pallid
+      Sandy Bushveld, Northern Lebombo Bushveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: stated
+    quote: It grows in moist areas and will tolerate most soil types.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 35 to 40cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Perennial up to 1 m tall, erect or lower culms (stems) bent; inflorescence variable as it is
+      either a contracted (narrow) or open panicle, when open, then bran…
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/677/Plant/Eragrostis-superba'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

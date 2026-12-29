@@ -1,0 +1,259 @@
+id: P0162
+botanical_name: Rapanea melanophloeos
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/90/Plant/Rapanea-melanophloeos
+- https://pza.sanbi.org/rapanea-melanophloeos
+- https://redlist.sanbi.org/species.php?species=2565-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included);
+  PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random
+  Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA/RH).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 4.0–10.0 m; PZA 4.0–18.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The small greenish-white flowers from May to July attract insects and bees.”.'
+- 'Maintenance derived: “It requires low maintenance, if planted in the right area, and is better not
+  planted next…”.'
+- Red List assessment date 2016/06/28.
+derived_fields:
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Rapanea melanophloeos
+  synonyms: Myrsine melanophloeos
+  family: Myrsinaceae
+  common_en: Cape Beech
+  common_af: Beukehout; Boekenhout
+  common_other: isiQalaba sehlati (Zulu); IsiCalabi (Zulu); umaPhipha (Zulu); iKhubalwane (Zulu); udzilidzili
+    (Siswati); iGcolo (Siswati); Tshikonwa (Venda); isiQwane sehlati (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 18.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature
+  flower_colour: Cream, Green
+  flowering_months: May, Jun, Jul
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rapanea melanophloeos
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Myrsine melanophloeos
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Myrsinaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape Beech (Eng.); Boekenhout, Beukehout (Afr.); IsiCalabi, umaPhipha, iKhubalwane,
+      isiQalaba sehlati (Zulu); isiQwane sehlati (Xhosa); iGcolo, u…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cape Beech; Boekenhout, Beukehout; Tshikonwa; IsiCalabi, umaPhipha, iKhubalwane,
+      isiQalaba sehlati; isiQwane sehlati; iGcolo, udzilidzili'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Potberg Sandstone Fynbos, Albany Mesic Thicket, Garden Route Granite Fynbos,
+      Suurberg Shale Fynbos, Peninsula Shale Fynbos, Garden Route Shale Fynbos, Southern Cape Dune Fynbos,
+      South Langeberg Sandstone Fynbos, Swellendam Silcrete Fynbos, South Outeniqua Sandstone Fynbos,
+      Tsitsikamma Sandstone Fynbos, South Swartberg Sandstone Fynbos, Kouga Grassy Sandstone Fynbos, Algoa
+      Sandstone Fynbos, Peninsula Sandstone Fynbos, Suurberg Quartzite Fynbos, St Francis Dune Thicket,
+      Albany Valley Thicket, Buffels Mesic Thicket, Gouritz Valley Thicket, Grahamstown Grassland Thicket,
+      Nanaga Savanna Thicket, Boland Granite Fynbos, Hamburg Dune Thicket, Northern Afrotemperate Forest,
+      Subtropical Alluvial Vegetation, Maputaland Coastal Belt, Maputaland Wooded Grassland, KwaZulu-Natal
+      Coastal Belt Grassland, Pondoland-Ugu Sandstone Coastal Sourveld, Transkei Coastal Belt, Sundays
+      Mesic Thicket, Swaziland Sour Bushveld, Mthatha Moist Grassland, Tarkastad Montane Shrubland, Moist
+      Coast Hinterland Grassland, Low Escarpment Moist Grassland, Northern KwaZulu-Natal Moist Grassland,
+      Swamp Forest, Soutpansberg Mountain Bushveld, Northern Zululand Mistbelt Grassland, Southern Lebombo
+      Bushveld, Zululand Lowveld, Muzi Palm Veld and Wooded Grassland, KwaZulu-Natal Sandstone Sourveld,
+      Eastern Valley Bushveld, Bhisho Thornveld, Midlands Mistbelt Grassland, uKhahlamba Basalt Grassland,
+      South Eastern Coastal Thornveld, Southern Mistbelt Forest, Northern Mistbelt Forest, Scarp Forest,
+      Northern Coastal Forest, Kango Limestone Renosterveld, Southern KwaZulu-Natal Moist Grassland, Amathole
+      Montane Grassland, Drakensberg Foothill Moist Grassland, Paulpietersburg Moist Grassland, Northern
+      Escarpment Quartzite Sourveld, Wolkberg Dolomite Grassland, Soutpansberg Summit Sourveld, Long Tom
+      Pass Montane Grassland, Southern Afrotemperate Forest, Humansdorp Shale Renosterveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 4 to 10m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This is an evergreen tree, 4-18 m high.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The flowers attract bees and flies, and the fruit is eaten birds, baboons, vervet monkeys,
+      and bushpig.
+  - src: rh
+    basis: derived
+    quote: The small greenish-white flowers from May to July attract insects and bees.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It requires low maintenance, if planted in the right area, and is better not planted next to
+      paved areas because roots and new suckers can sprout and damage th…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It requires low maintenance, if planted in the right area, and is better not planted next to
+      paved areas because roots and new suckers can sprout and damage th…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/90/Plant/Rapanea-melanophloeos'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

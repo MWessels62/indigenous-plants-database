@@ -1,0 +1,241 @@
+id: P0149
+botanical_name: Lippia javanica
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/166/Plant/Lippia-javanica
+- https://pza.sanbi.org/lippia-javanica
+- https://redlist.sanbi.org/species.php?species=4080-3
+notes:
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “Lippia javanica is a very hardy, evergreen, erect, small shrub with aromatic leaves.”.'
+- 'Maintenance derived: “These plants are usually very hardy and can grow under difficult circumstances,
+  requiring…”.'
+- Red List assessment date 2017/10/05.
+derived_fields:
+- maintenance
+- shape
+values:
+  botanical_name: Lippia javanica
+  synonyms: ''
+  family: Verbenaceae
+  common_en: lemon bush; Fever Tea
+  common_af: lemoenbossie
+  common_other: umswazi (Zulu); Umsuzwane (Zulu); umsutane (Siswati); bokhukhwane (Tswana); Musukudu (Tswana);
+    inzinziniba (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Screen, Container
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lippia javanica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Verbenaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: fever tea, lemon bush (English); koorsbossie, beukesbossie, lemoenbossie (Afrikaans);
+      mutswane, umsutane (Swati); inzinziniba (Xhosa); umsuzwane,…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Fever Tea; Lemoenbossie; Umsuzwane; Inzinziniba; Musukudu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Steenkampsberg Montane Grassland, KaNgwane Montane Grassland, Barberton Montane
+      Grassland, Sekhukhune Montane Grassland, Leolo Summit Sourveld, Lydenburg Thornveld, Northern Escarpment
+      Dolomite Grassland, Northern Escarpment Quartzite Sourveld, Northern Escarpment Afromontane Fynbos,
+      Woodbush Granite Grassland, Wolkberg Dolomite Grassland, Strydpoort Summit Sourveld, Crossroads
+      Grassland Thicket, Waterberg-Magaliesberg Summit Sourveld, Eastern Highveld Grassland, Long Tom
+      Pass Montane Grassland, Eastern Free State Sandy Grassland, Soweto Highveld Grassland, Tsakane Clay
+      Grassland, Northern Zululand Mistbelt Grassland, Drakensberg Foothill Moist Grassland, Southern
+      KwaZulu-Natal Moist Grassland, Mthatha Moist Grassland, Dry Coast Hinterland Grassland, Ithala Quartzite
+      Sourveld, Moist Coast Hinterland Grassland, Soutpansberg Summit Sourveld, Scarp Forest, Doubledrift
+      Karroid Thicket, Grahamstown Grassland Thicket, Nanaga Savanna Thicket, Hamburg Dune Thicket, Subtropical
+      Dune Thicket, Maputaland Coastal Belt, Maputaland Wooded Grassland, KwaZulu-Natal Coastal Belt Grassland,
+      Pondoland-Ugu Sandstone Coastal Sourveld, Transkei Coastal Belt, Northern Afrotemperate Forest,
+      Paulpietersburg Moist Grassland, Northern Mistbelt Forest, Wakkerstroom Montane Grassland, Northern
+      Coastal Forest, Sand Forest, Amathole Montane Grassland, uKhahlamba Basalt Grassland, Vaal-Vet Sandy
+      Grassland, Vredefort Dome Granite Grassland, Klerksdorp Thornveld, Carletonville Dolomite Grassland,
+      Central Free State Grassland, Egoli Granite Grassland, Rand Highveld Grassland, KwaZulu-Natal Highland
+      Thornveld, Southern Mistbelt Forest, Delagoa Lowveld, Low Escarpment Moist Grassland, Barberton
+      Serpentine Sourveld, Swaziland Sour Bushveld, Southern Lebombo Bushveld, Lebombo Summit Sourveld,
+      Tembe Sandy Bushveld, Western Maputaland Sandy Bushveld, Western Maputaland Clay Bushveld, Makatini
+      Clay Thicket, Northern Zululand Sourveld, Zululand Lowveld, Pretoriuskop Sour Bushveld, Granite
+      Lowveld, Makuleke Sandy Bushveld, Tshokwane-Hlane Basalt Lowveld, Gabbro Grassy Bushveld, Gravelotte
+      Rocky Bushveld, Tzaneen Sour Bushveld, Legogote Sour Bushveld, Thukela Valley Bushveld, Thukela
+      Thornveld, KwaZulu-Natal Hinterland Thornveld, Ngongoni Veld, KwaZulu-Natal Sandstone Sourveld,
+      Eastern Valley Bushveld, Bhisho Thornveld, Maputaland Pallid Sandy Bushveld, Soutpansberg Mountain
+      Bushveld, South Eastern Coastal Thornveld, Income Sandy Grassland, Midlands Mistbelt Grassland,
+      Dwaalboom Thornveld, Gauteng Shale Mountain Bushveld, Andesite Mountain Bushveld, Central Sandy
+      Bushveld, Loskop Mountain Bushveld, Loskop Thornveld, Springbokvlakte Thornveld, Western Sandy Bushveld,
+      Kaalrug Mountain Bushveld, Makhado Sweet Bushveld, Northern KwaZulu-Natal Moist Grassland, Polokwane
+      Plateau Bushveld, Mamabolo Mountain Bushveld, Poung Dolomite Mountain Bushveld, Ohrigstad Mountain
+      Bushveld, Sekhukhune Plains Bushveld, Sekhukhune Mountain Bushveld, Zeerust Thornveld, Dwarsberg-Swartruggens
+      Mountain Bushveld, Pilanesberg Mountain Bushveld, Marikana Thornveld, Moot Plains Bushveld, Gold
+      Reef Mountain Bushveld, Waterberg Mountain Bushveld'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: Lemon Bush is not very particular and seems to do well in most soil types.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 2m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This 1 to 2 m high woody shrub stands erect and is multi-stemmed.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Lippia javanica is a very hardy, evergreen, erect, small shrub with aromatic leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: These plants are usually very hardy and can grow under difficult circumstances, requiring little
+      maintenance.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/166/Plant/Lippia-javanica'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

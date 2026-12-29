@@ -1,0 +1,225 @@
+id: P0121
+botanical_name: Afrocarpus falcatus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/85/Plant/Afrocarpus-falcatus
+- https://pza.sanbi.org/afrocarpus-falcatus
+- https://redlist.sanbi.org/species.php?species=14696-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 10.0–45.0 m; PZA ?–45.0 m); widest range used.'
+- 'Growth rate: RH contradicts itself (RH → Fast; RH → Medium), so RH is set aside for this field.'
+- Red List assessment date 2005/06/30.
+- 'Size in gardens/Highveld (PZA): “This tall, evergreen tree can reach a height of 45 m in nature but
+  luckily never reaching that great height in garden cultivation.”'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Afrocarpus falcatus
+  synonyms: Podocarpus falcatus
+  family: Podocarpaceae
+  common_en: Outeniqua yellowwood
+  common_af: kalander; Outeniekwageelhout
+  common_other: umsonti (Zulu); mogôbagôba (Northern Sotho); Mufhanza (Venda); umgeya (Xhosa); Umkhoba
+    (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 45.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Unknown
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Afrocarpus falcatus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Podocarpus falcatus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Podocarpaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Outeniqua yellowwood (English), Outeniekwageelhout, kalander (Afrikaans), umkhoba,
+      umgeya (Xhosa), mogôbagôba (Northern Sotho), umsonti (Zulu).'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Outeniqua Yellowwood; Outeniekwageelhout; Mufhanza; Umsonti; Umkhoba'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Evergreen Forest, Rugged Mountainsides
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 10 to 45m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This tall, evergreen tree can reach a height of 45 m in nature but luckily never reaching that
+      great height in garden cultivation.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This fast-growing, majestic yellowwood with its elegant shape is certainly a tree for all seasons
+      and all gardens.
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Ripe fruits are eaten by bats, bushpigs, fruit-eating birds (Cape parrots, purple-crested,
+      Knysna and Ross's louries, Rameron, African green and Delagorgue's p…
+  - src: pza
+    basis: stated
+    quote: The large, dense crown is often a roosting and nesting site for various birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/85/Plant/Afrocarpus-falcatus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

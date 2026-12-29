@@ -1,0 +1,258 @@
+id: P0128
+botanical_name: Cassinopsis ilicifolia
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/135/Plant/Cassinopsis-ilicifolia
+- https://pza.sanbi.org/cassinopsis-ilicifolia
+- https://redlist.sanbi.org/species.php?species=939-2
+- https://treesa.org/cassinopsis-ilicifolia/
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Northern Cape (RH).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 2.0–4.0 m; PZA ?–4.0 m); widest range used.'
+- 'Shape derived: “The lemon thorn is an evergreen, scrambling shrub that can grow up to four metres high
+  an…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- drought
+- shape
+values:
+  botanical_name: Cassinopsis ilicifolia
+  synonyms: ''
+  family: Icacinaceae
+  common_en: Lemon Thorn
+  common_af: Lemoentjiedoring
+  common_other: iMamba eluhlaza (Zulu); iCegceya (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: 4.0
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Border, Screen, Container
+  flower_colour: White, Cream, Green
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cassinopsis ilicifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Icacinaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Lemon Thorn (English), Lemoentjiedoring (Afrikaans), iMamba eluhlaza (Zulu),
+      iCegceya (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Lemon Thorn; Lemoentjiedoring; imamba eluhlaza'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The plant grows naturally in montane forest, on forest margins, in wooded kloofs in riverine
+      bush and along streams from the southern and eastern Cape to the e…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: derived
+    quote: The plant can tolerate drought and frost and can be grown in either sun or shade.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 4m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The lemon thorn is an evergreen, scrambling shrub that can grow up to four metres high and
+      four metres wide.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: The lemon thorn is an evergreen, scrambling shrub that can grow up to four metres high and
+      four metres wide.
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: The lemon thorn is an evergreen, scrambling shrub that can grow up to four metres high and
+      four metres wide.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id010
+    src: pza
+    basis: stated
+    quote: Due to the sharp spines and dense growth habit this plant would make an excellent security
+      barrier or hedge to keep unwanted people or animals out of a particu…
+  hedge_type:
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: The lemon thorn is often utilised in shrubberies and on the borders of gardens and forests.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits are eaten by many bird species such as bulbuls, starlings, barbets, pigeons, guineafowl
+      and francolins.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Sharp, narrow, green spines occur on the stems.
+  - src: treesa
+    basis: stated
+    quote: This small glabrous, evergreen plant, has trailing branches and single sharp spines up to 6cm
+      long.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It does not have an aggressive root system and can be used close to paved areas, buildings
+      and other structures without causing any damage.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/135/Plant/Cassinopsis-ilicifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

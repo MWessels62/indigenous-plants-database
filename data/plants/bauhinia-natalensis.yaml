@@ -1,0 +1,256 @@
+id: P0127
+botanical_name: Bauhinia natalensis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/124/Plant/Bauhinia-natalensis
+- https://pza.sanbi.org/bauhinia-natalensis
+- https://redlist.sanbi.org/species.php?species=318-14
+- https://witkoppenwildflower.co.za/bauhinia-natalensis-2/
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Tender); conservative value Tender used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 1.0–2.0 m; PZA ?–2.5 m); widest range used.'
+- 'Spread: sources differ (PZA ?–3.0 m; WK 1.5–3.0 m); widest range used.'
+- 'Shape derived: “This lovely ornamental, rounded shrub is relatively fast growing and within a few years
+  r…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Bauhinia natalensis
+  synonyms: ''
+  family: Fabaceae
+  common_en: Natal bauhinia; Dainty Bauhinia
+  common_af: Natalsebeesklou; Fynbauhinia
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.5
+  spread_min: 1.5
+  spread_max: 3.0
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Informal
+  garden_uses: Border, Screen, Container
+  flower_colour: White
+  flowering_months: Mar, Apr, May, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bauhinia natalensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Natal bauhinia (Eng.); Natalsebeesklou (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Dainty Bauhinia; Fynbauhinia'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Found in valley bushveld and scrub.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is fairly sensitive to frost and will lose all its leaves if stressed, re-sprouting when
+      conditions improve.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It is tolerant of a wide range of soils but seems to do best if planted in fertile, well-composted
+      soil.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 2m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This lovely ornamental, rounded shrub is relatively fast growing and within a few years reaches
+      its mature size of 2.5 x 3 metres.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: This lovely ornamental, rounded shrub is relatively fast growing and within a few years reaches
+      its mature size of 2.5 x 3 metres.
+  - &id007
+    src: wk
+    basis: stated
+    quote: 'Size: 1.5 – 2 m (–2.5 m) by 1.5 – 3 m Stem and Bark : The bark is grey-brown.'
+  spread_max:
+  - *id006
+  - *id007
+  shape:
+  - src: pza
+    basis: derived
+    quote: This lovely ornamental, rounded shrub is relatively fast growing and within a few years reaches
+      its mature size of 2.5 x 3 metres.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This lovely ornamental, rounded shrub is relatively fast growing and within a few years reaches
+      its mature size of 2.5 x 3 metres.
+  hedge:
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id009
+    src: rh
+    basis: stated
+    quote: A beautiful shrub that makes a lovely informal hedge and can also be clipped into a formal
+      hedge.
+  hedge_type:
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: Its multi-stemmed habit provides a suitable screen or it suits an informal shrub border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer, Autumn'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden shrub.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/124/Plant/Bauhinia-natalensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

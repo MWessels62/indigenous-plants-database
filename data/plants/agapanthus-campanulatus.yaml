@@ -1,7 +1,7 @@
 id: P0021
 botanical_name: Agapanthus campanulatus
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/726/Plant/Agapanthus-campanulatus
 - https://pza.sanbi.org/agapanthus-campanulatus
@@ -28,7 +28,7 @@ values:
   family: Agapanthaceae
   common_en: bell agapanthus
   common_af: bloulelie
-  common_other: ubani (Zulu); leta-laphofu (Sotho); leta-laphofu (Ss); ugebeleweni (Xhosa)
+  common_other: ubani (Zulu); leta-laphofu (Sotho); ugebeleweni (Xhosa)
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
