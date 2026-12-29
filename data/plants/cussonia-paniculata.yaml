@@ -25,9 +25,9 @@ values:
   common_other: umsengembuzi (Zulu); umsenge (Siswati); umsenge (Xhosa)
   plant_type: Tree
   leaf_habit: Semi-deciduous
-  provinces: KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  provinces: Gauteng, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
   biomes: Unknown
-  highveld_native: N
+  highveld_native: Y
   sun: Full sun
   frost: Hardy
   drought: Medium

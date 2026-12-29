@@ -1,0 +1,230 @@
+id: P0194
+botanical_name: Grewia flava
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/161/Plant/Grewia-flava
+- https://pza.sanbi.org/grewia-flava
+- https://redlist.sanbi.org/species.php?species=933-11
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Birds ''Insects'' derived: “Wildlife garden plant: The flowers attract insects and the fruit attract
+  birds to the gar…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Grewia flava
+  synonyms: ''
+  family: Malvaceae
+  common_en: brandybush
+  common_af: wilderosyntjie; Rosyntjiebos
+  common_other: unhlwampunzi (Zulu); Umhlalampunzi (Zulu); mothetlwa (Northern Sotho); Morêtlwa (Tswana);
+    Mureḓwa (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: White-cloaked skipper (Leucochitonea levubu); Spotted velvet skipper (Abantis tettensis)
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Grewia flava
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: velvet raisin, wild currant, brandybush (Eng.); rosyntjiebos, brandewynbos,
+      wilderosyntjie (Afr.); mothetlwa (Nso.); umlalampunzi, unhlwampunzi (…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Brandy bush; Rosyntjiebos; Morêtlwa; Mureḓwa; Umhlalampunzi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in dry bushveld and appears to prefer sandy soils, and it takes on more the form of
+      a shrub in compacted soils.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The plant is quite hardy and can withstand frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 4m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Grewia flava is a shrub or small tree, 2–4 m tall.
+  height_max:
+  - *id004
+  - *id005
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id008
+    src: pza
+    basis: stated
+    quote: The larvae of some butterflies, such as the Leucochitonea levubu (white-cloaked skipper) and
+      Abantis tettensis (spotted velvet skipper) that belong to the family Hesperiidae , feed on species
+      of Grewia , including the brandybush.
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  - *id009
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Wildlife garden plant: The flowers attract insects and the fruit attract birds to the garden.'
+  - src: rh
+    basis: derived
+    quote: 'Wildlife garden plant: The flowers attract insects and the fruit attract birds to the garden.'
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It is quite safe to be planted near paved areas in the domestic garden, seeing that it does
+      not have an aggressive root system.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/161/Plant/Grewia-flava'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

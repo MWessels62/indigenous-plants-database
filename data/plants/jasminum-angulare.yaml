@@ -1,0 +1,233 @@
+id: P0199
+botanical_name: Jasminum angulare
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/593/Plant/Jasminum-angulare
+- https://pza.sanbi.org/jasminum-angulare
+- https://redlist.sanbi.org/species.php?species=1950-2
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA/RH).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Jasminum angulare is a hardy, evergreen, drought-resistant climber with glossy, dark-gree…”.'
+- 'Birds ''Insects'' derived: “These wonderful flowers are borne from October to January and attract a
+  whole host of tin…”.'
+- 'Maintenance derived: “Regular pruning will keep it in shape and encourage flowering.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Fresh leaves are reported to be toxic to sheep and cattle,
+  and may cause death to the animal within 8 hours o…”.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Jasminum angulare
+  synonyms: ''
+  family: Oleaceae
+  common_en: wild jasmine
+  common_af: wildejasmyn
+  common_other: umalalala (Zulu); umlala (Zulu)
+  plant_type: Climber, Shrub
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Groundcover, Screen, Container
+  flower_colour: White
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Jasminum angulare
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Oleaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild jasmine (Eng.); wildejasmyn (Afr.); umalalala (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Jasmine; WIldejasmyn; umlala'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It can withstand a few degrees below freezing, but is best in frost-free regions.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Jasminum angulare is a scrambling and climbing shrub that can reach up to 7 m high in trees.
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Jasminum angulare is a hardy, evergreen, drought-resistant climber with glossy, dark-green,
+      trifoliate leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id005
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: Train up a trellis or arch, or along a fence, or use as a groundcover, or train into a rounded
+      bush.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers are probably pollinated by moths.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds eat the berry-like fruits and disperse the seeds in their droppings.
+  - src: rh
+    basis: derived
+    quote: These wonderful flowers are borne from October to January and attract a whole host of tiny
+      insects.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Regular pruning will keep it in shape and encourage flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/593/Plant/Jasminum-angulare'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

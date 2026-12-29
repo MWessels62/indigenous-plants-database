@@ -153,8 +153,14 @@ evidence:
     src: rh
     basis: stated
     quote: 'Size: 20 to 30m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Podocarpus latifolius is a slow-growing, usually large, evergreen tree, which grows to between
+      20 and 30 m in height.
   height_max:
   - *id004
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped

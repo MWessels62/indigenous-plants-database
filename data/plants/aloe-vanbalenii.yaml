@@ -1,0 +1,195 @@
+id: P0173
+botanical_name: Aloe vanbalenii
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/530/Plant/Aloe-vanbalenii
+- https://pza.sanbi.org/aloe-vanbalenii
+- https://redlist.sanbi.org/species.php?species=2206-266
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- Red List assessment date 2018/10/03.
+derived_fields: []
+values:
+  botanical_name: Aloe vanbalenii
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: crawling octopus; van Balen's Aloe
+  common_af: van-balen-se-aalwyn
+  common_other: icenandhlovu (Zulu); icenalamatshe (Zulu); lihala (Siswati)
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jun, Jul, Aug
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe vanbalenii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: van balen''s aloe, crawling octopus (Eng.); van-balen-se-aalwyn (Afr.); icenalamatshe,
+      icenandhlovu (isiZulu); lihala (siSwati)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Van-balen-se-aalwyn; van Balen''s Aloe, crawling octopus; icenalamatshe,
+      icenandhlovu; lihala'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Zululand Lowveld, Northern Zululand Sourveld, Southern Lebombo Bushveld, Swaziland
+      Sour Bushveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 50 cm'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: pza
+    basis: stated
+    quote: With their attractive foliage, they make beautiful displays when planted in a rockery en masse
+      , to create that effect.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: According to Geoff Nichols 2017 pers. comm., Aloe vanbalenii is pollinated by nectar-feeding
+      sunbirds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/530/Plant/Aloe-vanbalenii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

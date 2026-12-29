@@ -53,7 +53,7 @@ ABBREV = {"LC": "Least Concern", "NT": "Near Threatened", "VU": "Vulnerable",
           "EX": "Extinct", "DDD": "Data Deficient (DDD)", "DDT": "Data Deficient (DDT)",
           "Rare": "Rare", "Critically Rare": "Critically Rare", "Declining": "Declining",
           "Not Evaluated": "Not Evaluated", "NE": "Not Evaluated"}
-INFRA = re.compile(r"\b(?:subsp|var|forma|f)\.\s")
+INFRA = re.compile(r"\b(?:(?:subsp|var|f|monstr)\.|forma)\s")
 
 
 def genus_taxa(genus_page: str, name: str) -> list[dict]:

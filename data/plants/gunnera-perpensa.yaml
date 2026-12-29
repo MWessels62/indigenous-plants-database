@@ -1,0 +1,189 @@
+id: P0195
+botanical_name: Gunnera perpensa
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/493/Plant/Gunnera-perpensa
+- https://pza.sanbi.org/gunnera-perpensa
+- https://redlist.sanbi.org/species.php?species=2537-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- Water needs derived from RH 'Water Plants' category.
+- 'Shape derived: “Gunnera perpensa is a perennial, robust, erect herb up to 1 m.”.'
+- Red List assessment date 2016/06/28.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Gunnera perpensa
+  synonyms: ''
+  family: Gunneraceae
+  common_en: wild rhubarb; River Pumpkin
+  common_af: wilde ramenas; Rivierpampoen
+  common_other: ugobho (Zulu); uqobho (Siswati); qobo (Sotho); shambola-vhadzimu (Venda); ramgola-vhadzimu
+    (Venda); ighobo (Xhosa); iphuzi (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos, Nama-Karoo, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Low
+  water: High
+  soil: Sandy, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Pond edge
+  flower_colour: Red, Pink, Brown
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gunnera perpensa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Gunneraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: river pumpkin, wild rhubarb (Eng.); rivierpampoen, wilde ramenas (Afr.); qobo
+      (Sotho); uqobho (Swati); rambola-vhadzimu, shambola-vhadzimu (Venda…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Rivierpampoen; River Pumpkin; ramgola-vhadzimu; ugobho; iphuzi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Grassland, Indian Ocean Coastal Belt, Nama Karoo,
+      Savanna'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It cannot tolerate frost and even when growing in warm protective areas it will die back for
+      the coldest months of the year.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: rh
+    basis: stated
+    quote: Plant in sun or semi-shade in damp to moist soil.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Gunnera perpensa is a perennial, robust, erect herb up to 1 m.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Red, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Sep, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/493/Plant/Gunnera-perpensa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

@@ -1,0 +1,240 @@
+id: P0192
+botanical_name: Ficus ingens
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/54/Plant/Ficus-ingens
+- https://pza.sanbi.org/ficus-ingens
+- https://redlist.sanbi.org/species.php?species=1906-23
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Ficus ingens is an evergreen tree with a briefly deciduous period, is up to 10 m, occasio…”.'
+- Red List assessment date 2005/07/12.
+- 'Toxicity mentioned (not dog-specific): “…but should remember that the leaves are reportedly toxic.”.'
+- 'Pet toxicity: genus named in Botha & Penrith (2009), passage not yet reviewed - left Unknown.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Ficus ingens
+  synonyms: ''
+  family: Moraceae
+  common_en: red-leaved rock fig
+  common_af: rooiblaarvy
+  common_other: umgonswane (Zulu); mohlatsa (Northern Sotho); motlhatsa (Tswana); tshikululu (Venda);
+    umthombe (Xhosa); uLuzi (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: 8.0
+  height_min: 1.0
+  height_max: 12.0
+  spread_min: Unknown
+  spread_max: 30.0
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Pink
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Common Fig Tree Blue; Lesser Fig Tree Blue
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ficus ingens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Moraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red-leaved rock fig (Eng.); rooiblaarvy (Afr.); mohlatsa (North Sotho); motlhatsa
+      (Tswana); tshikululu (Venda); umthombe (Xhosa); umgonswane (Zul…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Red-leaved Rock Fig; Rooiblaarvy; Tshikululu; Motlhatsa; umGonswane; uLuzi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Ficus ingens grows in various habitats but usually outside forest and prefers rocky outcrops
+      and cliff faces throughout the bushveld, wooded grassland and coas…
+  - src: pza
+    basis: derived
+    quote: Ficus ingens grows in various habitats but usually outside forest and prefers rocky outcrops
+      and cliff faces throughout the bushveld, wooded grassland and coas…
+  - src: pza
+    basis: derived
+    quote: Ficus ingens grows in various habitats but usually outside forest and prefers rocky outcrops
+      and cliff faces throughout the bushveld, wooded grassland and coas…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: F. ingens is able to tolerate moderate frosts, particularly when it is protected during the
+      winter months for the first few years.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 12m
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ficus ingens is an evergreen tree with a briefly deciduous period, is up to 10 m, occasionally
+      higher, with a rounded or spreading crown and with a spread of u…
+  spread_max:
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Ficus ingens is an evergreen tree with a briefly deciduous period, is up to 10 m, occasionally
+      higher, with a rounded or spreading crown and with a spread of u…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Because it is such a lovely shade tree and is fast growing, it is suitable for large rock gardens.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Ficus ingens is the larval host plant for the Common Fig Tree Blue and
+      the Lesser Fig Tree Blue butterflies.'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: Once the wasps have pollinated the fig, it ripens, changing colour and smell, which attracts
+      fruit-eating birds, bats, monkeys and even lizards (Van Noort 2004…
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: The red-leaved fig is a semi-deciduous, shady tree or rock-splitter, and a beautiful specimen
+      for a large rock garden, but because of its aggressive root- syst…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/54/Plant/Ficus-ingens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: In Gauteng area the trees attain a height of only 8 m.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

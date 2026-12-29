@@ -1,7 +1,7 @@
 id: P0024
 botanical_name: Apodytes dimidiata
 confidence: Low
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/15/Plant/Apodytes-dimidiata
 - https://redlist.sanbi.org/genus.php?genus=941
@@ -30,7 +30,7 @@ values:
   common_other: Umdakane (Zulu); Tshiphopho-madi (Venda)
   plant_type: Tree
   leaf_habit: Evergreen
-  provinces: Limpopo, Mpumalanga, Eastern Cape
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Unknown
   highveld_native: N
   sun: Full sun, Partial shade, Shade

@@ -1,0 +1,235 @@
+id: P0207
+botanical_name: Rhoicissus digitata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/846/Plant/Rhoicissus-digitata
+- https://pza.sanbi.org/rhoicissus-digitata
+- https://redlist.sanbi.org/species.php?species=4094-6
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Western Cape (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (RH).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Rhoicissus digitata is a hardy, evergreen, robust, woody climber that has attractive
+  foli…”.'
+- 'Birds ''Insects'' derived: “The flowers and fruit attract many insects, moths and birds.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Rhoicissus digitata
+  synonyms: ''
+  family: Vitaceae
+  common_en: baboon grape
+  common_af: bobbejaandruif
+  common_other: umPhambane (Zulu); isiNwazi (Zulu); isaQoni esincini (Xhosa); isaQoni (Xhosa)
+  plant_type: Climber
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: 10.0
+  spread_max: 15.0
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Groundcover, Screen, Container
+  flower_colour: Cream, Yellow, Green, Brown
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rhoicissus digitata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Vitaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: baboon grape (Eng.); bobbejaandruif (Afr.); isiNwazi, umThwazi, umNangwazi,
+      umPhambane (Z); isaQoni, isaQoni esincini (X)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Baboon grape; Bobbejaandruif; isiNwazi; isaQoni'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows freely in grassland, bush, on forest margins and on coastal dunes and dry sand forest
+      in the Western Cape, Eastern Cape, KwaZulu-Natal, Mpumalanga, Sw…
+  - src: pza
+    basis: derived
+    quote: It grows freely in grassland, bush, on forest margins and on coastal dunes and dry sand forest
+      in the Western Cape, Eastern Cape, KwaZulu-Natal, Mpumalanga, Sw…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Once established it will tolerate moderate frost and drought.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 10m
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: Rhoicissus digitata is a mainly woody perennial climber with a possible spread of 10-15 m,
+      but it can also be a large loose, somewhat untidy shrub to about 1.5…
+  spread_max:
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Rhoicissus digitata is a hardy, evergreen, robust, woody climber that has attractive foliage.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: A relatively fast growing and vigorous climber that requires sun with some shade and compost-enriched
+      soil to thrive.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Green, Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits are eaten by birds and mammals.
+  - src: rh
+    basis: derived
+    quote: The flowers and fruit attract many insects, moths and birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/846/Plant/Rhoicissus-digitata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

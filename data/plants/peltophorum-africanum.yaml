@@ -52,7 +52,8 @@ values:
   flowering_count: 8
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Unknown
+  butterfly_species: Van Son's charaxes (Charaxes vansonii); Satyr Charaxes (Charaxes ethalion); Braine's
+    Charaxes (Charaxes brainei)
   birds: Nectar, Insects
   pet_toxicity: Unknown
   thorns: N
@@ -203,7 +204,9 @@ evidence:
   - &id007
     src: rh
     basis: stated
-    quote: The tree is also the host plant of many butterfly species and cattle and game browse on it.
+    quote: 'Butterfly host plant: Larvae of the following butterflies feed on the leaves of the African
+      Wattle: Van Son''s charaxes (Charaxes vansonii), Satyr Charaxes (Charaxes ethalion) and Braine''s
+      Charaxes (Charaxes brainei)'
   - &id008
     src: rh
     basis: mapped

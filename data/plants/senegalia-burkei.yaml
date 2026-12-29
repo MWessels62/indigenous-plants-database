@@ -1,0 +1,224 @@
+id: P0213
+botanical_name: Senegalia burkei
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/2/Plant/Acacia-burkei
+- https://pza.sanbi.org/senegalia-burkei
+- https://redlist.sanbi.org/species.php?species=15469-3
+- https://treesa.org/senegalia-burkei/
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 12.0–25.0 m; PZA ?–25.0 m); widest range used.'
+- 'Shape derived: “A large, spreading, deciduous tree, from 12 m up to 25 m tall, with a rounded, flattened
+  …”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+values:
+  botanical_name: Senegalia burkei
+  synonyms: Acacia burkei
+  family: Fabaceae
+  common_en: black monkey-thorn
+  common_af: swartapiesdoring
+  common_other: umbabampala (Zulu); Umkhaya (Zulu); mongangatau (Northern Sotho); umkhaya (Siswati); mokoba
+    (Tswana); Mokgwa (Tswana); munanga (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 12.0
+  height_max: 25.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Cream, Pink
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Van Sons Playboy
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia burkei
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia burkei
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: black monkey-thorn (Eng.); swartapiesdoring (Afr.); umkhaya wehlalahlathi, umbabampala
+      (isiZulu); umkhaya (siSwati); mokgwa, mokoba (Setswana); m…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Swartapiesdoring; Black Monkey Thorn; Mokgwa; Umkhaya'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It occurs on a variety of soil types and on rocky slopes in the dry river valley scrub, thornveld
+      or in mixed woodland.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 12 to 25m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A large, spreading, deciduous tree, from 12 m up to 25 m tall, with a rounded, flattened or
+      open crown.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: A large, spreading, deciduous tree, from 12 m up to 25 m tall, with a rounded, flattened or
+      open crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: Transplant when they reach two-leaf stage into a nursery black bag or pot and take care not
+      to damage the taproot.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: 'Butterflies: It is host, among others, to Van Sons Playboy butterfly.'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The branches often have dark, hooked thorns on knobs.
+  - src: treesa
+    basis: stated
+    quote: Branches have sharp, paired, hooked thorns.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Its root system can become aggressive, therefore, it should not be planted close to paving
+      or buildings.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/2/Plant/Acacia-burkei'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

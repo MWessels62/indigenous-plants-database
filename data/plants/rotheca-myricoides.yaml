@@ -1,0 +1,188 @@
+id: P0208
+botanical_name: Rotheca myricoides
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/137/Plant/Rotheca-myricoides
+- https://redlist.sanbi.org/species.php?species=7980-5
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Maintenance derived: “Prune regularly to encourage it to bush out and keep producing flowers.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- maintenance
+values:
+  botanical_name: Rotheca myricoides
+  synonyms: Clerodendrum myricoides
+  family: Lamiaceae
+  common_en: Blue Cat’s Whiskers
+  common_af: Bloutontelhout
+  common_other: Umbozwa (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rotheca myricoides
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Clerodendrum myricoides
+  family:
+  - src: rh
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Blue Cat’s Whiskers; Bloutontelhout; Umbozwa'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Bushveld, Coastal Scrub, Forest margin, Rocky Outcrops
+  - src: rh
+    basis: derived
+    quote: Bushveld, Coastal Scrub, Forest margin, Rocky Outcrops
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 2 to 3m
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It has massed spikes of purple flowers in spring and summer which attract the beautiful Carpenter
+      Bees.
+  birds:
+  - src: rh
+    basis: stated
+    quote: The edible fruit attracts birds to the garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune regularly to encourage it to bush out and keep producing flowers.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/137/Plant/Rotheca-myricoides'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

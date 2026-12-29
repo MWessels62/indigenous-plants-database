@@ -1,13 +1,14 @@
 id: P0102
 botanical_name: Indigofera jucunda
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/66/Plant/Indigofera-frutescens
 - https://pza.sanbi.org/indigofera-jucunda
 - https://redlist.sanbi.org/species.php?species=357-844
 - https://witkoppenwildflower.co.za/indigofera-jucunda-2/
 notes:
+- 'Provinces: Red List used; also listed by other sources: Western Cape (RH).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 1.0–4.0 m; PZA 2.0–4.0 m); widest range used.'

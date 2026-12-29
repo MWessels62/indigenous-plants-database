@@ -1,0 +1,242 @@
+id: P0209
+botanical_name: Rothmannia capensis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/98/Plant/Rothmannia-capensis
+- https://pza.sanbi.org/rothmannia-capensis
+- https://redlist.sanbi.org/species.php?species=1469-1
+- https://witkoppenwildflower.co.za/rothmannia-capensis/
+- https://treesa.org/rothmannia-capensis/
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (RH).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 4.0–10.0 m; PZA ?–20.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Pollinating Insects: The flowers attract many pollinators to the garden.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Rothmannia capensis
+  synonyms: ''
+  family: Rubiaceae
+  common_en: common Rothmannia; Scented-bells
+  common_af: wildekatjiepiering; Witklokke
+  common_other: umPhazane-mkhlu (Zulu); Isiqathankobe (Zulu); modulatshwene (Northern Sotho); Morutla
+    (Tswana); mukubudu (Venda); Muratha-Mapfene (Venda); iBolo (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 20.0
+  spread_min: 4.0
+  spread_max: 6.0
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rothmannia capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rubiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild gardenia, common Rothmannia (Eng.); wildekatjiepiering (Afr.); modulatshwene
+      (Northern Sotho); mukubudu (Venda); umPhazane-mkhlu (Zulu); iBo…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Scented-bells; Witklokke; Muratha-Mapfene; Morutla; Isiqathankobe; Ibolo'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Rothmannia capensis is distributed from Limpopo in the north to the Western Cape in forests,
+      kloofs, and on rocky ridges from sea level up to about 1 600 m.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is frost-resistant and to some extent drought-resistant.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: It grows very well in light shade or full sun, preferring loam or sandy soils to clay.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 4 to 10m
+  - &id005
+    src: pza
+    basis: stated
+    quote: This evergreen tree grows up to 10 m tall in woodlands but reaches 20 m in forest, with a dense
+      roundish crown.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 5 – 8 m (–15 m) by 4 – 6 m (- 8m)'
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Pollinating Insects: The flowers attract many pollinators to the garden.'
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Pollinating Insects: The flowers attract many pollinators to the garden.'
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  - src: treesa
+    basis: stated
+    quote: This shrub or stocky evergreen Tree lacks spines and usually up 10m high.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It attracts birds and it has a non-aggressive root system.
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance tree in the garden.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/98/Plant/Rothmannia-capensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

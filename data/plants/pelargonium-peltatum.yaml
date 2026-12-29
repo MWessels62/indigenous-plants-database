@@ -51,7 +51,7 @@ values:
   flowering_count: 7
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Unknown
+  butterfly_species: Geranium Blue
   birds: Unknown
   pet_toxicity: Unknown
   thorns: Unknown
@@ -188,10 +188,9 @@ evidence:
     quote: Carpenter bees are also frequent visitors to the plants.
   butterfly_host:
   - &id006
-    src: pza
+    src: rh
     basis: stated
-    quote: According to Pitte Joffe (2001), larvae of the Water Bronze, Common Geranium Bronze and Dickson's
-      Geranium Bronze butterflies feed on geraniums and pelargoniums.
+    quote: 'Insects: Is the host plant to the Geranium Blue butterfly.'
   - &id007
     src: rh
     basis: mapped

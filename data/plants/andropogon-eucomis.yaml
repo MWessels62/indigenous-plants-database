@@ -1,0 +1,141 @@
+id: P0176
+botanical_name: Andropogon eucomis
+confidence: Low
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/369/Plant/Andropogon-eucomis
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; no PlantZAfrica page; Gauteng is listed in its distribution by RH (not
+  confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Andropogon eucomis is a very hardy, small upright growing grass with bright green foliage…”.'
+derived_fields:
+- shape
+values:
+  botanical_name: Andropogon eucomis
+  synonyms: ''
+  family: Poaceae
+  common_en: Snowflake Grass
+  common_af: Kleinwitbaardgras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge
+  flower_colour: Unknown
+  flowering_months: Jan, Feb, Mar, Apr, May, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Andropogon eucomis
+  family:
+  - src: rh
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Snowflake Grass; Kleinwitbaardgras'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
+      Cape, Eastern Cape, Western Cape Biome:Grassland Habitat:Damp grass…'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 30 to 60cm
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Andropogon eucomis is a very hardy, small upright growing grass with bright green foliage that
+      is concentrated at the base of the plant.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Birds collect the seed heads for nesting material.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/369/Plant/Andropogon-eucomis'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

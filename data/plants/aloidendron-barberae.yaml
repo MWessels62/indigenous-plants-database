@@ -1,0 +1,227 @@
+id: P0174
+botanical_name: Aloidendron barberae
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/13/Plant/Aloidendron-barberae-bainesii
+- https://pza.sanbi.org/aloidendron-barberae
+- https://redlist.sanbi.org/species.php?species=15461-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability (RH): “Grows well in Highveld gardens in sheltered positions but needs well-drained
+  soil.”.'
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–18.0 m; PZA ?–15.0 m); widest range used.'
+- 'Shape derived: “The branching is forked or dichotomous and eventually forms a spreading, rounded crown.”.'
+- 'Growth rate: sources differ (RH → Slow; PZA → Fast); slower value Slow used.'
+- 'Birds ''Insects'' derived: “The flowers attract sunbirds and insects, which in turn attract insectivorous
+  birds.”.'
+- Red List assessment date 2018/10/17.
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Aloidendron barberae
+  synonyms: Aloe barberae; Aloidendron barberae bainesii
+  family: Asphodelaceae
+  common_en: tree aloe
+  common_af: mikaalwyn; Boomaalwyn
+  common_other: inkalane-enkulu (Zulu); Umpondonde (Zulu); ikhala (Xhosa)
+  plant_type: Tree, Succulent
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 18.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Orange, Pink, Green
+  flowering_months: Apr, May, Jun
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloidendron barberae
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Aloe barberae
+  - src: batch
+    basis: stated
+    quote: Aloidendron barberae bainesii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: tree aloe (Eng.); boomaalwyn, mikaalwyn (Afr.); ikhala (Xhosa); umgxwala, indlabendlazi,
+      impondonndo, inkalane-enkulu (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Tree aloe; Boomaalwyn; Ikhala; Umpondonde'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is sensitive to frost and in a frost-prone area should be protected in the first few years
+      of its life.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 18m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Aloidendron barberae is Africa's largest aloe reaching up to 15 m in height and 0.9 m in stem
+      diameter.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: The branching is forked or dichotomous and eventually forms a spreading, rounded crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: It is fairly fast growing, but should be well watered and enough compost provided for optimal
+      growth.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Pink, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: In habitat the plants are pollinated by sunbirds.
+  - src: rh
+    basis: derived
+    quote: The flowers attract sunbirds and insects, which in turn attract insectivorous birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/13/Plant/Aloidendron-barberae-bainesii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: rh
+    basis: stated
+    quote: Grows well in Highveld gardens in sheltered positions but needs well-drained soil.

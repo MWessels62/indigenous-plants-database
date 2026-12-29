@@ -1,7 +1,7 @@
 id: P0025
 botanical_name: Aristida junciformis
 confidence: High
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/370/Plant/Aristida-junciformis
 - https://redlist.sanbi.org/genus.php?genus=1257
@@ -23,7 +23,8 @@ values:
   common_other: nGongoni grass (Zulu)
   plant_type: Grass
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
   biomes: Unknown
   highveld_native: Y
   sun: Full sun

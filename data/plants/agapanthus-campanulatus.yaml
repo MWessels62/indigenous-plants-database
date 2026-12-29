@@ -29,7 +29,7 @@ values:
   common_en: bell agapanthus
   common_af: bloulelie
   common_other: ubani (Zulu); leta-laphofu (Sotho); ugebeleweni (Xhosa)
-  plant_type: Bulb
+  plant_type: Bulb, Groundcover
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
   biomes: Grassland
@@ -91,6 +91,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
   leaf_habit:
   - src: rh
     basis: mapped

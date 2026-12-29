@@ -1,0 +1,233 @@
+id: P0217
+botanical_name: Vangueria infausta
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/202/Plant/Vangueria-infausta
+- https://pza.sanbi.org/vangueria-infausta
+- https://redlist.sanbi.org/genus.php?genus=1430
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 1.0–5.0 m; PZA 3.0–7.0 m); widest range used.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Vangueria infausta
+  synonyms: ''
+  family: Rubiaceae
+  common_en: wild medlar
+  common_af: wilde mispel
+  common_other: umtulwa (Zulu); umviyo (Zulu); umviyo (Ndebele); umbizo (Ndebele); mmilo (Northern Sotho);
+    amantulwane (Siswati); umvile (Siswati); mpfilwa (Tsonga); mothwany (Tswana); mmilo (Tswana); mavelo
+    (Venda); muzwilu (Venda); umvilo (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: Cream, Green
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Purple Hairstreak
+  birds: Nectar, Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vangueria infausta
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rubiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild medlar (Eng.); wilde mispel (Afr.); mpfilwa (Tsonga & Shangaan); mmilo
+      (Northern Sotho); muzwilu, mavelo (Venda); umviyo, umtulwa (Zulu); um…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: wild medlar; wilde mispel; mpfilwa; mmilo; muzwilu, mavelo; umviyo, umtulwa;
+      umvilo; umbizo, umviyo; mmilo, mothwany; umvile, amantulwane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
+      Cape, Estern Cape Habitat:Bushveld, Coastal Scrub, Open Woodland, R…'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is most common in open, exposed grassland.It occurs from the Eastern Cape, Free State, KwaZulu-Natal,
+      Swaziland, Mpumalanga, Gauteng, Limpopo, the North-Wes…
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 5m'
+  - &id006
+    src: pza
+    basis: stated
+    quote: This is a deciduous shrub or small tree that varies in height from 3-7 m, depending on the
+      habitat.
+  height_max:
+  - *id005
+  - *id006
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This plant is slow growing, but would make an attractive garden plant if trimmed from the start
+      to form a specimen plant.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Butterflies and flies visit the flowers.
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Vangueria infausta is a host plant to the Purple Hairstreak butterfly'
+  butterfly_species:
+  - *id007
+  birds:
+  - src: rh
+    basis: stated
+    quote: It is much favoured by birds and insects for both the nectar and pollen of the flowers as well
+      as the flesh of the fruit.
+  - src: rh
+    basis: stated
+    quote: 'Birds: Birds relish the fruit, and feed on insects that visit the plant for its flowers and
+      fruit.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/202/Plant/Vangueria-infausta'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Vangueria infausta Burch. subsp. infausta: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

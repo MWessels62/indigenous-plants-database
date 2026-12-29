@@ -20,11 +20,13 @@ notes:
   mu…”.'
 - 'Birds ''Insects'' derived: “Birds: Insect-eating birds visit this tree for the insects that pollinate
   the flowers.”.'
+- 'Maintenance derived: “It needs regular pruning to maintain its beautiful mushroom shape.”.'
 - Red List assessment date 2018/11/06.
 derived_fields:
 - biomes
 - birds
 - drought
+- maintenance
 - shape
 values:
   botanical_name: Searsia chirindensis
@@ -64,7 +66,7 @@ values:
   pet_toxicity: Unknown
   thorns: Y
   invasive_roots: Low
-  maintenance: Unknown
+  maintenance: Medium
   nursery: Specialist
   conservation: Least Concern
 evidence:
@@ -241,6 +243,10 @@ evidence:
   - src: pza
     basis: stated
     quote: It does not have an aggressive root system.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: It needs regular pruning to maintain its beautiful mushroom shape.
   nursery:
   - src: rh
     basis: stated

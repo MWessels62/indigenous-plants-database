@@ -1,0 +1,199 @@
+id: P0179
+botanical_name: Berchemia zeyheri
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/18/Plant/Berchemia-zeyheri
+- https://pza.sanbi.org/berchemia-zeyheri
+- https://redlist.sanbi.org/species.php?species=4064-2
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–6.0 m; PZA ?–15.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “These attract many insects and bees to the garden.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Berchemia zeyheri
+  synonyms: ''
+  family: Rhamnaceae
+  common_en: pink ivory; red ivorywood; purple ivory
+  common_af: rooihout; rooi-ivoor
+  common_other: umNini (Zulu); umNcaka (Zulu); monee (Northern Sotho); umNeyi (Siswati); xiniyani (Tsonga);
+    moye (Tswana); muniane (Venda); Munia-niane (Venda); umNini (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow, Green
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Berchemia zeyheri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rhamnaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red ivorywood, purple ivory, pink ivory (Eng.); rooi-ivoor, rooihout (Afr.);
+      monee (Sesothosa Leboa); umNeyi (siSwati); xiniyani (Xitsonga); moye…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: red ivorywood, purple ivory, pink ivory; rooi-ivoor, rooihout; Munia-niane;
+      Moye; umNcaka, umNini; umNini'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The tree grows in woodland, bushveld, rocky areas, along rivers, streams and on old termite
+      mounds.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Red ivorywood is an evergreen to semi-decidous tree that is drought resistant but not frost
+      resistant.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 6m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The tree normally grows in dense groups with other trees, reaching 15 m in height and is very
+      attractive to birds.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: They are followed by delicious, edible fruit that resemble cherries and attract all the birds
+      in the area to the garden.
+  - src: rh
+    basis: derived
+    quote: These attract many insects and bees to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/18/Plant/Berchemia-zeyheri'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

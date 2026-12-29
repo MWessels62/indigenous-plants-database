@@ -1,0 +1,202 @@
+id: P0183
+botanical_name: Buddleja loricata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/958/Plant/Buddleja-loricata
+- https://pza.sanbi.org/buddleja-loricata
+- https://redlist.sanbi.org/species.php?species=1972-6
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal (Gauteng not included); PlantZAfrica
+  page lists no horticultural zones. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “Mountain sage grows up to 4 m and is either a multi-stemmed, densely bushy shrub or
+  small…”.'
+- 'Birds ''Insects'' derived: “It has a tidy, rounded shape, attractive foliage and sweetly scented, creamy
+  white flower…”.'
+- 'Maintenance derived: “It should be shaped and pruned after flowering if required.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Buddleja loricata
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: mountain sagewood
+  common_af: bergsaliehout
+  common_other: umngane (Zulu); Lelora (Sotho)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 0.9
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: White, Cream, Yellow
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Buddleja loricata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mountain sagewood (Eng.); bergsaliehout (Afr.); Lelora (Southern Sotho); umngane
+      (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bergsaliehout; Mountain Sagewood'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 0.9 - 5 m'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Mountain sage grows up to 4 m and is either a multi-stemmed, densely bushy shrub or small tree.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id008
+    src: pza
+    basis: stated
+    quote: Buddleja loricata can be used as a windbreak, a filler plant, a hedge or planted in rocky gardens.
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: It has a tidy, rounded shape, attractive foliage and sweetly scented, creamy white flowers
+      which attract many insects to the garden.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: The roots are not invasive.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It should be shaped and pruned after flowering if required.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/958/Plant/Buddleja-loricata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

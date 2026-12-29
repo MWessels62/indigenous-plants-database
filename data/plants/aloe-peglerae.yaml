@@ -1,0 +1,186 @@
+id: P0172
+botanical_name: Aloe peglerae
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/523/Plant/Aloe-peglerae
+- https://pza.sanbi.org/aloe-peglerae
+- https://redlist.sanbi.org/species.php?species=2206-198
+notes:
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It requires minimal water as it normally grows on rocky ledges.”.'
+- 'Birds ''Insects'' derived: “Bees and other insects are irresistibly attracted to the pollen and nectar
+  of the flowers.”.'
+- Red List assessment date 2016/09/13.
+- 'Height: RH''s “Size: 40 m” is not plausible for this plant type (probably a typing error), so it is
+  not used.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Aloe peglerae
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Red hot pokers
+  common_af: Vuurpylaalwyn
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, North West
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Red
+  flowering_months: Jul, Aug
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Critically Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe peglerae
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Vuurpylaalwyn'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Vuurpylaalwyn; Red hot pokers'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Gold Reef Mountain Bushveld, Rand Highveld Grassland'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: It requires minimal water as it normally grows on rocky ledges.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: They can also be grown in large pots or in a rockery, if the drainage is good, but be warned
+      - they are slow growing.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: Bees and other insects are irresistibly attracted to the pollen and nectar of the flowers.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The leaf margins of new growth have whitish spines as opposed to the reddish brown spines on
+      older leaves.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/523/Plant/Aloe-peglerae'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Critically Endangered'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, North West'

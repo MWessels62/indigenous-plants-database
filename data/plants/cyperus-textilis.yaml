@@ -1,0 +1,223 @@
+id: P0187
+botanical_name: Cyperus textilis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/620/Plant/Cyperus-textilis
+- https://pza.sanbi.org/cyperus-textilis
+- https://redlist.sanbi.org/species.php?species=2493-102
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Water needs derived from RH 'Water Plants' category.
+- 'Height: sources differ (RH ?–1.5 m; PZA 1.0–3.0 m); widest range used.'
+- 'Shape derived: “Cyperus textilis is a hardy, evergreen, tall sedge that forms clumps of bare, green
+  stems…”.'
+- 'Maintenance derived: “Prune regularly to keep looking neat.”.'
+- Red List assessment date 2006/05/17.
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Cyperus textilis
+  synonyms: ''
+  family: Cyperaceae
+  common_en: emezi grass; Basket Grass
+  common_af: Matjiesgoed
+  common_other: imisi (Xhosa); umuzi (Xhosa)
+  plant_type: Grass, Perennial
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Shade
+  frost: Moderate
+  drought: Low
+  water: High
+  soil: Sandy, Loamy, Clay, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Feature, Container, Pond edge
+  flower_colour: Green
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cyperus textilis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Cyperaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mat sedge, umbrella sedge, basket grass, rushes, emezi grass (Eng.); matjiesgoed,
+      kooigoed, (Afr.); imisi (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Basket Grass; Matjiesgoed; umuzi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Frost will kill the foliage but the plant will resprout in spring provided the roots were not
+      frozen.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Cyperus textilis is found in the southern part of South Africa, from Piketberg in the Western
+      Cape to southern KwaZulu-Natal, where it grows along river banks …
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1.5 x 1m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: The stems (correctly termed culms) are 1-3 m tall, and have a tuft of 10 to 25 long, flat,
+      leaf-like bracts that radiate out like the spokes of an umbrella fro…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: rh
+    basis: stated
+    quote: 'Size: 1.5 x 1m'
+  spread_max:
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Cyperus textilis is a hardy, evergreen, tall sedge that forms clumps of bare, green stems topped
+      with upright, flat, narrow, spiky bracts that radiate out like…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: It also makes an interesting addition to the sunny or shady border and is invaluable in a permanently
+      or seasonally wet or boggy area of the garden.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Many birds, like finches and weavers, build their nests in Cyperus textilis clumps, and the
+      plants provide shelter for fish larvae, baby crocodiles and various…
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune regularly to keep looking neat.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/620/Plant/Cyperus-textilis'
+  - src: pza
+    basis: stated
+    quote: This is a popular garden plant and it grows easily in good garden soil in sun or shade.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

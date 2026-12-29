@@ -1,7 +1,7 @@
 id: P0113
 botanical_name: Portulacaria afra
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/87/Plant/Portulacaria-afra
 - https://pza.sanbi.org/portulacaria-afra
@@ -10,7 +10,7 @@ notes:
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
-- 'Other types per sources: Tree.'
+- 'Other types per sources: Tree, Groundcover.'
 - 'Provinces: Red List used; also listed by other sources: North West (PZA).'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''

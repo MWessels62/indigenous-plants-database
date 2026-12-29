@@ -60,7 +60,7 @@ values:
   flowering_count: 5
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Unknown
+  butterfly_species: Bush Bronze butterfly (Cacyreus lingeus)
   birds: Nectar, Insects
   pet_toxicity: Unknown
   thorns: N
@@ -229,12 +229,10 @@ evidence:
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
   - &id010
-    src: pza
+    src: rh
     basis: stated
-    quote: 'The seeds, or nutlets in botanical terminology, have an oblique surface at the top that is
-      covered by special oil glands that attract ants, which carry off the seeds and in so doing, disperse
-      them (Iwarsson, pers.comm.) The Bush Bronze butterfly ( Cacyreus lingeus Fam: Lycenidae) uses this
-      plant as one of its larval food plants.'
+    quote: 'Butterfly Host Plant: The Bush Bronze butterfly (Cacyreus lingeus) uses Leonotis leonurus
+      as one of its larval food plants.'
   - &id011
     src: rh
     basis: mapped

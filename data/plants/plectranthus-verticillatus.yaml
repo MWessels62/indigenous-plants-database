@@ -1,0 +1,243 @@
+id: P0205
+botanical_name: Plectranthus verticillatus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/318/Plant/Plectranthus-verticillatus
+- https://pza.sanbi.org/plectranthus-verticillatus
+- https://redlist.sanbi.org/species.php?species=1671-95
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Tender; PZA → Tender); conservative value Tender used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 0.15–0.25 m; PZA 0.1–0.305 m); widest range used.'
+- 'Birds ''Insects'' derived: “The spikes of white-mauve flowers that are borne from January to May attract
+  a whole host…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Plectranthus verticillatus
+  synonyms: Coleus verticillatus
+  family: Lamiaceae
+  common_en: Gossip Plant
+  common_af: skindersalie; Skinderplant
+  common_other: Unknown
+  plant_type: Groundcover, Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.305
+  spread_min: Unknown
+  spread_max: 0.6
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Plectranthus verticillatus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Coleus verticillatus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: gossip spurflower, money plant, (Eng.); skindersalie (Afr).'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Gossip Plant; Skinderplant'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Abundant in its native habitat in frost-free areas along forest margins, in woodland, kloof
+      forest and scrub forest from Knysna through KwaZulu-Natal to Limpop…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Does not tolerate frost.
+  - src: pza
+    basis: mapped
+    quote: Sensitive to frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: Waterlogged plants are susceptible to root rot.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 15 to 25cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: Aromatic soft herbs 100-305 mm tall with a spread of about 600 mm.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Aromatic soft herbs 100-305 mm tall with a spread of about 600 mm.
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The spikes of white-mauve flowers that are borne from January to May attract a whole host of
+      butterflies and insects.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The spikes of white-mauve flowers that are borne from January to May attract a whole host of
+      butterflies and insects.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/318/Plant/Plectranthus-verticillatus'
+  - src: pza
+    basis: stated
+    quote: It has long been a popular garden subject in many parts of the world, both for its attractive
+      foliage as well as for its delicate white to pale mauve flowers.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'

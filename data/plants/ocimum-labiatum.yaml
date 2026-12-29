@@ -1,0 +1,260 @@
+id: P0203
+botanical_name: Ocimum labiatum
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/472/Plant/Orthosiphon-labiatus
+- https://pza.sanbi.org/ocimum-labiatum
+- https://redlist.sanbi.org/species.php?species=1674-45
+- https://witkoppenwildflower.co.za/orthosiphon-labiatus/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga, North West (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Spread: sources differ (PZA ?–1.5 m; WK 1.0–1.5 m); widest range used.'
+- 'Shape derived: “It forms a much branched rounded shrub with aromatic, heart-shaped leaves.”.'
+- 'Birds ''Insects'' derived: “Wildlife garden plant: The flowers attract pollinating insects, especially
+  butterflies.”.'
+- 'Maintenance derived: “The plant may be cut back to one-third of its height every couple of years to
+  rejuvenate …”. Maintenance: sources differ (PZA → Medium; WK → Low); more cautious value Medium used.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Ocimum labiatum
+  synonyms: Orthosiphon labiatus
+  family: Lamiaceae
+  common_en: shell bush
+  common_af: pienksalie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Semi-deciduous
+  provinces: Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: 1.0
+  spread_max: 1.5
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Border, Screen, Feature, Container
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Medium
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ocimum labiatum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Orthosiphon labiatus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pink sage bush, shell bush (Eng.); pienksalie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Pienk Salie; Shell Bush'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Ocimum labiatum is a very popular garden plant as it is hardy to a moderate degree of frost
+      and extreme drought, once established.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size to 1.5m
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: It grows to a height and spread of 1.5m.
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 1 – 1.8 m by 1 – 1.5 m.'
+  spread_max:
+  - *id005
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: It forms a much branched rounded shrub with aromatic, heart-shaped leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The pink sage is a fast-growing, many branched, semi-deciduous shrub with aromatic heart-shaped
+      leaves.
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  hedge_type:
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: For the smaller garden it can be planted in small groups or individually as part of a mixed
+      backdrop or as a shrubby border under trees.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id009
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Wildlife garden plant: The flowers attract pollinating insects, especially butterflies.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: The plant may be cut back to one-third of its height every couple of years to rejuvenate the
+      woody growth.
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/472/Plant/Orthosiphon-labiatus'
+  - src: pza
+    basis: stated
+    quote: Ocimum labiatum is a very popular garden plant as it is hardy to a moderate degree of frost
+      and extreme drought, once established.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

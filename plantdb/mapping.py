@@ -89,7 +89,7 @@ PROVINCE_NAMES = {
     "north west": "North West", "north west province": "North West",
     "northwest": "North West", "free state": "Free State",
     "kwazulu natal": "KwaZulu-Natal", "kwazulu-natal": "KwaZulu-Natal",
-    "kzn": "KwaZulu-Natal", "eastern cape": "Eastern Cape",
+    "kzn": "KwaZulu-Natal", "natal": "KwaZulu-Natal", "eastern cape": "Eastern Cape",
     "western cape": "Western Cape", "northern cape": "Northern Cape",
 }
 FROST_RANK = {"Tender": 0, "Moderate": 1, "Hardy": 2}
@@ -127,8 +127,8 @@ RH_TYPE = {"Tree - Large": "Tree", "Tree - Medium": "Tree",
            "Bulbs and Rhizomes": "Bulb", "Climbers": "Climber"}
 PZA_TYPE = {"tree": "Tree", "shrub": "Shrub", "succulent": "Succulent",
             "grass": "Grass", "bulb": "Bulb", "climber": "Climber",
-            "groundcover": "Groundcover", "perennial": "Perennial",
-            "herbaceous perennial": "Perennial", "geophyte": "Bulb"}
+            "groundcover": "Groundcover", "ground cover": "Groundcover",
+            "perennial": "Perennial", "herbaceous perennial": "Perennial", "geophyte": "Bulb"}
 RH_USE = {"Groundcover": "Groundcover", "Container Plant": "Container",
           "Specimen": "Feature", "Form Plant": "Feature",
           "Rockeries and retaining walls": "Rockery",
@@ -465,7 +465,8 @@ class Builder:
             "swa": "siswati", "ven": "venda", "pedi": "northern sotho",
             "tsw": "tswana", "setsw": "tswana", "sso": "sotho",
             "sw": "siswati", "ts": "tsonga", "tw": "tswana", "nd": "ndebele",
-            "ss": "sotho"}
+            "ss": "sotho", "nso": "northern sotho", "sesotho sa leboa": "northern sotho",
+            "sesothosa leboa": "northern sotho", "tsonga shangaan": "tsonga"}
 
     def _langs(self, raw: str) -> list[str]:
         """"S, Z & Xh." names three languages; anything else is one label."""
@@ -553,7 +554,9 @@ class Builder:
             if v and v not in vals:
                 vals.append(v)
                 ev.append(self.rh_ev("Plant Type: " + t))
-        for t in self.pza.get("attributes", {}).get("Plant Type", []):
+        # "Ground Cover" is read last, so it never displaces the main growth form
+        for t in sorted(self.pza.get("attributes", {}).get("Plant Type", []),
+                        key=lambda x: x.lower() == "ground cover"):
             v = PZA_TYPE.get(t.lower())
             if v and v not in vals:
                 vals.append(v)
@@ -583,6 +586,8 @@ class Builder:
         def norm(raws):
             out = []
             for raw in raws:
+                # "KwaZulu Natal Biome:Grassland Habitat:..." runs on in some RH pages
+                raw = re.split(r"\b(?:Biome|Habitat)\s*:", raw)[0].replace("North-West", "North West")
                 p = PROVINCE_NAMES.get(raw.strip().lower().rstrip("."))
                 if p and p not in out:
                     out.append(p)
@@ -690,6 +695,17 @@ class Builder:
             s_orig = s
             s = re.sub(r"frost[- ](?:sensitive|tender)(?: and [a-z -]+?)? (?:plants|species|shrubs|perennials|subjects)",
                        "", s, flags=re.I)
+            # plain statements that win over the skip words below
+            if re.search(r"\bnot (?:frost[- ](?:resistant|hardy|tolerant)|hardy to frost)\b", s, re.I):
+                cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
+                continue
+            if re.search(r"\bneeds? protection from frost\b(?![^.]{0,20}\b(?:when|while|until|in the first))", s, re.I):
+                cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
+                continue
+            if re.search(r"\bwithstand a few degrees below freezing|\bsomewhat frost[- ](?:resistant|hardy|tolerant)|"
+                         r"\bfrost\b[^.]{0,60}\b(?:will resprout|dying back and then recover)", s, re.I):
+                cands.append(("Moderate", self.pza_ev(s_orig, "mapped")))
+                continue
             if "frost" not in s.lower() or re.search(
                     r"seedling|cutting|sow|germinat|frost[- ]free|zone", s, re.I):
                 continue
@@ -698,7 +714,7 @@ class Builder:
                             r"(severe |heavy |hard |sharp )?frost", s, re.I)
             if neg:
                 # "will not tolerate severe frost" -> Moderate; "does not tolerate frost" -> Tender
-                cands.append(("Moderate" if neg.group(1) else "Tender", self.pza_ev(s_orig, "mapped")))
+                cands.append(("Moderate" if neg.group(1) or re.match(r"young (?:trees|plants)\b", s, re.I) else "Tender", self.pza_ev(s_orig, "mapped")))
             elif re.search(r"frost[- ]?tender (?:for the first|when (?:very )?young|until established)|"
                            r"(?:severe|heavy|hard) frosts?\b[^.,;]{0,20}\b(?:kill|damage|burn)|"
                            r"frost is (?:absent or light|light or absent)", s, re.I):
@@ -768,7 +784,7 @@ class Builder:
                            for y in self.pza_sent[max(0, i - 3):i + 1])]
         establishing = (r"until (?:well |fully |they are |it is )?established|"
                         r"once (?:they are |it is )?established[^.]{0,30}(?:not need much|little water)")
-        not_need = re.compile("|".join([PROPAGATION.pattern, establishing, *map(re.escape, nursery)]), re.I)
+        not_need = re.compile("|".join([PROPAGATION.pattern, establishing, r"\bsugar\b|\bfine rose\b|\bthe trays\b", *map(re.escape, nursery)]), re.I)
         v, e = self.text_rule(regular + "|" + moist, "Medium", skip=not_need)
         rh_drought = {RH_DROUGHT[h] for h in self.rh_attr.get("Hardiness - Drought", []) if h in RH_DROUGHT}
         if not v and "Needs Watering" in self.rh_attr.get("Hardiness - Drought", []) \
@@ -777,7 +793,7 @@ class Builder:
         if not v:
             v, e = self.text_rule(r"(?<!the )water[- ]?wise|little water|(?:very )?little watering|"
                                   r"low water|minimal water|once (?:they are |it is )?established[^.]{0,30}not need much",
-                                  "Low", skip=PROPAGATION)
+                                  "Low", skip=re.compile(PROPAGATION.pattern + r"|\bsugar\b", re.I))
         if not v and self.fields.get("drought") and self.fields["drought"].value == "High":
             v, e = "Low", Evidence(self.fields["drought"].evidence[0].src, "derived",
                                    "Drought tolerance High: " + self.fields["drought"].evidence[0].quote)
@@ -832,9 +848,24 @@ class Builder:
             m = re.search(r"\bSize:?\s*(?:to|about)\s*" + num + unit, self.rh.get("description", ""), re.I)
             st = m.group(0) if m else ""
         # "Size: 1m or as tall as its support": a climber with no stated maximum
+        # "Size: 1.5 x 1m" -> height x spread; "20cm as groundcover / 2m as climber"
+        desc_rh = self.rh.get("description", "")
+        hw = None if st else re.search(r"\bSize:?\s*" + num + r"\s*m?\s*[x×]\s*" + num + r"\s*m\b", desc_rh)
+        if hw:
+            heights.append((None, to_m(hw.group(1), "m"), self.rh_ev(hw.group(0), "stated")))
+            spreads.append((None, to_m(hw.group(2), "m"), self.rh_ev(hw.group(0), "stated")))
+        two = re.search(r"\bSize:?\s*" + num + unit + r" as (?:a )?groundcover\s*/\s*" + num + unit + r" as (?:a )?climber", desc_rh)
         support = re.search(r"\bSize[^.]{0,20}\bor as tall as (?:its|the) support", self.rh.get("description", ""), re.I)
         m = re.search(rng, st)
-        if m and range_m(m)[0] > range_m(m)[1]:
+        one = None if m else re.search(num + unit, st, re.I)
+        types = str(self.fields["plant_type"].value)
+        if two:
+            heights.append((to_m(two.group(1), two.group(2)), to_m(two.group(3), two.group(4)),
+                            self.rh_ev(two.group(0), "stated")))
+        elif one and to_m(one.group(1), one.group(2)) > 10 and not re.search(r"Tree|Climber", types):
+            self.notes.append(f"Height: RH's “{st}” is not plausible for this plant type (probably a typing "
+                              "error), so it is not used.")
+        elif m and range_m(m)[0] > range_m(m)[1]:
             self.notes.append(f"Height: RH's “{st}” is not a valid range (probably a typing error), so it is not used.")
         elif m:
             heights.append((*range_m(m), self.rh_ev(st, "stated")))
@@ -845,7 +876,7 @@ class Builder:
                 heights.append((v, None, self.rh_ev(support.group(0), "stated")) if support
                                else (None, v, self.rh_ev(st, "stated")))
         whole = re.compile(r"\b(?:trees?|shrubs?|plants?|grass(?:es)?|climbers?|clumps?|bush(?:es)?|"
-                           r"specimens?|creepers?|groundcovers?|succulents?|shrublets?|it)\b", re.I)
+                           r"specimens?|creepers?|groundcovers?|(?<!semi-)succulents?|shrublets?|it)\b", re.I)
 
         def whole_plant(sent, start):
             """True if the size at `start` describes the whole plant, not a
@@ -884,7 +915,9 @@ class Builder:
                     hi = max(hi, to_m(x.group(1), x.group(2)))
             # "usually 3-5 m, but sometimes reaches 8 m"; "in forests it can be a 9 to 15 m tree"
             for x in re.finditer(r"\b(?:sometimes|occasionally)\s+(?:reach\w*|grow\w*)\s+(?:up\s+)?(?:to\s+)?" + num +
-                                 unit + r"|\bcan be an? \d+(?:\s*(?:to|-|–)\s*)" + num + unit + r"\s+tree\b", sent, re.I):
+                                 unit + r"|\bcan be an? \d+(?:\s*(?:to|-|–)\s*)" + num + unit + r"\s+tree\b"
+                                 r"|\bbut (?:may |can |it may |it can )?(?:reach(?:es)?|grows?(?: up)? to|grow as high as)\s*"
+                                 + num + unit, sent, re.I):
                 g = [y for y in x.groups() if y]
                 hi = max(hi, to_m(g[0], g[1]))
             for x in re.finditer(r"\bheights? of up to\s*" + num + unit, sent, re.I):
@@ -903,6 +936,11 @@ class Builder:
                     or re.search(r"\bspac(?:ing|ed)\b|\bapart\b|\bholes?\b", s, re.I) \
                     or re.match(r"\d", s):
                 continue
+            # growth measurements and stem thickness are not plant sizes
+            if re.search(r"\bin (?:one|two|three|four|five|\d+) (?:years?|seasons?)\b", s, re.I) and \
+                    re.search(r"growth to a height|have (?:subsequently )?attained", s, re.I):
+                continue
+            s = re.sub(r"\b(?:between|from) " + num + r"(\s*(?:cm|mm|m))? (?:and|to) (?=\d)", r"\1\2 to ", s)
             hit = False
             # "a shrub or small tree, 1-3 x 1 m" (height x spread, metres only)
             xm = re.search(num + r"\s*m?\s*(?:-|–|to)\s*" + num + r"\s*m?\s*[x×]\s*" + num +
@@ -924,13 +962,26 @@ class Builder:
             cm = re.search(r"\bclimb\w*\s+(?:up\s+)?(?:to\s+)?(?:about\s+)?" + num + unit, s, re.I)
             if cm:
                 heights.append((None, to_m(cm.group(1), cm.group(2)), self.pza_ev(quoted)))
+            # "seldom exceeds 4m in height and has a spread of about the same"
+            same = re.search(r"\bexceeds?\s*" + num + unit + r" in height and has a spread of about the same", s, re.I)
+            if same:
+                v = to_m(same.group(1), same.group(2))
+                heights.append((None, v, self.pza_ev(quoted)))
+                spreads.append((None, v, self.pza_ev(quoted)))
+                continue
+            # a sedge's culms are the plant ("The stems (... culms) are 1-3 m tall")
+            culm = re.search(r"\bculms\)?\s+are\s+" + rng + r"\s+tall", s, re.I)
+            if culm and "Grass" in str(self.fields["plant_type"].value):
+                heights.append((*range_m(culm), self.pza_ev(quoted)))
+                continue
             hm = re.search(rng + r"[^.]{0,25}?\b(?:high|tall|in height)\b", s, re.I) or \
+                re.search(r"\bvar(?:y|ies) in height\s*(?:from|between)?\s*" + rng, s, re.I) or \
                 re.search(r"\bheights? of\s*(?:up to\s*|about\s*)?" + rng, s, re.I)
             if hm and whole_plant(s, hm.start()):
                 heights.append((*range_m(hm), self.pza_ev(quoted))); hit = True
                 widen(s)
             elif not hm:
-                hm = re.search(r"(?:up to|reaches?|grows? to|of)\s*(?:about\s*)?" + num + unit +
+                hm = re.search(r"(?:up to|reaches?|reaching|grows? to|of)\s*(?:about\s*)?" + num + unit +
                                r"[^.]{0,15}?\b(?:high|tall|in height)\b", s, re.I) or \
                     re.search(r"\bheights? of\s*(?:up to\s*|about\s*)?" + num + unit, s, re.I)
                 if hm and whole_plant(s, hm.start()):
@@ -945,8 +996,13 @@ class Builder:
                     and hm and whole_plant(s, hm.start()):   # "1 m tall and as much in diameter"
                 spreads.append((heights[-1][0], heights[-1][1], self.pza_ev(quoted)))
                 continue
+            # "They are large, 12-40 cm in diameter, star-shaped" is the flowers;
+            # "main branches up to 50 mm in diameter" is thickness
+            if re.match(r"(?:They|These) are\b[^.]*\bstar-shaped", s) or \
+                    re.search(r"\bbranches (?:up to )?" + num + unit + r" in diameter", s, re.I):
+                continue
             sm = re.search(r"spread(?:ing|s)? (?:of\s*|to\s*|is\s*)?(?:up to\s*|about\s*|approximately\s*)?" + rng, s, re.I) or \
-                re.search(rng + r"(?![^.]{0,20}\band a spread)[^.]{0,20}?\b(?:wide|across|spread|in diameter)", s, re.I)
+                re.search(rng + r"(?![^.]{0,20}\b(?:and|with) a spread)[^.]{0,20}?\b(?:wide|across|spread|in diameter)", s, re.I)
             if sm and whole_plant(s, sm.start()):
                 spreads.append((*range_m(sm), self.pza_ev(quoted))); hit = True
             elif not sm:
@@ -954,13 +1010,14 @@ class Builder:
                     re.search(r"spread(?:ing|s)? (?:of\s*|to\s*|is\s*)?(?:up to\s*|about\s*|approximately\s*)?" + num + unit, s, re.I)
                 if sm and whole_plant(s, sm.start()):
                     spreads.append((None, to_m(sm.group(1), sm.group(2)), self.pza_ev(quoted))); hit = True
-            gkey = re.compile(r"highveld|gauteng|johannesburg|in (?:a |the )?gardens?|cultivation", re.I)
+            gkey = re.compile(r"highveld|gauteng|johannesburg|in (?:a |the )?(?:domestic |home )?gardens?|cultivation", re.I)
             if hit and gkey.search(s):
                 # Decision A07 (b): the garden/Highveld figure is the one in the
                 # clause that names the garden or Highveld ("...up to 10 m in the
                 # wild, but usually 4 to 5 metres in Highveld areas" -> 5 m).
                 clause = next(c for c in re.split(r",?\s+but\s+|;\s*|,\s+while\s+", s)
                               if gkey.search(c))
+                clause = re.sub(r"\bwith a spread of.*", "", clause)
                 gm = list(re.finditer(rng, clause)) or list(re.finditer(num + unit, clause))
                 if gm and not re.search(r"wide|across|spread|diameter",
                                         clause[gm[-1].end():gm[-1].end() + 20], re.I):
@@ -1043,11 +1100,21 @@ class Builder:
             for sent in sents:
                 if companion.search(sent):
                     continue
+                # a garden form, a weed warning, or cliff growth, not the habit
+                if re.search(r"\blow-growing form of\b|\bcaused major problems\b|\bmore or less as a\b", sent, re.I):
+                    continue
+                # "The leaves are ..., with base tapered to rounded"
+                if re.match(r"The (?:leaves|flowers|fruits?|stems)\b", sent) and re.search(r"\bbase\b[^.]{0,20}\brounded\b", sent):
+                    continue
                 # "They are ... graceful and drooping": the subject is the part
                 # named in the sentence before (leaves, flowers)
                 if re.match(r"(?:In general, )?(?:They|These|Their|Its)\b", sent, re.I):
                     continue
                 for m in re.finditer(pat, sent, re.I):
+                    if re.search(r"(?:ribs|spokes) of an $", sent[:m.start()]):
+                        continue
+                    if re.search(r"\b(?:sedge|grass) that forms $", sent[:m.start()]):
+                        return sent      # "sedge that forms clumps of bare, green stems"
                     # "grows in thick, bushy, slightly untidy clumps"
                     if re.search(r"\bgrows? in\b(?:[\s\w-]*,)?[^.,]{0,30}(?:,[^.,]{0,30})?$", sent[:m.start()], re.I) \
                             and re.match(r"clumps\b(?! of)", sent[m.start():], re.I) \
@@ -1096,7 +1163,7 @@ class Builder:
                          (r"moderate(?:ly)?[- ](?:fast[- ])?growing|moderate growth", "Medium"),
                          (r"fast[- ]growing|grows? (?:fast|quickly|rapidly)|quick[- ]growing|rapid growth", "Fast")):
             s = _find(pat, [x for x in self.pza_sent if not re.search(
-                r"\bvariegated\b|\bcultivars?\b|\bforms include\b", x, re.I)])
+                r"\bvariegated\b|\bcultivars?\b|\bforms include\b|erroneous perception|\bnot as (?:fast|slow)", x, re.I)])
             if s:
                 cands.append((val, self.pza_ev(s)))
                 break
@@ -1282,7 +1349,7 @@ class Builder:
                   r"feeds?|food for)\w*\b[^.]{0,50}\b(?:bees?|honeybees?|butterfl\w+|insects?|moths?|pollinators?)\b|"
                   r"\b(?:bees?|honeybees?|butterflies|insects|moths)\b[^.]{0,40}\b(?:visit|pollinat|"
                   r"attracted|love|collect|buzz)\w*|(?:flowers?|nectar|scent)[^.]{0,40}\b(?:bees?|insects?)\b",
-                  [x for x in allsent if not re.search(r"\bwind\b|larva|caterpillar|host plant|butterfly-(?:like|shaped)", x, re.I)])
+                  [x for x in allsent if not re.search(r"\bwind\b|larva|caterpillar|host plant|butterfly-(?:like|shaped)|\bscale insects\b", x, re.I)])
         f = next((x for x in feats if re.search(r"bee|butterfl|insect|pollinat", x, re.I)), None)
         if f:
             self.set("pollinators", "Y", self.pza_ev("Special feature: " + f, "mapped"))
@@ -1291,11 +1358,14 @@ class Builder:
         else:
             self.set("pollinators", U)
         # Butterfly host
-        s = _find(r"larval (?:food|host)|host plant|(?:food|host) (?:plant )?(?:for|to) (?:the )?(?:larvae|caterpillars?)|"
-                  r"caterpillars? of|larvae of|butterfly host|host to",
-                  [x for x in allsent if not PARASITE.search(x) and not CITATION.search(x)
-                   and not re.search(r"\bcatalou?gue|\bfield guide\b", x, re.I)
-                   and not (re.search(r"moths?\b", x, re.I) and not re.search(r"butterfl", x, re.I))])
+        host = re.compile(r"larval (?:food|host)|host plant|(?:food|host) (?:plant )?(?:for|to) (?:the )?(?:larvae|caterpillars?)|"
+                          r"caterpillars? of|larvae of|butterfly host|host to|host, among others, to", re.I)
+        cand = [x for x in allsent if host.search(x) and not PARASITE.search(x) and not CITATION.search(x)
+                and not re.search(r"\bcatalou?gue|\bfield guide\b|\bcarried to the nest\b|\bgrip onto\b|"
+                                  r"\blarvae of (?:the )?(?:(?!butterfl)[^.])*\bmoths?\b", x, re.I)
+                and not (re.search(r"moths?\b", x, re.I) and not re.search(r"butterfl", x, re.I))]
+        named = [x for x in cand if self._butterfly_species(x) != U]
+        s = named[0] if named else (cand[0] if cand else None)
         tag = "Butterfly Host" in self.rh_attr.get("Garden Uses", [])
         if s or tag:
             ev = [Evidence(src_of(s), "stated", _short(s, 420))] if s else []
@@ -1308,7 +1378,8 @@ class Builder:
             self.set("butterfly_species", "")
         # Birds
         vals, ev = [], []
-        rules = [("Nectar", r"(?:sunbird|nectar[- ]feeding bird|bird\w*).{0,60}nectar|nectar.{0,60}(?:sunbird|bird)"),
+        rules = [("Nectar", r"(?:sunbird|nectar[- ]feeding bird|bird\w*).{0,60}nectar|nectar.{0,60}(?:sunbird|bird)|nectivorous birds|"
+                            r"pollinated by sunbirds"),
                  ("Fruit", r"(?:fruits?|berr(?:y|ies)).{0,60}(?:eaten|enjoyed|relished|favoured|attract\w*|food)[^.]{0,40}\bbirds?\b|"
                            r"\bbirds?\b.{0,60}(?:eat|feed on|enjoy|relish|love)\w*[^.]{0,30}(?:fruits?|berr(?:y|ies))|fruit[- ]eating birds"),
                  ("Seed", r"seed[- ]eating birds|\bbirds?\b.{0,50}(?:eat|feed on)\w*[^.]{0,20}seeds?|seeds?.{0,40}eaten by birds"),
@@ -1320,7 +1391,8 @@ class Builder:
         for val, pat in rules:
             pool = birdsent if val != "Nectar" else [
                 # nectar for insects that feed insect-eating birds is not bird nectar
-                x for x in birdsent if not re.search(r"nectar[^.]{0,60}insect[^.]{0,60}insectivorous", x, re.I)]
+                x for x in birdsent if not re.search(
+                    r"nectar[^.]{0,60}insect[^.]{0,60}insectivorous|\bin specific cases\b", x, re.I)]
             s = _find(pat, pool)
             if s and (val != "Nesting" or re.search(r"bird|weaver|sites?", s, re.I)):
                 vals.append(val)
@@ -1330,7 +1402,7 @@ class Builder:
         note = ""
         s = _find(r"attract\w*[^.]{0,60}\binsects?\b|\binsects?\b[^.]{0,30}attract\w*|"
                   r"insect[- ]eating birds? visit",
-                  [x for x in allsent if not CITATION.search(x)])
+                  [x for x in allsent if not CITATION.search(x) and not re.search(r"\bscale insects\b", x, re.I)])
         if s:
             vals.append("Insects")
             ev.append(Evidence(src_of(s), "derived", _short(s)))
@@ -1342,6 +1414,12 @@ class Builder:
     def _butterfly_species(s: str) -> str:
         """Butterfly names as the source gives them; Unknown if none named."""
         sci = r"\s*\(\s*([A-Z][a-z]+ [a-z]+(?: (?:subsp\. )?[a-z]+)?)\s*\)"
+        # a list: "the following butterflies feed on ...: the citrus swallowtail (Papilio demodocus), ..."
+        after = re.search(r"\bfollowing butterflies\b[^:]*:(.*)", s)
+        if after:
+            m = re.findall(r"(?:^|,|\band\b)\s*(?:the )?([A-Za-z][\w’'-]+(?: [\w’'-]+){1,2})" + sci, after.group(1))
+            if len(m) == after.group(1).count("("):       # every name was read
+                return "; ".join(f"{a[0].upper() + a[1:]} ({b})" for a, b in m)
         m = re.findall(r"\b([A-Z][a-z-]+(?: [A-Za-z][a-z-]+){1,2})" + sci, s) or \
             re.findall(r"\bincluding the ([a-z]+ [a-z]+)" + sci, s)
         m = [x for x in m if not x[0].endswith("moth")]
@@ -1349,11 +1427,23 @@ class Builder:
              re.findall(r"\bthe ([a-z]+ [a-z]+ butterfly)" + sci, s) if not a.startswith("of ")] + m
         if m:
             return "; ".join(f"{a} ({b})" for a, b in m)
+        # "such as the Leucochitonea levubu (white-cloaked skipper) and Abantis tettensis (...)"
+        m = re.findall(r"\b([A-Z][a-z]+ [a-z]+) \(((?:[a-z][a-z-]+ ){1,3}(?:skipper|blue|swallowtail|acraea))\)", s)
+        if m:
+            return "; ".join(f"{b[0].upper() + b[1:]} ({a})" for a, b in m)
+        # "host plant for the Common Fig Tree Blue and the Lesser Fig Tree Blue butterflies"
+        nm = r"((?:[A-Z][\w’'-]+ ?){2,5})"
+        m = re.search(r"\b(?:for|of|to) the " + nm + r" and the " + nm + r"\s*butterfl", s)
+        if m:
+            return f"{m.group(1).strip()}; {m.group(2).strip()}"
+        m = re.search(r"\bhost(?: plant)?(?:, among others,)? to (?:the )?" + nm + r"\s*[Bb]utterfl", s)
+        if m:
+            return m.group(1).strip().removesuffix(" Butterfly")
         m = re.search(r"\b[Bb]oth the ((?:[A-Z][a-z-]+ ?){1,3}) and the ((?:[A-Z][a-z-]+ ?){1,3}) butterfl", s)
         if m:
             return f"{m.group(1).strip()}; {m.group(2).strip()}"
         for m in re.finditer(r"(?=\b(?:of|for) the ((?:[\w-]+ ){0,5}?[\w-]+) (butterfl(?:y|ies))\b)", s):
-            if not re.search(r"\b(?:many|several|various|some|other|following|larvae|caterpillars?|of|for)\b",
+            if not re.search(r"\bcommon orange and black\b|\b(?:many|several|various|some|other|following|larvae|caterpillars?|of|for)\b",
                              m.group(1), re.I):
                 return f"{m.group(1)} {m.group(2)}"
         return U
@@ -1375,6 +1465,8 @@ class Builder:
                       [x for x in allsent if not re.search(r"poisoning|antidote|treat", x, re.I)])
             if p:
                 self.notes.append(f"Toxicity mentioned (not dog-specific): “{_short_tail(p, "toxi|poison")}”.")
+            elif "Poisonous" in self.pza.get("special_features", []):
+                self.notes.append("Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.")
         # Thorns
         # plural/adjective forms only: "hook-thorn", "sweet thorn" are names
         s = _find(r"\bthorns\b|\bthorny\b|\bspines\b|\bspiny\b|\bprickles\b|\bprickly\b",
@@ -1393,11 +1485,13 @@ class Builder:
         # Roots
         s = _find(r"non[- ]?(?:aggressive|invasive) root|roots?(?: system)? (?:are|is) (?:not |non[- ]?)(?:aggressive|invasive)|"
                   r"(?:does|do|has|have)(?: not|n't)(?: have)? (?:an? )?(?:aggressive|invasive) root|"
-                  r"\bno (?:aggressive|invasive) roots?", allsent)
+                  r"\bno (?:aggressive|invasive) roots?|root[- ]?system is not (?:aggressive|invasive)|"
+                  r"\broot system which is safe for planting near", allsent)
         if s:
             self.set("invasive_roots", "Low", Evidence(src_of(s), "stated", _short(s)))
         else:
             s = _find(r"(?:aggressive|invasive) roots?|roots?[^.]{0,40}(?:damage|crack|lift)|"
+                      r"root[- ]?system (?:is (?:very |extremely |highly )?|can become |may become )(?:aggressive|invasive)|"
                       r"(?:not|never) plant(?=[^.]*\broots?\b)[^.]{0,40}(?:near|close to)[^.]{0,30}(?:wall|paving|pool|house|building|foundation|pipe)",
                       # a negated statement is never evidence of aggressive roots
                       [x for x in allsent if not re.search(r"\b(?:not|no|non|never)\b[^.]{0,25}(?:aggressive|invasive)", x, re.I)])
@@ -1412,8 +1506,11 @@ class Builder:
             self.set("maintenance", "Low", Evidence(src_of(s), "derived", _short(s)),
                      note=f"Maintenance derived: “{_short(s, 90)}”.")
             return
+        often = re.compile(r"regular|after flowering|annual|every|severe|hard", re.I)
         s = _find(r"(?:prune|cut back|trim|deadhead)\w*", allsent)
-        if s and re.search(r"regular|after flowering|annual|every|severe|hard", s, re.I):
+        if not (s and often.search(s)):
+            s = _find(r"\bregular pruning\b", allsent)
+        if s:
             self.set("maintenance", "Medium", Evidence(src_of(s), "derived", _short(s)),
                      note=f"Maintenance derived: “{_short(s, 90)}”.")
             return

@@ -1,0 +1,230 @@
+id: P0189
+botanical_name: Englerophytum magalismontanum
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/886/Plant/Englerophytym-magaliesmontanum
+- https://pza.sanbi.org/englerophytum-magalismontanum
+- https://redlist.sanbi.org/species.php?species=3378-1
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 3.0–4.0 m; PZA 3.0–15.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Wildlife Garden addition: Fruit and flowers attract a host of birds and
+  insects to the ga…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: RH text says Jun–Dec; RH''s flowering calendar is used.'
+- 'Flowering: PZA text says Jun–Dec; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Englerophytum magalismontanum
+  synonyms: Englerophytym magaliesmontanum
+  family: Sapotaceae
+  common_en: Transvaal milkplum
+  common_af: stamvrug
+  common_other: amanumbela (Zulu); mohlatswa (Northern Sotho); umnumbela (Siswati); motlhatswa (Tswana);
+    munombelo (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: Pink, Brown
+  flowering_months: Jun, Jul, Aug, Sep
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Boisduval's False Acraea
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Englerophytum magalismontanum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Englerophytym magaliesmontanum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Sapotaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Transvaal milkplum (Eng.); stamvrug (Afr.), motlhatswa (Tswana); mohlatswa (Northern
+      Sotho); munombelo (Venda); amanumbela (Zulu); umnumbela (Swa…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This attractive plant is characteristic of rocky outcrops and quartzite ridges, and also occurs
+      in riverine forest fringes in the following provinces of South …
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 4m'
+  - &id004
+    src: pza
+    basis: stated
+    quote: This is a small to medium size evergreen tree that varies in height from 3-15 m, depending
+      on the habitat it grows in.
+  height_max:
+  - *id003
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug, Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Wildlife Garden addition: Fruit and flowers attract a host of birds and insects to the garden.'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: stated
+    quote: They are followed by delicious, edible bright red berries also borne densely clustered along
+      the stems hence the common name Stamvrug (stem fruit).It is host to Boisduval's False Acraea butterfly
+      and the fruit is relished by birds and other wildlife.
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  - *id006
+  birds:
+  - src: rh
+    basis: stated
+    quote: They are followed by delicious, edible bright red berries also borne densely clustered along
+      the stems hence the common name Stamvrug (stem fruit).It is host t…
+  - src: rh
+    basis: derived
+    quote: 'Wildlife Garden addition: Fruit and flowers attract a host of birds and insects to the garden.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/886/Plant/Englerophytym-magaliesmontanum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

@@ -1,0 +1,234 @@
+id: P0186
+botanical_name: Crassula sarcocaulis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/549/Plant/Crassula-sarcocaulis
+- https://pza.sanbi.org/crassula-sarcocaulis
+- https://redlist.sanbi.org/genus.php?genus=3835
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It’s also a tough, water-wise, drought- and cold-tolerant plant, that does well
+  in contai…”.'
+- 'Height: sources differ (RH ?–0.6 m; PZA 0.25–0.4 m); widest range used.'
+- 'Shape derived: “The subspecies rupicola is upright and spreading and much branched, forming dense shrubs
+  …”.'
+- 'Birds ''Insects'' derived: “The creamy-white flowers are carried in a round inflorescence almost all
+  year round.The f…”.'
+- 'Maintenance derived: “Crassula sarcocaulis resembles a small tree, and does well in containers, making
+  it an ea…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Crassula sarcocaulis
+  synonyms: ''
+  family: Crassulaceae
+  common_en: bonsai crassula
+  common_af: Unknown
+  common_other: umadinsane (Zulu); imadisane (Zulu); serelilenyane (Sotho); serelilenuane (Sotho)
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: White, Cream, Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula sarcocaulis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bonsai crassula (Eng.); serelilenyane (S.Sotho); umadinsane (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bonsai Crassula; serelilenuane; imadisane'
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Biome:Desert, Succulent Karoo Habitat:Damp
+      grassland, Rocky Outcrops'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Both subspecies occur on mountain slopes, among rocks, in rock crevices, often on the border
+      of scrub or forest experiencing rain in summer and a dry winter.
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It’s also a tough, water-wise, drought- and cold-tolerant plant, that does well in containers.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 60 cm'
+  - &id006
+    src: pza
+    basis: stated
+    quote: Crassula sarcocaulis is a small, evergreen, succulent sub-shrub, 250–400 mm high.
+  height_max:
+  - *id005
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: The subspecies rupicola is upright and spreading and much branched, forming dense shrubs with
+      main branches up to 50 mm in diameter.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: In the garden it is ideal for a rockery, or retaining wall, and for an arid garden or water-wise
+      garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The creamy-white flowers are carried in a round inflorescence almost all year round.The flowers
+      attract a whole host of tiny insects which are the staple diet …
+  birds:
+  - src: rh
+    basis: derived
+    quote: The creamy-white flowers are carried in a round inflorescence almost all year round.The flowers
+      attract a whole host of tiny insects which are the staple diet …
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Crassula sarcocaulis resembles a small tree, and does well in containers, making it an easy-care,
+      succulent, bonsai plant.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/549/Plant/Crassula-sarcocaulis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Crassula sarcocaulis Eckl. & Zeyh. subsp. rupicola Toelken: Least Concern;
+      Crassula sarcocaulis Eckl. & Zeyh. subsp. sarcocaulis: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

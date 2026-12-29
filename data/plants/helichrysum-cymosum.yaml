@@ -1,0 +1,200 @@
+id: P0197
+botanical_name: Helichrysum cymosum
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/702/Plant/Helichrysum-cymosum
+- https://redlist.sanbi.org/genus.php?genus=3240
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Birds ''Insects'' derived: “Pollinating insects: Small pollinating insects are attracted by the pollen
+  on offer on th…”.'
+- 'Maintenance derived: “Either prune regularly from young or don’t prune at all as it does not take well
+  to pruni…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Helichrysum cymosum
+  synonyms: ''
+  family: Asteraceae
+  common_en: Golden Carpet
+  common_af: Goue tapyt
+  common_other: impepho (Zulu)
+  plant_type: Groundcover, Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Well-drained, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Helichrysum cymosum
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Goue tapyt; Golden Carpet; impepho'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Coastal dunes, Damp places, Forest margin
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: A valuable plant for a rainwater harvesting garden, where it can take well drained but damp
+      soil.
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: Up to 1m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: rh
+    basis: stated
+    quote: Use as an edging plant, in a mixed border, cascading over a retaining wall and containers.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Pollinating insects: Small pollinating insects are attracted by the pollen on offer on the
+      compact flower heads.'
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Pollinating insects: Small pollinating insects are attracted by the pollen on offer on the
+      compact flower heads.'
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Either prune regularly from young or don’t prune at all as it does not take well to pruning
+      once mature.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/702/Plant/Helichrysum-cymosum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Helichrysum cymosum (L.) D.Don subsp. calvum Hilliard: Least Concern; Helichrysum
+      cymosum (L.) D.Don subsp. cymosum: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

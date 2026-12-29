@@ -1,0 +1,266 @@
+id: P0182
+botanical_name: Buddleja auriculata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/127/Plant/Buddleja-auriculata
+- https://pza.sanbi.org/buddleja-auriculata
+- https://redlist.sanbi.org/species.php?species=1972-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Frost- and drought-resistant, this fast-growing shrub will probably grow well
+  in most soi…”.'
+- 'Shape derived: “Buddleja auriculata is a very hardy, beautiful, evergreen, fast growing shrub with
+  a weep…”.'
+- 'Birds ''Insects'' derived: “The flowers attract many butterflies and other insects, which in turn become
+  food for ins…”.'
+- 'Maintenance derived: “It can be planted as a specimen but prune fairly regularly to keep it in shape.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Buddleja auriculata
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: Weeping Sage; Eared Sagewood
+  common_af: Treursalie
+  common_other: Utile (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Border, Screen, Feature, Container, Pond edge
+  flower_colour: Cream, Yellow, Orange, Pink
+  flowering_months: Jul, Aug
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Buddleja auriculata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Weeping Sage (Eng.), Treursalie (Afr.), Utile (isiXhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Eared Sagewood, Weeping Sage; Treursalie; utile'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This shrub occurs naturally on mountain slopes, in rocky ravines, and on forest margins, from
+      Eastern Cape to Zimbabwe.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Frost- and drought-resistant, this fast-growing shrub will probably grow well in most soils,
+      but add plenty of compost and fertilizer (slow-release 3:2:1 or 3:…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: pza
+    basis: stated
+    quote: Frost- and drought-resistant, this fast-growing shrub will probably grow well in most soils,
+      but add plenty of compost and fertilizer (slow-release 3:2:1 or 3:…
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 4m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Buddleja auriculata is a very hardy, beautiful, evergreen, fast growing shrub with a weeping
+      habit and beautiful black-green glossy leaves that are white on th…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Frost- and drought-resistant, this fast-growing shrub will probably grow well in most soils,
+      but add plenty of compost and fertilizer (slow-release 3:2:1 or 3:…
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: Use it in a large mixed shrub border, or to form a screen, or as an informal hedge.
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: Use it in a large mixed shrub border, or to form a screen, or as an informal hedge.
+  - src: pza
+    basis: stated
+    quote: Shapely and graceful (4 × 4 m) Buddleja auriculata looks particularly attractive planted near
+      water, perhaps next to a large dam or pond.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Cream, Yellow, Orange'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Butterflies: Nectar plant for butterflies Birds: Many birds are attracted by the insects that
+      visit this plant for its nectar'
+  - src: pza
+    basis: derived
+    quote: The flowers attract many butterflies and other insects, which in turn become food for insectivorous
+      birds like the Southern Boubou and Cape Robin.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: It can be planted as a specimen but prune fairly regularly to keep it in shape.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/127/Plant/Buddleja-auriculata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

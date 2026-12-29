@@ -1,7 +1,7 @@
 id: P0105
 botanical_name: Mackaya bella
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/167/Plant/Mackaya-bella
 - https://pza.sanbi.org/mackaya-bella
@@ -20,11 +20,14 @@ notes:
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “It is a lovely garden plant ideal for inter-planting with other shrubs,
   its beautiful sho…”.'
+- 'Maintenance derived: “An excellent garden and container subject that needs regular pruning which also
+  induces m…”.'
 - Red List assessment date 2006/01/19.
 derived_fields:
 - biomes
 - birds
 - flowering_months
+- maintenance
 - water
 values:
   botanical_name: Mackaya bella
@@ -64,7 +67,7 @@ values:
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
-  maintenance: Unknown
+  maintenance: Medium
   nursery: Common
   conservation: Least Concern
 evidence:
@@ -224,6 +227,11 @@ evidence:
     basis: derived
     quote: It is a lovely garden plant ideal for inter-planting with other shrubs, its beautiful showy
       flowers will surely attract attention and birds and insects to the …
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: An excellent garden and container subject that needs regular pruning which also induces masses
+      of flowers.
   nursery:
   - src: rh
     basis: stated

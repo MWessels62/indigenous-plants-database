@@ -594,6 +594,27 @@ DECISIONS: list[Decision] = [
              "Nov–Mar).",
              "Flowering months, Flowering months (count), Notes",
              "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+    Decision("W23", "Scope",
+             "A plant that a source says is not native to South Africa is left "
+             "out of the database, even if it was on an approved list.",
+             "The database covers South African indigenous plants only.",
+             "Ruttya fruticosa removed from batch 5: PlantZAfrica says it is "
+             "\"native to East Africa\", and it is not on the Red List.",
+             "All", "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+    Decision("W24", "Field rules",
+             "Batch 5 reading rules: \"not frost-hardy\" and \"needs protection "
+             "from frost\" mean Tender; roots that \"can become aggressive\" mean "
+             "High; a nursery size over 10 m for a plant that is not a tree or "
+             "climber is treated as a typing error; growth measurements, stem "
+             "thickness and flower width are not plant sizes; butterfly names are "
+             "read from more sentence patterns; provinces are read even when the "
+             "nursery page runs them into the next label.",
+             "Found by reading every batch 5 value against its source sentence.",
+             "Also corrected 21 values in 20 earlier rows (e.g. Ilex mitis height max "
+             "8 to 25 m; Cussonia paniculata now lists Gauteng).",
+             "Frost tolerance; Height; Spread; Shape; Butterfly species; "
+             "Provinces; Invasive roots risk",
+             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

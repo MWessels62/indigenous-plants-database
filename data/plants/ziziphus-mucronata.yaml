@@ -1,7 +1,7 @@
 id: P0070
 botanical_name: Ziziphus mucronata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/114/Plant/Ziziphus-mucronata
 - https://pza.sanbi.org/ziziphus-mucronata
@@ -32,8 +32,8 @@ values:
     (Sotho); mphasamhala (Tsonga); mokgalo (Tswana); mutshetshete (Venda); umphafa (Xhosa)
   plant_type: Tree
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
-    Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
   biomes: Grassland, Forest
   highveld_native: Y
   sun: Full sun, Partial shade

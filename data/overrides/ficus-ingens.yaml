@@ -1,0 +1,7 @@
+# PlantZAfrica gives the Gauteng height in its "history" section, which the
+# size rules do not read (it often describes other species).
+garden_height_max:
+  value: 8.0
+  src: pza
+  basis: stated
+  quote: In Gauteng area the trees attain a height of only 8 m.

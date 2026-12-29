@@ -1,0 +1,231 @@
+id: P0210
+botanical_name: Salix mucronata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/99/Plant/Salix-mucronata-woodii
+- https://pza.sanbi.org/salix-mucronata
+- https://redlist.sanbi.org/genus.php?genus=3617
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- Water needs derived from RH 'Water Plants' category.
+- 'Shape derived: “Salix mucronata woodii is a very hardy, deciduous, small willow with graceful, drooping
+  b…”.'
+- 'Birds ''Insects'' derived: “Wildlife garden plant: The flowers attract a myriad of pollinating insects
+  and birds can …”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Salix mucronata
+  synonyms: Salix mucronata woodii
+  family: Salicaceae
+  common_en: Cape Willow; Safsaf Willow
+  common_af: Wildewilgerboom; Kaapse Wilger; Safsaf-wilger
+  common_other: Umzekana (Zulu); Umnyezane (Zulu); Mogokare (Northern Sotho); Munengeledzi (Venda); Umngcunube
+    (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: High
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature
+  flower_colour: Yellow
+  flowering_months: Aug, Sep
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: African Leopard butterfly (Phalanta phalantha aethiopica)
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Salix mucronata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Salix mucronata woodii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Salicaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Safsaf Willow, Cape Willow, (E) Safsaf-wilger, Kaapse Wilger, Wildewilgerboom
+      (A), Munengeledzi (V), Mogokare (NS), Umngcunube (X), Umnyezane, Um…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cape Willow, Safsaf Willow; Kaapse Wilger, Safsaf-wilger, Wildewilgerboom;
+      Munengeledzi; Mogokare; Umngcunube; Umnyezane, Umzekana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 2 to 5m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Salix mucronata woodii is a very hardy, deciduous, small willow with graceful, drooping branches
+      that grows along riverbanks and in wet areas.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Wildlife garden plant: The flowers attract a myriad of pollinating insects and birds can often
+      be seen flitting around the branches in search of these insects.'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Salix mucronata subsp. woodii is the larval host food plant for the
+      African Leopard butterfly (Phalanta phalantha aethiopica).'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  - *id006
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Wildlife garden plant: The flowers attract a myriad of pollinating insects and birds can often
+      be seen flitting around the branches in search of these insects.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/99/Plant/Salix-mucronata-woodii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Salix mucronata Thunb. subsp. hirsuta (Thunb.) Immelman: Least Concern; Salix
+      mucronata Thunb. subsp. mucronata: Least Concern; Salix mucronata Thunb. subsp. woodii (Seemen)
+      Immelman: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

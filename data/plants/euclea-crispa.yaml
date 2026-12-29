@@ -31,7 +31,8 @@ values:
     Mutangule-Nyele (Venda); umgwali (Xhosa)
   plant_type: Tree, Shrub
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
   biomes: Grassland, Savanna, Forest
   highveld_native: Y
   sun: Full sun, Partial shade

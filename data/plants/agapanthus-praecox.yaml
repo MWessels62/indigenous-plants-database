@@ -17,6 +17,7 @@ notes:
   and magical us…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
 - 'Flowering: PZA text says Nov–Mar; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
 derived_fields:
 - birds
 values:
@@ -26,7 +27,7 @@ values:
   common_en: blue lily; Giant Blue Agapanthus
   common_af: agapant; Bloulelie
   common_other: ubani (Zulu); isicakathi (Xhosa)
-  plant_type: Bulb
+  plant_type: Bulb, Groundcover
   leaf_habit: Evergreen
   provinces: KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Unknown
@@ -88,6 +89,9 @@ evidence:
   - src: pza
     basis: stated
     quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
   leaf_habit:
   - src: rh
     basis: mapped

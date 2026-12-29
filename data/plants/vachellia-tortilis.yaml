@@ -1,0 +1,249 @@
+id: P0216
+botanical_name: Vachellia tortilis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/10/Plant/Acacia-tortilis
+- https://pza.sanbi.org/vachellia-tortilis
+- https://redlist.sanbi.org/genus.php?genus=15470
+- https://treesa.org/vachellia-tortilis/
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 1.0–15.0 m; PZA 5.0–20.0 m; PZA 3.0–5.0 m); widest range used.'
+- 'Shape derived: “Acacia tortilis (=Vachellia tortilis) is a hardy, deciduous, drought resistant, slow
+  grow…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Vachellia tortilis
+  synonyms: Acacia tortilis
+  family: Fabaceae
+  common_en: Umbrella thorn
+  common_af: haak-en-steek
+  common_other: Umsasane (Zulu); mosu (Tswana); Muunga-khanga (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy, Clay
+  garden_height_max: 5.0
+  height_min: 1.0
+  height_max: 20.0
+  spread_min: 8.0
+  spread_max: 13.0
+  shape: Spreading
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia tortilis
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia tortilis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Umbrella thorn (Eng.); haak-en-steek (Afr.); mosu (Tswana)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Haak-En-Steek; Umbrella Thorn; Muunga-khanga; Mosu; Umsasane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, Free State, KwaZulu Natal,
+      Northern Cape Biome:Savanna Habitat:Woodland'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Vachellia tortilis occurs in deciduous woodland, thornveld and bushveld.
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Plants older than 2 years have been observed to be somewhat frost resistant.
+  - src: pza
+    basis: mapped
+    quote: Young trees do not appear to be capable of withstanding much frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: It is fairly slow-growing and in cultivation reaches a final height of between 3 and 5 m with
+      a spread of 8-13 m.
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 1 to 15m
+  - &id006
+    src: pza
+    basis: stated
+    quote: Vachellia tortilis subsp. tortilis reaches heights of between 5 and 20 m in nature.
+  - &id007
+    src: pza
+    basis: stated
+    quote: It is fairly slow-growing and in cultivation reaches a final height of between 3 and 5 m with
+      a spread of 8-13 m.
+  height_max:
+  - *id005
+  - *id006
+  - *id007
+  spread_min:
+  - &id008
+    src: pza
+    basis: stated
+    quote: It is fairly slow-growing and in cultivation reaches a final height of between 3 and 5 m with
+      a spread of 8-13 m.
+  spread_max:
+  - *id008
+  shape:
+  - src: rh
+    basis: derived
+    quote: Acacia tortilis (=Vachellia tortilis) is a hardy, deciduous, drought resistant, slow growing
+      umbrella-shaped Acacia.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: It is fairly slow-growing and in cultivation reaches a final height of between 3 and 5 m with
+      a spread of 8-13 m.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id009
+    src: rh
+    basis: stated
+    quote: 'Butterflies: Larval host plant to butterfly and moth species'
+  butterfly_species:
+  - *id009
+  birds:
+  - src: pza
+    basis: stated
+    quote: Many bird species take advantage of the protection it offers and build their nests in the canopy.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The thorns are in pairs at nodes which may be spaced at as little as 5 mm near tips, but up
+      to 10-20 mm further down.
+  - src: treesa
+    basis: stated
+    quote: Short bipinnate Leaves have paired spinescent stipules (straight, long) and (curved, short).
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/10/Plant/Acacia-tortilis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Vachellia tortilis (Forssk.) Gallaso & Banfi subsp. heteracantha (Burch.) Kyal.
+      & Boatwr.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

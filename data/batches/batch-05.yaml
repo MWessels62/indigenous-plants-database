@@ -1,4 +1,6 @@
-# Batch 5: 50 candidate species, approved by the owner 2026-12-29.
+# Batch 5: 49 species, from the list of 50 approved by the owner 2026-12-29.
+# Ruttya fruticosa was removed after the fetch: PlantZAfrica says it is native
+# to East Africa, so it is not a South African indigenous plant (W23).
 # Same approach as batch 4: chosen from Random Harvest's catalogue (every name
 # or synonym has a catalogue page), mixed across plant types, none already in
 # the Sheet. Suitability is not checked until the sources are fetched;
@@ -19,7 +21,7 @@ species:
   - {name: Vachellia tortilis, synonyms: [Acacia tortilis], redlist: null}
   - {name: Vangueria infausta, synonyms: [], redlist: null}
   - {name: Zanthoxylum capense, synonyms: [], redlist: null}
-  # Shrubs (13)
+  # Shrubs (12)
   - {name: Bowkeria verticillata, synonyms: [], redlist: null}
   - {name: Buddleja auriculata, synonyms: [], redlist: null}
   - {name: Buddleja loricata, synonyms: [], redlist: null}
@@ -32,7 +34,6 @@ species:
   - {name: Ocimum labiatum, synonyms: [Orthosiphon labiatus], redlist: null}
   - {name: Rhigozum obovatum, synonyms: [], redlist: null}
   - {name: Rotheca myricoides, synonyms: [], redlist: null}
-  - {name: Ruttya fruticosa, synonyms: [], redlist: null}
   # Climbers (5)
   - {name: Asparagus falcatus, synonyms: [], redlist: null}
   - {name: Jasminum angulare, synonyms: [], redlist: null}
@@ -57,9 +58,9 @@ species:
   # Grasses and sedges (3)
   - {name: Andropogon eucomis, synonyms: [], redlist: null}
   - {name: Cyperus textilis, synonyms: [], redlist: null}
-  - {name: Setaria sphacelata, synonyms: [Setaria sphacelata sericea], redlist: null}
+  - {name: Setaria sphacelata, synonyms: [Setaria sphacelata var. sericea, Setaria sphacelata sericea], redlist: null}
   # Bulbs (4)
   - {name: Ammocharis coranica, synonyms: [], redlist: null}
-  - {name: Eucomis pallidiflora, synonyms: [Eucomis pallidiflora pole evansii], redlist: null}
+  - {name: Eucomis pallidiflora, synonyms: [Eucomis pallidiflora subsp. pole-evansii, Eucomis pallidiflora pole evansii], redlist: null}
   - {name: Haemanthus albiflos, synonyms: [], redlist: null}
   - {name: Zantedeschia albomaculata, synonyms: [], redlist: null}

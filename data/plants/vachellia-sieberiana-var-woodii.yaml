@@ -1,7 +1,7 @@
 id: P0068
 botanical_name: Vachellia sieberiana var. woodii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/9/Plant/Acacia-sieberiana-woodii
 - https://pza.sanbi.org/vachellia-sieberiana-var-woodii
@@ -56,7 +56,7 @@ values:
   flowering_count: 3
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Unknown
+  butterfly_species: Common Scarlet butterfly (Axiocerses tjoane tjoane)
   birds: Insects, Nesting
   pet_toxicity: Unknown
   thorns: Y
@@ -203,8 +203,8 @@ evidence:
   - &id006
     src: rh
     basis: stated
-    quote: This quintessential African tree attracts birds and insects and is an important butterfly host
-      plant.
+    quote: 'Butterflies: This tree is a host plant to the Common Scarlet butterfly (Axiocerses tjoane
+      tjoane).'
   - &id007
     src: rh
     basis: mapped

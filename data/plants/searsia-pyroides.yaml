@@ -1,7 +1,7 @@
 id: P0065
 botanical_name: Searsia pyroides
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/588/Plant/Searsia-pyroides
 - https://pza.sanbi.org/searsia-pyroides
@@ -52,7 +52,7 @@ values:
   flowering_count: 8
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Unknown
+  butterfly_species: Foxtrot Copper
   birds: Fruit, Insects
   pet_toxicity: Unknown
   thorns: Y

@@ -1,7 +1,7 @@
 id: P0101
 botanical_name: Ilex mitis
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/65/Plant/Ilex-mitis
 - https://pza.sanbi.org/ilex-mitis
@@ -12,6 +12,7 @@ notes:
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 3.0–8.0 m; PZA 10.0–25.0 m); widest range used.'
 - 'Shape derived: “It has a graceful rounded crown of glossy, dark green leaves that are purplish-red
   when t…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
@@ -40,7 +41,7 @@ values:
   soil: Sandy, Loamy
   garden_height_max: Unknown
   height_min: 3.0
-  height_max: 8.0
+  height_max: 25.0
   spread_min: Unknown
   spread_max: Unknown
   shape: Rounded
@@ -155,8 +156,14 @@ evidence:
     src: rh
     basis: stated
     quote: Size 3 to 8m
+  - &id004
+    src: pza
+    basis: stated
+    quote: Ilex mitis is an evergreen tree, between 10 and 25 m tall, with a straight trunk and a rounded
+      canopy.
   height_max:
   - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived
@@ -167,12 +174,12 @@ evidence:
     basis: stated
     quote: It is a fairly fast-growing tree, 0.8 m a year being possible.
   hedge:
-  - &id004
+  - &id005
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id004
+  - *id005
   garden_uses:
   - src: pza
     basis: mapped

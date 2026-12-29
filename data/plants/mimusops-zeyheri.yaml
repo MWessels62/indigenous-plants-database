@@ -1,0 +1,241 @@
+id: P0201
+botanical_name: Mimusops zeyheri
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/74/Plant/Mimusops-zeyheri
+- https://pza.sanbi.org/mimusops-zeyheri
+- https://redlist.sanbi.org/species.php?species=3381-6
+notes:
+- Biomes partly derived from habitat wording (Forest).
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Mimusops zeyheri is a semi-hardy, drought resistant, fairly fast growing decorative
+  tree …”.'
+- Red List assessment date 2017/10/05.
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Mimusops zeyheri
+  synonyms: ''
+  family: Sapotaceae
+  common_en: Transvaal red milkwood; Moepel
+  common_af: moepel
+  common_other: umpushane (Zulu); Umphushane (Zulu); mmupudu (Northern Sotho); nhlantswa (Tsonga); Mmupudu
+    (Tswana); mubululu (Venda); Mububulu (Venda)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 11.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Boisduval’s False Acraea; Pied False Acraea
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Mimusops zeyheri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Sapotaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Transvaal red milkwood (Eng.); moepel (Afr.); mmupudu (Northern Sotho); umpushane
+      (Zulu); nhlantswa (Tsonga); mubululu (Venda)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Moepel; Moepel; Mmupudu; Mububulu; Umphushane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Waterberg Mountain Bushveld, Sekhukhune Plains Bushveld, Ohrigstad Mountain
+      Bushveld, Poung Dolomite Mountain Bushveld, Mamabolo Mountain Bushveld, Polokwane Plateau Bushveld,
+      Soutpansberg Mountain Bushveld, Makhado Sweet Bushveld, Madikwe Dolomite Bushveld, Subtropical Alluvial
+      Vegetation, Roodeberg Bushveld, Dwarsberg-Swartruggens Mountain Bushveld, Western Sandy Bushveld,
+      Springbokvlakte Thornveld, Loskop Thornveld, Loskop Mountain Bushveld, Central Sandy Bushveld, Andesite
+      Mountain Bushveld, Gauteng Shale Mountain Bushveld, Dwaalboom Thornveld, Limpopo Sweet Bushveld,
+      Kaalrug Mountain Bushveld, Legogote Sour Bushveld, Tzaneen Sour Bushveld, Tshokwane-Hlane Basalt
+      Lowveld, Granite Lowveld, Crocodile Gorge Mountain Bushveld, Western Maputaland Clay Bushveld, Tembe
+      Sandy Bushveld, Southern Lebombo Bushveld, Sekhukhune Mountain Bushveld, Swaziland Sour Bushveld,
+      Zeerust Thornveld, Malelane Mountain Bushveld, Pretoriuskop Sour Bushveld, Makuleke Sandy Bushveld,
+      Gold Reef Mountain Bushveld, Moot Plains Bushveld, Norite Koppies Bushveld, Marikana Thornveld,
+      Pilanesberg Mountain Bushveld, Limpopo Ridge Bushveld, Northern Lebombo Bushveld'
+  - src: pza
+    basis: derived
+    quote: It occurs naturally on rocky outcrops, wooded hillsides, riverine and forest fringes as well
+      as in open, dry woodland and bushveld.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: pza
+    basis: mapped
+    quote: Experience at the Walter Sisulu National Botanical Garden indicates that it is tolerant only
+      of a moderate degree of frost.
+  - src: pza
+    basis: mapped
+    quote: In higher lying areas young trees should be protected against frost for the first three years
+      while the tree becomes acclimatized and attains some height to of…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 11m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Mimusops zeyheri is a semi-hardy, drought resistant, fairly fast growing decorative tree that
+      has a spreading, densely rounded, evergreen crown and deeply groo…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: stated
+    quote: The larvae of the Boisduval’s False Acraea and the Pied False Acraea butterfly feed on the
+      tree.
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  - *id006
+  birds:
+  - src: rh
+    basis: stated
+    quote: The fruit attracts birds including Barbets, Bulbuls, Louries, Mousebirds and Rameron Pigeons.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It is a popular bonsai subject and may also be attractive as an indoor plant, it is said to
+      have a root system which is safe for planting near swimming pools, …
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/74/Plant/Mimusops-zeyheri'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

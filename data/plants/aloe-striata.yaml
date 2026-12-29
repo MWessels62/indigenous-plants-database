@@ -50,7 +50,7 @@ values:
   pollinators: Unknown
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Nectar
   pet_toxicity: Unknown
   thorns: N
   invasive_roots: Unknown
@@ -162,6 +162,11 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jun, Jul, Aug'
+  birds:
+  - src: pza
+    basis: stated
+    quote: As with most aloes, the plants provide nectar during winter which is an important source of
+      food for the attractive sunbirds and many other nectivorous birds d…
   thorns:
   - src: pza
     basis: stated

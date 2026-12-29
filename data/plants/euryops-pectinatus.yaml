@@ -97,11 +97,16 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Western Cape Habitat:Rocky mountain slopes'
+  - &id004
     src: pza
     basis: stated
     quote: 'SA Distribution: Northern Cape, Western Cape'
   highveld_native:
   - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -141,24 +146,24 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id004
+  - &id005
     src: rh
     basis: stated
     quote: Size 1m
-  - &id005
+  - &id006
     src: pza
     basis: stated
     quote: Euryops pectinatus is a shrub up to 1.5 m in height and has distinctive soft, grey-green foliage.
   height_max:
-  - *id004
   - *id005
+  - *id006
   spread_min:
-  - &id006
+  - &id007
     src: wk
     basis: stated
     quote: 'Size: 1 – 1.5 m by 75 cm – 1.5 m.'
   spread_max:
-  - *id006
+  - *id007
   growth_rate:
   - src: rh
     basis: mapped
@@ -167,18 +172,18 @@ evidence:
     basis: stated
     quote: It is fast growing and flowers freely, provided it is planted in a full sun position.
   hedge:
-  - &id007
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id008
+  - &id009
     src: rh
     basis: stated
     quote: The flowers attract butterflies and insects to the garden.It makes a particularly beautiful,
       informal hedge.
   hedge_type:
-  - *id007
   - *id008
+  - *id009
   garden_uses:
   - src: rh
     basis: mapped

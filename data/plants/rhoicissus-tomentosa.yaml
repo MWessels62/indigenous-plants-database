@@ -34,7 +34,7 @@ values:
   common_af: Bobbejaantou; Bosdruif
   common_other: isiNwazi (Zulu); isiNwati (Siswati); Moaparo (Sotho); Makhulu-wa-khundwi (Venda); khundwi
     (Venda); iDiliya (Xhosa)
-  plant_type: Climber
+  plant_type: Climber, Groundcover
   leaf_habit: Evergreen
   provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Forest
@@ -96,6 +96,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Plant Type: Climbers'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
   leaf_habit:
   - src: rh
     basis: mapped

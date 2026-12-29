@@ -1,0 +1,177 @@
+id: P0214
+botanical_name: Setaria sphacelata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/385/Plant/Setaria-sphacelata-sericea
+- https://redlist.sanbi.org/species.php?species=1167-44
+notes:
+- 'Water needs derived: “It grows in sun or semi-shade, and needs regular watering.”.'
+- 'Shape derived: “Setaria sphacelata var. sericea is a hardy, evergreen, beautiful, neatly-tufted grass.”.'
+- 'Conservation: Red List status is for Setaria sphacelata (Schumach.) Stapf & C.E.Hubb. ex M.B.Moss var.
+  sericea (Stapf) Clayton. Red List assessment date 2005/06/30.'
+- 'Flowering: RH text says Oct–May; RH''s flowering calendar is used.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Setaria sphacelata
+  synonyms: Setaria sphacelata var. sericea; Setaria sphacelata sericea
+  family: Unknown
+  common_en: Golden Bristle Grass
+  common_af: Goue Mannagras
+  common_other: umfuhlo (Zulu); bokhatha (Sotho)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.7
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Setaria sphacelata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Setaria sphacelata var. sericea
+  - src: batch
+    basis: stated
+    quote: Setaria sphacelata sericea
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Golden Bristle Grass; Goue Mannagras; bokhatha; umfuhlo'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: It grows in sun or semi-shade, and needs regular watering.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 70cm to 1.2m'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Setaria sphacelata var. sericea is a hardy, evergreen, beautiful, neatly-tufted grass.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: It attracts birds to the garden and is the host plant of various butterfly species.
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/385/Plant/Setaria-sphacelata-sericea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
