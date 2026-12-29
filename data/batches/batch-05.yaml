@@ -1,0 +1,65 @@
+# Batch 5: 50 candidate species, DRAFT awaiting the owner's approval (2026-12-29).
+# Same approach as batch 4: chosen from Random Harvest's catalogue (every name
+# or synonym has a catalogue page), mixed across plant types, none already in
+# the Sheet. Suitability is not checked until the sources are fetched;
+# candidates that meet no inclusion route are kept as NOT YET PROVEN (S08).
+# synonyms: other names to try. redlist: found at fetch time (R09).
+batch: batch-05
+species:
+  # Trees (12)
+  - {name: Berchemia zeyheri, synonyms: [], redlist: null}
+  - {name: Brachylaena rotundata, synonyms: [], redlist: null}
+  - {name: Englerophytum magalismontanum, synonyms: [Englerophytym magaliesmontanum], redlist: null}
+  - {name: Erythrina latissima, synonyms: [], redlist: null}
+  - {name: Ficus ingens, synonyms: [], redlist: null}
+  - {name: Mimusops zeyheri, synonyms: [], redlist: null}
+  - {name: Rothmannia capensis, synonyms: [], redlist: null}
+  - {name: Salix mucronata, synonyms: [Salix mucronata woodii], redlist: null}
+  - {name: Senegalia burkei, synonyms: [Acacia burkei], redlist: null}
+  - {name: Vachellia tortilis, synonyms: [Acacia tortilis], redlist: null}
+  - {name: Vangueria infausta, synonyms: [], redlist: null}
+  - {name: Zanthoxylum capense, synonyms: [], redlist: null}
+  # Shrubs (13)
+  - {name: Bowkeria verticillata, synonyms: [], redlist: null}
+  - {name: Buddleja auriculata, synonyms: [], redlist: null}
+  - {name: Buddleja loricata, synonyms: [], redlist: null}
+  - {name: Carissa macrocarpa, synonyms: [], redlist: null}
+  - {name: Dombeya burgessiae, synonyms: [], redlist: null}
+  - {name: Freylinia lanceolata, synonyms: [], redlist: null}
+  - {name: Grewia flava, synonyms: [], redlist: null}
+  - {name: Justicia adhatodoides, synonyms: [Duvernoia adhatodoides], redlist: null}
+  - {name: Mundulea sericea, synonyms: [], redlist: null}
+  - {name: Ocimum labiatum, synonyms: [Orthosiphon labiatus], redlist: null}
+  - {name: Rhigozum obovatum, synonyms: [], redlist: null}
+  - {name: Rotheca myricoides, synonyms: [], redlist: null}
+  - {name: Ruttya fruticosa, synonyms: [], redlist: null}
+  # Climbers (5)
+  - {name: Asparagus falcatus, synonyms: [], redlist: null}
+  - {name: Jasminum angulare, synonyms: [], redlist: null}
+  - {name: Rhoicissus digitata, synonyms: [], redlist: null}
+  - {name: Senecio macroglossus, synonyms: [], redlist: null}
+  - {name: Senecio tamoides, synonyms: [], redlist: null}
+  # Succulents (7)
+  - {name: Aloe ecklonis, synonyms: [], redlist: null}
+  - {name: Aloe peglerae, synonyms: [], redlist: null}
+  - {name: Aloe vanbalenii, synonyms: [], redlist: null}
+  - {name: Aloidendron barberae, synonyms: [Aloe barberae, Aloidendron barberae bainesii], redlist: null}
+  - {name: Carpobrotus edulis, synonyms: [], redlist: null}
+  - {name: Crassula sarcocaulis, synonyms: [], redlist: null}
+  - {name: Stapelia gigantea, synonyms: [], redlist: null}
+  # Groundcovers and perennials (6)
+  - {name: Asystasia gangetica, synonyms: [], redlist: null}
+  - {name: Gunnera perpensa, synonyms: [], redlist: null}
+  - {name: Helichrysum cymosum, synonyms: [], redlist: null}
+  - {name: Hermannia pinnata, synonyms: [], redlist: null}
+  - {name: Pelargonium tomentosum, synonyms: [], redlist: null}
+  - {name: Plectranthus verticillatus, synonyms: [Coleus verticillatus], redlist: null}
+  # Grasses and sedges (3)
+  - {name: Andropogon eucomis, synonyms: [], redlist: null}
+  - {name: Cyperus textilis, synonyms: [], redlist: null}
+  - {name: Setaria sphacelata, synonyms: [Setaria sphacelata sericea], redlist: null}
+  # Bulbs (4)
+  - {name: Ammocharis coranica, synonyms: [], redlist: null}
+  - {name: Eucomis pallidiflora, synonyms: [Eucomis pallidiflora pole evansii], redlist: null}
+  - {name: Haemanthus albiflos, synonyms: [], redlist: null}
+  - {name: Zantedeschia albomaculata, synonyms: [], redlist: null}
