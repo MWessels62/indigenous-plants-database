@@ -1,0 +1,65 @@
+# Batch 4: 50 candidate species - DRAFT for owner review, not fetched.
+# Same approach as batch 3: chosen from Random Harvest's catalogue (every name
+# or synonym has a catalogue page), mixed across plant types, none already in
+# the Sheet. Suitability is not checked until the sources are fetched;
+# candidates that meet no inclusion route are kept as NOT YET PROVEN (S08).
+# synonyms: other names to try. redlist: found at fetch time (R09).
+batch: batch-04
+species:
+  # Trees (14)
+  - {name: Afrocarpus falcatus, synonyms: [Podocarpus falcatus], redlist: null}
+  - {name: Croton gratissimus, synonyms: [], redlist: null}
+  - {name: Ekebergia capensis, synonyms: [], redlist: null}
+  - {name: Harpephyllum caffrum, synonyms: [], redlist: null}
+  - {name: Loxostylis alata, synonyms: [], redlist: null}
+  - {name: Nuxia floribunda, synonyms: [], redlist: null}
+  - {name: Olinia emarginata, synonyms: [], redlist: null}
+  - {name: Peltophorum africanum, synonyms: [], redlist: null}
+  - {name: Podocarpus latifolius, synonyms: [Afrocarpus latifolius], redlist: null}
+  - {name: Rapanea melanophloeos, synonyms: [Myrsine melanophloeos], redlist: null}
+  - {name: Searsia chirindensis, synonyms: [Rhus chirindensis], redlist: null}
+  - {name: Searsia pendulina, synonyms: [Rhus pendulina], redlist: null}
+  - {name: Senegalia galpinii, synonyms: [Acacia galpinii], redlist: null}
+  - {name: Tarchonanthus camphoratus, synonyms: [], redlist: null}
+  # Shrubs (13)
+  - {name: Bauhinia natalensis, synonyms: [], redlist: null}
+  - {name: Cassinopsis ilicifolia, synonyms: [], redlist: null}
+  - {name: Eriocephalus africanus, synonyms: [], redlist: null}
+  - {name: Euryops virgineus, synonyms: [], redlist: null}
+  - {name: Greyia sutherlandii, synonyms: [], redlist: null}
+  - {name: Gymnosporia buxifolia, synonyms: [Maytenus heterophylla], redlist: null}
+  - {name: Hypoestes aristata, synonyms: [], redlist: null}
+  - {name: Lessertia frutescens, synonyms: [Sutherlandia frutescens], redlist: null}
+  - {name: Lippia javanica, synonyms: [], redlist: null}
+  - {name: Melianthus major, synonyms: [], redlist: null}
+  - {name: Phygelius capensis, synonyms: [], redlist: null}
+  - {name: Polygala virgata, synonyms: [], redlist: null}
+  - {name: Tetradenia riparia, synonyms: [], redlist: null}
+  # Climbers (3)
+  - {name: Podranea ricasoliana, synonyms: [], redlist: null}
+  - {name: Rhoicissus tomentosa, synonyms: [], redlist: null}
+  - {name: Thunbergia alata, synonyms: [], redlist: null}
+  # Succulents (6)
+  - {name: Aloe cooperi, synonyms: [], redlist: null}
+  - {name: Aloe pretoriensis, synonyms: [], redlist: null}
+  - {name: Aloe striata, synonyms: [], redlist: null}
+  - {name: Aloiampelos striatula, synonyms: [Aloe striatula], redlist: null}
+  - {name: Aristaloe aristata, synonyms: [Aloe aristata], redlist: null}
+  - {name: Crassula arborescens, synonyms: [], redlist: null}
+  # Groundcovers and perennials (7)
+  - {name: Coleus neochilus, synonyms: [Plectranthus neochilus], redlist: null}
+  - {name: Dietes iridioides, synonyms: [], redlist: null}
+  - {name: Falkia repens, synonyms: [], redlist: null}
+  - {name: Gomphostigma virgatum, synonyms: [], redlist: null}
+  - {name: Helichrysum petiolare, synonyms: [], redlist: null}
+  - {name: Pelargonium peltatum, synonyms: [], redlist: null}
+  - {name: Sutera cordata, synonyms: [Chaenostoma cordatum], redlist: null}
+  # Grasses (3)
+  - {name: Cenchrus ciliaris, synonyms: [], redlist: null}
+  - {name: Eragrostis superba, synonyms: [], redlist: null}
+  - {name: Miscanthus junceus, synonyms: [], redlist: null}
+  # Bulbs (4)
+  - {name: Eucomis comosa, synonyms: [], redlist: null}
+  - {name: Hesperantha coccinea, synonyms: [Schizostylis coccinea], redlist: null}
+  - {name: Kniphofia ensifolia, synonyms: [Kniphofia ensifolia ensifolia], redlist: null}
+  - {name: Merwilla plumbea, synonyms: [Scilla natalensis], redlist: null}
