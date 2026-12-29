@@ -1005,7 +1005,7 @@ class Builder:
             note = ""
             if len({(i[0], i[1]) for i in items}) > 1:
                 note = (f"{label}: sources differ (" + "; ".join(dict.fromkeys(
-                    f"{i[2].src.upper()} {i[0] if i[0] is not None else '?'}–{i[1]} m" for i in items)) +
+                    f"{i[2].src.upper()} {i[0] if i[0] is not None else '?'}–{i[1] if i[1] is not None else '?'} m" for i in items)) +
                     "); widest range used.")
             # widest range: another source's maximum can be below this minimum
             self.set(kmin, min(mins + maxs) if mins else U, *ev)
