@@ -1,7 +1,7 @@
 id: P0086
 botanical_name: Crassula multicava
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/484/Plant/Crassula-multicava
 - https://pza.sanbi.org/crassula-multicava
@@ -25,8 +25,8 @@ values:
   botanical_name: Crassula multicava
   synonyms: ''
   family: Crassulaceae
-  common_en: pitted crassula; Fairy Crassula
-  common_af: skaduplakkie
+  common_en: fairy crassula; pitted crassula
+  common_af: feetjie crassula; skaduplakkie
   common_other: umadinsane (Zulu)
   plant_type: Groundcover, Succulent
   leaf_habit: Evergreen

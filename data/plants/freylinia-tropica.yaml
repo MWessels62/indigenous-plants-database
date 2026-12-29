@@ -1,7 +1,7 @@
 id: P0041
 botanical_name: Freylinia tropica
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/155/Plant/Freylinia-tropica
 - https://pza.sanbi.org/freylinia-tropica
@@ -32,7 +32,7 @@ values:
   botanical_name: Freylinia tropica
   synonyms: ''
   family: Scrophulariaceae
-  common_en: blue freylinia; White Honeybell Bush
+  common_en: Waterberg bell-bush; blue honey-bell; blue freylinia; White Honeybell Bush
   common_af: Witheuningsklokkiebos
   common_other: inyanga hedge plant (Shona)
   plant_type: Shrub

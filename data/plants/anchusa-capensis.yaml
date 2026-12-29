@@ -1,0 +1,217 @@
+id: P0260
+botanical_name: Anchusa capensis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/659/Plant/Anchusa-capensis
+- https://pza.sanbi.org/anchusa-capensis
+- https://redlist.sanbi.org/species.php?species=1495-2
+notes:
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “In the garden Anchusa capensis is a very easy plant adapting to most soils, surviving
+  on …”.'
+- 'Shape derived: “Anchusa capensis is a drought hardy annual or bi-annual that grows vigorously, is upright…”.'
+- 'Maintenance derived: “The plants get very untidy in the second year and have to be cut back after flowering.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Anchusa capensis
+  synonyms: ''
+  family: Boraginaceae
+  common_en: Cape-forget-me-not; anchusa
+  common_af: vergeetmynietjie; ystergras; koringblom; ossetongblaar
+  common_other: petlekheme (Sotho)
+  plant_type: Groundcover
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Blue
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Anchusa capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Boraginaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape-forget-me-not, anchusa (Eng.); vergeetmynietjie, ystergras, koringblom,
+      ossetongblaar (Afr.); petlekheme (Sesotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Vergeetmynietjie; Cape Forget-me-not'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Mpumalanga, Northern Cape, Western
+      Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: In the garden Anchusa capensis is a very easy plant adapting to most soils, surviving on very
+      little water and seeding itself readily.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: In the garden Anchusa capensis is a very easy plant adapting to most soils, surviving on very
+      little water and seeding itself readily.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: to 50cm'
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Anchusa capensis is a drought hardy annual or bi-annual that grows vigorously, is upright,
+      and has bright green, rough leaves and stems.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: The plants get very untidy in the second year and have to be cut back after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/659/Plant/Anchusa-capensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Mpumalanga, Northern Cape, Western
+      Cape'

@@ -1,7 +1,7 @@
 id: P0059
 botanical_name: Polygala myrtifolia
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/180/Plant/Polygala-myrtifolia
 - https://pza.sanbi.org/polygala-myrtifolia
@@ -30,8 +30,8 @@ values:
   synonyms: ''
   family: Polygalaceae
   common_en: september bush
-  common_af: langelede; Bloukappie; Septemberbossie; Augustusbossie; Blouertjie
-  common_other: uchwasha (Zulu); umabalabala (Xhosa); Ulopesi (Xhosa); Ulapesi (Xhosa)
+  common_af: septemberbossie; augustusbossie; blouertjie; langelede; Bloukappie
+  common_other: uchwasha (Zulu); ulopesi (Xhosa); ulapesi (Xhosa); umabalabala (Xhosa)
   plant_type: Shrub
   leaf_habit: Evergreen
   provinces: Gauteng, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape

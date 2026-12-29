@@ -1,7 +1,7 @@
 id: P0108
 botanical_name: Noltea africana
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/75/Plant/Noltea-africana
 - https://pza.sanbi.org/noltea-africana
@@ -26,10 +26,10 @@ values:
   botanical_name: Noltea africana
   synonyms: ''
   family: Rhamnaceae
-  common_en: soap dogwood; Soap Glossy-leaf; Soap Bush
-  common_af: seepbos; Seepblinkblaar
-  common_other: umaluleka (Zulu); Umahlahlakwa (Zulu); umglindi (Xhosa); Umkhuthuhla (Xhosa); Amaluleka
-    (Xhosa); Iphalode (Xhosa)
+  common_en: soap glossy-leaf; noltea; soap bush; soap dogwood
+  common_af: seepblinkblaar; seepbos
+  common_other: umahlahlakwa (Zulu); umaluleka (Zulu); umkhuthuhla (Xhosa); amaluleka (Xhosa); iphalode
+    (Xhosa); umglindi (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Eastern Cape, Western Cape

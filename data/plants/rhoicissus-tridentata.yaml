@@ -1,7 +1,7 @@
 id: P0114
 botanical_name: Rhoicissus tridentata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/601/Plant/Rhoicissus-tridentata
 - https://pza.sanbi.org/rhoicissus-tridentata
@@ -29,10 +29,11 @@ values:
   botanical_name: Rhoicissus tridentata
   synonyms: ''
   family: Vitaceae
-  common_en: wild grape; Bushmans Grape
-  common_af: wildedruif; Bosmansdruif
-  common_other: umthwazi (Zulu); isinwasi (Zulu); morara-oa-thaba (Sotho); lumbu (Tsonga); murumbula-mbudzana
-    (Venda); uchithibhunga (Xhosa); isaoni (Xhosa)
+  common_en: northern Bushman’s grape; bitter grape; wild grape; Bushmans Grape
+  common_af: noordelike boesmansdruif; bitterdruif; droog-my-keel; wildedruif; Bosmansdruif
+  common_other: isinwazi (Zulu); umthwazi (Zulu); isinwasi (Zulu); morara-oa-thaba (Sotho); lumbu (Tsonga);
+    murumbula-mbudzana (Venda); isaqoni (Xhosa); umnxeba (Xhosa); ulatile (Xhosa); uchithibhunga (Xhosa);
+    isaoni (Xhosa)
   plant_type: Climber, Shrub
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern

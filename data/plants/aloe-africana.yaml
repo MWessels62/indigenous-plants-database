@@ -1,0 +1,197 @@
+id: P0233
+botanical_name: Aloe africana
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/917/Plant/Aloe-africana
+- https://pza.sanbi.org/aloe-africana
+- https://redlist.sanbi.org/species.php?species=2206-3
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA).'
+- 'Frost: sources differ (RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- Red List assessment date 2018/10/04.
+derived_fields:
+- water
+values:
+  botanical_name: Aloe africana
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Uitenhage Aloe; African Aloe
+  common_af: Uitenhaagsaalwyn
+  common_other: Ikhala (Xhosa)
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow, Orange
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe africana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Uitenhage Aloe, African Aloe (Eng.), Uitenhaagsaalwyn (Afr.), Ikhala (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Uitenhaagsaalwyn; Uitenhage Aloe, African Aloe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Sundays Valley Thicket, Sundays Mesic Thicket, Albany Valley Thicket, Albany
+      Mesic Thicket, St Francis Dune Thicket, Nanaga Savanna Thicket, Motherwell Karroid Thicket, Kasouga
+      Dune Thicket, Grahamstown Grassland Thicket, Doubledrift Karroid Thicket'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: The plants are not frost tolerant but can survive light frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: It thrives in a wide range of soil and even grows well in the winter rainfall Western Cape
+      gardens where it should preferably be moistened during the dry summe…
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 2 - 4m'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The plants grow slowly and reach the flowering stage in 4 to 5 years.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe africana , like most other aloes has tubular flowers rich in nectar and pollinated by
+      sunbirds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/917/Plant/Aloe-africana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

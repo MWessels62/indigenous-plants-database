@@ -1,7 +1,7 @@
 id: P0085
 botanical_name: Cotyledon orbiculata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/538/Plant/Cotyledon-orbiculata
 - https://pza.sanbi.org/cotyledon-orbiculata
@@ -32,8 +32,8 @@ values:
   botanical_name: Cotyledon orbiculata
   synonyms: ''
   family: Crassulaceae
-  common_en: cotyledon; Pig's Ear
-  common_af: kouterie; Varkore
+  common_en: pig's ears; cotyledon; Pig's Ear
+  common_af: plakkie; platjies; varkoorblare; varkoor; kouterie; Varkore
   common_other: ipewula (Zulu); imphewula (Xhosa)
   plant_type: Shrub, Succulent
   leaf_habit: Evergreen

@@ -1,7 +1,7 @@
 id: P0016
 botanical_name: Senegalia caffra
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/3/Plant/Acacia-caffra
 - https://pza.sanbi.org/senegalia-caffra
@@ -26,8 +26,8 @@ values:
   botanical_name: Senegalia caffra
   synonyms: Acacia caffra; Senegalia afra
   family: Fabaceae
-  common_en: cat thorn; Common Hook Thorn
-  common_af: katdoring; Gewone Haakdoring
+  common_en: common hook-thorn; cat thorn
+  common_af: gewone haakdoring; katdoring
   common_other: umTholo (Zulu); Motholo (Northern Sotho); Mbvhinya-xihloka (Tsonga); Morutlhare (Tswana);
     Muvunda-mbado (Venda)
   plant_type: Tree

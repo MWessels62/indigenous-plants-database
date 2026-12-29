@@ -1,7 +1,7 @@
 id: P0079
 botanical_name: Calpurnia aurea
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/23/Plant/Calpurnia-aurea
 - https://pza.sanbi.org/calpurnia-aurea
@@ -26,10 +26,10 @@ values:
   botanical_name: Calpurnia aurea
   synonyms: ''
   family: Fabaceae
-  common_en: Cape laburnum; Calpurnia
-  common_af: Natalse geelkeur; Geelkeur
-  common_other: umLalandlovana (Zulu); Umkhiphampethu (Zulu); Muhalika (Venda); umSitshana (Xhosa); Idywadi
-    (Xhosa)
+  common_en: common calpurnia; calpurnia; wild laburnum; Natal laburnum; Cape laburnum
+  common_af: geelkeurboom; geelkeur; Natalse geelkeur
+  common_other: umKhiphampethu (Zulu); inSiphane-enkulu (Zulu); umHlahlambedu (Zulu); umLalandlovana (Zulu);
+    Muhalika (Venda); inDloli (Xhosa); umSitshana (Xhosa); Idywadi (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape

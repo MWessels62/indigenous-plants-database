@@ -1,7 +1,7 @@
 id: P0040
 botanical_name: Felicia amelloides
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/269/Plant/Felicia-amelloides
 - https://pza.sanbi.org/felicia-amelloides
@@ -25,9 +25,9 @@ values:
   botanical_name: Felicia amelloides
   synonyms: ''
   family: Asteraceae
-  common_en: Paris daisy; Blue Marguerite; blue felicia bush; shrubby felicia; bush felicia; blue felicia;
-    blue daisy bush
-  common_af: blou-astertjie; bloumagriet
+  common_en: blue felicia bush; shrubby felicia; bush felicia; blue felicia; blue marguerite; blue daisy
+    bush; Paris daisy
+  common_af: bloumagriet; blou-astertjie
   common_other: Unknown
   plant_type: Perennial, Shrub
   leaf_habit: Evergreen
@@ -192,8 +192,7 @@ evidence:
     quote: 'Garden Uses: Container Plant'
   - src: pza
     basis: stated
-    quote: It makes a good rockery plant or can be placed in a herbaceous border with other perennials
-      or a mixture of annuals and perennials.
+    quote: It could form the front of a shrub border or be used in a large window box or planter.
   - src: pza
     basis: stated
     quote: It makes a good rockery plant or can be placed in a herbaceous border with other perennials

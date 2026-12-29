@@ -1,7 +1,7 @@
 id: P0067
 botanical_name: Stachys aethiopica
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/459/Plant/Stachys-aethiopica
 - https://pza.sanbi.org/stachys-aethiopica
@@ -30,9 +30,9 @@ values:
   botanical_name: Stachys aethiopica
   synonyms: ''
   family: Lamiaceae
-  common_en: wild sage; African Stachys
-  common_af: katpisbossie
-  common_other: likhobe-tsa-balisana (Sotho); Bokhatha (Sotho)
+  common_en: African stachys; wild sage
+  common_af: katbossie; katpisbossie
+  common_other: bokhatha (Sotho); bolae-ba-litaola (Sotho); likhobe-tsa-balisana (Sotho)
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
   provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape

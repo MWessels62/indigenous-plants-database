@@ -1,7 +1,7 @@
 id: P0050
 botanical_name: Hypoxis hemerocallidea
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/355/Plant/Hypoxis-hemerocallidea
 - https://pza.sanbi.org/hypoxis-hemerocallidea
@@ -17,10 +17,11 @@ values:
   botanical_name: Hypoxis hemerocallidea
   synonyms: ''
   family: Hypoxidaceae
-  common_en: yellow star; African Potato
-  common_af: gifbol; Sterblom
-  common_other: inkomfe enkulu (Zulu); inkomfe (Zulu); lotsane (Sotho); tshuka (Tswana); lotsane (Tswana);
-    ikhubalo lezithunzela (Xhosa)
+  common_en: star flower; yellow star; African Potato
+  common_af: sterblom; geelsterretjie; gifbol
+  common_other: inkomfe (Zulu); inkomfe enkulu (Zulu); moli kharatsa (Sotho); lotsane (Sotho); tshuka
+    (Tswana); lotsane (Tswana); inongwe (Xhosa); ilabatheka (Xhosa); ixhalanxa (Xhosa); ikhubalo lezithunzela
+    (Xhosa)
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape

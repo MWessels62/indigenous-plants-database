@@ -1,0 +1,166 @@
+id: P0223
+botanical_name: Afrocanthium gilfillanii
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/24/Plant/Afrocanthium-gilfillanii
+- https://redlist.sanbi.org/species.php?species=14789-2
+- https://treesa.org/afrocanthium-gilfillanii/
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “This upright tree is ideal for smaller gardens.”.'
+- 'Birds ''Insects'' derived: “which attract insects.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Afrocanthium gilfillanii
+  synonyms: Canthium gilfillanii
+  family: Rubiaceae
+  common_en: Velvet Rock-alder
+  common_af: Fluweelklipels
+  common_other: Serapše (Northern Sotho); Mononyane (Tswana)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Green
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Afrocanthium gilfillanii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Canthium gilfillanii
+  family:
+  - src: rh
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Velvet Rock-alder; Fluweelklipels; Serapše; Mononyane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 3 to 7m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: This upright tree is ideal for smaller gardens.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: which attract insects.
+  birds:
+  - src: rh
+    basis: derived
+    quote: which attract insects.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: ': summary This spineless, deciduous, and drought resistant Tree is 4m+ high, and grey smooth
+      young bark becomes fluted.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/24/Plant/Afrocanthium-gilfillanii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

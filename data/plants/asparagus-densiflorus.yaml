@@ -1,7 +1,7 @@
 id: P0074
 botanical_name: Asparagus densiflorus
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/753/Plant/Asparagus-densiflorus-Sprengeri
 - https://pza.sanbi.org/asparagus-densiflorus
@@ -21,9 +21,9 @@ values:
   botanical_name: Asparagus densiflorus
   synonyms: Asparagus densiflorus Sprengeri
   family: Asparagaceae
-  common_en: basket asparagus; Asparagus Fern
+  common_en: asparagus fern; emerald fern; basket asparagus
   common_af: smaragsiervaring; Katstert-aspersie
-  common_other: uvelabahleke (Zulu); isiqobola (Zulu)
+  common_other: isiqobola (Zulu); umgcagcazane (Zulu); uvelabahleke (Zulu)
   plant_type: Groundcover, Shrub
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape

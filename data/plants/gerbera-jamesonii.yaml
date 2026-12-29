@@ -1,7 +1,7 @@
 id: P0096
 botanical_name: Gerbera jamesonii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/278/Plant/Gerbera-jamesonii
 - https://pza.sanbi.org/gerbera-jamesonii
@@ -20,7 +20,7 @@ values:
   botanical_name: Gerbera jamesonii
   synonyms: ''
   family: Asteraceae
-  common_en: gerbera daisy; Barberton Daisy
+  common_en: Barberton daisy; gerbera daisy
   common_af: rooigousblom; Barbertonse Madeliefie
   common_other: Unknown
   plant_type: Groundcover, Perennial

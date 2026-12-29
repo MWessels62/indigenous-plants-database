@@ -615,6 +615,29 @@ DECISIONS: list[Decision] = [
              "Frost tolerance; Height; Spread; Shape; Butterfly species; "
              "Provinces; Invasive roots risk",
              "Owner – review", "Agreed", "2026-12-29"),
+    Decision("W25", "Field rules",
+             "Batch 6 reading rules: all common names listed before a language "
+             "label are kept; pots or bags for seedlings are not a \"Container\" "
+             "use; cliff heights, climate sentences and habitat words (\"thorny "
+             "bushveld\", \"deciduous woodland\") do not describe the plant; "
+             "flowers that attract sunbirds count as Birds: Nectar; other "
+             "\"poisonous\" wording and the nursery's \"Poisonous Plant\" tag "
+             "are quoted in Notes.",
+             "Found by reading every batch 6 value against its source sentence.",
+             "Also corrected earlier rows, mostly by adding common names that had "
+             "been missed.",
+             "Common names; Garden uses; Height; Shape; Frost tolerance; Birds; "
+             "Thorns / spines; Notes",
+             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+    Decision("W26", "Field rules",
+             "The SANBI Red List fills the plant family, and common names in a "
+             "language, only where Random Harvest and PlantZAfrica give none. "
+             "Where the nursery misspells a name, the Red List spelling is used "
+             "(e.g. Arctotis arctotoides).",
+             "It is an authoritative source already cited on almost every row.",
+             "Filled families and names in batch 6 and in several earlier rows.",
+             "Botanical name; Family; Common names",
+             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

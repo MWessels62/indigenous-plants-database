@@ -6,16 +6,19 @@ source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/54/Plant/Ficus-ingens
 - https://pza.sanbi.org/ficus-ingens
 - https://redlist.sanbi.org/species.php?species=1906-23
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Ficus ingens is an evergreen tree with a briefly deciduous period, is up to 10 m, occasio…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “phytotoxicity,
+  with Euphorbia pulcherrima and Ficus spp. predominating.”.'
 - Red List assessment date 2005/07/12.
 - 'Toxicity mentioned (not dog-specific): “…but should remember that the leaves are reportedly toxic.”.'
-- 'Pet toxicity: genus named in Botha & Penrith (2009), passage not yet reviewed - left Unknown.'
 derived_fields:
 - biomes
+- pet_toxicity
 - shape
 values:
   botanical_name: Ficus ingens
@@ -52,7 +55,7 @@ values:
   butterfly_host: Y
   butterfly_species: Common Fig Tree Blue; Lesser Fig Tree Blue
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Mildly toxic
   thorns: Unknown
   invasive_roots: High
   maintenance: Unknown
@@ -213,6 +216,10 @@ evidence:
     basis: stated
     quote: Once the wasps have pollinated the fig, it ripens, changing colour and smell, which attracts
       fruit-eating birds, bats, monkeys and even lizards (Van Noort 2004…
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: phytotoxicity, with Euphorbia pulcherrima and Ficus spp. predominating.
   invasive_roots:
   - src: pza
     basis: stated

@@ -1,0 +1,275 @@
+id: P0224
+botanical_name: Afrocanthium inerme
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/130/Plant/Afrocanthium-inerme
+- https://pza.sanbi.org/canthium-inerme
+- https://redlist.sanbi.org/species.php?species=1435-8
+- https://treesa.org/canthium-inerme/
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 4.0–7.0 m; PZA ?–14.0 m; PZA 3.0–7.0 m); widest range used.'
+- 'Shape derived: “In contrast, those in more exposed conditions grow notably shorter in height, commonly
+  be…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Aug–Feb; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Afrocanthium inerme
+  synonyms: Canthium inerme
+  family: Rubiaceae
+  common_en: turkey-berry; common turkey-berry; criss-cross turkey-berry; Cape date
+  common_af: gewone bokdrol; doringels; Bosdoringklipels
+  common_other: umvuthwamini (Zulu); isitobe (Zulu); mmutswa-o-sepela (Northern Sotho); mmutšwa-o-sepela
+    (Northern Sotho); mvutwamira (Siswati); muvhibvela-shadani (Venda); umvuthwamini (Xhosa); umnyushulube
+    (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 14.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: White, Cream, Yellow, Green
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Natal Barred Blue (Spindasis natalensis)
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Afrocanthium inerme
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Canthium inerme
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rubiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: turkey-berry; common turkey-berry; criss-cross turkey-berry; Cape date (Eng.);
+      gewone bokdrol; doringels (Afr.); umvuthwamini (Xhosa, Zulu); umny…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Turkey-berry; Bosdoringklipels; mmutšwa-o-sepela; muvhibvela-sha ani;
+      umnyushulube; umvuthwamini'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found in a variety of habitats from coastal and montane forest, dune forest and forest
+      margins, to bushveld and rocky grasslands.
+  - src: pza
+    basis: derived
+    quote: It is found in a variety of habitats from coastal and montane forest, dune forest and forest
+      margins, to bushveld and rocky grasslands.
+  - src: pza
+    basis: derived
+    quote: It is found in a variety of habitats from coastal and montane forest, dune forest and forest
+      margins, to bushveld and rocky grasslands.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 4 to 7m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Under forest conditions, where strong competition for light necessitates upward-reaching growth,
+      heights of up to 14 m may be attained.
+  - &id006
+    src: pza
+    basis: stated
+    quote: In contrast, those in more exposed conditions grow notably shorter in height, commonly between
+      3 m and 7 m, and assume a more spreading habit and rounded crown.
+  height_max:
+  - *id004
+  - *id005
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: In contrast, those in more exposed conditions grow notably shorter in height, commonly between
+      3 m and 7 m, and assume a more spreading habit and rounded crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id009
+    src: rh
+    basis: stated
+    quote: This glossy spiny shrub makes a good addition to a security hedge and can also be pruned into
+      a formal hedge.
+  hedge_type:
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: Following germination, allow the seedlings at least 2-3 weeks of growth before transplanting
+      into bags or other suitable containers for further growing.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id010
+    src: pza
+    basis: stated
+    quote: In addition, the fruits are eaten by people and the tree serves as one of the host plants of
+      the Natal Barred Blue butterfly ( Spindasis natalensis ).
+  butterfly_species:
+  - *id010
+  birds:
+  - src: pza
+    basis: stated
+    quote: In commenting on other ecological aspects of this species, Von Breitenbach (1965) states that
+      'Fruits mature and fall after 3-4 months, and are eaten and dispe…
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The branches are borne in opposite pairs with each pair at right angles to the next, this being
+      a very distinctive character of the species and indeed other me…
+  - src: treesa
+    basis: stated
+    quote: Pairs of opposite, spines may be present.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/130/Plant/Afrocanthium-inerme'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

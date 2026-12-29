@@ -1,7 +1,7 @@
 id: P0066
 botanical_name: Setaria megaphylla
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/506/Plant/Setaria-megaphylla
 - https://pza.sanbi.org/setaria-megaphylla
@@ -21,8 +21,8 @@ values:
   synonyms: ''
   family: Poaceae
   common_en: Broad Leaved  Bristle Grass
-  common_af: Unknown
-  common_other: Unknown
+  common_af: Bosbuffelsgras; Breë-blaar Borselgras; Breëblaarsetaria; Buffelsgras; Riffelblaarsetaria
+  common_other: Mufhafha (Venda)
   plant_type: Grass, Perennial
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
@@ -66,12 +66,27 @@ evidence:
     basis: stated
     quote: 'Family: Poaceae'
   common_en:
-  - src: pza
+  - &id001
+    src: pza
     basis: stated
     quote: 'Common names: ribbon grass, broad-leafed bristle grass'
-  - src: rh
+  - &id002
+    src: rh
     basis: stated
     quote: 'Common Names block: Broad Leaved  Bristle Grass'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: Common Names Borad-leaved Setaria (e), Bosbuffelsgras (a), Breë-blaar Borselgras (a), Breëblaarsetaria
+      (a), Buffalo Grass (e), Buffelsgras (a), Bush Buffalo Gr…
+  common_af:
+  - *id001
+  - *id002
+  - *id003
+  common_other:
+  - *id001
+  - *id002
+  - *id003
   plant_type:
   - src: rh
     basis: mapped
@@ -84,7 +99,7 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id001
+  - &id004
     src: redlist
     basis: stated
     quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
@@ -106,7 +121,7 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
-  - *id001
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -155,12 +170,12 @@ evidence:
     basis: mapped
     quote: 'Soil type: Clay'
   height_min:
-  - &id002
+  - &id005
     src: rh
     basis: stated
     quote: 'Size: 0,5 to 1m'
   height_max:
-  - *id002
+  - *id005
   shape:
   - src: pza
     basis: derived
@@ -196,17 +211,17 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec'
   butterfly_host:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: It is the host plant of various butterfly species.
-  - &id004
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id003
-  - *id004
+  - *id006
+  - *id007
   birds:
   - src: pza
     basis: stated

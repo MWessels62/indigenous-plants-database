@@ -138,6 +138,7 @@ def parse(page: str, url: str) -> dict:
     facts["major_habitats"] = after("Major habitats")
     facts["synonyms"] = after("Synonyms")
     facts["common_names"] = after("Common Names")
+    facts["family"] = after("Family")
     facts["assessment_date"] = after("Assessment Date")
     facts["population_trend"] = after("Population trend")
     return facts

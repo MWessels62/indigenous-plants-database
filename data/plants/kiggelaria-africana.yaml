@@ -1,7 +1,7 @@
 id: P0051
 botanical_name: Kiggelaria africana
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/68/Plant/Kiggelaria-africana
 - https://pza.sanbi.org/kiggelaria-africana
@@ -42,7 +42,7 @@ values:
   growth_rate: Fast
   hedge: Good
   hedge_type: Screen
-  garden_uses: Screen, Container
+  garden_uses: Screen
   flower_colour: Cream, Green
   flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
   flowering_count: 6
@@ -186,10 +186,6 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - src: pza
-    basis: stated
-    quote: Propagate it from seed or cuttings-set out young plants when 30 cm tall to prevent them from
-      becoming pot bound.
   flower_colour:
   - src: pza
     basis: stated

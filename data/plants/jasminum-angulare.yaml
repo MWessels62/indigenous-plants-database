@@ -12,6 +12,7 @@ notes:
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Provinces: Red List used; also listed by other sources: Western Cape (PZA/RH).'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–4.0 m; PZA ?–7.0 m); widest range used.'
 - 'Shape derived: “Jasminum angulare is a hardy, evergreen, drought-resistant climber with glossy, dark-gree…”.'
 - 'Birds ''Insects'' derived: “These wonderful flowers are borne from October to January and attract a
   whole host of tin…”.'
@@ -152,11 +153,16 @@ evidence:
     quote: 'Soil: Well-drained'
   height_min:
   - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Climbs to 4m'
+  - &id005
     src: pza
     basis: stated
     quote: Jasminum angulare is a scrambling and climbing shrub that can reach up to 7 m high in trees.
   height_max:
   - *id004
+  - *id005
   shape:
   - src: rh
     basis: derived
@@ -167,17 +173,17 @@ evidence:
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id005
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id006
+  - &id007
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id005
   - *id006
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped

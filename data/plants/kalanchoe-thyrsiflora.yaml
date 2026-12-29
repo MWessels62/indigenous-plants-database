@@ -1,7 +1,7 @@
 id: P0104
 botanical_name: Kalanchoe thyrsiflora
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/560/Plant/Kalanchoe-thyrsiflora
 - https://pza.sanbi.org/kalanchoe-thyrsiflora
@@ -28,8 +28,8 @@ values:
   botanical_name: Kalanchoe thyrsiflora
   synonyms: ''
   family: Crassulaceae
-  common_en: bird’s brandy; Northern white lady; Flapjack plant; Flipping pancakes
-  common_af: voëlbrandewyn; Geelplakkie; Meelplakkie; Plakkie
+  common_en: white lady; bird’s brandy; Northern white lady; Flapjack plant; Flipping pancakes
+  common_af: geelplakkie; meelplakkie; plakkie; voëlbrandewyn
   common_other: utshwala benyoni (Zulu); serilile (Sotho); utywala bentaka (Xhosa)
   plant_type: Succulent
   leaf_habit: Unknown

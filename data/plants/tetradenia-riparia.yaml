@@ -24,9 +24,9 @@ values:
   botanical_name: Tetradenia riparia
   synonyms: ''
   family: Lamiaceae
-  common_en: ginger bush; Misty Plume Bush
-  common_af: watersalie; Gemmerbos
-  common_other: ibozane (Zulu); iBoza (Zulu)
+  common_en: misty plume bush; ginger bush
+  common_af: gemmerbos; watersalie
+  common_other: iboza (Zulu); ibozane (Zulu)
   plant_type: Shrub
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
@@ -52,7 +52,7 @@ values:
   flowering_count: 3
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Bush Bronze butterfly (Cacyreus lingeus)
+  butterfly_species: Bush Bronze (Cacyreus lingeus)
   birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown

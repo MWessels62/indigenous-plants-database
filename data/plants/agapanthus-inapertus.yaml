@@ -22,7 +22,7 @@ values:
   botanical_name: Agapanthus inapertus
   synonyms: ''
   family: Agapanthaceae
-  common_en: drooping agapanthus
+  common_en: Drakensberg agapanthus; drooping agapanthus
   common_af: bloulelie
   common_other: Hlakahla (Zulu); hlakahla (Siswati)
   plant_type: Bulb
@@ -51,7 +51,7 @@ values:
   pollinators: Unknown
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Nectar
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -168,6 +168,10 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar'
+  birds:
+  - src: rh
+    basis: stated
+    quote: It attracts sunbirds.
   nursery:
   - src: rh
     basis: stated

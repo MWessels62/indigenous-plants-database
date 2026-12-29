@@ -1,7 +1,7 @@
 id: P0030
 botanical_name: Crinum macowanii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/346/Plant/Crinum-macowanii
 - https://pza.sanbi.org/crinum-macowanii
@@ -28,8 +28,8 @@ values:
   botanical_name: Crinum macowanii
   synonyms: ''
   family: Amaryllidaceae
-  common_en: Cape coast lily; River Lily
-  common_af: Sabielelie; Rivierlelie
+  common_en: river crinum; river lily; common vlei-lily; Sabie crinum; Cape coast lily
+  common_af: rivierlelie; boslelie; Sabielelie
   common_other: umduze (Zulu); umnduze (Zulu); intelezi (Xhosa)
   plant_type: Bulb
   leaf_habit: Deciduous

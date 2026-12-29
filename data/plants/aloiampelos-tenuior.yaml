@@ -1,0 +1,217 @@
+id: P0256
+botanical_name: Aloiampelos tenuior
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/400/Plant/Aloe-tenuior
+- https://pza.sanbi.org/aloiampelos-tenuior
+- https://redlist.sanbi.org/species.php?species=15459-12
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA/RH).'
+- Biomes partly derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “Aloe tenuio r is a hardy, pretty, dainty, rambling Aloe that has bright red or yellow
+  flo…”.'
+- Red List assessment date 2018/10/26.
+- 'Flowering: RH text says May–Aug; RH''s flowering calendar is used.'
+- 'Flowering: PZA text says Apr–May; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Aloiampelos tenuior
+  synonyms: Aloe tenuior
+  family: Asphodelaceae
+  common_en: fence aloe; slender aloe
+  common_af: heiningaalwyn
+  common_other: inhlaba (Zulu); inhlaba empofu (Zulu); ikhalana (Xhosa); ikalene (Xhosa); intelezi (Xhosa);
+    impapane (Xhosa); umjinqa (Xhosa); umkrakrane (Xhosa)
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen, Container, Rockery
+  flower_colour: Yellow, Orange, Red
+  flowering_months: May, Jun, Jul
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloiampelos tenuior
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Aloe tenuior
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: fence aloe, slender aloe (Eng.); heiningaalwyn (Afr.); ikhalana, ikalene, intelezi,
+      impapane, umjinqa, umkrakrane (isiXhosa); inhlaba, inhlaba em…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: ikhalana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Grassland, Indian Ocean Coastal Belt, Savanna'
+  - src: pza
+    basis: derived
+    quote: Aloiampelos tenuior occurs in open grassland, shrubland, wooded areas, thicket, coastal scrub,
+      forest margins, rarely in valley bushveld, usually on sandy soil…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It needs protection from frost, but should withstand light frosts.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 3m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Aloe tenuio r is a hardy, pretty, dainty, rambling Aloe that has bright red or yellow flowers.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id005
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: It is well suited to rockeries, retaining walls, terraces and embankments, as well as mixed
+      beds and borders; can be or planted en masse to cover a large area,…
+  - src: pza
+    basis: stated
+    quote: It is also suitable for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/400/Plant/Aloe-tenuior'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

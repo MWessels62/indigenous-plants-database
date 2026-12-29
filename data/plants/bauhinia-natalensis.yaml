@@ -59,7 +59,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Unknown
+  birds: Nectar
   pet_toxicity: Unknown
   thorns: N
   invasive_roots: Low
@@ -233,6 +233,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Attracts sunbirds and butterflies to the garden.
   thorns:
   - src: wk
     basis: stated

@@ -1,7 +1,7 @@
 id: P0092
 botanical_name: Diospyros whyteana
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/42/Plant/Diospyros-whyteana
 - https://pza.sanbi.org/diospyros-whyteana
@@ -21,7 +21,7 @@ values:
   botanical_name: Diospyros whyteana
   synonyms: ''
   family: Ebenaceae
-  common_en: blackbark; Bladder-Nut
+  common_en: bladder-nut; blackbark
   common_af: swartbas
   common_other: uManzimane (Zulu); umKahze (Zulu); Umkhaze (Zulu); mohlatsane (Northern Sotho); munyavhili
     (Venda); umTenatane (Xhosa)

@@ -1,0 +1,198 @@
+id: P0231
+botanical_name: Allophylus dregeanus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/794/Plant/Allophylus-dregeanus
+- https://pza.sanbi.org/allophylus-dregeanus
+- https://redlist.sanbi.org/species.php?species=3846-5
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Frost: sources differ (RH → Tender; PZA → Moderate); conservative value Tender used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- Red List assessment date 2017/10/05.
+derived_fields:
+- water
+values:
+  botanical_name: Allophylus dregeanus
+  synonyms: ''
+  family: Sapindaceae
+  common_en: forest false currant; simple-leaved false currant; forest bastard currant
+  common_af: bosbastertaaibos; enkelblaarvalstaaibos; enkelblaarbastertaaibos
+  common_other: umntathasane (Zulu); umntathazane (Zulu); uthabathani (Xhosa); ilitiye (Xhosa); umcandathambo
+    (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: N
+  sun: Partial shade
+  frost: Tender
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Feb, Mar, Apr, May
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Pearl Charaxes (Charaxes varanes)
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Allophylus dregeanus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Sapindaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest false currant, simple-leaved false currant, forest bastard currant (Eng.);
+      bosbastertaaibos, enkelblaarvalstaaibos, enkelblaarbastertaaibo…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: forest false currant, simple-leaved false currant, forest bastard currant;
+      bosbastertaaibos, enkelblaarvalstaaibos, enkelblaarbastertaaibos; umntathasane, umntathazane; uthabathani,
+      ilitiye, umcandathambo, uthabathani'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Scarp Forest, Umtiza Forest Thicket, Hamburg Dune Thicket, Subtropical Dune
+      Thicket, Maputaland Coastal Belt, Maputaland Wooded Grassland, KwaZulu-Natal Coastal Belt Grassland,
+      Pondoland-Ugu Sandstone Coastal Sourveld, Transkei Coastal Belt, Lowveld Riverine Forest, Swamp
+      Forest, Buffels Mesic Thicket, Southern Mistbelt Forest, South Eastern Coastal Thornveld, Southern
+      Coastal Forest, Northern Coastal Forest, Northern Zululand Mistbelt Grassland, Southern KwaZulu-Natal
+      Moist Grassland, Moist Coast Hinterland Grassland, Northern KwaZulu-Natal Moist Grassland, Midlands
+      Mistbelt Grassland, Zululand Lowveld, Thukela Valley Bushveld, KwaZulu-Natal Hinterland Thornveld,
+      Eastern Valley Bushveld, Northern Afrotemperate Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Delicate'
+  - src: pza
+    basis: mapped
+    quote: Allophylus dregeanus will survive an average winter drought and slight frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Allophylus dregeanus is either a shrub or a tree up to 6 m tall; stems are straight with a
+      grey bark and a diameter of 30 cm.
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  hedge_type:
+  - *id005
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: pza
+    basis: stated
+    quote: The Allophylus species in southern Africa are food plants for larvae of the butterfly Pearl
+      Charaxes ( Charaxes varanes ).
+  butterfly_species:
+  - *id006
+  birds:
+  - src: pza
+    basis: stated
+    quote: The red fruit is eaten by birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/794/Plant/Allophylus-dregeanus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

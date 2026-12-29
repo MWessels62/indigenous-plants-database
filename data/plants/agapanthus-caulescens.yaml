@@ -1,0 +1,151 @@
+id: P0227
+botanical_name: Agapanthus caulescens
+confidence: Low
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/909/Plant/Agapanthus-caulescens
+- https://pza.sanbi.org/agapanthus-caulescens
+- https://redlist.sanbi.org/genus.php?genus=481
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2,
+  Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Conservation: Red List subspecies differ – Agapanthus caulescens Spreng. subsp. angustifolius F.M.Leight.:
+  Least Concern; Agapanthus caulescens Spreng. subsp. caulescens: Not Evaluated; Agapanthus caulescens
+  Spreng. subsp. gracilis (F.M.Leight.) F.M.Leight.: Least Concern.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Agapanthus caulescens
+  synonyms: ''
+  family: Agapanthaceae
+  common_en: Stem Agapanthus
+  common_af: Unknown
+  common_other: Hlakahla (Siswati)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.6
+  height_max: 1.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Blue
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Agapanthus caulescens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Agapanthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: stem agapanthus'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Stem Agapanthus; Hlakahla'
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: All plants are found in grassland in the open, often between rocks and boulders.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 0.6 - 1.8m'
+  height_max:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/909/Plant/Agapanthus-caulescens'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

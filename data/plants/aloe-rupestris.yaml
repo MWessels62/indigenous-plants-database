@@ -1,0 +1,228 @@
+id: P0251
+botanical_name: Aloe rupestris
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/527/Plant/Aloe-rupestris
+- https://pza.sanbi.org/aloe-rupestris
+- https://redlist.sanbi.org/species.php?species=2206-226
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Other types per sources: Tree.'
+- Biomes partly derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
+- 'Birds ''Insects'' derived: “The flowers attract nectar-loving birds, bees, butterflies and other insects,
+  as well as …”.'
+- Red List assessment date 2018/10/03.
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Aloe rupestris
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: bottlebrush aloe; rock aloe
+  common_af: borselaalwyn; kraalaalwyn
+  common_other: inkalane (Zulu); uphondonde (Zulu); umhlabanhazi (Zulu); inhlaba (Siswati); uphondonde
+    (Xhosa)
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal
+  biomes: Savanna, Forest, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe rupestris
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bottlebrush aloe, rock aloe (Eng); borselaalwyn, kraalaalwyn (Afr.); inhlaba
+      (Siswati); uphondonde (isiXhosa); inkalane, uphondonde, umhlabanhazi…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Borselaalwyn; inkalane; Bottlebrush aloe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Indian Ocean Coastal Belt, Savanna'
+  - src: pza
+    basis: derived
+    quote: They are commonly found growing in rocky and hilly areas, on ridges and slopes, in bushveld,
+      thicket and coastal sand forests, in frost-free areas.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: This aloe flourishes in hot weather and can withstand mild frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size:up to 8m
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Aloe rupestris seedlings are very slow growing from seed to an established aloe and it will
+      take a number of years before they are ready for the garden.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The flowers attract nectar-loving birds, bees, butterflies and other insects, as well as insect-eating
+      birds.
+  - src: pza
+    basis: derived
+    quote: The flowers attract nectar-loving birds, bees, butterflies and other insects, as well as insect-eating
+      birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/527/Plant/Aloe-rupestris'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

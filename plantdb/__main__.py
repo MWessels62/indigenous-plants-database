@@ -82,8 +82,8 @@ def cmd_fetch(args) -> int:
 
 
 def cmd_reparse(args) -> int:
-    """Re-parse saved PlantZAfrica pages after a parser change (no network)."""
-    from .sources import pza
+    """Re-parse saved PlantZAfrica and Red List pages after a parser change (no network)."""
+    from .sources import pza, redlist
     from .sources.http import _cache_path
     batch = yaml.safe_load(Path(args.batch).read_text())
     for sp in batch["species"]:
@@ -94,7 +94,11 @@ def cmd_reparse(args) -> int:
             new = pza.parse(_cache_path(old["url"]).read_text(encoding="utf-8"), old["url"])
             new["matched_name"] = old.get("matched_name")
             facts["pza"] = new
-            path.write_text(json.dumps(facts, indent=1, ensure_ascii=False))
+        old = facts.get("redlist")
+        if old and "species.php" in old["url"] and _cache_path(old["url"]).exists():
+            new = redlist.parse(_cache_path(old["url"]).read_text(encoding="utf-8"), old["url"])
+            facts["redlist"] = {**old, **new}
+        path.write_text(json.dumps(facts, indent=1, ensure_ascii=False))
         print(f"{sp['name']:28s} zones: {len((facts.get('pza') or {}).get('zones', []))}")
     return 0
 

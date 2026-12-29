@@ -13,7 +13,7 @@ species:
   - {name: Erythrophysa transvaalensis, synonyms: [], redlist: null}
   - {name: Euclea natalensis, synonyms: [], redlist: null}
   - {name: Eucomis vandermerwii, synonyms: [], redlist: null}
-  - {name: Eucomis zambeziaca, synonyms: [], redlist: null}
+  - {name: Eucomis zambesiaca, synonyms: [Eucomis zambeziaca], redlist: null}
   - {name: Eumorphia prostrata, synonyms: [], redlist: null}
   - {name: Euphorbia clavarioides, synonyms: [], redlist: null}
   - {name: Euphorbia ingens, synonyms: [], redlist: null}

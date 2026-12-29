@@ -1,7 +1,7 @@
 id: P0103
 botanical_name: Jasminum multipartitum
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/432/Plant/Jasminum-multipartitum
 - https://pza.sanbi.org/jasminum-multipartitum
@@ -17,7 +17,7 @@ notes:
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
-- 'Height: sources differ (PZA ?–3.0 m; PZA ?–1.5 m); widest range used.'
+- 'Height: sources differ (RH ?–7.0 m; PZA ?–3.0 m; PZA ?–1.5 m); widest range used.'
 - 'Shape derived: “Jasminum multipartitum is a very hardy, evergreen, fast-growing creeper or scrambler
   with…”.'
 - 'Birds ''Insects'' derived: “The flowers attract insects to the garden, and therefore insectivorous
@@ -46,7 +46,7 @@ values:
   soil: Well-drained, Sandy, Loamy, Clay, Adaptable
   garden_height_max: Unknown
   height_min: Unknown
-  height_max: 3.0
+  height_max: 7.0
   spread_min: Unknown
   spread_max: Unknown
   shape: Climbing
@@ -163,11 +163,15 @@ evidence:
       regularly.
   height_min:
   - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Climbs to 7m'
+  - &id005
     src: pza
     basis: stated
     quote: If encouraged, it will climb up to 3 m, although not very strongly, and is best used as a shrub
       of up to 1.5 m high.
-  - &id005
+  - &id006
     src: pza
     basis: stated
     quote: If encouraged, it will climb up to 3 m, although not very strongly, and is best used as a shrub
@@ -175,6 +179,7 @@ evidence:
   height_max:
   - *id004
   - *id005
+  - *id006
   shape:
   - src: rh
     basis: derived
@@ -188,18 +193,18 @@ evidence:
     basis: stated
     quote: It is medium- to fast-growing.
   hedge:
-  - &id006
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id007
+  - &id008
     src: pza
     basis: stated
     quote: Delightful as a shrub, or as a climber trained onto a trellis or fence, or even shaped into
       a hedge or screen, this species of jasmine is also an extremely suc…
   hedge_type:
-  - *id006
   - *id007
+  - *id008
   garden_uses:
   - src: rh
     basis: mapped
@@ -223,18 +228,18 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id008
+  - &id009
     src: pza
     basis: stated
     quote: Larvae of the Cambridge Vagrant Butterfly, the Variable Prince Moth, Oleander Hawk Moth, Death's
       Head Hawk Moth and King Monkey Moth feed on Jasminum species.
-  - &id009
+  - &id010
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id008
   - *id009
+  - *id010
   birds:
   - src: pza
     basis: stated

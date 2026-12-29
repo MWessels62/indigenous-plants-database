@@ -1,7 +1,7 @@
 id: P0015
 botanical_name: Searsia lancea
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/95/Plant/Searsia-lancea
 - https://pza.sanbi.org/searsia-lancea
@@ -28,8 +28,9 @@ values:
   family: Anacardiaceae
   common_en: karee
   common_af: rooikaree
-  common_other: Umhlakotshane (Zulu); motshakhutshakhu (Northern Sotho); inhlangutshane (Siswati); mosilabele
-    (Sotho); mosilabele (Tswana); Mošabêlê (Tswana); mushakaladza (Venda); umhlakotshane (Xhosa)
+  common_other: Umhlakotshane (Zulu); mokalabata (Northern Sotho); monhlohlo (Northern Sotho); motshakhutshakhu
+    (Northern Sotho); inhlangutshane (Siswati); mosinabele (Sotho); mosilabele (Sotho); mosabele (Tswana);
+    mosilabele (Tswana); Mošabêlê (Tswana); mushakaladza (Venda); umhlakotshane (Xhosa)
   plant_type: Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Eastern Cape, Western Cape, Northern
@@ -50,7 +51,7 @@ values:
   growth_rate: Fast
   hedge: Good
   hedge_type: Screen
-  garden_uses: Screen, Feature, Container
+  garden_uses: Screen, Feature
   flower_colour: Yellow, Green
   flowering_months: Jun, Jul, Aug, Sep
   flowering_count: 4
@@ -230,10 +231,6 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
-  - src: pza
-    basis: stated
-    quote: The ripe seed should be sown in seedling trays using a good seedling medium and transplanted
-      into bigger containers when the seedlings reach the two-leaf stage.
   flower_colour:
   - src: pza
     basis: stated

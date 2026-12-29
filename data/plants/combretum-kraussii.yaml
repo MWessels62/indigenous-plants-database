@@ -1,7 +1,7 @@
 id: P0083
 botanical_name: Combretum kraussii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/29/Plant/Combretum-krausii
 - https://pza.sanbi.org/combretum-kraussii
@@ -29,8 +29,9 @@ values:
   family: Combretaceae
   common_en: forest bushwillow
   common_af: bosvaderlandswilg; Bosvaderslandwilg
-  common_other: umdubu-wehlathi (Zulu); modlubu (Northern Sotho); umdvubu (Siswati); muvuvhu-wa-thavhani
-    (Venda); ulandile (Xhosa)
+  common_other: uhwabhu (Zulu); umdubu-wehlathi (Zulu); modlubu (Northern Sotho); imbondvo-lemhlophe (Siswati);
+    umdvubu (Siswati); muvuvhu (Venda); muvuvhu-wannda (Venda); muvuvhu-wa-thavhani (Venda); ulandile
+    (Xhosa)
   plant_type: Tree
   leaf_habit: Semi-deciduous
   provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape

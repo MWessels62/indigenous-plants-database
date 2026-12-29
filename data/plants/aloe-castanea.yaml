@@ -1,0 +1,215 @@
+id: P0238
+botanical_name: Aloe castanea
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/505/Plant/Aloe-castanea
+- https://pza.sanbi.org/aloe-castanea
+- https://redlist.sanbi.org/species.php?species=2206-44
+notes:
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “Aloe castanea grows very well in cultivation and is suitable for rockeries and
+  water-wise…”.'
+- 'Height: sources differ (RH 3.0–4.0 m; PZA 2.0–4.0 m); widest range used.'
+- 'Shape derived: “Aloe castanea is a hardy, very distinctive, tree-shaped Aloe that has spreading branches
+  …”.'
+- Red List assessment date 2018/10/04.
+- 'Flowering: PZA text says May–Jul; RH''s flowering calendar is used.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Aloe castanea
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: cat's tail aloe
+  common_af: katstertaalwyn
+  common_other: borolo (Northern Sotho); suwopa (Northern Sotho); sekgopha (Northern Sotho)
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Orange, Brown
+  flowering_months: Jun, Jul, Aug
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe castanea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: cat''s tail aloe (Eng.), katstertaalwyn (Afr.), borolo, suwopa, sekgopha (Northern
+      Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Katstertaalwyn; Cat’s-tail Aloe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Aloe castanea grows very well in cultivation and is suitable for rockeries and water-wise gardens,
+      where the winter is cool with light frost or no frost, and a…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Aloe castanea grows very well in cultivation and is suitable for rockeries and water-wise gardens,
+      where the winter is cool with light frost or no frost, and a…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: This species grows well in a wide range of soil types and conditions.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 4m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Aloe castanea is a perennial, evergreen, low growing, arborescent (tree-like) aloe or large
+      shrub that grows 2 to 4 m tall, with a thick main stem, usually bar…
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Aloe castanea is a hardy, very distinctive, tree-shaped Aloe that has spreading branches and
+      long, succulent leaves that can reach up to 1m long.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Retaining wall blocks'
+  - src: pza
+    basis: stated
+    quote: Aloe castanea grows very well in cultivation and is suitable for rockeries and water-wise gardens,
+      where the winter is cool with light frost or no frost, and a…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe castanea starts flowering in early winter (May–July) and continues to early spring (August);
+      the flowers are rich in nectar and are visited by many insect…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/505/Plant/Aloe-castanea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'

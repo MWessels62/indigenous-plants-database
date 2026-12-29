@@ -1,0 +1,166 @@
+id: P0232
+botanical_name: Alloteropsis semialata
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1675/Plant/Alloteropsis-semialata
+- https://redlist.sanbi.org/genus.php?genus=1320
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
+  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “Plant in sun or semi-shade and water regularly.”.'
+- 'Shape derived: “Alloteropsis semialata is a very hardy, evergreen clump-forming, fast growing grass
+  with …”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Alloteropsis semialata
+  synonyms: ''
+  family: Poaceae
+  common_en: Broad-leaved Black-seed grass
+  common_af: Donkersaadgras; Twee Vinger Gras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 1.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Green
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Alloteropsis semialata
+  family:
+  - src: rh
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Broad-leaved Black-seed grass; Donkersaadgras, Twee Vinger Gras'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, Orange Free State, KwaZulu Natal, Eastern Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Grassland and Savannah
+  - src: rh
+    basis: derived
+    quote: Grassland and Savannah
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in sun or semi-shade and water regularly.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size .3 to 1.3m
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Alloteropsis semialata is a very hardy, evergreen clump-forming, fast growing grass with quite
+      a broad leaf blade covered with short white hairs.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: stated
+    quote: Use as an element of a grassland garden or in a mixed border as it is not very aggressive.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1675/Plant/Alloteropsis-semialata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Alloteropsis semialata (R.Br.) Hitchc. subsp. eckloniana (Nees) Gibbs Russ.:
+      Least Concern; Alloteropsis semialata (R.Br.) Hitchc. subsp. semialata: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

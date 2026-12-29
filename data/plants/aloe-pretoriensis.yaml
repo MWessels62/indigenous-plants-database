@@ -107,10 +107,6 @@ evidence:
     quote: 'Hardiness - Frost: Fairly Hardy'
   - src: pza
     basis: mapped
-    quote: The summers are hot with cooler winters, light frost and normally receiving rainfall in summer
-      and experiencing a dry winter.
-  - src: pza
-    basis: mapped
     quote: Aloe pretoriensis grows very well in cultivation and is suitable for rockeries and water-wise
       gardens, where the winter is cool with light frost or no frost, a…
   drought:

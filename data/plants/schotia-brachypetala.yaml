@@ -1,7 +1,7 @@
 id: P0115
 botanical_name: Schotia brachypetala
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/791/Plant/Schotia-brachypetala
 - https://pza.sanbi.org/schotia-brachypetala
@@ -27,10 +27,11 @@ values:
   botanical_name: Schotia brachypetala
   synonyms: ''
   family: Fabaceae
-  common_en: African walnut; Weeping Boerbean
+  common_en: weeping boer-bean; tree fuchsia; African walnut
   common_af: huilboerboon
-  common_other: uvovovo (Zulu); Umgxamu (Zulu); molope (Northern Sotho); uvovovo (Siswati); nwavilombe
-    (Tsonga); umutwa (Tswana); Molope (Tswana); mutanswa (Venda); Mulubi (Venda); ishimnumyane (Xhosa)
+  common_other: ihluze (Zulu); umgxamu (Zulu); uvovovo (Zulu); molope (Northern Sotho); uvovovo (Siswati);
+    nwavilombe (Tsonga); umutwa (Tswana); Molope (Tswana); mulibi (Venda); mununzwa (Venda); mununzwu
+    (Venda); mutanswa (Venda); Mulubi (Venda); umfofofo (Xhosa); umgxam (Xhosa); ishimnumyane (Xhosa)
   plant_type: Tree
   leaf_habit: Semi-deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape

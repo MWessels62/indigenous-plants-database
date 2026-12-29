@@ -1,7 +1,7 @@
 id: P0076
 botanical_name: Boophone disticha
 confidence: High
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/456/Plant/Boophone-disticha
 - https://pza.sanbi.org/boophone-disticha
@@ -15,10 +15,10 @@ values:
   botanical_name: Boophone disticha
   synonyms: ''
   family: Amaryllidaceae
-  common_en: sore-eye flower; Fan-leaved Boophane; century plant; poison bulb
-  common_af: perdespook; Gifbol; seeroogblom; kopseerblom; boesmangif
-  common_other: incwadi (Zulu); ibhade (Zulu); incotho (Zulu); siphahluka (Siswati); Incumbe (Siswati);
-    motlatsisa (Sotho); Leshoma (Sotho); kxutsana-yanaha (Sotho); incwadi (Xhosa); incotho (Xhosa)
+  common_en: century plant; poison bulb; sore-eye flower; Fan-leaved Boophane
+  common_af: gifbol; seeroogblom; kopseerblom; boesmangif; perdespook
+  common_other: incotho (Zulu); incwadi (Zulu); ibhade (Zulu); incumbe (Siswati); siphahluka (Siswati);
+    kxutsana-yanaha (Sotho); motlatsisa (Sotho); Leshoma (Sotho); incotho (Xhosa); incwadi (Xhosa)
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western

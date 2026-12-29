@@ -1,7 +1,7 @@
 id: P0008
 botanical_name: Dietes grandiflora
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/262/Plant/Dietes-grandiflora
 - https://pza.sanbi.org/dietes-grandiflora
@@ -26,7 +26,7 @@ values:
   botanical_name: Dietes grandiflora
   synonyms: ''
   family: Iridaceae
-  common_en: fairy iris; large wild iris
+  common_en: large wild iris; fairy iris
   common_af: groot wilde-iris
   common_other: isiqungasehlati (Zulu)
   plant_type: Bulb

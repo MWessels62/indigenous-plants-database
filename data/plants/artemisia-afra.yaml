@@ -1,7 +1,7 @@
 id: P0073
 botanical_name: Artemisia afra
 confidence: Low
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/946/Plant/Artemisia-afra
 - https://pza.sanbi.org/artemisia-afra
@@ -21,7 +21,7 @@ values:
   botanical_name: Artemisia afra
   synonyms: ''
   family: Asteraceae
-  common_en: African wormwood; Wild Wormwood
+  common_en: wild wormwood; African wormwood
   common_af: wilde-als
   common_other: mhlonyane (Zulu); zengana (Sotho); lengana (Tswana); umhlonyane (Xhosa)
   plant_type: Shrub, Perennial

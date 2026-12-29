@@ -17,7 +17,7 @@ derived_fields:
 values:
   botanical_name: Setaria sphacelata
   synonyms: Setaria sphacelata var. sericea; Setaria sphacelata sericea
-  family: Unknown
+  family: Poaceae
   common_en: Golden Bristle Grass
   common_af: Goue Mannagras
   common_other: umfuhlo (Zulu); bokhatha (Sotho)
@@ -66,6 +66,10 @@ evidence:
   - src: batch
     basis: stated
     quote: Setaria sphacelata sericea
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
   common_en:
   - &id001
     src: rh

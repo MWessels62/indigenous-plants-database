@@ -1,7 +1,7 @@
 id: P0072
 botanical_name: Aloe marlothii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/14/Plant/Aloe-marlothii
 - https://pza.sanbi.org/aloe-marlothii
@@ -29,9 +29,9 @@ values:
   botanical_name: Aloe marlothii
   synonyms: ''
   family: Asphodelaceae
-  common_en: flat-flowered aloe; Mopane Aloe
+  common_en: mountain aloe; flat-flowered aloe; Mopane Aloe
   common_af: bergalwyn; Bergaalwyn
-  common_other: umhlaba (Zulu); Tshikhopa (Zulu); Mokgopha (Xhosa)
+  common_other: inhlaba (Zulu); umhlaba (Zulu); Tshikhopa (Zulu); Mokgopha (Xhosa)
   plant_type: Succulent, Shrub
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
@@ -51,7 +51,7 @@ values:
   growth_rate: Medium
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Feature, Container, Rockery
+  garden_uses: Feature, Rockery
   flower_colour: Yellow, Orange, Red
   flowering_months: May, Jun, Jul, Aug
   flowering_count: 4
@@ -178,9 +178,6 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Rockeries and retaining walls'
-  - src: pza
-    basis: stated
-    quote: Use a nursery seed tray, pot or any container with drainage holes.
   flower_colour:
   - src: pza
     basis: stated

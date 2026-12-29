@@ -1,0 +1,213 @@
+id: P0222
+botanical_name: Aeollanthus parvifolius
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/908/Plant/Aeollanthus-parvifolius
+- https://pza.sanbi.org/aeollanthus-parvifolius
+- https://redlist.sanbi.org/species.php?species=1709-8
+notes:
+- 'Highveld suitability (PZA): “It is well suited to cultivation on the highveld and bushveld but also
+  thrives well in the Western Cape .”.'
+- 'Other types per sources: Succulent, Perennial.'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It is very drought tolerant and an ideal water-wise plant.”.'
+- 'Height: sources differ (RH ?–0.5 m; PZA ?–0.8 m); widest range used.'
+- 'Birds ''Insects'' derived: “The two-lipped, white to light pink, tubular flowers occur from late summer
+  to autumn, an…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Aeollanthus parvifolius
+  synonyms: ''
+  family: Lamiaceae
+  common_en: rock sage
+  common_af: klipsalie
+  common_other: Unknown
+  plant_type: Groundcover, Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aeollanthus parvifolius
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rock sage (Eng.), klipsalie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Klipsalie; Rock Sage'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Its habitat consists of grassland, savanna and Afro-temperate vegetation.
+  - src: pza
+    basis: derived
+    quote: Its habitat consists of grassland, savanna and Afro-temperate vegetation.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is resistant to light frost and should re-sprout after a cold spell.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is very drought tolerant and an ideal water-wise plant.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 0.5m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Multi-stemmed, aromatic, long-lived, fast-growing succulent shrublet up to 0.8 m tall.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Multi-stemmed, aromatic, long-lived, fast-growing succulent shrublet up to 0.8 m tall.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: It is pollinated by insects.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The two-lipped, white to light pink, tubular flowers occur from late summer to autumn, and
+      attract pollinating insects.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/908/Plant/Aeollanthus-parvifolius'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It is well suited to cultivation on the highveld and bushveld but also thrives well in the
+      Western Cape .

@@ -1,7 +1,7 @@
 id: P0044
 botanical_name: Geranium incanum
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/277/Plant/Geranium-incanum
 - https://pza.sanbi.org/geranium-incanum
@@ -22,8 +22,8 @@ values:
   synonyms: ''
   family: Geraniaceae
   common_en: Carpet Geranium
-  common_af: Bergtee
-  common_other: tlako (Sotho); Malko (Tswana); Tlako (Xhosa)
+  common_af: Horlosies; Vrouetee; Bergtee
+  common_other: ngope-sethsoha (Sotho); tlako (Sotho); Malko (Tswana); Tlako (Xhosa)
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
   provinces: Eastern Cape, Western Cape

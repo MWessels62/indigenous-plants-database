@@ -1,7 +1,7 @@
 id: P0029
 botanical_name: Chlorophytum comosum
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/867/Plant/Chlorophytum-comosum
 - https://pza.sanbi.org/chlorophytum-comosum
@@ -27,7 +27,7 @@ values:
   botanical_name: Chlorophytum comosum
   synonyms: ''
   family: Agavaceae
-  common_en: spider plant; Hen-and-chickens
+  common_en: hen-and-chickens; spider plant
   common_af: hen-en-kuikens; Hen-met-kuikens
   common_other: iphamba (Zulu); ujejane (Xhosa)
   plant_type: Groundcover

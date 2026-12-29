@@ -1,0 +1,190 @@
+id: P0239
+botanical_name: Aloe chabaudii
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/921/Plant/Aloe-chabaudii
+- https://pza.sanbi.org/aloe-chabaudii
+- https://redlist.sanbi.org/genus.php?genus=2206
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2,
+  Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Grey aloe is a water-wise garden plant which can be planted in a rockery garden
+  and flowe…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Aloe chabaudii
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Chabaud’s aloe; grey aloe; Dwala aloe
+  common_af: grysaalwyn
+  common_other: inhlaba (Zulu); inkalane (Zulu); inhlaba (Siswati); mangani (Tswana); tshikhopha (Venda)
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.65
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Orange, Red, Pink
+  flowering_months: Jun, Jul
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe chabaudii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Chabaud’s aloe, grey aloe, Dwala aloe (Eng.); grysaalwyn (Afr.); inhlaba (siSwati,
+      isiZulu); inkalane (isiZulu); mangani (Tswana;) tshikhopha (Ve…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Chabaud''s Aloe, Dwala Aloe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  provinces:
+  - &id003
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species is found in grassland, bushveld and open woodland, in shallow soil among rocks.
+  - src: pza
+    basis: derived
+    quote: This species is found in grassland, bushveld and open woodland, in shallow soil among rocks.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Grey aloe is a water-wise garden plant which can be planted in a rockery garden and flower
+      beds to add colour during the winter season.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 30 - 65 cm'
+  height_max:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: It can also be planted as a pot plant that can liven up a dull spot near the house or in the
+      garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe flowers, more especially the bright, tubular ones, contain sweet nectar which provide
+      some insects and birds with food, and they pollinate the flowers whi…
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The leaves have serrated margins with short pointy thorns at the edges.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/921/Plant/Aloe-chabaudii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Aloe chabaudii Schönland var. chabaudii: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

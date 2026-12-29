@@ -24,9 +24,10 @@ values:
   botanical_name: Aloe ecklonis
   synonyms: ''
   family: Asphodelaceae
-  common_en: grass aloe
-  common_af: grasaalwyn
-  common_other: isiphuthumane (Zulu); maroba lihale (Sotho)
+  common_en: Ecklon’s aloe; grass aloe
+  common_af: Ecklonse-aalwyn; vlei-aalwyn; grasaalwyn
+  common_other: isiphukuthwane (Zulu); isiphuthumane (Zulu); hloho-tsa-makaka (Sotho); lekxalana (Sotho);
+    maroba lihale (Sotho)
   plant_type: Succulent, Shrub
   leaf_habit: Evergreen
   provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
@@ -203,7 +204,7 @@ evidence:
   birds:
   - src: pza
     basis: stated
-    quote: Sunbirds come to drink the nectar, while insects seek out both the nectar and pollen.
+    quote: Aloe ecklonis flowers attract both sunbirds and insects, including honey bees.
   - src: pza
     basis: derived
     quote: Aloe ecklonis flowers attract both sunbirds and insects, including honey bees.

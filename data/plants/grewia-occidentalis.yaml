@@ -1,7 +1,7 @@
 id: P0046
 botanical_name: Grewia occidentalis
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/162/Plant/Grewia-occidentalis
 - https://pza.sanbi.org/grewia-occidentalis
@@ -25,7 +25,7 @@ values:
   botanical_name: Grewia occidentalis
   synonyms: ''
   family: Malvaceae
-  common_en: four-corners; Cross-berry
+  common_en: cross-berry; four-corners
   common_af: kruisbessie
   common_other: iLalanyathi (Zulu); Iklolo (Zulu); Mogwane (Northern Sotho); umSipane (Siswati); Nsihana
     (Tsonga); Mokukutu (Tswana); Mulembu (Venda); umNqabaza (Xhosa)

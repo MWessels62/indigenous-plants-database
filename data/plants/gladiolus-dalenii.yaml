@@ -1,7 +1,7 @@
 id: P0045
 botanical_name: Gladiolus dalenii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/553/Plant/Gladiolus-dalenii
 - https://pza.sanbi.org/gladiolus-dalenii
@@ -24,10 +24,10 @@ values:
   botanical_name: Gladiolus dalenii
   synonyms: ''
   family: Iridaceae
-  common_en: sword lily; African Gladiolus
-  common_af: wildeswaardlelie; Papegaai-gladiolus
-  common_other: udwendweni (Zulu); isidwi esibomvu (Zulu); sidvwana (Siswati); khahla-e-kholo (Sotho);
-    khala-e-kholo (Sotho)
+  common_en: African gladiolus; parrot lily; sword lily
+  common_af: papegaaigladiolus; wildeswaardlelie
+  common_other: isidwi esibomvu (Zulu); uhlakahle (Zulu); udwendweni (Zulu); sidvwana (Siswati); khahla-e-kholo
+    (Sotho); khala-e-kholo (Sotho)
   plant_type: Bulb, Perennial
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
@@ -47,7 +47,7 @@ values:
   growth_rate: Unknown
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Border, Container
+  garden_uses: Container
   flower_colour: Yellow, Orange, Red
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec
   flowering_count: 9
@@ -159,10 +159,6 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Container Plant'
-  - src: pza
-    basis: stated
-    quote: Gladiolus dalenii grows in the summer rainfall regions of the Eastern Cape north of East London
-      to southern KwaZulu-Natal, from the coast to as far inland as t…
   flower_colour:
   - src: pza
     basis: stated

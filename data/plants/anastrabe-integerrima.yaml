@@ -1,0 +1,248 @@
+id: P0259
+botanical_name: Anastrabe integerrima
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/999/Plant/Anastrabe-integerrima
+- https://pza.sanbi.org/anastrabe-integerrima
+- https://redlist.sanbi.org/species.php?species=1118-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 3.0–10.0 m; PZA 3.0–5.0 m); widest range used.'
+- 'Shape derived: “Large, fairly hardy plant that forms an attractive, dense, rounded shrub or, if pruned,
+  f…”.'
+- 'Birds ''Insects'' derived: “Birds will utilise the dense structure of Anastrabe for nesting and as
+  a source of food f…”.'
+- Red List assessment date 2018/11/08.
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Anastrabe integerrima
+  synonyms: ''
+  family: Stilbaceae
+  common_en: pambati tree
+  common_af: isipambatihout; pambatihout; pambatieboom
+  common_other: isiBhembedu (Zulu); isiNqunjana (Zulu); isiPambatho (Zulu); isiPambatho (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: 5.0
+  height_min: 3.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Anastrabe integerrima
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Stilbaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pambati tree (Eng.); isipambatihout , pambatihout , pambatieboom (Afr.); isiBhembedu,
+      isiNqunjana (Z); isiPambatho (Z, X)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Pambati Tree; Pambatihout; isiBhembedu, isiNqunjana; isiPambatho'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: In gardens it reaches an average height of 3 to 5 m, in its natural forested habitat this can
+      increase up to 10 m, sometimes more.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 10m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: In gardens it reaches an average height of 3 to 5 m, in its natural forested habitat this can
+      increase up to 10 m, sometimes more.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Large, fairly hardy plant that forms an attractive, dense, rounded shrub or, if pruned, forms
+      a lovely small tree.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is fast-growing and performs best in well-draining nutrient-rich loam with water provided
+      all year round, although it tolerates periods of drought.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: It can be pruned to shape, even clipped into a hedge and it is an ideal screening plant for
+      small gardens as it can be planted to hide any structures or walls;…
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: The plants also do well in containers on the patio.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Birds will utilise the dense structure of Anastrabe for nesting and as a source of food from
+      the insects that are attracted to the flowers.
+  birds:
+  - src: rh
+    basis: stated
+    quote: Birds will utilise the dense structure of Anastrabe for nesting and as a source of food from
+      the insects that are attracted to the flowers.
+  - src: rh
+    basis: derived
+    quote: Birds will utilise the dense structure of Anastrabe for nesting and as a source of food from
+      the insects that are attracted to the flowers.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/999/Plant/Anastrabe-integerrima'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

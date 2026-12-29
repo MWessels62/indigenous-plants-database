@@ -1,7 +1,7 @@
 id: P0087
 botanical_name: Crassula ovata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/548/Plant/Crassula-ovata
 - https://pza.sanbi.org/crassula-ovata
@@ -26,8 +26,8 @@ values:
   botanical_name: Crassula ovata
   synonyms: ''
   family: Crassulaceae
-  common_en: pink joy; Money Plant
-  common_af: plakkies; Stoepplantjie
+  common_en: kerky bush; jade plant; pink joy; Money Plant
+  common_af: beestebul; kerkij; kerky; plakkies; Stoepplantjie
   common_other: t'karkai (Khoi); umxhalagube (Xhosa)
   plant_type: Succulent, Shrub
   leaf_habit: Evergreen

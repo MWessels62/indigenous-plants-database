@@ -23,7 +23,7 @@ species:
   - {name: Albizia adianthifolia, synonyms: [], redlist: null}
   - {name: Albizia versicolor, synonyms: [], redlist: null}
   - {name: Allophylus natalensis, synonyms: [], redlist: null}
-  - {name: Azanza garckeana, synonyms: [], redlist: null}
+  - {name: Azanza garckeana, synonyms: [Thespesia garckeana], redlist: null}
   - {name: Baphia racemosa, synonyms: [], redlist: null}
   - {name: Barleria prionitis, synonyms: [Barleria prionitis delagoense], redlist: null}
   - {name: Boscia albitrunca, synonyms: [], redlist: null}
@@ -39,7 +39,7 @@ species:
   - {name: Coffea racemosa, synonyms: [], redlist: null}
   - {name: Combretum bracteosum, synonyms: [], redlist: null}
   - {name: Combretum imberbe, synonyms: [], redlist: null}
-  - {name: Combretum mossambicensis, synonyms: [], redlist: null}
+  - {name: Combretum mossambicense, synonyms: [Combretum mossambicensis], redlist: null}
   - {name: Commiphora harveyi, synonyms: [], redlist: null}
   - {name: Commiphora mollis, synonyms: [], redlist: null}
   - {name: Commiphora neglecta, synonyms: [], redlist: null}

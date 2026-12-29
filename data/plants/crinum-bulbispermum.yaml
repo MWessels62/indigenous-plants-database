@@ -1,7 +1,7 @@
 id: P0007
 botanical_name: Crinum bulbispermum
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/343/Plant/Crinum-bulbispermum
 - https://pza.sanbi.org/crinum-bulbispermum
@@ -24,7 +24,7 @@ values:
   botanical_name: Crinum bulbispermum
   synonyms: ''
   family: Amaryllidaceae
-  common_en: Vaal River lily; Orange River Lily
+  common_en: Orange River lily; Vaal River lily
   common_af: Oranjerivierlelie
   common_other: umnduze (Zulu); Umduze (Zulu); Mototse (Tswana)
   plant_type: Bulb

@@ -22,7 +22,7 @@ values:
   synonyms: Aloe aristata
   family: Asphodelaceae
   common_en: Guinea Fowl Aloe
-  common_af: Unknown
+  common_af: Baard-aalwyn; Langnaaldaalwyn; Tarentaalaalwyn
   common_other: umathithibala (Zulu); sereleli (Sotho)
   plant_type: Succulent
   leaf_habit: Evergreen
@@ -75,8 +75,17 @@ evidence:
     src: rh
     basis: stated
     quote: 'Common Names block: Guinea Fowl Aloe; sereleli; umathithibala'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Baard-aalwyn (a), Guinea-fowl Aloe (e), Langnaaldaalwyn (a), Long-awned Aloe (e),
+      Serelei (ss), Tarentaalaalwyn (a), Umathithibala (z)
+  common_af:
+  - *id001
+  - *id002
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -86,7 +95,7 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
+  - &id003
     src: redlist
     basis: stated
     quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Northern Cape'
@@ -99,7 +108,7 @@ evidence:
     quote: Its habitat is variable. In the Karoo it is found in hot, dry sandy areas, but elsewhere in
       the range it also occurs in deep shade in riverine forest, as well …
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -120,12 +129,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: 'Size: 5 to 10cm'
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived

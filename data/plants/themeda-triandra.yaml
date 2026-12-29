@@ -25,7 +25,7 @@ values:
   family: Poaceae
   common_en: red grass
   common_af: rooigras
-  common_other: Unknown
+  common_other: Insinde (Zulu); Seboko (Sotho); Makgulu (Tswana)
   plant_type: Grass
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -78,9 +78,19 @@ evidence:
     src: rh
     basis: stated
     quote: 'Common Names block: rooigras; red grass'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: Common Names Angelgras (a), Angle Grass (e), Asgras (a), Blougras (a), Blourooigras (a), Blue
+      Grass (e), Hoëveldrooigras (a), Hoëveldsrooigras (a), Insinde (z)…
   common_af:
   - *id001
   - *id002
+  - *id003
+  common_other:
+  - *id001
+  - *id002
+  - *id003
   plant_type:
   - src: rh
     basis: mapped
@@ -90,7 +100,7 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id003
+  - &id004
     src: redlist
     basis: stated
     quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
@@ -108,7 +118,7 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
-  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -137,18 +147,18 @@ evidence:
     basis: stated
     quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
   height_min:
-  - &id004
+  - &id005
     src: rh
     basis: stated
     quote: Size 0.5 to 1m
-  - &id005
+  - &id006
     src: pza
     basis: stated
     quote: This is a tufted perennial grass which is very variable in appearance and size, ranging from
       0.3-1.5 m in height.
   height_max:
-  - *id004
   - *id005
+  - *id006
   shape:
   - src: rh
     basis: derived
@@ -163,17 +173,17 @@ evidence:
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec'
   butterfly_host:
-  - &id006
+  - &id007
     src: rh
     basis: stated
     quote: It is the host plant of the Marsh and Common Hottentot Skipper butterflies.
-  - &id007
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id006
   - *id007
+  - *id008
   maintenance:
   - src: pza
     basis: derived

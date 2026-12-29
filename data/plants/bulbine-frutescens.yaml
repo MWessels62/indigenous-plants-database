@@ -1,7 +1,7 @@
 id: P0004
 botanical_name: Bulbine frutescens
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/532/Plant/Bulbine-frutescens
 - https://pza.sanbi.org/bulbine-frutescens
@@ -24,9 +24,9 @@ values:
   botanical_name: Bulbine frutescens
   synonyms: ''
   family: Asphodelaceae
-  common_en: burn jelly plant; Stalked bulbine; snake flower; cat's tail
-  common_af: geelkatstert; Balsem kopieva
-  common_other: Unknown
+  common_en: stalked bulbine; snake flower; cat's tail; burn jelly plant
+  common_af: balsem kopieva; geelkatstert
+  common_other: Ibhucu (Zulu)
   plant_type: Succulent, Perennial
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -81,9 +81,19 @@ evidence:
     basis: stated
     quote: 'Common Names block: Balsem kopieva, geelkatstert; Stalked bulbine, snake flower, cat''s tail,
       burn jelly plant'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: Common Names Geelkatstert (a), Ibhucu (z), Kopieva (a), Rankkopieva (a), Snake Flower (e),
+      Wildekopieva (a)
   common_af:
   - *id001
   - *id002
+  - *id003
+  common_other:
+  - *id001
+  - *id002
+  - *id003
   plant_type:
   - src: rh
     basis: mapped
@@ -96,13 +106,13 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id003
+  - &id004
     src: redlist
     basis: stated
     quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
       Northern Cape, North West, Western Cape'
   highveld_native:
-  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -149,19 +159,19 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id004
+  - &id005
     src: rh
     basis: stated
     quote: 'Size: 30 to 50 cm'
   height_max:
-  - *id004
+  - *id005
   spread_min:
-  - &id005
+  - &id006
     src: wk
     basis: stated
     quote: 'Size: 40 cm by 60 cm.'
   spread_max:
-  - *id005
+  - *id006
   shape:
   - src: rh
     basis: derived

@@ -26,12 +26,12 @@ values:
   botanical_name: Mundulea sericea
   synonyms: ''
   family: Fabaceae
-  common_en: Rhodesian silver-leaf; Cork Bush; Silver Bush
-  common_af: mangaanbos; Kurkbos; Blou-ertjieboom; Olifantshout; Visboontjie; Visgif
-  common_other: umSindandlovu (Zulu); umHlalantethe (Zulu); omukeka (Herero); !gaeb (Nama Damara); mosetla-thlou
+  common_en: cork bush; silver bush; Rhodesian silver-leaf
+  common_af: kurkbos; blou-ertjieboom; olifantshout; visboontjie; visgif; mangaanbos
+  common_other: umHlalantethe (Zulu); umSindandlovu (Zulu); omukeka (Herero); !gaeb (Nama Damara); mosetla-thlou
     (Northern Sotho); Mosetla-tlou (Northern Sotho); omumbaganyana (Oshiwambo); umSindandlovana (Siswati);
-    moswaatlou (Tswana); Ntsandzandlopfu (Tswana); Maibana (Tswana); Mohato (Tswana); Mosikatse (Tswana);
-    Mosita-thlou (Tswana); mukunda-ndou (Venda)
+    ntsandzandlopfu (Tswana); maibana (Tswana); mohato (Tswana); mosikatse (Tswana); mosita-thlou (Tswana);
+    moswaatlou (Tswana); mukunda-ndou (Venda)
   plant_type: Shrub, Tree
   leaf_habit: Semi-deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
@@ -51,7 +51,7 @@ values:
   growth_rate: Slow
   hedge: Good
   hedge_type: Screen
-  garden_uses: Screen, Feature
+  garden_uses: Screen, Feature, Container
   flower_colour: Purple, Blue
   flowering_months: Jan, Feb, Oct, Nov, Dec
   flowering_count: 5
@@ -188,6 +188,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: The tree is relatively slow-growing with a growth rate of 50-100 cm per year and can initially
+      be used as a decorative shrub in a container.
   flower_colour:
   - src: pza
     basis: stated

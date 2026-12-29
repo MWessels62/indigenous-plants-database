@@ -1,0 +1,208 @@
+id: P0244
+botanical_name: Aloe globuligemma
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/925/Plant/Aloe-globuligemma
+- https://pza.sanbi.org/aloe-globuligemma
+- https://redlist.sanbi.org/species.php?species=2206-101
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 5 (not Zone
+  4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Aloe globuligemma is an evergreen water-wise plant that has medicinal properties,
+  its gre…”.'
+- 'Shape derived: “Aloe globuligemma is an evergreen, stemless succulent perennial which forms dense colonie…”.'
+- 'Birds ''Insects'' derived: “The flowers attract pollinating insects such as bees and butterflies, and
+  nectar-feeding …”.'
+- Red List assessment date 2018/11/01.
+- 'Toxicity mentioned (not dog-specific): “The plant sap is known to be poisonous so be cautious when
+  using the plant for medicine as it could result in…”.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Aloe globuligemma
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: knob aloe; button aloe
+  common_af: knoppiesaalwyn
+  common_other: lekopane (Northern Sotho)
+  plant_type: Shrub, Succulent
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow, Red
+  flowering_months: Jul, Aug
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe globuligemma
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: knob aloe, button aloe (Eng.), knoppiesaalwyn (Afr.), lekopane (Sepedi (seKone
+      dialect))'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Knoppiesaalwyn'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Aloe globuligemma is an evergreen water-wise plant that has medicinal properties, its greyish
+      leaves and striking inflorescences add character to a garden.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Aloe globuligemma is an evergreen water-wise plant that has medicinal properties, its greyish
+      leaves and striking inflorescences add character to a garden.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1.2 m'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Aloe globuligemma is an evergreen, stemless succulent perennial which forms dense colonies
+      by freely spreading as suckers.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: It is suitable for containers placed in a sunny, well-ventilated position.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The flowers attract pollinating insects such as bees and butterflies, and nectar-feeding birds
+      such as sunbirds.
+  - src: pza
+    basis: derived
+    quote: The flowers attract pollinating insects such as bees and butterflies, and nectar-feeding birds
+      such as sunbirds.
+  thorns:
+  - src: rh
+    basis: stated
+    quote: It has numerous lance-shaped, blue-green leaves with white edges, armed with numerous firm
+      white prickles, arranged in basal rosettes.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/925/Plant/Aloe-globuligemma'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

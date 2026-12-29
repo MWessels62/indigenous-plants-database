@@ -1,0 +1,201 @@
+id: P0240
+botanical_name: Aloe cryptopoda
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/393/Plant/Aloe-cryptopoda-wickensii
+- https://pza.sanbi.org/aloe-cryptopoda
+- https://redlist.sanbi.org/species.php?species=2206-67
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Birds ''Insects'' derived: “It also attracts insects to the garden.”.'
+- Red List assessment date 2020/01/09.
+- 'Flowering: PZA text says Jul–Aug; RH''s flowering calendar is used.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Aloe cryptopoda
+  synonyms: Aloe cryptopoda wickensii
+  family: Asphodelaceae
+  common_en: Yellow Aloe
+  common_af: geelaalwyn; tweekleur-aalwyn
+  common_other: Unknown
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 0.75
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow, Orange
+  flowering_months: May, Jun, Jul
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Data Deficient (DDT)
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe cryptopoda
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Aloe cryptopoda wickensii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: tweekleur-aalwyn, geelaalwyn (Afrikaans)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Yellow Aloe; tweekleur-aalwyn, geelaalwyn'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 50 to 75cm
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: stated
+    quote: An added attraction is the many Sunbirds that visit to feed on the nectar.
+  - src: rh
+    basis: derived
+    quote: It also attracts insects to the garden.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The Penge form flowers during autumn (juvenile leaves tuberculate-spiny).
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/393/Plant/Aloe-cryptopoda-wickensii'
+  - src: pza
+    basis: stated
+    quote: Aloe cryptopoda is a very attractive and unique species; it is a popular garden plant and provides
+      a spectacular display when in full flower.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Data Deficient (DDT)'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

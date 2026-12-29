@@ -1,7 +1,7 @@
 id: P0109
 botanical_name: Ochna serrulata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/172/Plant/Ochna-serrulata
 - https://pza.sanbi.org/ochna-serrulata
@@ -23,7 +23,7 @@ values:
   botanical_name: Ochna serrulata
   synonyms: ''
   family: Ochnaceae
-  common_en: carnival bush; Small-leaved Plane
+  common_en: Mickey Mouse bush; small-leaved plane; carnival bush
   common_af: fynblaarrooihout
   common_other: Umbomvane (Zulu); Umbovu (Zulu); iliTye (Xhosa); Ilitiye (Xhosa)
   plant_type: Shrub, Tree

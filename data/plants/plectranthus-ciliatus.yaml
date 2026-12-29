@@ -1,7 +1,7 @@
 id: P0013
 botanical_name: Plectranthus ciliatus
 confidence: Medium
-last_updated: '2026-12-24'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/310/Plant/Plectranthus-ciliatus
 - https://pza.sanbi.org/plectranthus-ciliatus
@@ -23,7 +23,7 @@ values:
   synonyms: ''
   family: Lamiaceae
   common_en: White Wild Sage
-  common_af: wimperspoorsalie; Gespikkelde Muishondblaar
+  common_af: gespikkelde muishondblaar; wimperspoorsalie
   common_other: umsuthuza (Zulu); lephele-phele (Sotho)
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen

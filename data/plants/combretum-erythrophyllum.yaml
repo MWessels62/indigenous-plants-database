@@ -1,7 +1,7 @@
 id: P0006
 botanical_name: Combretum erythrophyllum
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/28/Plant/Combretum-erythrophyllum
 - https://pza.sanbi.org/combretum-erythrophyllum
@@ -22,9 +22,10 @@ values:
   synonyms: ''
   family: Combretaceae
   common_en: river bushwillow
-  common_af: rooiblad; Riviervaderlandswilg
-  common_other: umhlalavane (Zulu); Umdubu (Zulu); umdubu (Ndebele); modibo (Northern Sotho); modubo (Sotho);
-    Modubu (Tswana); muvuvhu (Venda); umdubu (Xhosa)
+  common_af: riviervaderlandswilg; rooiblaar; rooiblad
+  common_other: umbondwe (Zulu); umdubu-wehlandze (Zulu); umhlalavane (Zulu); Umdubu (Zulu); umdubu (Ndebele);
+    modibo (Northern Sotho); miavana (Sotho); modubo (Sotho); Modubu (Tswana); mugavhi (Venda); mugwiti
+    (Venda); muvuvhu (Venda); umdubu (Xhosa)
   plant_type: Tree
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern

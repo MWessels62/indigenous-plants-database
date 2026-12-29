@@ -1,7 +1,7 @@
 id: P0118
 botanical_name: Turraea obtusifolia
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/800/Plant/Turraea-obtusifolia
 - https://pza.sanbi.org/turraea-obtusifolia
@@ -23,9 +23,10 @@ values:
   botanical_name: Turraea obtusifolia
   synonyms: ''
   family: Meliaceae
-  common_en: Small Honeysuckle Tree
+  common_en: small honeysuckle tree; lesser honeysuckle tree
   common_af: kleinkamperfoelieboom
-  common_other: uswazi (Zulu); amazulu (Zulu); phukutswa (Tswana)
+  common_other: amazulu (Zulu); ikhambi-lomsinga (Zulu); ikunzi (Zulu); ikunzi ebomvana (Zulu); inkunzi
+    (Zulu); umhlatholana (Zulu); umhlatolana (Zulu); uswazi (Zulu); phukutswa (Tswana)
   plant_type: Shrub
   leaf_habit: Semi-deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape

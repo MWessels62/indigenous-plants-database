@@ -1,7 +1,7 @@
 id: P0090
 botanical_name: Dietes bicolor
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/261/Plant/Dietes-bicolor
 - https://pza.sanbi.org/dietes-bicolor
@@ -23,8 +23,8 @@ values:
   botanical_name: Dietes bicolor
   synonyms: ''
   family: Iridaceae
-  common_en: peacock flower; Yellow Wild Iris
-  common_af: poublom
+  common_en: yellow wild iris; peacock flower
+  common_af: uintjie; poublom
   common_other: Unknown
   plant_type: Bulb, Perennial
   leaf_habit: Evergreen

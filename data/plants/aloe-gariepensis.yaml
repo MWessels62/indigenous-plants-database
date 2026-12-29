@@ -1,0 +1,187 @@
+id: P0243
+botanical_name: Aloe gariepensis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/923/Plant/Aloe-gariepensis
+- https://pza.sanbi.org/aloe-gariepensis
+- https://redlist.sanbi.org/species.php?species=2206-97
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Northern Cape (Gauteng not included); PlantZAfrica zones: Zone 3 (not Zone 4,
+  Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes partly derived from habitat wording (Succulent Karoo).
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- Red List assessment date 2019/03/12.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Aloe gariepensis
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Orange River Aloe
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent, Shrub
+  leaf_habit: Unknown
+  provinces: Northern Cape
+  biomes: Succulent Karoo, Desert
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow, Red, Green
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe gariepensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Gariep aloe, Orange River aloe'
+  - src: redlist
+    basis: stated
+    quote: Common Names Orange River Aloe (e)
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Central Richtersveld Mountain Shrubland, Western Gariep Hills Desert, Richtersberg
+      Mountain Desert'
+  - src: pza
+    basis: derived
+    quote: Populations are scattered throughout the Nama and Succulent Karoo from Keimoes westwards to
+      as far as the Gariep River mouth.
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: If you have a garden with clay soil, use some agricultural lime and bone meal to break up and
+      nourish the soil.
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1.5 m'
+  height_max:
+  - *id002
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Red, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe gariepensis produces nectar and is pollinated by sunbirds as well as winged and crawling
+      insects such as ants which are small enough to enter the flower t…
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Leaf surfaces are free from thorns but the margins are horny and armed with pungent reddish-brown
+      triangular teeth 2-3 mm long.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/923/Plant/Aloe-gariepensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

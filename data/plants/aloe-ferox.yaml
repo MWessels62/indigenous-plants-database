@@ -1,7 +1,7 @@
 id: P0071
 botanical_name: Aloe ferox
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/511/Plant/Aloe-ferox
 - https://pza.sanbi.org/aloe-ferox
@@ -23,8 +23,8 @@ values:
   botanical_name: Aloe ferox
   synonyms: ''
   family: Asphodelaceae
-  common_en: red aloe; Bitter Aloe
-  common_af: bergaalwyn; Bitteraalwyn
+  common_en: bitter aloe; red aloe
+  common_af: bitteraalwyn; bergaalwyn
   common_other: iNhlaba (Zulu); iKhala (Xhosa)
   plant_type: Succulent
   leaf_habit: Evergreen
@@ -45,7 +45,7 @@ values:
   growth_rate: Medium
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Feature, Container, Rockery
+  garden_uses: Feature, Rockery
   flower_colour: Yellow, Orange, Red
   flowering_months: May, Jun, Jul, Aug
   flowering_count: 4
@@ -163,9 +163,6 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Retaining wall blocks'
-  - src: pza
-    basis: stated
-    quote: Transplant into small pots or bags once they are about 4cm high (approximately 6 months).
   flower_colour:
   - src: pza
     basis: stated
@@ -185,9 +182,10 @@ evidence:
     basis: stated
     quote: Insects also visit the flowers which in turn brings yet more birds to your garden.
   birds:
-  - src: rh
+  - src: pza
     basis: stated
-    quote: 'Nectar plant: Many bird and insect species are attracted to the bounty offered by the flowers.'
+    quote: This aloe forms a beautiful display and attracts many bird species such as sunbirds, weavers,
+      glossy starlings and mousebirds.
   - src: rh
     basis: derived
     quote: Many bird and insect species are attracted to the bounty offered by the flowers.

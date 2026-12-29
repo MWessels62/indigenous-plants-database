@@ -1,7 +1,7 @@
 id: P0043
 botanical_name: Gazania krebsiana
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/748/Plant/Gazania-krebsiana
 - https://pza.sanbi.org/gazania-krebsiana
@@ -28,7 +28,7 @@ values:
   synonyms: ''
   family: Asteraceae
   common_en: terracotta gazania
-  common_af: rooi gazania; Botterblom
+  common_af: gousblom; botterblom; rooi gazania
   common_other: Unknown
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen

@@ -28,7 +28,7 @@ species:
   - {name: Begonia homonyma, synonyms: [], redlist: null}
   - {name: Begonia sutherlandii, synonyms: [Begonia sutherlandii sutherlandii], redlist: null}
   - {name: Bersama lucens, synonyms: [], redlist: null}
-  - {name: Berula erecta, synonyms: [], redlist: null}
+  - {name: Berula erecta, synonyms: [Berula thunbergii], redlist: null}
   - {name: Bowiea volubilis, synonyms: [], redlist: null}
   - {name: Bowkeria cymosa, synonyms: [], redlist: null}
   - {name: Buddleja glomerata, synonyms: [], redlist: null}
@@ -37,11 +37,11 @@ species:
   - {name: Bulbine natalensis, synonyms: [], redlist: null}
   - {name: Buxus macowanii, synonyms: [], redlist: null}
   - {name: Canthium ciliatum, synonyms: [], redlist: null}
-  - {name: Carissa edulis, synonyms: [], redlist: null}
+  - {name: Carissa edulis, synonyms: [Carissa spinarum], redlist: null}
   - {name: Carpobrotus muirii, synonyms: [], redlist: null}
   - {name: Catha edulis, synonyms: [], redlist: null}
   - {name: Cephalaria zeyheriana, synonyms: [], redlist: null}
-  - {name: Chaetacanthus setiger, synonyms: [], redlist: null}
+  - {name: Chaetacanthus setiger, synonyms: [Dyschoriste setigera], redlist: null}
   - {name: Chasmanthe floribunda, synonyms: [], redlist: null}
   - {name: Chionanthus foveolatus, synonyms: [], redlist: null}
   - {name: Chironia laxa, synonyms: [], redlist: null}
@@ -53,5 +53,5 @@ species:
   - {name: Chlorophytum modestum, synonyms: [], redlist: null}
   - {name: Cineraria saxifraga, synonyms: [], redlist: null}
   - {name: Clausena anisata, synonyms: [], redlist: null}
-  - {name: Clematopsis scabiosifolia, synonyms: [], redlist: null}
-  - {name: Cleretum bellidiforme, synonyms: [], redlist: null}
+  - {name: Clematopsis scabiosifolia, synonyms: [Clematis villosa], redlist: null}
+  - {name: Cleretum bellidiforme, synonyms: [Dorotheanthus bellidiformis], redlist: null}

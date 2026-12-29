@@ -21,10 +21,11 @@ values:
   botanical_name: Pittosporum viridiflorum
   synonyms: ''
   family: Pittosporaceae
-  common_en: White Cape Beech; Cheesewood
-  common_af: Witboekenhout; Kasuur
-  common_other: Umphushane (Zulu); Umfusamvu (Zulu); Kgalagangwe (Northern Sotho); Mosetlela (Sotho);
-    Nkasur (Tsonga); Mutanzwakhamelo (Venda); Mulondwane (Venda); Umgqwengqwe (Xhosa)
+  common_en: Cheesewood; White Cape Beech
+  common_af: Kasuur; Witboekenhout
+  common_other: umVusamvu (Zulu); Umkhwenkwe (Zulu); Umphushamvu (Zulu); Umphushane (Zulu); Umfusamvu
+    (Zulu); Kgalagangwe (Northern Sotho); Mosetlela (Sotho); Mpustinya-poqo (Tsonga); Nkasur (Tsonga);
+    Mulondwane (Venda); Mutanzwakhamelo (Venda); Umgqwengqwe (Xhosa)
   plant_type: Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western

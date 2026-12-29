@@ -19,9 +19,9 @@ species:
   - {name: Searsia pentherii, synonyms: [], redlist: null}
   - {name: Seemanaralia gerrardii, synonyms: [], redlist: null}
   - {name: Selago glomerata, synonyms: [], redlist: null}
-  - {name: Senecio barbetonicus, synonyms: [], redlist: null}
+  - {name: Senecio barbertonicus, synonyms: [Senecio barbetonicus], redlist: null}
   - {name: Senecio rhomboideus, synonyms: [], redlist: null}
-  - {name: Senecio serpens, synonyms: [], redlist: null}
+  - {name: Senecio serpens, synonyms: [Curio repens], redlist: null}
   - {name: Senecio speciosus, synonyms: [], redlist: null}
   - {name: Senecio vitalis, synonyms: [], redlist: null}
   - {name: Senegalia ataxacantha, synonyms: [Acacia ataxacantha], redlist: null}
@@ -30,7 +30,7 @@ species:
   - {name: Senegalia nigrescens, synonyms: [Acacia nigrescens], redlist: null}
   - {name: Senegalia polyacantha, synonyms: [Acacia polyacantha], redlist: null}
   - {name: Silene bellidioides, synonyms: [], redlist: null}
-  - {name: Sparmannia africana, synonyms: [], redlist: null}
+  - {name: Sparrmannia africana, synonyms: [Sparmannia africana], redlist: null}
   - {name: Sporobolus stapfianus, synonyms: [], redlist: null}
   - {name: Stapelia leendertziae, synonyms: [], redlist: null}
   - {name: Steganotaenia araliacea, synonyms: [], redlist: null}
@@ -38,7 +38,7 @@ species:
   - {name: Strelitzia juncea, synonyms: [], redlist: null}
   - {name: Syncolostemon densiflorus, synonyms: [], redlist: null}
   - {name: Syzygium cordatum, synonyms: [], redlist: null}
-  - {name: Talbotia elegans, synonyms: [], redlist: null}
+  - {name: Talbotia elegans, synonyms: [Xerophyta elegans], redlist: null}
   - {name: Thorncroftia succulenta, synonyms: [], redlist: null}
   - {name: Thunbergia atriplicifolia, synonyms: [], redlist: null}
   - {name: Thunbergia natalensis, synonyms: [], redlist: null}

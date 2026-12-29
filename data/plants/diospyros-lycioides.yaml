@@ -1,7 +1,7 @@
 id: P0034
 botanical_name: Diospyros lycioides
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/139/Plant/Diospyros-lycioides
 - https://pza.sanbi.org/diospyros-lycioides
@@ -31,7 +31,7 @@ values:
   botanical_name: Diospyros lycioides
   synonyms: ''
   family: Ebenaceae
-  common_en: monkey plum; Bluebush; star-apple
+  common_en: bluebush; star-apple; monkey plum
   common_af: bloubos; Karoobloubos
   common_other: Umbulwa (Zulu); Mtloumana (Northern Sotho); Umcafudane (Siswati); Monkga-nku (Sotho);
     Lethanyu (Tswana); Muthala (Venda); Lethanyu (Venda); Umbhongisa (Xhosa)

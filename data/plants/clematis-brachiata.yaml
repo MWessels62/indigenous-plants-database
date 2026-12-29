@@ -1,7 +1,7 @@
 id: P0081
 botanical_name: Clematis brachiata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/430/Plant/Clematis-brachiata
 - https://pza.sanbi.org/clematis-brachiata
@@ -23,7 +23,7 @@ values:
   synonyms: ''
   family: Ranunculaceae
   common_en: Traveller's Joy
-  common_af: lemoenbloeisels; Klimop
+  common_af: klimop; lemoenbloeisels
   common_other: umdlonzo (Zulu); Inhlabanhlanzi (Zulu); Litinyo-lemamba (Siswati); morara (Sotho); mogau
     (Tswana); Morarana-oa-mafehlo (Tswana); ityolo (Xhosa)
   plant_type: Climber

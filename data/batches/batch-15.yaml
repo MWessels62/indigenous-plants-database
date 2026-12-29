@@ -13,8 +13,8 @@ species:
   - {name: Rauvolfia caffra, synonyms: [], redlist: null}
   - {name: Rothmannia globosa, synonyms: [], redlist: null}
   - {name: Ruspolia hypocrateriformis, synonyms: [], redlist: null}
-  - {name: Sansevieria hyacinthoides, synonyms: [], redlist: null}
-  - {name: Sansevieria pearsonii, synonyms: [], redlist: null}
+  - {name: Sansevieria hyacinthoides, synonyms: [Dracaena hyacinthoides], redlist: null}
+  - {name: Sansevieria pearsonii, synonyms: [Dracaena pearsonii], redlist: null}
   - {name: Schrebera alata, synonyms: [], redlist: null}
   - {name: Sclerochiton apiculatus, synonyms: [], redlist: null}
   - {name: Sclerochiton kirkii, synonyms: [], redlist: null}
@@ -36,7 +36,7 @@ species:
   - {name: Syzygium pondoense, synonyms: [], redlist: null}
   - {name: Tabernaemontana elegans, synonyms: [], redlist: null}
   - {name: Teclea gerrardii, synonyms: [], redlist: null}
-  - {name: Teclea natalensis, synonyms: [], redlist: null}
+  - {name: Teclea natalensis, synonyms: [Vepris natalensis], redlist: null}
   - {name: Terminalia phanerophlebia, synonyms: [], redlist: null}
   - {name: Terminalia sericea, synonyms: [], redlist: null}
   - {name: Thespesia acutiloba, synonyms: [], redlist: null}
@@ -46,7 +46,7 @@ species:
   - {name: Trichilia dregeana, synonyms: [], redlist: null}
   - {name: Turraea floribunda, synonyms: [], redlist: null}
   - {name: Vallisneria spiralis, synonyms: [], redlist: null}
-  - {name: Volkameria glabra, synonyms: [], redlist: null}
+  - {name: Volkameria glabra, synonyms: [Clerodendrum glabrum], redlist: null}
   - {name: Warburgia salutaris, synonyms: [], redlist: null}
   - {name: Wrightia natalensis, synonyms: [], redlist: null}
   - {name: Xylotheca kraussiana, synonyms: [], redlist: null}

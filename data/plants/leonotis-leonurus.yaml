@@ -32,9 +32,10 @@ values:
   botanical_name: Leonotis leonurus
   synonyms: ''
   family: Lamiaceae
-  common_en: leonotis; Wild Dagga
-  common_af: duiwelstabak; Wildedagga
-  common_other: utshwala-bezinyoni (Zulu); umcwili (Zulu); umunyamunya (Xhosa)
+  common_en: wild dagga; lion's ear; leonotis
+  common_af: wildedagga; duiwelstabak
+  common_other: umfincafincane (Zulu); umcwili (Zulu); imunyane (Zulu); utshwala-bezinyoni (Zulu); imvovo
+    (Xhosa); utywala-bengcungcu (Xhosa); umfincafincane (Xhosa); umunyamunya (Xhosa)
   plant_type: Shrub, Perennial
   leaf_habit: Evergreen
   provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
@@ -60,7 +61,7 @@ values:
   flowering_count: 5
   pollinators: Y
   butterfly_host: Y
-  butterfly_species: Bush Bronze butterfly (Cacyreus lingeus)
+  butterfly_species: Bush Bronze (Cacyreus lingeus)
   birds: Nectar, Insects
   pet_toxicity: Unknown
   thorns: N

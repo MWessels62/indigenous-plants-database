@@ -1,7 +1,7 @@
 id: P0078
 botanical_name: Calodendrum capense
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/671/Plant/Calodendrum-capense
 - https://pza.sanbi.org/calodendrum-capense
@@ -20,10 +20,10 @@ values:
   botanical_name: Calodendrum capense
   synonyms: ''
   family: Rutaceae
-  common_en: wild chestnut; Cape Chestnut
-  common_af: Kaapsekastaiing
-  common_other: umemezi omhlophe (Zulu); umbhaba (Zulu); mookêlêla (Northern Sotho); muvhaha (Venda);
-    umsitshana (Xhosa); umbhaba (Xhosa)
+  common_en: Cape chestnut; wild chestnut
+  common_af: wildekastaiing; Kaapsekastaiing
+  common_other: umbhaba (Zulu); umemezi omhlophe (Zulu); molalakgwedi (Northern Sotho); mookêlêla (Northern
+    Sotho); muvhaha (Venda); umbaba (Xhosa); umsitshana (Xhosa); umbhaba (Xhosa)
   plant_type: Tree
   leaf_habit: Semi-deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape

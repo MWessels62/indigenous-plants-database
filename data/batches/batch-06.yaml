@@ -1,4 +1,4 @@
-# Batch 6: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 6: 50 species. Approved by the owner and fetched 2026-12-29.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
@@ -9,9 +9,9 @@ species:
   - {name: Acokanthera rotundata, synonyms: [], redlist: null}
   - {name: Aeollanthus parvifolius, synonyms: [], redlist: null}
   - {name: Afrocanthium gilfillanii, synonyms: [], redlist: null}
-  - {name: Afrocanthium inerme, synonyms: [], redlist: null}
+  - {name: Afrocanthium inerme, synonyms: [Canthium inerme], redlist: null}
   - {name: Afrocanthium mundianum, synonyms: [], redlist: null}
-  - {name: Afrocarpus elongatus, synonyms: [], redlist: null}
+  - {name: Afrocarpus elongatus, synonyms: [Podocarpus elongatus], redlist: null}
   - {name: Agapanthus caulescens, synonyms: [], redlist: null}
   - {name: Agathosma ovata, synonyms: [], redlist: null}
   - {name: Albuca nelsonii, synonyms: [], redlist: null}
@@ -50,8 +50,8 @@ species:
   - {name: Andropogon appendiculatus, synonyms: [], redlist: null}
   - {name: Andropogon huillensis, synonyms: [], redlist: null}
   - {name: Andropogon schirensis, synonyms: [], redlist: null}
-  - {name: Anthericum saundersiae, synonyms: [], redlist: null}
+  - {name: Anthericum saundersiae, synonyms: [Chlorophytum saundersiae], redlist: null}
   - {name: Aponogeton distachyos, synonyms: [], redlist: null}
-  - {name: Aptenia cordifolia, synonyms: [], redlist: null}
+  - {name: Aptenia cordifolia, synonyms: [Mesembryanthemum cordifolium], redlist: null}
   - {name: Arctotheca calendula, synonyms: [], redlist: null}
-  - {name: Arctotis arctoides, synonyms: [], redlist: null}
+  - {name: Arctotis arctotoides, synonyms: [Arctotis arctoides], redlist: null}

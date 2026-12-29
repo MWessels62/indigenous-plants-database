@@ -1,0 +1,171 @@
+id: P0246
+botanical_name: Aloe maculata
+confidence: Low
+last_updated: '2026-12-29'
+source_urls:
+- https://pza.sanbi.org/aloe-maculata
+- https://redlist.sanbi.org/species.php?species=2206-154
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2018/10/03.
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Aloe maculata
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: soap aloe
+  common_af: bontaalwyn
+  common_other: lekhala (Sotho)
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe maculata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: soap aloe (Eng.); bontaalwyn (Afr.); lekhala (S. Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Basotho Montane Shrubland, KwaZulu-Natal Hinterland Thornveld, Pondoland-Ugu
+      Sandstone Coastal Sourveld, Moist Coast Hinterland Grassland, Eastern Ruens Shale Renosterveld,
+      Northern Zululand Mistbelt Grassland, Eastern Free State Sandy Grassland, Eastern Free State Clay
+      Grassland, Paulpietersburg Moist Grassland, Wakkerstroom Montane Grassland, Lesotho Highland Basalt
+      Grassland, South Eastern Coastal Thornveld, Drakensberg Foothill Moist Grassland, Albany Mesic Thicket,
+      Northern Drakensberg Highland Grassland, Canca Limestone Fynbos, Garden Route Granite Fynbos, KwaZulu-Natal
+      Coastal Belt Thornveld, KwaZulu-Natal Coastal Belt Grassland, Nanaga Savanna Thicket, Hartenbos
+      Dune Thicket, Grahamstown Grassland Thicket, Escarpment Mesic Thicket, Southern Drakensberg Highland
+      Grassland, KwaZulu-Natal Highland Thornveld, Zululand Lowveld, Amathole Montane Grassland, Southern
+      KwaZulu-Natal Moist Grassland, Midlands Mistbelt Grassland, Mooi River Highland Grassland, Thukela
+      Thornveld, Northern Zululand Sourveld, Eastern Valley Bushveld, Northern KwaZulu-Natal Moist Grassland,
+      East Griqualand Grassland, Mthatha Moist Grassland, Bhisho Thornveld, Tsomo Grassland, Dry Coast
+      Hinterland Grassland, KwaZulu-Natal Sandstone Sourveld, Hamburg Dune Thicket, Thukela Valley Bushveld,
+      Albany Valley Thicket, Subtropical Dune Thicket, Subtropical Alluvial Vegetation, Buffels Valley
+      Thicket, Sundays Mesic Thicket, Doubledrift Karroid Thicket, Fish Arid Thicket, Peninsula Granite
+      Fynbos, Fish Valley Thicket, Goukamma Dune Thicket, Gamka Valley Thicket, Cape Lowland Alluvial
+      Vegetation, Cape Flats Dune Strandveld, Mabela Sandy Grassland, KaNgwane Montane Grassland, Tarkastad
+      Montane Shrubland, Bedford Dry Grassland, Amersfoort Highveld Clay Grassland, Karoo Escarpment Grassland,
+      uKhahlamba Basalt Grassland, Agulhas Sand Fynbos, Groot Brak Dune Strandveld, Transkei Coastal Belt,
+      Humansdorp Shale Renosterveld, Mossel Bay Shale Renosterveld, Income Sandy Grassland, Agulhas Limestone
+      Fynbos, Garden Route Shale Fynbos, Albertinia Sand Fynbos, Southern Cape Dune Fynbos, Knysna Sand
+      Fynbos, Low Escarpment Moist Grassland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Its wide distribution range indicates that it can tolerate a variety of soil types and moisture
+      regimes.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The slow-growing soap aloe provides an excellent focal point for a rockery garden and should
+      be planted in well drained soil mixed with compost.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The slow-growing soap aloe provides an excellent focal point for a rockery garden and should
+      be planted in well drained soil mixed with compost.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Winter'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The bright red and yellow to orange flowers of aloes are a rich source of nectar and attract
+      sunbirds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

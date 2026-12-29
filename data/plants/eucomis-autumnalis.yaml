@@ -1,7 +1,7 @@
 id: P0011
 botanical_name: Eucomis autumnalis
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/350/Plant/Eucomis-autumnalis
 - https://pza.sanbi.org/eucomis-autumnalis
@@ -18,9 +18,10 @@ values:
   botanical_name: Eucomis autumnalis
   synonyms: ''
   family: Hyacinthaceae
-  common_en: pineapple lily
-  common_af: krulkoppie; Wildepynappel
-  common_other: umakhandakantsele (Zulu); isithithibala esimathunzi (Xhosa)
+  common_en: pineapple flower; pineapple lily
+  common_af: wildepynappel; krulkoppie
+  common_other: umathunga (Zulu); ukhokho (Zulu); umakhandakantsele (Zulu); ubuhlungu becanti (Xhosa);
+    isithithibala esimathunzi (Xhosa)
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern

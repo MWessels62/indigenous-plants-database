@@ -21,7 +21,7 @@ values:
   family: Poaceae
   common_en: foxtail buffalo grass; Blue Buffalo Grass
   common_af: bloubuffelgras
-  common_other: Unknown
+  common_other: Se-be-kxare-ya-weso (Zulu); Modula-tjava (Sotho)
   plant_type: Grass, Perennial
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -74,9 +74,19 @@ evidence:
     src: rh
     basis: stated
     quote: 'Common Names block: Bloubuffelgras; Blue Buffalo Grass'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: Common Names African Foxtail (e), African Foxtail Grass (e), Blou Buffelsgras (a), Bloubuffelsgras
+      (a), Blue Buffalo Grass (e), Breeblaargras (a), Breëblaargra…
   common_af:
   - *id001
   - *id002
+  - *id003
+  common_other:
+  - *id001
+  - *id002
+  - *id003
   plant_type:
   - src: rh
     basis: mapped
@@ -89,13 +99,13 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id003
+  - &id004
     src: redlist
     basis: stated
     quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
       Northern Cape, North West, Western Cape'
   highveld_native:
-  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -131,17 +141,17 @@ evidence:
     basis: stated
     quote: It grows in all types of soil, but mostly in sandy soil and other well-drained soil types.
   height_min:
-  - &id004
+  - &id005
     src: rh
     basis: stated
     quote: Size up to 1m
-  - &id005
+  - &id006
     src: pza
     basis: stated
     quote: A tufted perennial grass, 60-100 cm high.
   height_max:
-  - *id004
   - *id005
+  - *id006
   shape:
   - src: rh
     basis: derived

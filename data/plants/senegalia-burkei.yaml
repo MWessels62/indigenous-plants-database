@@ -21,8 +21,9 @@ values:
   family: Fabaceae
   common_en: black monkey-thorn
   common_af: swartapiesdoring
-  common_other: umbabampala (Zulu); Umkhaya (Zulu); mongangatau (Northern Sotho); umkhaya (Siswati); mokoba
-    (Tswana); Mokgwa (Tswana); munanga (Venda)
+  common_other: umkhaya wehlalahlathi (Zulu); umbabampala (Zulu); Umkhaya (Zulu); mokwaripa (Northern
+    Sotho); mongangatau (Northern Sotho); umkhaya (Siswati); mokgwa (Tswana); mokoba (Tswana); munanga
+    (Venda)
   plant_type: Tree
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West
@@ -42,7 +43,7 @@ values:
   growth_rate: Slow
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Feature, Container
+  garden_uses: Feature
   flower_colour: White, Cream, Pink
   flowering_months: Jan, Oct, Nov, Dec
   flowering_count: 4
@@ -164,10 +165,6 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Specimen'
-  - src: pza
-    basis: stated
-    quote: Transplant when they reach two-leaf stage into a nursery black bag or pot and take care not
-      to damage the taproot.
   flower_colour:
   - src: pza
     basis: stated

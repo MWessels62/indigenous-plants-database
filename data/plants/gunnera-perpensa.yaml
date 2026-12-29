@@ -19,10 +19,11 @@ values:
   botanical_name: Gunnera perpensa
   synonyms: ''
   family: Gunneraceae
-  common_en: wild rhubarb; River Pumpkin
-  common_af: wilde ramenas; Rivierpampoen
-  common_other: ugobho (Zulu); uqobho (Siswati); qobo (Sotho); shambola-vhadzimu (Venda); ramgola-vhadzimu
-    (Venda); ighobo (Xhosa); iphuzi (Xhosa)
+  common_en: river pumpkin; wild rhubarb
+  common_af: rivierpampoen; wilde ramenas
+  common_other: ugobhe (Zulu); ugobho (Zulu); uqobho (Siswati); qobo (Sotho); rambola-vhadzimu (Venda);
+    shambola-vhadzimu (Venda); ramgola-vhadzimu (Venda); iphuzi lomlambo (Xhosa); ighobo (Xhosa); iphuzi
+    (Xhosa)
   plant_type: Perennial
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western

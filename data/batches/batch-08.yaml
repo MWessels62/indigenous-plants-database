@@ -13,7 +13,7 @@ species:
   - {name: Cotyledon velutina, synonyms: [], redlist: null}
   - {name: Crassula capitella, synonyms: [], redlist: null}
   - {name: Crassula expansa, synonyms: [], redlist: null}
-  - {name: Crassula falcata, synonyms: [], redlist: null}
+  - {name: Crassula falcata, synonyms: [Crassula perfoliata], redlist: null}
   - {name: Crassula lanuginosa, synonyms: [], redlist: null}
   - {name: Crassula pellucida, synonyms: [Crassula pellucida marginalis], redlist: null}
   - {name: Crassula spathulata, synonyms: [], redlist: null}
@@ -24,7 +24,7 @@ species:
   - {name: Crinum graminicola, synonyms: [], redlist: null}
   - {name: Crinum moorei, synonyms: [], redlist: null}
   - {name: Cunonia capensis, synonyms: [], redlist: null}
-  - {name: Curio rowleyanus, synonyms: [], redlist: null}
+  - {name: Curio rowleyanus, synonyms: [Senecio rowleyanus], redlist: null}
   - {name: Curtisia dentata, synonyms: [], redlist: null}
   - {name: Cyperus albostriatus, synonyms: [], redlist: null}
   - {name: Cyperus alternifolius, synonyms: [], redlist: null}

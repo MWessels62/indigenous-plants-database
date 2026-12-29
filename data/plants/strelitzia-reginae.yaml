@@ -1,7 +1,7 @@
 id: P0117
 botanical_name: Strelitzia reginae
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/197/Plant/Strelitzia-reginae
 - https://pza.sanbi.org/strelitzia-reginae
@@ -18,7 +18,7 @@ values:
   botanical_name: Strelitzia reginae
   synonyms: ''
   family: Strelitziaceae
-  common_en: orange strelitzia; Crane Flower
+  common_en: crane flower; bird of paradise; orange strelitzia
   common_af: kraanvoëlblom
   common_other: isigude (Nguni)
   plant_type: Shrub, Perennial

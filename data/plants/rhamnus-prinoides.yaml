@@ -23,10 +23,10 @@ values:
   botanical_name: Rhamnus prinoides
   synonyms: ''
   family: Rhamnaceae
-  common_en: Glossy-leaf; African Dogwood; Camdeboo Stinkwood
-  common_af: Camdeboostinkhout; Blinkblaar
-  common_other: umHlinye (Zulu); umGilindi (Zulu); uNyenye (Zulu); liNyenye (Siswati); Mofifi (Sotho);
-    Umlindi (Xhosa); umGlindi (Xhosa)
+  common_en: African Dogwood; Camdeboo Stinkwood; Glossy-leaf
+  common_af: Blinkblaar; Camdeboostinkhout
+  common_other: umGilindi (Zulu); uNyenye (Zulu); umHlinye (Zulu); liNyenye (Siswati); Mofifi (Sotho);
+    umGlindi (Xhosa); Umlindi (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western

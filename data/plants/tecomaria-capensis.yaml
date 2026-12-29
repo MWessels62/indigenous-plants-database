@@ -1,7 +1,7 @@
 id: P0017
 botanical_name: Tecomaria capensis
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/200/Plant/Tecomaria-capensis
 - https://pza.sanbi.org/tecomaria-capensis
@@ -31,10 +31,10 @@ values:
   botanical_name: Tecomaria capensis
   synonyms: Tecoma capensis
   family: Bignoniaceae
-  common_en: tecomaria; Cape-honeysuckle
-  common_af: trompetters; Kaapse kanferfoelie
-  common_other: imunyane (Zulu); lungana (Zulu); incwincwi (Zulu); uchacha (Zulu); udodo (Zulu); ugcangca
-    (Zulu); malangula (Siswati); molaka (Sotho); mpashile (Venda); icakatha (Xhosa); umsilingi (Xhosa)
+  common_en: Cape honeysuckle; tecomaria
+  common_af: Kaapse kanferfoelie; trompetters
+  common_other: lungana (Zulu); incwincwi (Zulu); uchacha (Zulu); udodo (Zulu); ugcangca (Zulu); imunyane
+    (Zulu); malangula (Siswati); molaka (Sotho); mpashile (Venda); umsilingi (Xhosa); icakatha (Xhosa)
   plant_type: Shrub
   leaf_habit: Evergreen
   provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape

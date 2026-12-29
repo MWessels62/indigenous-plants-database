@@ -23,8 +23,8 @@ values:
   botanical_name: Lessertia frutescens
   synonyms: Sutherlandia frutescens
   family: Fabaceae
-  common_en: balloon pea; sutherlandia; cancer bush
-  common_af: hoenderbelletjie; Kankerbos; blaasbossie; blaas-ertjie; eendjies; gansiekeurtjie; klappers
+  common_en: sutherlandia; cancer bush; balloon pea
+  common_af: kankerbos; blaasbossie; blaas-ertjie; eendjies; gansiekeurtjie; klappers; hoenderbelletjie
   common_other: umnwele (Zulu); umnwele (Xhosa)
   plant_type: Shrub
   leaf_habit: Evergreen
@@ -52,7 +52,7 @@ values:
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
-  birds: Insects
+  birds: Nectar, Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
@@ -192,6 +192,9 @@ evidence:
     basis: stated
     quote: They attract Sunbirds and insects to the garden.
   birds:
+  - src: rh
+    basis: stated
+    quote: They attract Sunbirds and insects to the garden.
   - src: rh
     basis: derived
     quote: They attract Sunbirds and insects to the garden.

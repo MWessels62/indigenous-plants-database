@@ -23,9 +23,11 @@ values:
   botanical_name: Peltophorum africanum
   synonyms: ''
   family: Fabaceae
-  common_en: African Wattle
-  common_af: Wildewattel; Huilboom
-  common_other: Umthobo (Zulu); Umsehle (Zulu); Motlêpê (Northern Sotho); Ndzedze (Tsonga); Mosêtlha (Tswana);
+  common_en: Weeping Wattle; African Black Wattle; African Blackwood; African Wattle
+  common_af: Boerboon; Boerboontjie; Dopperkehatenhout; Dopperkiaat; Kajatenhout; Rooikiaat; Witkiaat;
+    Huilboerboom; Huilboom; Huilwattel; Wildewattel
+  common_other: Isikhabamkhombe (Zulu); Umsehle (Zulu); Umthobo (Zulu); Mosehla (Northern Sotho); Mosêhla
+    (Northern Sotho); Mosese (Northern Sotho); Motlêpê (Northern Sotho); Ndzedze (Tsonga); Mosêtlha (Tswana);
     Musese (Venda)
   plant_type: Tree
   leaf_habit: Deciduous

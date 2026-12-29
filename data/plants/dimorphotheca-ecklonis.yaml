@@ -1,7 +1,7 @@
 id: P0091
 botanical_name: Dimorphotheca ecklonis
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/733/Plant/Osteospermum-ecklonis
 - https://pza.sanbi.org/dimorphotheca-ecklonis
@@ -27,8 +27,9 @@ values:
   botanical_name: Dimorphotheca ecklonis
   synonyms: Osteospermum ecklonis
   family: Asteraceae
-  common_en: blue-and-white daisy bush; Van Staden’s River Daisy
-  common_af: Sondagsrivier madeliefie; Jakkalsbos
+  common_en: Cape marguerite; Van Staden's River daisy; Sundays River daisy; white daisy bush; blue-and-white
+    daisy bush
+  common_af: Kaapse magriet; jakkalsbos; Vanstadensrivier madeliefie; Sondagsrivier madeliefie
   common_other: Unknown
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen

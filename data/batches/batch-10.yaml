@@ -5,8 +5,8 @@
 # time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
 batch: batch-10
 species:
-  - {name: Impatiens hochstetterii, synonyms: [], redlist: null}
-  - {name: Jamesbritteania aurantiaca, synonyms: [], redlist: null}
+  - {name: Impatiens hochstetteri, synonyms: [Impatiens hochstetterii], redlist: null}
+  - {name: Jamesbrittenia aurantiaca, synonyms: [Jamesbritteania aurantiaca], redlist: null}
   - {name: Jamesbrittenia grandiflora, synonyms: [], redlist: null}
   - {name: Jasminum stenolobum, synonyms: [], redlist: null}
   - {name: Juncus effusus, synonyms: [], redlist: null}
@@ -29,8 +29,8 @@ species:
   - {name: Lampranthus spectabilis, synonyms: [], redlist: null}
   - {name: Lantana mearnsii, synonyms: [], redlist: null}
   - {name: Lantana rugosa, synonyms: [], redlist: null}
-  - {name: Lapeirousia sandersonii, synonyms: [], redlist: null}
-  - {name: Lasiosiphon triplinervis, synonyms: [], redlist: null}
+  - {name: Lapeirousia sandersonii, synonyms: [Afrosolen sandersonii], redlist: null}
+  - {name: Lasiosiphon triplinervis, synonyms: [Gnidia triplinervis], redlist: null}
   - {name: Lauridia tetragona, synonyms: [], redlist: null}
   - {name: Ledebouria ovalifolia, synonyms: [], redlist: null}
   - {name: Ledebouria petiolata, synonyms: [], redlist: null}
@@ -38,20 +38,20 @@ species:
   - {name: Lobelia anceps, synonyms: [], redlist: null}
   - {name: Lydenburgia abbottii, synonyms: [], redlist: null}
   - {name: Macledium zeyheri, synonyms: [], redlist: null}
-  - {name: Malephora purpureo crocea, synonyms: [], redlist: null}
+  - {name: Malephora purpureo-crocea, synonyms: [Malephora purpureo crocea], redlist: null}
   - {name: Maytenus undata, synonyms: [], redlist: null}
   - {name: Melianthus comosus, synonyms: [], redlist: null}
   - {name: Melianthus dregeanus, synonyms: [], redlist: null}
   - {name: Mentha longifolia, synonyms: [], redlist: null}
   - {name: Merxmuellera macowanii, synonyms: [], redlist: null}
   - {name: Metalasia muricata, synonyms: [], redlist: null}
-  - {name: Miscanthus capensis, synonyms: [], redlist: null}
+  - {name: Miscanthus capensis, synonyms: [Miscanthus ecklonii], redlist: null}
   - {name: Monopsis unidentata, synonyms: [], redlist: null}
   - {name: Moraea cookii, synonyms: [], redlist: null}
   - {name: Nerine laticoma, synonyms: [], redlist: null}
   - {name: Nerine platypetala, synonyms: [], redlist: null}
   - {name: Nuxia congesta, synonyms: [], redlist: null}
   - {name: Ochna natalitia, synonyms: [], redlist: null}
-  - {name: Ocimum obovatum, synonyms: [], redlist: null}
+  - {name: Ocimum obovatum, synonyms: [Becium obovatum], redlist: null}
   - {name: Ornithogalum conicum, synonyms: [], redlist: null}
   - {name: Ornithogalum juncifolium, synonyms: [], redlist: null}

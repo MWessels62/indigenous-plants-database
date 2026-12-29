@@ -1,7 +1,7 @@
 id: P0057
 botanical_name: Pelargonium sidoides
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/460/Plant/Pelargonium-sidoides
 - https://pza.sanbi.org/pelargonium-sidoides
@@ -16,8 +16,8 @@ values:
   synonyms: ''
   family: Geraniaceae
   common_en: black pelargonium
-  common_af: rabassam; Kalwerbossie
-  common_other: umckaloabo (German Remedy); khoara-e-nyenyane (Sotho); iyeza lesikhali (Xhosa); Ikubalo
+  common_af: kalwerbossie; rabassam
+  common_other: umckaloabo (German Remedy); khoara-e-nyenyane (Sotho); ikubalo (Xhosa); iyeza lesikhali
     (Xhosa)
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen

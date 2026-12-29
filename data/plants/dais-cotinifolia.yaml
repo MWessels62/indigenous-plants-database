@@ -1,7 +1,7 @@
 id: P0032
 botanical_name: Dais cotinifolia
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/40/Plant/Dais-cotinifolia
 - https://pza.sanbi.org/dais-cotinifolia
@@ -29,8 +29,8 @@ values:
   botanical_name: Dais cotinifolia
   synonyms: ''
   family: Thymelaeaceae
-  common_en: pincushion tree; Pompon Tree
-  common_af: basboom; Kannabas
+  common_en: pompon tree; pincushion tree
+  common_af: kannabas; speldekussing; basboom
   common_other: intozwane-emnyama (Zulu); Intozane-Emnyama (Zulu); intozani (Xhosa)
   plant_type: Tree, Shrub
   leaf_habit: Deciduous

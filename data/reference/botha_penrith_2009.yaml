@@ -21,10 +21,15 @@ genera:
     reviewed: false
     first_mention: Araceae • Alocasia and Colocasia spp.
   Amaryllis:
-    reviewed: false
-    first_mention: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus,
-      jonquil, daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can
-      cause mild to severe gastrointestinal signs
+    reviewed: true
+    value: Toxic
+    quote: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil,
+      daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can cause mild
+      to severe gastrointestinal signs depending on the amount ingested
+    severity_quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal
+      pain, hyperglycaemia and dehydration may be present, and the affected animal may not recover
+    reviewer_note: Genus named in a list of garden lilies; no species given. Same passage and reading
+      as crinum, so Toxic under Q04 (a).
   Beta:
     reviewed: false
     first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
@@ -47,9 +52,9 @@ genera:
       miniatine, hippeastrine) in the leaves, stems and bulbs
     severity_quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal
       pain, hyperglycaemia and dehydration may be present, and the affected animal may not recover
-    reviewer_note: Named to species. Same alkaloid group and passage as crinum, whose severe cases may not
-      recover, so Toxic under Q04 (a). The paper adds that it 'rarely causes poisoning'; left out of
-      Notes at the owner's request (Q05).
+    reviewer_note: Named to species. Same alkaloid group and passage as crinum, whose severe cases may
+      not recover, so Toxic under Q04 (a). The paper adds that it 'rarely causes poisoning'; left out
+      of Notes at the owner's request (Q05).
   Colocasia:
     reviewed: false
     first_mention: Araceae • Alocasia and Colocasia spp.
@@ -66,8 +71,8 @@ genera:
     quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
     severity_quote: Toxicity is generally high, with small amounts of plants ingested being able to induce
       severe illness.
-    reviewer_note: Named to genus. The same passage says death may be almost immediate, or occur up to 2 days
-      after the onset of clinical signs, so Toxic under Q04 (a).
+    reviewer_note: Named to genus. The same passage says death may be almost immediate, or occur up to
+      2 days after the onset of clinical signs, so Toxic under Q04 (a).
   Crinum:
     reviewed: true
     value: Toxic
@@ -107,14 +112,18 @@ genera:
       to large tree with pinnate leaves, dense spikes of cream or yellowish flowers, and flat brown seed
       pods; it is described as poisonous55.
   Euphorbia:
-    reviewed: false
-    first_mention: The list includes Melia azedarach (syringa), Brunfelsia spp. (yesterday, today and
-      tomorrow), Datura stramonium (jimsonweed, stinkblaar), a wide variety of lilies and lily-like plants,
-      cycads, plants that contain soluble oxalates,
+    reviewed: true
+    value: Mildly toxic
+    quote: The toxic principles in the latex of euphorbias are diterpenoid esters that cause increased
+      salivation, vomiting, and rarely diarrhoea
+    reviewer_note: Named to genus ('euphorbias'). Irritant latex; no deaths or severe poisoning in dogs
+      or cats described, so Mildly toxic under Q03 (b).
   Ficus:
-    reviewed: false
-    first_mention: 'In the Italian survey house plants were the main causes 0038-2809 Tydskr.S.Afr.vet.Ver.
-      (2009) 80(2): 63–74 of phytotoxicity, with Euphorbia pulcherrima and Ficus spp. predominating.'
+    reviewed: true
+    value: Mildly toxic
+    quote: phytotoxicity, with Euphorbia pulcherrima
+      and Ficus spp. predominating.
+    reviewer_note: Named to genus only, as one of the two main causes of plant poisoning in an Italian survey, with no signs described, so Mildly toxic under Q03 (b).
   Hedera:
     reviewed: false
     first_mention: • Hedera spp.
@@ -137,8 +146,8 @@ genera:
     quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
     severity_quote: Toxicity is generally high, with small amounts of plants ingested being able to induce
       severe illness.
-    reviewer_note: Named to genus. The same passage says death may be almost immediate, or occur up to 2 days
-      after the onset of clinical signs, so Toxic under Q04 (a).
+    reviewer_note: Named to genus. The same passage says death may be almost immediate, or occur up to
+      2 days after the onset of clinical signs, so Toxic under Q04 (a).
   Laburnum:
     reviewed: false
     first_mention: • Laburnum spp Laburnum, golden rain Laburnums are ornamental shrubs that grow to a
@@ -182,13 +191,21 @@ genera:
       Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
       Opuntia spp. (prickly pear, turksvy).
   Ornithogalum:
-    reviewed: false
-    first_mention: Gastrointestinal tract Bulbs and bulb-like plants • Ornithogalum spp.
+    reviewed: true
+    value: Toxic
+    quote: There are a number of species that have been identified as toxic, with O. thyrsoides (Fig.
+      5) and O. saundersiae particularly incriminated
+    severity_quote: 0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal to dogs within 4 days
+    reviewer_note: Named to genus. The deaths were experimental; the paper says natural cases in dogs
+      are lacking. Toxic under Q04 (a).
   Oxalis:
-    reviewed: false
-    first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
-      Oxalis spp., Parthenocissus quinquefolia (Virginia creeper) (Fig. 12), Rheum spp. (rhubarb) and
-      Opuntia spp. (prickly pear, turksvy).
+    reviewed: true
+    value: Toxic
+    quote: Numerous plants contain soluble oxalates, including common garden plants and vegetables eg.
+    severity_quote: Clinical manifestations include muscle fasciculations, tetany, convulsions, cardiac
+      arrhythmia and nephrosis
+    reviewer_note: '''Oxalis spp.'' is in the list that follows. Severe signs described, so Toxic under
+      Q04 (a); the paper says it is ''relatively rare in dogs and cats''.'
   Parthenocissus:
     reviewed: false
     first_mention: Mesembryanthemaceae (mesems, vygies), Beta vulgaris (beetroot), Spinacia oleracea (spinach),
