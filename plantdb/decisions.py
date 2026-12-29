@@ -579,6 +579,21 @@ DECISIONS: list[Decision] = [
              "Frost, Water needs, Invasive roots, Thorns, Sizes, Shape / form, "
              "Butterfly host, Birds, Biomes, Common names", "Claude – proposed",
              "In use – not reviewed", "2026-12-29"),
+    Decision("W22", "Field rules",
+             "Flowering months still come from Random Harvest's calendar first "
+             "(W09). New: if a page's text gives months outside the calendar, "
+             "Notes says so. With no calendar, months stated in the text are "
+             "used before months worked out from seasons. If the nursery's "
+             "text and calendar share no month and nothing else decides, the "
+             "months are Unknown.",
+             "The brief asks for conflicts to be noted; until batch 4 these "
+             "were not. Stated months are more exact than seasons.",
+             "About 27 rows gain a note. Buddleja salviifolia changes from "
+             "Sep–Nov to Jul–Oct; Bauhinia natalensis is Nov–Apr; "
+             "Aloiampelos striatula is Unknown (calendar Jul–Sep, text "
+             "Nov–Mar).",
+             "Flowering months, Flowering months (count), Notes",
+             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

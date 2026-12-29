@@ -15,6 +15,7 @@ Manual review overrides live in data/overrides/<slug>.yaml and always win
 
 from __future__ import annotations
 
+import calendar
 import re
 from pathlib import Path
 from dataclasses import dataclass, field
@@ -402,6 +403,7 @@ class Builder:
         b._hedge()
         b._garden_uses()
         b._flowers()
+        b._flowering_text_check()
         b._flowering_count()
         b._wildlife()
         b._safety()
@@ -1216,6 +1218,53 @@ class Builder:
                           "Dec–Feb summer, Mar–May autumn, Jun–Aug winter).")
         else:
             self.set("flowering_months", U)
+
+    def _flowering_text_check(self):
+        """The calendar decides (owner rule), but months in a page's text that
+        fall outside it are noted. If the nursery's own text and calendar do
+        not overlap at all and nothing else decides, the months are Unknown."""
+        have = self.fields["flowering_months"].value
+        if have == U:
+            return
+        cal = bool((self.rh.get("calendar") or {}).get("flowering"))
+        listed = set(have.split(schema.MULTI_SEP))
+        spans = self._flowering_spans()
+        if spans and not cal:
+            # months stated in the text beat months worked out from seasons
+            ms = _months_sorted(sorted({m for x in spans for m in x[2]}))
+            self.set("flowering_months", _join(ms), *[
+                (self.rh_ev if src == "RH" else self.pza_ev)(s, "stated") for src, _, _, s in spans])
+            self.notes = [n for n in self.notes if not n.startswith("Flowering months derived from PZA seasons")]
+            return
+        for src, span, said, _ in spans:
+            if said <= listed:
+                continue
+            if src == "RH" and not said & listed and not self.pza:
+                self.set("flowering_months", U)
+                self.notes.append(f"Flowering: RH contradicts itself (calendar → {have}; text → {span}) "
+                                  "and no other source decides, so the months are Unknown.")
+                return
+            self.notes.append(f"Flowering: {src} text says {span}; RH's flowering calendar is used.")
+
+    def _flowering_spans(self):
+        """[(source, "Nov–Apr", {months}, sentence)] stated in the text."""
+        full = list(calendar.month_name)[1:]
+        mon = "(" + "|".join(full) + ")"
+        pat = re.compile(r"\b(?:flowers?|flowering|blooms?|sprays)\b(?:(?!fruit|seed|berr|pod|follow)[^.;]){0,110}?\b"
+                         + mon + r"\s*(?:to|until|through to|-|–)\s*(?:\w+ )?" + mon + r"\b", re.I)
+        out = []
+        for src, sents in (("RH", self.rh_sent), ("PZA", self.pza_sent)):
+            for s in sents:
+                if PROPAGATION.search(s) or re.search(r"\bsubsp\b|\bprun|versus|\bplanted\b|follows? the flowers", s, re.I):
+                    continue
+                m = pat.search(s)
+                if not m:
+                    continue
+                a, b = full.index(m.group(1).capitalize()), full.index(m.group(2).capitalize())
+                span = f"{full[a][:3]}–{full[b][:3]}"
+                if not any(x[:2] == (src, span) for x in out):
+                    out.append((src, span, {full[(a + i) % 12][:3] for i in range((b - a) % 12 + 1)}, s))
+        return out
 
     def _flowering_count(self):
         months = self.fields["flowering_months"].value

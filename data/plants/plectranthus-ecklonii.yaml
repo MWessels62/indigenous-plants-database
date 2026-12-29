@@ -1,7 +1,7 @@
 id: P0111
 botanical_name: Plectranthus ecklonii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/177/Plant/Plectranthus-ecklonii
 - https://pza.sanbi.org/plectranthus-ecklonii
@@ -17,7 +17,6 @@ notes:
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Plectranthus ecklonii is a fairly hardy, erect, shrubby Plectranthus with attractive,
   lar…”.'
-- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “It attracts insects and butterflies to the garden and therefore also attracts
   birds.”.'
 - 'Maintenance derived: “Prune back hard after flowering during midwinter.”.'
@@ -26,7 +25,6 @@ notes:
 derived_fields:
 - biomes
 - birds
-- flowering_months
 - maintenance
 - shape
 values:
@@ -208,8 +206,8 @@ evidence:
     quote: 'Flower colour: White - Cream'
   flowering_months:
   - src: pza
-    basis: derived
-    quote: 'Flowering season: Autumn'
+    basis: stated
+    quote: Plants flower during autumn, from March to May with a peak in April.
   pollinators:
   - src: rh
     basis: stated

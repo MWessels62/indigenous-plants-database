@@ -1,7 +1,7 @@
 id: P0064
 botanical_name: Searsia leptodictya
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/96/Plant/Searsia-leptodictya
 - https://pza.sanbi.org/searsia-leptodictya
@@ -13,6 +13,7 @@ notes:
   read as Medium (RH does not define its scale).'
 - 'Shape derived: “Searsia (=Rhus) leptodictya is a very hardy, evergreen, drought resistant, small, decorat…”.'
 - Red List assessment date 2018/11/06.
+- 'Flowering: PZA text says Dec–Apr; RH''s flowering calendar is used.'
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes

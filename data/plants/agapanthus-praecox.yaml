@@ -1,7 +1,7 @@
 id: P0001
 botanical_name: Agapanthus praecox
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/233/Plant/Agapanthus-praecox-Blue
 - https://pza.sanbi.org/agapanthus-praecox
@@ -16,6 +16,7 @@ notes:
 - 'Birds ''Insects'' derived: “They attract insects and birds to the garden, and also have many medicinal
   and magical us…”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+- 'Flowering: PZA text says Nov–Mar; RH''s flowering calendar is used.'
 derived_fields:
 - birds
 values:

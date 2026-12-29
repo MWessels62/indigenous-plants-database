@@ -1,7 +1,7 @@
 id: P0093
 botanical_name: Dodonaea viscosa var. angustifolia
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/140/Plant/Dodonaea-viscosa-angustifolia
 - https://pza.sanbi.org/dodonaea-viscosa-var-angustifolia
@@ -15,6 +15,7 @@ notes:
   which, in …”.'
 - 'Conservation: Red List status is for Dodonaea viscosa Jacq. var. angustifolia (L.f.) Benth.. Red List
   assessment date 2006/06/14.'
+- 'Flowering: PZA text says Apr–Aug; RH''s flowering calendar is used.'
 derived_fields:
 - biomes
 - birds

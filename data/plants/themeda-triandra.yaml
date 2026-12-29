@@ -1,7 +1,7 @@
 id: P0018
 botanical_name: Themeda triandra
 confidence: Low
-last_updated: '2026-12-24'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/508/Plant/Themeda-triandra
 - https://pza.sanbi.org/themeda-triandra
@@ -14,6 +14,7 @@ notes:
 - 'Maintenance derived: “Once established, little maintenance is needed except cutting back in winter
   to about one…”.'
 - Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Oct–Jul; RH''s flowering calendar is used.'
 derived_fields:
 - biomes
 - maintenance

@@ -1,7 +1,7 @@
 id: P0107
 botanical_name: Nerine bowdenii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/861/Plant/Nerine-bowdenii
 - https://pza.sanbi.org/nerine-bowdenii
@@ -13,6 +13,7 @@ notes:
 - Biomes partly derived from habitat wording (Forest).
 - 'Water needs derived: “They also require regular watering.”.'
 - Red List assessment date 2005/07/13.
+- 'Flowering: PZA text says Jan–May; RH''s flowering calendar is used.'
 - 'Toxicity mentioned (not dog-specific): “Members of the family Amaryllidaceae contain toxic alkaloid
   compounds and all parts of this plant should be r…”.'
 derived_fields:

@@ -21,12 +21,10 @@ notes:
 - 'Spread: sources differ (PZA ?–3.0 m; WK 1.5–3.0 m); widest range used.'
 - 'Shape derived: “This lovely ornamental, rounded shrub is relatively fast growing and within a few years
   r…”.'
-- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - Red List assessment date 2005/06/30.
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
-- flowering_months
 - shape
 values:
   botanical_name: Bauhinia natalensis
@@ -56,7 +54,7 @@ values:
   hedge_type: Formal, Informal
   garden_uses: Border, Screen, Container
   flower_colour: White
-  flowering_months: Mar, Apr, May, Sep, Oct, Nov
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
   flowering_count: 6
   pollinators: Y
   butterfly_host: Unknown
@@ -223,9 +221,14 @@ evidence:
     basis: mapped
     quote: 'Flower colour: White - Cream'
   flowering_months:
+  - src: rh
+    basis: stated
+    quote: It blooms from November to April and at times has so many flowers you cannot see the leaves
+      - a sight to behold.
   - src: pza
-    basis: derived
-    quote: 'Flowering season: Spring, Early Summer, Late Summer, Autumn'
+    basis: stated
+    quote: White, lightly fragrant, delicate, azalea-like flowers are borne in profusion — this plant
+      can be almost completely covered with flowers for a long period thro…
   pollinators:
   - src: pza
     basis: mapped

@@ -1,7 +1,7 @@
 id: P0106
 botanical_name: Melinis nerviglumis
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/380/Plant/Melinis-nerviglumis
 - https://pza.sanbi.org/melinis-nerviglumis
@@ -13,6 +13,7 @@ notes:
 - 'Birds ''Insects'' derived: “Wildlife garden plant: The seeds attract seed-eating birds as well as a
   number of small i…”.'
 - Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Sep–Apr; RH''s flowering calendar is used.'
 derived_fields:
 - birds
 - shape

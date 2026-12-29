@@ -1,7 +1,7 @@
 id: P0055
 botanical_name: Olea europaea subsp. africana
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/77/Plant/Olea-europaea-africana
 - https://pza.sanbi.org/olea-europaea-subsp-africana
@@ -13,6 +13,7 @@ notes:
 - 'Birds ''Insects'' derived: “Wildlife Garden Tree: Flowers attract insects for pollen and nectar.”.'
 - 'Conservation: Red List status is for Olea europaea L. subsp. cuspidata (Wall. ex G.Don) Cif.. Red List
   assessment date 2023/12/13.'
+- 'Flowering: PZA text says Oct–Feb; RH''s flowering calendar is used.'
 derived_fields:
 - birds
 - shape

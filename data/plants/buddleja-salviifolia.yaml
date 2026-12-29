@@ -1,7 +1,7 @@
 id: P0077
 botanical_name: Buddleja salviifolia
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/128/Plant/Buddleja-salviifolia
 - https://pza.sanbi.org/buddleja-salviifolia
@@ -14,7 +14,6 @@ notes:
 - 'Height: sources differ (RH 3.0–8.0 m; PZA ?–4.0 m); widest range used.'
 - 'Shape derived: “Buddleja salviifolia is a semi-evergreen bushy shrub that grows up to 4m high under
   favor…”.'
-- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “Buddleja salviifolia flowers attracts many insects such as bees, butterflies
   and birds.”.'
 - Red List assessment date 2005/06/30.
@@ -23,7 +22,6 @@ notes:
 derived_fields:
 - biomes
 - birds
-- flowering_months
 - frost
 - shape
 - water
@@ -57,8 +55,8 @@ values:
   hedge_type: Screen
   garden_uses: Border, Screen
   flower_colour: White, Cream, Purple
-  flowering_months: Sep, Oct, Nov
-  flowering_count: 3
+  flowering_months: Jul, Aug, Sep, Oct
+  flowering_count: 4
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
@@ -218,9 +216,13 @@ evidence:
     basis: mapped
     quote: 'Flower colour: White - Cream'
   flowering_months:
+  - src: rh
+    basis: stated
+    quote: It bears wonderfully fragrant, small cream to lilac flowers in long sprays from July to October
+      that attract a myriad of insects.
   - src: pza
-    basis: derived
-    quote: 'Flowering season: Spring'
+    basis: stated
+    quote: Flowering occurs in spring, from August to October.
   pollinators:
   - src: pza
     basis: mapped

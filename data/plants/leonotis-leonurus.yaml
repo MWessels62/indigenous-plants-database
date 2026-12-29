@@ -1,7 +1,7 @@
 id: P0012
 botanical_name: Leonotis leonurus
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/164/Plant/Leonotis-leonurus
 - https://pza.sanbi.org/leonotis-leonurus
@@ -21,6 +21,8 @@ notes:
 - 'Maintenance derived: “Plant in sun or semi-shade and cut back severely after flowering for best results
   and mas…”. Maintenance: sources differ (RH → Medium; WK → Low); more cautious value Medium used.'
 - Red List assessment date 2005/06/30.
+- 'Flowering: RH text says Feb–Jul; RH''s flowering calendar is used.'
+- 'Flowering: PZA text says Nov–Jan; RH''s flowering calendar is used.'
 derived_fields:
 - biomes
 - birds

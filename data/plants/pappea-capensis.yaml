@@ -1,7 +1,7 @@
 id: P0110
 botanical_name: Pappea capensis
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/79/Plant/Pappea-capensis
 - https://pza.sanbi.org/pappea-capensis
@@ -14,6 +14,7 @@ notes:
 - 'Birds ''Insects'' derived: “The jacket plum has also been recorded as the larval food plant to the
   caterpillars of th…”.'
 - Red List assessment date 2005/02/14.
+- 'Flowering: PZA text says Sep–May; RH''s flowering calendar is used.'
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes

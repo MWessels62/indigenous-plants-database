@@ -1,7 +1,7 @@
 id: P0075
 botanical_name: Bauhinia galpinii
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/123/Plant/Bauhinia-galpinii
 - https://pza.sanbi.org/bauhinia-galpinii
@@ -17,6 +17,7 @@ notes:
 - 'Maintenance derived: “This species requires space, even if it is to be regularly pruned, and is not
   suitable fo…”.'
 - Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Sep–Mar; RH''s flowering calendar is used.'
 derived_fields:
 - biomes
 - maintenance

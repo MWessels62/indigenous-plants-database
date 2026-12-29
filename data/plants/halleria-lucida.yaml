@@ -1,7 +1,7 @@
 id: P0047
 botanical_name: Halleria lucida
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/60/Plant/Halleria-lucida
 - https://pza.sanbi.org/halleria-lucida
@@ -15,6 +15,7 @@ notes:
 - 'Birds ''Insects'' derived: “When in flower the tree buzzes with life – both birds (especially Sunbirds)
   and insects a…”.'
 - Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says May–Dec; RH''s flowering calendar is used.'
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes

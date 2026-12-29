@@ -1,7 +1,7 @@
 id: P0082
 botanical_name: Clivia miniata
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/339/Plant/Clivia-miniata
 - https://pza.sanbi.org/clivia-miniata
@@ -21,6 +21,7 @@ notes:
   in the leaves, stems and bulbs”. Severity: “in severe cases ataxia, collapse, hypothermia, hypotension,
   bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and the affected…”.
   The paper adds: “widely used as a garden or house plant, but rarely causes poisoning”.'
+- 'Flowering: PZA text says Aug–Nov; RH''s flowering calendar is used.'
 - 'Conservation: Red List subspecies differ – Clivia miniata (Lindl.) Regel var. citrina Watson: Data
   Deficient (DDT); Clivia miniata (Lindl.) Regel var. miniata: Vulnerable.'
 derived_fields:

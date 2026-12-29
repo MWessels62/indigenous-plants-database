@@ -1,7 +1,7 @@
 id: P0080
 botanical_name: Carissa bispinosa
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-29'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/131/Plant/Carissa-bispinosa
 - https://pza.sanbi.org/carissa-bispinosa
@@ -19,6 +19,7 @@ notes:
 - 'Birds ''Insects'' derived: “Plants produce attractive flowers that may attract birds, insects (especially
   butterflies…”.'
 - Red List assessment date 2023/08/11.
+- 'Flowering: PZA text says Oct–Mar; RH''s flowering calendar is used.'
 derived_fields:
 - biomes
 - birds
