@@ -19,8 +19,7 @@ notes:
 - 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Clivia miniata
   (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine, miniatine, hippeastrine)
   in the leaves, stems and bulbs”. Severity: “in severe cases ataxia, collapse, hypothermia, hypotension,
-  bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and the affected…”.
-  The paper adds: “widely used as a garden or house plant, but rarely causes poisoning”.'
+  bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and the affected…”.'
 - 'Flowering: PZA text says Aug–Nov; RH''s flowering calendar is used.'
 - 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
 - 'Conservation: Red List subspecies differ – Clivia miniata (Lindl.) Regel var. citrina Watson: Data
@@ -192,9 +191,6 @@ evidence:
     basis: derived
     quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
       hyperglycaemia and dehydration may be present, and the affected animal may not recover
-  - src: botha2009
-    basis: derived
-    quote: widely used as a garden or house plant, but rarely causes poisoning
   nursery:
   - src: rh
     basis: stated

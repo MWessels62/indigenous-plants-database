@@ -138,7 +138,7 @@ DECISIONS: list[Decision] = [
              "7 Zone 4 plants now quote a Highveld sentence in Notes instead, "
              "e.g. Vachellia xanthophloea, Cussonia paniculata, Felicia "
              "amelloides. No plant was added or dropped.",
-             "Notes", "Claude – proposed", "In use – not reviewed", "2026-12-28"),
+             "Notes", "Owner – review", "Agreed", "2026-12-29"),
     # Sources ----------------------------------------------------------------
     Decision("R01", "Sources",
              "Source priority: SANBI PlantZAfrica, then SANBI Red List, then "
@@ -249,7 +249,7 @@ DECISIONS: list[Decision] = [
              "province list, so the 'Gauteng native' route cannot apply; they "
              "can still qualify via a Highveld sentence or Zone 4.",
              "Conservation status, Native provinces, Highveld native",
-             "Claude – proposed", "In use – not reviewed", "2026-12-28"),
+             "Owner – review", "Agreed", "2026-12-29"),
     Decision("R10", "Sources",
              "A page counts as missing only if the site says so (not found, or "
              "'not yet published'). Any refusal, outage or timeout is an error: "
@@ -261,8 +261,8 @@ DECISIONS: list[Decision] = [
              "49 of 50 batch 3 plants have a PlantZAfrica page (only Vachellia "
              "robusta is unpublished). The 7 earlier 'no page' plants were "
              "re-checked and are genuinely missing.",
-             "Source URLs, all sourced columns", "Claude – proposed",
-             "In use – not reviewed", "2026-12-28"),
+             "Source URLs, all sourced columns", "Owner – review",
+             "Agreed", "2026-12-29"),
     # Accuracy ---------------------------------------------------------------
     Decision("A01", "Accuracy",
              "Never invent plant data. If a value cannot be found or "
@@ -539,8 +539,8 @@ DECISIONS: list[Decision] = [
              "Y → N. All 3,028 evidence quotes in 70 records verified; the "
              "Sheet checked cell-for-cell against the records.",
              "Sizes, Shape / form, Thorns, Water needs, Family, Synonyms, "
-             "Common names", "Claude – proposed", "In use – not reviewed",
-             "2026-12-28"),
+             "Common names", "Owner – review", "Agreed",
+             "2026-12-29"),
     Decision("W20", "Field rules",
              "Rule fixes from the batch 3 audit. Roots: 'may well lift paving' "
              "means High even if the tap root is mild; 'extensive roots' alone "
@@ -557,8 +557,8 @@ DECISIONS: list[Decision] = [
              "→ Moderate, Heteropyxis height 8 → 10 m. All 5,279 evidence "
              "quotes in 120 records verified.",
              "Invasive roots, Sizes, Shape / form, Frost, Birds, Butterfly "
-             "host, Flower colour, Common names", "Claude – proposed",
-             "In use – not reviewed", "2026-12-28"),
+             "host, Flower colour, Common names", "Owner – review",
+             "Agreed", "2026-12-29"),
     Decision("W21", "Field rules",
              "Rule fixes from the batch 4 audit. Frost: tender only when young, "
              "or hurt only by severe frost, means Moderate. Water: advice for "
@@ -577,8 +577,8 @@ DECISIONS: list[Decision] = [
              "rows corrected too, e.g. Rhamnus prinoides height 4.5 → 8 m, "
              "Erythrina lysistemon 10 → 12 m.",
              "Frost, Water needs, Invasive roots, Thorns, Sizes, Shape / form, "
-             "Butterfly host, Birds, Biomes, Common names", "Claude – proposed",
-             "In use – not reviewed", "2026-12-29"),
+             "Butterfly host, Birds, Biomes, Common names", "Owner – review",
+             "Agreed", "2026-12-29"),
     Decision("W22", "Field rules",
              "Flowering months still come from Random Harvest's calendar first "
              "(W09). New: if a page's text gives months outside the calendar, "
@@ -593,14 +593,14 @@ DECISIONS: list[Decision] = [
              "Aloiampelos striatula is Unknown (calendar Jul–Sep, text "
              "Nov–Mar).",
              "Flowering months, Flowering months (count), Notes",
-             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+             "Owner – review", "Agreed", "2026-12-29"),
     Decision("W23", "Scope",
              "A plant that a source says is not native to South Africa is left "
              "out of the database, even if it was on an approved list.",
              "The database covers South African indigenous plants only.",
              "Ruttya fruticosa removed from batch 5: PlantZAfrica says it is "
              "\"native to East Africa\", and it is not on the Red List.",
-             "All", "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+             "All", "Owner – review", "Agreed", "2026-12-29"),
     Decision("W24", "Field rules",
              "Batch 5 reading rules: \"not frost-hardy\" and \"needs protection "
              "from frost\" mean Tender; roots that \"can become aggressive\" mean "
@@ -614,7 +614,7 @@ DECISIONS: list[Decision] = [
              "8 to 25 m; Cussonia paniculata now lists Gauteng).",
              "Frost tolerance; Height; Spread; Shape; Butterfly species; "
              "Provinces; Invasive roots risk",
-             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+             "Owner – review", "Agreed", "2026-12-29"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "
@@ -696,14 +696,14 @@ DECISIONS: list[Decision] = [
              "Pet toxicity (dogs)", "Owner – review", "Agreed", "2026-12-25"),
     Decision("Q05", "Field rules",
              "Clivia, Cotyledon and Kalanchoe are set to Toxic for dogs from "
-             "the Botha & Penrith (2009) review, under rule Q04. For Clivia the "
-             "Notes also quote the paper that it 'rarely causes poisoning'.",
-             "The paper describes severe poisoning for these genera; its "
-             "milder remark on Clivia is shown so the rating can be judged.",
+             "the Botha & Penrith (2009) review, under rule Q04.",
+             "The paper describes severe poisoning for these genera. The "
+             "owner chose a plain Toxic, so the paper's milder remark on "
+             "Clivia ('rarely causes poisoning') is not shown in Notes.",
              "Clivia miniata, Cotyledon orbiculata and Kalanchoe thyrsiflora "
              "are Toxic.",
-             "Pet toxicity (dogs)", "Claude – proposed", "In use – not reviewed",
-             "2026-12-28"),
+             "Pet toxicity (dogs)", "Owner – review", "Agreed",
+             "2026-12-29"),
     Decision("Q02", "Field rules",
              "'Insects' is a Birds option: added whenever a source says the "
              "plant attracts insects (food for insect-eating birds). It is "
