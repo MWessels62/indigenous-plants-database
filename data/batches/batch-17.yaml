@@ -1,0 +1,74 @@
+# Batch 17. DRAFT for the owner to approve. Nothing has been fetched and nothing is in the Sheet.
+# Chosen because a web search (2026-12-30) showed a PlantZAfrica page for the plant, after 22 of
+# the 52 batch 16 plants turned out to have none. "page not seen" = named in search results only.
+# Native status, names and all values are checked at fetch time (S08, W23). Names whose Red List
+# genus page is not downloaded yet may still change to the Red List's accepted name.
+# subspecies_pages: read every listed subspecies page on the Red List (W38).
+batch: batch-17
+species:
+  # Trees and large shrubs
+  - {name: Strychnos cocculoides, synonyms: [], redlist: null}
+  - {name: Ozoroa paniculosa, synonyms: [], redlist: null}
+  - {name: Ficus glumosa, synonyms: [], redlist: null}
+  - {name: Euphorbia cooperi, synonyms: [], redlist: null}
+  - {name: Mystroxylon aethiopicum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Osyris lanceolata, synonyms: [], redlist: null}
+  - {name: Elephantorrhiza burkei, synonyms: [], redlist: null}
+  - {name: Grewia bicolor, synonyms: [], redlist: null}
+  - {name: Grewia flavescens, synonyms: [], redlist: null}
+  - {name: Morella pilulifera, synonyms: [], redlist: null}
+  # Shrubs
+  - {name: Elephantorrhiza elephantina, synonyms: [], redlist: null}
+  - {name: Ziziphus zeyheriana, synonyms: [], redlist: null}
+  - {name: Athrixia phylicoides, synonyms: [], redlist: null}
+  - {name: Myrothamnus flabellifolius, synonyms: [], redlist: null}
+  - {name: Lasiosiphon kraussianus, synonyms: [Gnidia kraussiana], redlist: null}
+  - {name: Clutia pulchella, synonyms: [], redlist: null}
+  - {name: Searsia discolor, synonyms: [], redlist: null}  # page not seen
+  # Grasses
+  - {name: Imperata cylindrica, synonyms: [], redlist: null}
+  - {name: Cynodon dactylon, synonyms: [], redlist: null}
+  - {name: Sporobolus africanus, synonyms: [], redlist: null}
+  - {name: Monocymbium ceresiiforme, synonyms: [], redlist: null}
+  - {name: Brachiaria serrata, synonyms: [], redlist: null}
+  # Bulbs
+  - {name: Gladiolus ecklonii, synonyms: [], redlist: null}
+  - {name: Gladiolus papilio, synonyms: [], redlist: null}
+  - {name: Gladiolus longicollis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Kniphofia porphyrantha, synonyms: [], redlist: null}
+  - {name: Ledebouria cooperi, synonyms: [], redlist: null}
+  - {name: Ledebouria marginata, synonyms: [], redlist: null}
+  - {name: Tritonia nelsonii, synonyms: [], redlist: null}
+  - {name: Bulbine capitata, synonyms: [], redlist: null}
+  - {name: Bulbine angustifolia, synonyms: [], redlist: null}
+  # Perennials
+  - {name: Gerbera ambigua, synonyms: [], redlist: null}
+  - {name: Helichrysum aureonitens, synonyms: [], redlist: null}
+  - {name: Helichrysum kraussii, synonyms: [], redlist: null}  # page not seen
+  - {name: Senecio coronatus, synonyms: [], redlist: null}
+  - {name: Dicoma anomala, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Hilliardiella oligocephala, synonyms: [Vernonia oligocephala], redlist: null}
+  - {name: Hilliardiella hirsuta, synonyms: [], redlist: null}
+  - {name: Eriosema cordatum, synonyms: [], redlist: null}
+  - {name: Sphenostylis angustifolia, synonyms: [], redlist: null}
+  - {name: Ruellia cordata, synonyms: [], redlist: null}
+  - {name: Ajuga ophrydis, synonyms: [], redlist: null}
+  - {name: Commelina africana, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Cyanotis speciosa, synonyms: [], redlist: null}
+  - {name: Pelargonium luridum, synonyms: [], redlist: null}
+  - {name: Xysmalobium undulatum, synonyms: [], redlist: null}
+  - {name: Salvia disermas, synonyms: [], redlist: null}
+  - {name: Barleria macrostegia, synonyms: [], redlist: null}
+  - {name: Ipomoea oenotheroides, synonyms: [], redlist: null}
+  - {name: Dianthus zeyheri, synonyms: [], redlist: null}
+  - {name: Alepidea amatymbica, synonyms: [], redlist: null}
+  - {name: Phygelius aequalis, synonyms: [], redlist: null}
+  - {name: Diascia rigescens, synonyms: [], redlist: null}
+  # Succulents and caudex plants
+  - {name: Crassula setulosa, synonyms: [], redlist: null}
+  - {name: Crassula vaginata, synonyms: [], redlist: null}
+  - {name: Euphorbia schinzii, synonyms: [], redlist: null}
+  - {name: Brachystelma barberae, synonyms: [], redlist: null}
+  - {name: Adenia glauca, synonyms: [], redlist: null}
+  - {name: Aloe grandidentata, synonyms: [], redlist: null}
+  - {name: Kleinia longiflora, synonyms: [], redlist: null}  # page not seen
