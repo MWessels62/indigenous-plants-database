@@ -1,0 +1,196 @@
+id: P0473
+botanical_name: Othonna triplinervia
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1725/Plant/Othonna-triplinerva
+- https://pza.sanbi.org/othonna-triplinervia
+- https://redlist.sanbi.org/species.php?species=3198-157
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2 (not
+  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It is water-wise when established.”.'
+- 'Height: sources differ (RH ?–0.5 m; PZA 1.5–2.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- water
+values:
+  botanical_name: Othonna triplinervia
+  synonyms: ''
+  family: Asteraceae
+  common_en: Three-veined Othonna; Thicket Baboon Cabbage
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Tender
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Apr, May, Jun
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Othonna triplinervia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: three-veined othonna'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Three-veined Othonna, Thicket Baboon Cabbage'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Delicate'
+  - src: pza
+    basis: mapped
+    quote: It is probably not hardy to frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is water-wise when established.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size 0.5m
+  - &id003
+    src: pza
+    basis: stated
+    quote: Othonna triplinervia is a brittle-stemmed, succulent shrub from 0.5 m reaching heights of about
+      1.5–2 m, and evergreen throughout the year.
+  height_max:
+  - *id002
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: This plant is not too fast growing, but very rewarding when grown, as it gets more beautiful
+      with age and its stems are upright and give it a nicely rounded sh…
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: Planted outdoors, it makes for a great water-wise, rockery, filler or mixed border specimen.
+  - src: pza
+    basis: stated
+    quote: It is well suited to rocky sites, rockeries or retaining walls and withstands high rainfall
+      in winter or summer, provided the soil does not get waterlogged.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1725/Plant/Othonna-triplinerva'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,7 +1,7 @@
 id: P0056
 botanical_name: Pavetta gardeniifolia
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/859/Plant/Pavetta-gardenifolia
 - https://pza.sanbi.org/pavetta-gardeniifolia
@@ -44,7 +44,7 @@ values:
   growth_rate: Slow
   hedge: Good
   hedge_type: Screen
-  garden_uses: Border, Screen
+  garden_uses: Border, Screen, Rockery
   flower_colour: White, Cream
   flowering_months: Jan, Nov, Dec
   flowering_count: 3
@@ -186,6 +186,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - large'
+  - src: pza
+    basis: stated
+    quote: Use it in an informal mixed border, a small townhouse garden, or in a natural rock garden.
   - src: pza
     basis: stated
     quote: Use it in an informal mixed border, a small townhouse garden, or in a natural rock garden.

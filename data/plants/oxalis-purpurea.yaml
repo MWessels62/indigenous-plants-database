@@ -1,0 +1,215 @@
+id: P0474
+botanical_name: Oxalis purpurea
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/979/Plant/Oxalis-purpurea
+- https://pza.sanbi.org/oxalis-purpurea
+- https://redlist.sanbi.org/species.php?species=1794-279
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Northern Cape, North West, Western Cape (Gauteng not included);
+  PlantZAfrica zones: Zone 1, Zone 2, Zone 3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random
+  Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Birds ''Insects'' derived: “It attracts many pollinating insects to the garden.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Numerous plants
+  contain soluble oxalates, including common garden plants and vegetables eg.”. Severity: “Clinical manifestations
+  include muscle fasciculations, tetany, convulsions, cardiac arrhythmia and nephrosis”.'
+- 'Maintenance derived: “Yes, there are a few exotic species (creeping sorrel O. corniculata from North
+  America an…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- maintenance
+- pet_toxicity
+- water
+values:
+  botanical_name: Oxalis purpurea
+  synonyms: ''
+  family: Oxalidaceae
+  common_en: grand duchess sorrel
+  common_af: suuring
+  common_other: Unknown
+  plant_type: Bulb, Perennial
+  leaf_habit: Deciduous
+  provinces: North West, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.06
+  height_max: 0.07
+  spread_min: Unknown
+  spread_max: 0.2
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Yellow, Pink, Purple
+  flowering_months: May, Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Oxalis purpurea
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family OXALIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grand duchess sorrel (Eng.); suuring (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Grand Duchess Sorrel'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, North West, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: They have no special soil requirements and will grow in sandy soils or in clay soils.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 6 to 7cm
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: It forms a small rosette or mound up to 20 cm in diameter of trifoliate (clover-like) leaves
+      which are dark green and not visibly hairy.
+  spread_max:
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Pink, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: It attracts many pollinating insects to the garden.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Numerous plants contain soluble oxalates, including common garden plants and vegetables eg.
+  - src: botha2009
+    basis: derived
+    quote: Clinical manifestations include muscle fasciculations, tetany, convulsions, cardiac arrhythmia
+      and nephrosis
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Yes, there are a few exotic species (creeping sorrel O. corniculata from North America and
+      O. latifolia, red garden sorrel from Mexico) which have become weedy…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/979/Plant/Oxalis-purpurea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

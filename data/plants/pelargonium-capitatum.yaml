@@ -1,0 +1,202 @@
+id: P0482
+botanical_name: Pelargonium capitatum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/175/Plant/Pelargonium-capitatum
+- https://pza.sanbi.org/pelargonium-capitatum
+- https://redlist.sanbi.org/species.php?species=1976-59
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Western Cape (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Height: sources differ (RH 0.4–0.5 m; PZA ?–0.3 m); widest range used.'
+- 'Shape derived: “Pelargonium capitatum is a very hardy, evergreen, upright, bushy shrub with crinkly,
+  grey…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Pelargonium capitatum
+  synonyms: ''
+  family: Geraniaceae
+  common_en: rose-scented pelargonium; coast pelargonium
+  common_af: kusmalva
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: 1.5
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Pink, Purple
+  flowering_months: Sep, Oct
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium capitatum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rose-scented pelargonium, coast pelargonium ( Eng. ); kusmalva (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Rose-scented Pelargonium'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 40 to 50cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: It grows to a height of ± 0.3 m and about 1.5 m wide.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: It grows to a height of ± 0.3 m and about 1.5 m wide.
+  spread_max:
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Pelargonium capitatum is a very hardy, evergreen, upright, bushy shrub with crinkly, grey-green,
+      rose-scented leaves that have hairs, which trap moisture and g…
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: It can be planted among smaller herbaceous border plants in a garden bed.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: P. capitatum flowers from September to October.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/175/Plant/Pelargonium-capitatum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

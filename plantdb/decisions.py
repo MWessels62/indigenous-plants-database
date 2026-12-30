@@ -688,6 +688,20 @@ DECISIONS: list[Decision] = [
              "than current usage (Celtis: Ulmaceae; Tulbaghia: Alliaceae).",
              "Family; Water needs; Soil",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W31", "Field rules",
+             "Rules added from batch 11 on: when a source page is about a named "
+             "garden selection, the row stays under the species and Notes name "
+             "the selection; 'rock garden' counts as Rockery; feeding a host "
+             "plant, or a guess about which insects visit, is not wildlife "
+             "evidence; watering advice for planting day only is not a Water "
+             "needs value; 'protect from frost' means Tender; a height given "
+             "with a plus-minus sign or as 'approximately' is used.",
+             "These wordings were missed or misread in batch 11.",
+             "Nine earlier rows corrected. Garden details of a selection can "
+             "differ from the wild species (for example a smaller size).",
+             "Synonyms; Garden uses; Butterflies; Pollinators; Water needs; "
+             "Frost; Height",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

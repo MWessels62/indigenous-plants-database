@@ -1,7 +1,7 @@
 id: P0235
 botanical_name: Aloe boylei
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/712/Plant/Aloe-boylei
 - https://pza.sanbi.org/aloe-boylei
@@ -47,7 +47,7 @@ values:
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Border, Feature, Container
+  garden_uses: Border, Feature, Container, Rockery
   flower_colour: Orange, Pink, Green
   flowering_months: Jan, Feb, Nov, Dec
   flowering_count: 4
@@ -166,6 +166,10 @@ evidence:
     basis: stated
     quote: Aloe boylei is suitable for mixed flower beds, where it can be used as a border plant at the
       edge of the bed, and it performs well in containers.
+  - src: pza
+    basis: stated
+    quote: The species is well suited to rock gardens, grassland gardens, indigenous landscapes, and water-wise
+      gardens, and it can also be grown successfully as a contai…
   flower_colour:
   - src: pza
     basis: stated

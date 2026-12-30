@@ -1,7 +1,7 @@
 id: P0131
 botanical_name: Crassula arborescens
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/541/Plant/Crassula-arborescens
 - https://pza.sanbi.org/crassula-arborescens
@@ -46,7 +46,7 @@ values:
   growth_rate: Medium
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Feature, Container
+  garden_uses: Feature, Container, Rockery
   flower_colour: White, Pink
   flowering_months: Aug, Sep, Oct, Nov, Dec
   flowering_count: 5
@@ -164,6 +164,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: Horticulturally the plants are very popular in rock gardens, on rocky embankments, slopes and
+      as container plants.
   flower_colour:
   - src: pza
     basis: stated

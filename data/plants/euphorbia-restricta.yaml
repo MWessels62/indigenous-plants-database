@@ -46,7 +46,7 @@ values:
   growth_rate: Unknown
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Container
+  garden_uses: Container, Rockery
   flower_colour: Unknown
   flowering_months: Unknown
   flowering_count: Unknown
@@ -94,6 +94,10 @@ evidence:
     quote: The spiny blue-grey to grey-green branches have attractive patterns of lighter grey green and
       are mostly angular, forming low clumps or mats.
   garden_uses:
+  - src: rh
+    basis: stated
+    quote: A most worthwhile container plant for hot, West facing balconies and patios, or plant in a
+      rock garden where it prefers very well drained soil and infrequent w…
   - src: rh
     basis: stated
     quote: A most worthwhile container plant for hot, West facing balconies and patios, or plant in a

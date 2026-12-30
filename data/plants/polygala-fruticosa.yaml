@@ -1,0 +1,173 @@
+id: P0502
+botanical_name: Polygala fruticosa
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/487/Plant/Polygala-fruticosa-Petite
+- https://redlist.sanbi.org/species.php?species=3614-32
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Northern Cape, Western Cape (Gauteng not included);
+  no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Garden details are partly for the selection sold as 'Petite'.
+- 'Frost: RH contradicts itself (RH → Hardy; RH → Moderate), so no other source decides; its most conservative
+  value is used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Birds ''Insects'' derived: “The clusters of gorgeous, magenta, pea-shaped flowers appear from August
+  to May and attra…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Polygala fruticosa
+  synonyms: ''
+  family: Polygalaceae
+  common_en: Heart-leaved Polygala
+  common_af: Unknown
+  common_other: iThethe (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 10
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Polygala fruticosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POLYGALACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Heart-leaved Polygala; iThethe'
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 0.4 to 1m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: stated
+    quote: This beautiful plant is great in a mixed border, rockeries, Terraforce walls or containers.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The clusters of gorgeous, magenta, pea-shaped flowers appear from August to May and attract
+      bees and other pollinating insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The clusters of gorgeous, magenta, pea-shaped flowers appear from August to May and attract
+      bees and other pollinating insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/487/Plant/Polygala-fruticosa-Petite'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

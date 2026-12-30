@@ -1,7 +1,7 @@
 id: P0192
 botanical_name: Ficus ingens
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/54/Plant/Ficus-ingens
 - https://pza.sanbi.org/ficus-ingens
@@ -47,7 +47,7 @@ values:
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Feature, Container
+  garden_uses: Feature, Container, Rockery
   flower_colour: Pink
   flowering_months: Jun, Jul, Aug, Sep, Oct, Nov, Dec
   flowering_count: 7
@@ -190,6 +190,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: The red-leaved fig is a semi-deciduous, shady tree or rock-splitter, and a beautiful specimen
+      for a large rock garden, but because of its aggressive root- syst…
   flower_colour:
   - src: rh
     basis: mapped

@@ -1,0 +1,250 @@
+id: P0475
+botanical_name: Panicum maximum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/872/Plant/Panicum-maximum
+- https://pza.sanbi.org/panicum-maximum
+- https://redlist.sanbi.org/species.php?species=1262-35
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- 'Water needs derived: “Water regularly.”.'
+- 'Height: sources differ (RH 0.75–1.0 m; PZA ?–2.0 m); widest range used.'
+- 'Shape derived: “Panicum maximum is a perennial, tufted grass with a short, creeping rhizome.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Nov–Jul; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Panicum maximum
+  synonyms: Megathyrsus maximus
+  family: Poaceae
+  common_en: Guinea grass
+  common_af: blousaad soetgras; Buffelsgras
+  common_other: Ubabe (Zulu)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.75
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Pond edge
+  flower_colour: Cream
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: eyed bush brown butterfly
+  birds: Seed, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Panicum maximum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Megathyrsus maximus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Guinea grass (Eng. ); blousaad soetgras (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Guinea Grass; Buffelsgras; Ubabe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is most frequently found in open woodland, but also grows in parts of Mixed and Sour Bushveld.
+  - src: rh
+    basis: derived
+    quote: Bushveld, Cliffs, Damp grassland, Evergreen Forest, Grassland, Hill slopes, Moist grassland,
+      Rocky grassland
+  - src: rh
+    basis: derived
+    quote: Bushveld, Cliffs, Damp grassland, Evergreen Forest, Grassland, Hill slopes, Moist grassland,
+      Rocky grassland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water regularly.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 0,75m to 1m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: The stems of this robust grass can reach a height of up to 2 m.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Panicum maximum is a perennial, tufted grass with a short, creeping rhizome.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: If it receives adequate water, it grows rapidly and occurs in abundance in veld that is in
+      a good condition.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Guinea grass is also the host plant for the larvae of the eyed bush brown butterfly.
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: This tufted grass species is highly palatable and attracts many seed-eating birds to the garden.
+  - src: rh
+    basis: stated
+    quote: A must for a bird garden as both food and nesting-material plant.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/872/Plant/Panicum-maximum'
+  - src: pza
+    basis: stated
+    quote: It is widely cultivated as pasture and is especially used to make good quality hay.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

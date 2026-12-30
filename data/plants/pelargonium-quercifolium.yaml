@@ -1,0 +1,164 @@
+id: P0490
+botanical_name: Pelargonium quercifolium
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/pelargonium-quercifolium
+- https://redlist.sanbi.org/species.php?species=1976-271
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Pelargonium quercifolium is an erect, much-branched, strongly balm-scented, evergreen
+  shr…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Pelargonium quercifolium
+  synonyms: ''
+  family: Geraniaceae
+  common_en: oak-leaf pelargonium
+  common_af: muishondbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.75
+  spread_min: Unknown
+  spread_max: 0.75
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Purple
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium quercifolium
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: oak-leaf pelargonium (Eng.); muishondbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Pelargonium quercifolium is an erect, much-branched, strongly balm-scented, evergreen shrub,
+      1.75 m high, and 0.75 m wide.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species is usually associated with karroid, sometimes Elytropappus or fynbos vegetation.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Summers are very hot and dry and some frost may be experienced during winter.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Pelargonium quercifolium is an erect, much-branched, strongly balm-scented, evergreen shrub,
+      1.75 m high, and 0.75 m wide.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Pelargonium quercifolium is an erect, much-branched, strongly balm-scented, evergreen shrub,
+      1.75 m high, and 0.75 m wide.
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Pelargonium quercifolium is an erect, much-branched, strongly balm-scented, evergreen shrub,
+      1.75 m high, and 0.75 m wide.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is relatively fast-growing.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is an excellent accent plant and will grow well with plants such as Felicia sp., Lobelia
+      valida or other herbaceous border plants and they make a striking c…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from August to January with odd flowering times throughout the year.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,4 +1,4 @@
-# Batch 11: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 11: 50 species. Approved by the owner; fetched 2026-12-29, added 2026-12-30.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
@@ -8,7 +8,7 @@ species:
   - {name: Oscularia cedarbergensis, synonyms: [], redlist: null}
   - {name: Oscularia deltoides, synonyms: [], redlist: null}
   - {name: Oscularia lunata, synonyms: [], redlist: null}
-  - {name: Otholobium decumbens, synonyms: [], redlist: null}
+  - {name: Otholobium virgatum, synonyms: [Otholobium decumbens], redlist: null}
   - {name: Othonna capensis, synonyms: [Crassothonna capensis], redlist: null}
   - {name: Othonna dentata, synonyms: [], redlist: null}
   - {name: Othonna triplinervia, synonyms: [Othonna triplinerva], redlist: null}
@@ -33,14 +33,14 @@ species:
   - {name: Pelargonium tetragonum, synonyms: [], redlist: null}
   - {name: Pelargonium xerophyton, synonyms: [], redlist: null}
   - {name: Plectranthus ambiguus, synonyms: [], redlist: null}
-  - {name: Plectranthus fruticosus, synonyms: [], redlist: null}
+  - {name: Plectranthus fruticosus, synonyms: [Plectranthus fruticosus James], redlist: null}
   - {name: Plectranthus hadiensis, synonyms: [Coleus hadiensis], redlist: null}
   - {name: Plectranthus hereroensis, synonyms: [Coleus hereroensis], redlist: null}
   - {name: Plectranthus oertendahlii, synonyms: [], redlist: null}
   - {name: Plectranthus saccatus, synonyms: [Plectranthus saccatus Purple], redlist: null}
   - {name: Pogonarthria squarrosa, synonyms: [], redlist: null}
   - {name: Pollichia campestris, synonyms: [], redlist: null}
-  - {name: Polygala fruticosa, synonyms: [], redlist: null}
+  - {name: Polygala fruticosa, synonyms: [Polygala fruticosa Petite], redlist: null}
   - {name: Ptaeroxylon obliquum, synonyms: [], redlist: null}
   - {name: Raphionacme velutina, synonyms: [], redlist: null}
   - {name: Resnova megaphylla, synonyms: [Ledebouria megaphylla], redlist: null}

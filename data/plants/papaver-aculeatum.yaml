@@ -1,0 +1,206 @@
+id: P0476
+botanical_name: Papaver aculeatum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/298/Plant/Papaver-aculeatum
+- https://pza.sanbi.org/papaver-aculeatum
+- https://redlist.sanbi.org/species.php?species=3641-1
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “It forms an erect, branched bush, with prickly stems and deeply divided, light green
+  or g…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Oct–Mar; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): “…mature plants are toxic and are, therefore, avoided.”.'
+derived_fields:
+- biomes
+- plant_type
+- shape
+- water
+values:
+  botanical_name: Papaver aculeatum
+  synonyms: ''
+  family: Papaveraceae
+  common_en: bristle poppy; orange poppy; Wild Poppy
+  common_af: doringpapawer; koringpapawer; wildepapawer
+  common_other: sehlohlo (Sotho)
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Orange, Pink
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Papaver aculeatum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PAPAVERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bristle poppy, orange poppy (Eng.); doringpapawer, koringpapawer, wildepapawer
+      (Afr.); sehlohlo (South Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Poppy, Bristle Poppy, Orange Poppy; Doringpapawer, Koringpapawer,
+      Wildepapawer; Sehlohlo'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Grassland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: This summer-growing annual has a taproot and reaches up to 1.8 m high in flower.
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: It forms an erect, branched bush, with prickly stems and deeply divided, light green or grey-green,
+      prickly leaves.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: It makes an attractive addition to the rock garden, the front to middle of a border, and mixed
+      container plantings.
+  - src: pza
+    basis: stated
+    quote: It makes an attractive addition to the rock garden, the front to middle of a border, and mixed
+      container plantings.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: It forms an erect, branched bush, with prickly stems and deeply divided, light green or grey-green,
+      prickly leaves.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/298/Plant/Papaver-aculeatum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

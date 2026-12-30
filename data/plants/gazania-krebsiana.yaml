@@ -14,6 +14,7 @@ notes:
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Water needs derived: “Water-wise indigenous gardening.”.'
+- 'Height: sources differ (RH ?–0.3 m; PZA ?–0.15 m); widest range used.'
 - 'Shape derived: “Gazania krebsiana is a perennial, evergreen, clump forming, low growing, drought tolerant…”.'
 - 'Birds ''Insects'' derived: “Insect food plant: The bright yellow flowers attract a host of pollinating
   insects.”.'
@@ -173,16 +174,22 @@ evidence:
     src: rh
     basis: stated
     quote: 'Size: Up to 30cm'
+  - &id006
+    src: pza
+    basis: stated
+    quote: The plants are semi-decumbent (prostrate to ascending), perennial and herbaceous, and reach
+      a height of approximately 150 mm.
   height_max:
   - *id005
+  - *id006
   spread_min:
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: Individually they form rounded tufts on the ground of about 200 mm across with very distinctive
       foliage.
   spread_max:
-  - *id006
+  - *id007
   shape:
   - src: rh
     basis: derived

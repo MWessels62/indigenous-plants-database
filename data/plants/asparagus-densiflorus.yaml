@@ -1,12 +1,13 @@
 id: P0074
 botanical_name: Asparagus densiflorus
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/753/Plant/Asparagus-densiflorus-Sprengeri
 - https://pza.sanbi.org/asparagus-densiflorus
 - https://redlist.sanbi.org/species.php?species=728-36
 notes:
+- Garden details are partly for the selection sold as 'Sprengeri'.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Height: sources differ (RH 0.25–0.3 m; PZA ?–0.6 m); widest range used.'
@@ -19,7 +20,7 @@ derived_fields:
 - shape
 values:
   botanical_name: Asparagus densiflorus
-  synonyms: Asparagus densiflorus Sprengeri
+  synonyms: ''
   family: Asparagaceae
   common_en: asparagus fern; emerald fern; basket asparagus
   common_af: smaragsiervaring; Katstert-aspersie
@@ -62,10 +63,6 @@ evidence:
   - src: batch
     basis: stated
     quote: Asparagus densiflorus
-  synonyms:
-  - src: batch
-    basis: stated
-    quote: Asparagus densiflorus Sprengeri
   family:
   - src: redlist
     basis: stated

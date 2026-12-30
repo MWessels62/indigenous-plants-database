@@ -42,7 +42,7 @@ values:
   growth_rate: Fast
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Groundcover, Container
+  garden_uses: Groundcover, Container, Rockery
   flower_colour: White, Yellow, Orange, Red, Pink
   flowering_months: Jan, Feb, Jul, Aug, Sep, Oct, Nov, Dec
   flowering_count: 8
@@ -143,6 +143,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: stated
+    quote: 'Landscaping: Beautiful addition to a shady rock garden.'
   flower_colour:
   - src: pza
     basis: stated

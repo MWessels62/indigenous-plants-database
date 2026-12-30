@@ -1,7 +1,7 @@
 id: P0202
 botanical_name: Mundulea sericea
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/171/Plant/Mundulea-sericea
 - https://pza.sanbi.org/mundulea-sericea
@@ -51,7 +51,7 @@ values:
   growth_rate: Slow
   hedge: Good
   hedge_type: Screen
-  garden_uses: Screen, Feature, Container
+  garden_uses: Screen, Feature, Container, Rockery
   flower_colour: Purple, Blue
   flowering_months: Jan, Feb, Oct, Nov, Dec
   flowering_count: 5
@@ -188,6 +188,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: It can be used as accent plant in a rock garden, or a few clumped together make an attractive
+      composition.
   - src: pza
     basis: stated
     quote: The tree is relatively slow-growing with a growth rate of 50-100 cm per year and can initially

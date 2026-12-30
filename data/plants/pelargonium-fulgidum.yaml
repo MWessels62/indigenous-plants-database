@@ -1,0 +1,194 @@
+id: P0485
+botanical_name: Pelargonium fulgidum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1718/Plant/Pelargonium-fulgidum
+- https://pza.sanbi.org/pelargonium-fulgidum
+- https://redlist.sanbi.org/species.php?species=1976-132
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Northern Cape, Western Cape (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “With its silvery, silky foliage and bright red flowers, Pelargonium fulgidum
+  is an intere…”.'
+- 'Height: sources differ (RH ?–1.0 m; PZA 0.4–1.0 m); widest range used.'
+- 'Shape derived: “Pelargonium fulgidum is an extremely drought hardy, evergreen, scrambling, small to
+  mediu…”.'
+- Red List assessment date 2009/07/17.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Pelargonium fulgidum
+  synonyms: ''
+  family: Geraniaceae
+  common_en: celandine-leaved pelargonium
+  common_af: rooi malva
+  common_other: Unknown
+  plant_type: Shrub, Succulent
+  leaf_habit: Evergreen
+  provinces: Western Cape, Northern Cape
+  biomes: Fynbos, Succulent Karoo, Desert
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Red
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium fulgidum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: celandine-leaved pelargonium (Eng.); rooi malva (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Celandine-leaved Pelargonium; Rooi Malva'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Desert, Fynbos, Succulent Karoo'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: With its silvery, silky foliage and bright red flowers, Pelargonium fulgidum is an interesting
+      and beautiful subject for coastal and water-wise gardens in the …
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: It is 0.4-1.0 m high but if growing amongst, and supported by other plants, it can reach a
+      height of 2 m or more.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Pelargonium fulgidum is an extremely drought hardy, evergreen, scrambling, small to medium
+      sized shrub.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug, Sep, Oct, Nov'
+  birds:
+  - src: pza
+    basis: stated
+    quote: This species is pollinated by sunbirds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1718/Plant/Pelargonium-fulgidum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

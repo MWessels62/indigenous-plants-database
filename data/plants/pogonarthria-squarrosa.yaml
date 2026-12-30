@@ -1,0 +1,203 @@
+id: P0500
+botanical_name: Pogonarthria squarrosa
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/383/Plant/Pogonarthria-squarrosa
+- https://pza.sanbi.org/pogonarthria-squarrosa
+- https://redlist.sanbi.org/species.php?species=1340-3
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 0.3–0.5 m; PZA ?–1.2 m); widest range used.'
+- 'Shape derived: “Pogonarthria squarrosa is a very hardy, semi-deciduous, tufted perennial grass.”.'
+- 'Maintenance derived: “A beautiful garden plant that should be pruned down to about 5cm above ground
+  level and r…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- maintenance
+- shape
+values:
+  botanical_name: Pogonarthria squarrosa
+  synonyms: ''
+  family: Poaceae
+  common_en: Herringbone Grass
+  common_af: Sekelgras
+  common_other: Lefieloane (Sotho); Lefheto (Tswana)
+  plant_type: Grass
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Red, Brown
+  flowering_months: Jan, Feb, Mar, Apr, May, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pogonarthria squarrosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: herringbone grass, sickle grass'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Herringbone Grass; Sekelgras'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: Common Names Cross Grass (e), Herringbone Grass (e), Lefheto (tw), Lefieloane (ss), Pluimsekelgras
+      (a), Sekelgras (a), Sickle Grass (e)
+  common_af:
+  - *id001
+  - *id002
+  - *id003
+  common_other:
+  - *id001
+  - *id002
+  - *id003
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Disturbed areas, Grassland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 30 to 50 cm
+  - &id006
+    src: pza
+    basis: stated
+    quote: This is an erect, perennial grass, growing up to 1.2 m tall.
+  height_max:
+  - *id005
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Pogonarthria squarrosa is a very hardy, semi-deciduous, tufted perennial grass.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: The flowers are borne from November to May and attract small seed eating birds.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: A beautiful garden plant that should be pruned down to about 5cm above ground level and raked
+      every year in late winter.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/383/Plant/Pogonarthria-squarrosa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

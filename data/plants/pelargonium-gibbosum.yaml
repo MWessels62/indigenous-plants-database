@@ -1,0 +1,200 @@
+id: P0486
+botanical_name: Pelargonium gibbosum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/302/Plant/Pelargonium-gibbosum
+- https://pza.sanbi.org/pelargonium-gibbosum
+- https://redlist.sanbi.org/species.php?species=1976-136
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 0.3–0.5 m; PZA 0.4–0.6 m); widest range used.'
+- 'Shape derived: “Pelargonium gibbosum is a dense, scrambling shrub that can grow 400–600 mm tall and,
+  if n…”.'
+- Red List assessment date 2009/07/29.
+- 'Flowering: PZA text says Nov–Apr; RH''s flowering calendar is used.'
+derived_fields:
+- shape
+values:
+  botanical_name: Pelargonium gibbosum
+  synonyms: ''
+  family: Geraniaceae
+  common_en: gouty pelargonium; knotted pelargonium; Arthritic Pelargonium
+  common_af: dikbeenmalva; knopmalva
+  common_other: Unknown
+  plant_type: Shrub, Groundcover
+  leaf_habit: Deciduous
+  provinces: Western Cape
+  biomes: Fynbos, Succulent Karoo
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Feature, Container, Rockery
+  flower_colour: Yellow, Green
+  flowering_months: May, Jun, Jul, Aug
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium gibbosum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: gouty pelargonium, knotted pelargonium (Eng.); dikbeenmalva, knopmalva (Afr.),'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Gouty Pelargonium, Arthritic Pelargonium'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos, Succulent Karoo'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 30 to 50cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: Pelargonium gibbosum is a dense, scrambling shrub that can grow 400–600 mm tall and, if not
+      constricted for space, it can spread out to about 1 m wide.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Pelargonium gibbosum is a dense, scrambling shrub that can grow 400–600 mm tall and, if not
+      constricted for space, it can spread out to about 1 m wide.
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Pelargonium gibbosum is a dense, scrambling shrub that can grow 400–600 mm tall and, if not
+      constricted for space, it can spread out to about 1 m wide.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: stated
+    quote: A tough, sprawling ground cover for dunes, sandy gardens, rockeries or pots, that flowers from
+      summer to autumn, when very few other fynbos plants do.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/302/Plant/Pelargonium-gibbosum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []
