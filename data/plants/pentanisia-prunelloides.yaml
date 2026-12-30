@@ -1,0 +1,177 @@
+id: P0751
+botanical_name: Pentanisia prunelloides
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/pentanisia-prunelloides
+- https://redlist.sanbi.org/genus.php?genus=1420
+- https://redlist.sanbi.org/species.php?species=1420-2
+- https://redlist.sanbi.org/species.php?species=1420-3
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. latifolia, subsp.
+  prunelloides.'
+- 'Shape derived: “This plant is an erect perennial herb of about 600 mm, with stout hairy stems, sprouting
+  …”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- shape
+values:
+  botanical_name: Pentanisia prunelloides
+  synonyms: ''
+  family: Rubiaceae
+  common_en: wild verbena; broad-leaved Pentanisia
+  common_af: sooibrandbossie
+  common_other: icimamlilo (Zulu)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Purple, Blue
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pentanisia prunelloides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild verbena, broad-leaved Pentanisia (Eng.); sooibrandbossie (Afr.); icimamlilo
+      (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. latifolia: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. prunelloides: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Wolkberg Dolomite Grassland, Paulpietersburg Moist Grassland, KaNgwane Montane
+      Grassland, Barberton Montane Grassland, Lydenburg Thornveld, Northern Escarpment Dolomite Grassland,
+      Northern Escarpment Quartzite Sourveld, Soweto Highveld Grassland, Woodbush Granite Grassland, Eastern
+      Highveld Grassland, Strydpoort Summit Sourveld, Eastern Free State Clay Grassland, Steenkampsberg
+      Montane Grassland, Long Tom Pass Montane Grassland, Eastern Free State Sandy Grassland, Maputaland
+      Coastal Belt, Northern Escarpment Afromontane Fynbos, Northern Drakensberg Highland Grassland, Maputaland
+      Wooded Grassland, KwaZulu-Natal Coastal Belt Grassland, Pondoland-Ugu Sandstone Coastal Sourveld,
+      Transkei Coastal Belt, KwaZulu-Natal Coastal Belt Thornveld, Amathole Montane Grassland, Wakkerstroom
+      Montane Grassland, Southern Drakensberg Highland Grassland, Amersfoort Highveld Clay Grassland,
+      Drakensberg-Amathole Afromontane Fynbos, uKhahlamba Basalt Grassland, Lesotho Highland Basalt Grassland,
+      Carletonville Dolomite Grassland, Egoli Granite Grassland, Rand Highveld Grassland, Tsakane Clay
+      Grassland, Drakensberg Afroalpine Heathland, Tzaneen Sour Bushveld, Gold Reef Mountain Bushveld,
+      Pretoriuskop Sour Bushveld, Barberton Serpentine Sourveld, Swaziland Sour Bushveld, Southern Lebombo
+      Bushveld, Lebombo Summit Sourveld, Basotho Montane Shrubland, Muzi Palm Veld and Wooded Grassland,
+      Mooi River Highland Grassland, Legogote Sour Bushveld, Thukela Valley Bushveld, Thukela Thornveld,
+      KwaZulu-Natal Hinterland Thornveld, KwaZulu-Natal Sandstone Sourveld, Eastern Valley Bushveld, Northern
+      Zululand Sourveld, Dry Coast Hinterland Grassland, Northern Zululand Mistbelt Grassland, Drakensberg
+      Foothill Moist Grassland, Southern KwaZulu-Natal Moist Grassland, East Griqualand Grassland, Mabela
+      Sandy Grassland, Mthatha Moist Grassland, Marikana Thornveld, Tarkastad Montane Shrubland, Midlands
+      Mistbelt Grassland, Ithala Quartzite Sourveld, Moist Coast Hinterland Grassland, Low Escarpment
+      Moist Grassland, Northern KwaZulu-Natal Moist Grassland, KwaZulu-Natal Highland Thornveld, Income
+      Sandy Grassland, Bhisho Thornveld, Tsomo Grassland'
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It grows in well-drained soils in full sunlight and tolerates frost.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: This plant is an erect perennial herb of about 600 mm, with stout hairy stems, sprouting from
+      a woody rootstock.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can also be used in a border where its compact shape is attractive.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs in early summer, from August to January.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Pentanisia prunelloides (Klotzsch ex Eckl. & Zeyh.) Walp. subsp. latifolia
+      (Hochst.) Verdc.: Least Concern; Pentanisia prunelloides (Klotzsch ex Eckl. & Zeyh.) Walp. subsp.
+      prunelloides: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: This plant is an erect perennial herb of about 600 mm
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Northern Cape'

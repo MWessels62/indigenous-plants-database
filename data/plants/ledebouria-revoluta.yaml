@@ -1,0 +1,153 @@
+id: P0741
+botanical_name: Ledebouria revoluta
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/ledebouria-revoluta
+- https://redlist.sanbi.org/species.php?species=3800-12
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2005/09/15.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Ledebouria revoluta
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: common African hyacinth
+  common_af: Unknown
+  common_other: icubudwana (Zulu); bokhoe (Sotho); inqwebebane (Xhosa); ubuhlungu (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Pink, Green
+  flowering_months: Oct, Nov
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria revoluta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common African hyacinth (Eng.); bokhoe (Sso.); icubudwana (Zul.); inqwebebane,
+      ubuhlungu (Xho.)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: A solitary to sparsely gregarious , deciduous, bulbous plant.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species is common in many different vegetation types and is most commonly found in South
+      Africa in savanna and grassland.
+  - src: pza
+    basis: derived
+    quote: The species is common in many different vegetation types and is most commonly found in South
+      Africa in savanna and grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Ledebouria revoluta is very easily cultivated both in the garden and in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: are produced mostly in spring and early summer (October to November in South Africa), but can
+      be produced at any time of the year
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: mostly in spring and early summer (October to November in South Africa)
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

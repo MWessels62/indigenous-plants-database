@@ -1,0 +1,108 @@
+id: P0727
+botanical_name: Felicia muricata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://redlist.sanbi.org/genus.php?genus=3052
+- https://redlist.sanbi.org/species.php?species=3052-97
+- https://redlist.sanbi.org/species.php?species=3052-98
+- https://redlist.sanbi.org/species.php?species=3052-99
+notes:
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: subsp. muricata, subsp.
+  strictifolia.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields: []
+values:
+  botanical_name: Felicia muricata
+  synonyms: ''
+  family: Asteraceae
+  common_en: Wild Aster
+  common_af: Bloublommetjie; Bloublommetjiekaroo; Bloubossie; Blouheuning; Kapokblommetjie; Kapokbossie;
+    Karoo-aster; Karooblommetjie; Karoobossie; Skaapbossie; Skaapkaroo; Sonneblombossie; Taai-Astertjie;
+    Taaibloublommetjie
+  common_other: Koelehane (Sotho); Mohantsoane (Sotho); Moroka-hloho (Sotho); Mosala-tsela (Sotho)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Felicia muricata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: Common Names Bloublommetjie (a), Bloublommetjiekaroo (a), Bloubossie (a), Blouheuning (a),
+      Kapokblommetjie (a), Kapokbossie (a), Karoo-aster (a), Karooblommetj…
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. cinerascens: Northern Cape, North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. muricata: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. strictifolia: Gauteng, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id002
+  - *id003
+  - *id004
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Felicia muricata (Thunb.) Nees subsp. cinerascens Grau: Least Concern; Felicia
+      muricata (Thunb.) Nees subsp. muricata: Least Concern; Felicia muricata (Thunb.) Nees subsp. strictifolia
+      Grau: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape, North West, Eastern Cape, Free State, Gauteng, KwaZulu-Natal,
+      Limpopo, Mpumalanga, Western Cape'

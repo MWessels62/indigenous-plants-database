@@ -1,0 +1,109 @@
+id: P0746
+botanical_name: Moraea pallida
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://redlist.sanbi.org/species.php?species=1556-186
+notes:
+- Red List assessment date 2017/09/22.
+derived_fields: []
+values:
+  botanical_name: Moraea pallida
+  synonyms: ''
+  family: Iridaceae
+  common_en: Unknown
+  common_af: Geeltulp
+  common_other: Indlolothi (Zulu); Ingqunde (Zulu)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Moraea pallida
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_af:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: Common Names Geeltulp (a), Indlolothi (z), Ingqunde (z)
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Winburg Grassy Shrubland, Central Free State Grassland, Bloemfontein Dry Grassland,
+      Besemkaree Koppies Shrubland, Xhariep Karroid Grassland, Vaal-Vet Sandy Grassland, Eastern Upper
+      Karoo, Frankfort Highveld Grassland, Central Sandy Bushveld, Western Free State Clay Grassland,
+      Eastern Highveld Grassland, Bloemfontein Karroid Shrubland, KwaZulu-Natal Highland Thornveld, Northern
+      KwaZulu-Natal Moist Grassland, Eastern Free State Clay Grassland, Eastern Free State Sandy Grassland,
+      Upper Gariep Alluvial Vegetation, Basotho Montane Shrubland, Soweto Highveld Grassland, Rand Highveld
+      Grassland, Marikana Thornveld, Highveld Alluvial Vegetation, Aliwal North Dry Grassland, Gold Reef
+      Mountain Bushveld, Carletonville Dolomite Grassland, Ghaap Plateau Vaalbosveld, Kimberley Thornveld,
+      Tarkastad Montane Shrubland, Karoo Escarpment Grassland, KaNgwane Montane Grassland, Northern Drakensberg
+      Highland Grassland, Steenkampsberg Montane Grassland, Lydenburg Thornveld, Zastron Moist Grassland,
+      Klerksdorp Thornveld, Wakkerstroom Montane Grassland, Amersfoort Highveld Clay Grassland, Western
+      Highveld Sandy Grassland, Egoli Granite Grassland, Vredefort Dome Granite Grassland, Western Sandy
+      Bushveld, Kuruman Thornveld, Schmidtsdrif Thornveld, Schweizer-Reneke Bushveld, Postmasburg Thornveld,
+      Olifantshoek Plains Thornveld, Kathu Bushveld, Kuruman Mountain Bushveld, Mafikeng Bushveld, Moot
+      Plains Bushveld, Dwarsberg-Swartruggens Mountain Bushveld, Zeerust Thornveld, Sekhukhune Mountain
+      Bushveld, Drakensberg Foothill Moist Grassland, Waterberg Mountain Bushveld, Northern Free State
+      Shrubland, Springbokvlakte Thornveld, Loskop Thornveld, Loskop Mountain Bushveld, Andesite Mountain
+      Bushveld, Gauteng Shale Mountain Bushveld, Midlands Mistbelt Grassland, Mooi River Highland Grassland,
+      Income Sandy Grassland, Low Escarpment Moist Grassland, Moist Coast Hinterland Grassland, Thukela
+      Thornveld, Southern KwaZulu-Natal Moist Grassland, Tsakane Clay Grassland, Sekhukhune Plains Bushveld'
+  highveld_native:
+  - *id002
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

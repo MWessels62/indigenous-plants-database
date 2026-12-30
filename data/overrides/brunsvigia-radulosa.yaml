@@ -1,0 +1,10 @@
+# Batch 16: corrections made after reading each value against its source.
+height_max:
+  value: Unknown
+  src: pza
+  quote: Brunsvigia grandiflora (giant candelabra flower) is a bigger plant, up to 800 mm high
+soil:
+  value: Sandy, Loamy
+  src: pza
+  quote: We have seen this plant usually in relatively moist soils near marshes or watercourses.
+  note: 'Soil: PZA also mentions moist soil near marshes, but in a passage comparing similar species, so it is not used.'

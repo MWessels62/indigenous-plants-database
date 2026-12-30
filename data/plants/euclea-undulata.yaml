@@ -1,0 +1,235 @@
+id: P0725
+botanical_name: Euclea undulata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/euclea-undulata
+- https://redlist.sanbi.org/species.php?species=3699-26
+notes:
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “The bushy and rounded appearance of the trees is due to the numerous branches that
+  carry …”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2018/07/06.
+derived_fields:
+- flowering_months
+- frost
+- shape
+- water
+values:
+  botanical_name: Euclea undulata
+  synonyms: ''
+  family: Ebenaceae
+  common_en: small-leaved guarri; common guarri
+  common_af: kleinblaarghwarrie; gewone ghwarrrie
+  common_other: gwanxe (Zulu); inkunzane (Zulu); umshekizane (Zulu); umbophanyamazane (Zulu); bergebenholzstrauch
+    (Ger)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Succulent Karoo, Desert
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Cream
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euclea undulata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family EBENACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: small-leaved guarri, common guarri (Eng.); kleinblaarghwarrie, gewone ghwarrrie
+      (Afr.); bergebenholzstrauch (Ger.); gwanxe, inkunzane, umshekizan…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Euclea undulata is a very sturdy, evergreen, dense and twiggy shrub to small tree reaching
+      an approximate size of 7 m in height and very often with an equal wi…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albertinia Sand Fynbos, North Langeberg Sandstone Fynbos, North Sonderend
+      Sandstone Fynbos, Bokkeveld Sandstone Fynbos, Suurberg Quartzite Fynbos, Grootrivier Quartzite Fynbos,
+      Breede Quartzite Fynbos, Matjiesfontein Quartzite Fynbos, Swartruggens Quartzite Fynbos, Canca Limestone
+      Fynbos, KwaZulu-Natal Coastal Belt Grassland, Potberg Ferricrete Fynbos, Tsitsikamma Sandstone Fynbos,
+      Breede Sand Fynbos, Southern Cape Dune Fynbos, Knysna Sand Fynbos, Namaqualand Sand Fynbos, Swellendam
+      Silcrete Fynbos, Eastern Gariep Plains Desert, Eastern Gariep Rocky Desert, Transkei Coastal Belt,
+      Albany Arid Thicket, De Hoop Limestone Fynbos, Kango Conglomerate Fynbos, Uniondale Shale Renosterveld,
+      Swartberg Shale Renosterveld, Mossel Bay Shale Renosterveld, Eastern Ruens Shale Renosterveld, Central
+      Ruens Shale Renosterveld, Western Ruens Shale Renosterveld, Vanrhynsdorp Shale Renosterveld, Kango
+      Limestone Renosterveld, Ruens Silcrete Renosterveld, Potberg Sandstone Fynbos, Loerie Conglomerate
+      Fynbos, North Outeniqua Sandstone Fynbos, Nardouw Sandstone Fynbos, Kouga Grassy Sandstone Fynbos,
+      Kouga Sandstone Fynbos, South Kammanassie Sandstone Fynbos, North Kammanassie Sandstone Fynbos,
+      South Swartberg Sandstone Fynbos, North Swartberg Sandstone Fynbos, South Rooiberg Sandstone Fynbos,
+      North Rooiberg Sandstone Fynbos, Muscadel Riviere, Breede Alluvium Renosterveld, Elands Forest Thicket,
+      Grahamstown Grassland Thicket, Gouritz Valley Thicket, Goukamma Dune Thicket, Gamka Valley Thicket,
+      Gamka Arid Thicket, Fish Valley Thicket, Fish Mesic Thicket, Fish Arid Thicket, Escarpment Valley
+      Thicket, Pondoland-Ugu Sandstone Coastal Sourveld, Escarpment Arid Thicket, Kasouga Dune Thicket,
+      Eastern Gwarrieveld, Doubledrift Karroid Thicket, Crossroads Grassland Thicket, Buffels Valley Thicket,
+      Buffels Mesic Thicket, Baviaans Valley Thicket, Albany Valley Thicket, Albany Mesic Thicket, Albany
+      Bontveld, Escarpment Mesic Thicket, Western Gwarrieveld, Tanqua Wash Riviere, Southern Karoo Riviere,
+      Namaqualand Riviere, Subtropical Alluvial Vegetation, Albany Alluvial Vegetation, Upper Gariep Alluvial
+      Vegetation, Lower Gariep Alluvial Vegetation, Cape Lowland Alluvial Vegetation, Willowmore Gwarrieveld,
+      Grass Ridge Bontveld, Hamburg Dune Thicket, Hartenbos Dune Thicket, Vanstadens Forest Thicket, Sundays
+      Valley Thicket, Sundays Mesic Thicket, Sundays Arid Thicket, Saltaire Karroid Thicket, Oudshoorn
+      Karroid Thicket, Motherwell Karroid Thicket, Mons Ruber Fynbos Thicket, Koedoeskloof Karroid Thicket,
+      Humansdorp Shale Renosterveld, St Francis Dune Thicket, Zeerust Thornveld, Olifantshoek Plains Thornveld,
+      Kathu Bushveld, Molopo Bushveld, Kuruman Mountain Bushveld, Mafikeng Bushveld, Gold Reef Mountain
+      Bushveld, Moot Plains Bushveld, Norite Koppies Bushveld, Marikana Thornveld, Langkloof Shale Renosterveld,
+      Dwarsberg-Swartruggens Mountain Bushveld, Gordonia Plains Shrubland, Sekhukhune Mountain Bushveld,
+      Sekhukhune Plains Bushveld, Ohrigstad Mountain Bushveld, Poung Dolomite Mountain Bushveld, Mamabolo
+      Mountain Bushveld, Polokwane Plateau Bushveld, Soutpansberg Mountain Bushveld, Makhado Sweet Bushveld,
+      Madikwe Dolomite Bushveld, Pilanesberg Mountain Bushveld, Lebombo Summit Sourveld, Bhisho Thornveld,
+      Eastern Valley Bushveld, KwaZulu-Natal Sandstone Sourveld, KwaZulu-Natal Hinterland Thornveld, Phalaborwa-Timbavati
+      Mopaneveld, Granite Lowveld, Zululand Lowveld, Northern Zululand Sourveld, Western Maputaland Clay
+      Bushveld, Postmasburg Thornveld, Tembe Sandy Bushveld, Koranna-Langeberg Mountain Bushveld, Southern
+      Lebombo Bushveld, Swaziland Sour Bushveld, Kuruman Thornveld, Kuruman Vaalbosveld, Ghaap Plateau
+      Vaalbosveld, Schmidtsdrif Thornveld, Vaalbos Rocky Shrubland, Kimberley Thornveld, Schweizer-Reneke
+      Bushveld, Waterberg Mountain Bushveld, Western Maputaland Sandy Bushveld, Xhariep Karroid Grassland,
+      Limpopo Sweet Bushveld, Albany Broken Veld, Eastern Lower Karoo, Gamka Karoo, Kalahari Karroid Shrubland,
+      Bushmanland Arid Grassland, Blouputs Karroid Thornveld, Lower Gariep Broken Veld, Bedford Dry Grassland,
+      Northern Upper Karoo, Besemkaree Koppies Shrubland, Eastern Upper Karoo, Klerksdorp Thornveld, Karoo
+      Escarpment Grassland, Groot Brak Dune Strandveld, Breede Shale Renosterveld, Montagu Shale Renosterveld,
+      Matjiesfontein Shale Renosterveld, Central Mountain Shale Renosterveld, Roggeveld Shale Renosterveld,
+      Nieuwoudtville Shale Renosterveld, South Eastern Coastal Thornveld, Tarkastad Montane Shrubland,
+      Koedoesberge-Moordenaars Karoo, Baviaanskloof Shale Renosterveld, Western Sandy Bushveld, Springbokvlakte
+      Thornveld, Loskop Thornveld, Loskop Mountain Bushveld, Central Sandy Bushveld, Andesite Mountain
+      Bushveld, Gauteng Shale Mountain Bushveld, Dwaalboom Thornveld, Upper Karoo Hardeveld, Robertson
+      Karoo, Roodeberg Bushveld, Tanqua Karoo, Tanqua Escarpment Shrubland, Steytlerville Karoo, Prince
+      Albert Succulent Karoo, Eastern Little Karoo, Hantam Karoo, Bushmanland Inselberg Shrubland, Kamiesberg
+      Mountains Shrubland, Namaqualand Heuweltjieveld, Namaqualand Klipkoppe Shrubland, Western Little
+      Karoo'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: derived
+    quote: Young plants need to be protected from frost and should be watered generously during their
+      initial years.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Euclea undulata is a very sturdy, evergreen, dense and twiggy shrub to small tree reaching
+      an approximate size of 7 m in height and very often with an equal wi…
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: The bushy and rounded appearance of the trees is due to the numerous branches that carry the
+      closely packed leaves on stems that often reach ground level, givi…
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: However, since the species is a slow grower, it is not advisable to interfere with the natural
+      shape of the plants.
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Although not very palatable, the leaves are browsed by a number of wildlife species and the
+      fruit are eaten by birds and other mammals who disperse the seeds o…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

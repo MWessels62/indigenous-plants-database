@@ -1,0 +1,16 @@
+# Batch 16: corrections made after reading each value against its source.
+plant_type:
+  value: Tree
+  src: treesa
+  quote: This usually single stemmed, deciduous Tree with a dark brown bark is up to 10m high and has a trunk up to 30cm wide.
+leaf_habit:
+  value: Deciduous
+  src: treesa
+  quote: This usually single stemmed, deciduous Tree with a dark brown bark
+height_max:
+  value: 10.0
+  src: treesa
+  quote: This usually single stemmed, deciduous Tree with a dark brown bark is up to 10m high
+  note: Plant type, leaf habit and height from Tree SA (no RH or PZA page).
+extra_sources:
+- https://treesa.org/combretum-apiculatum/

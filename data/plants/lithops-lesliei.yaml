@@ -1,0 +1,87 @@
+id: P0743
+botanical_name: Lithops lesliei
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://redlist.sanbi.org/genus.php?genus=85
+- https://redlist.sanbi.org/species.php?species=85-117
+- https://redlist.sanbi.org/species.php?species=85-50
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. lesliei.'
+- 'Conservation: Red List subspecies differ – Lithops lesliei (N.E.Br.) N.E.Br. subsp. burchellii D.T.Cole:
+  Near Threatened; Lithops lesliei (N.E.Br.) N.E.Br. subsp. lesliei: Vulnerable.'
+derived_fields: []
+values:
+  botanical_name: Lithops lesliei
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lithops lesliei
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AIZOACEAE
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'subsp. burchellii: Northern Cape'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. lesliei: Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna, Kimberley Thornveld, Gold Reef Mountain Bushveld, Marikana Thornveld,
+      Gauteng Shale Mountain Bushveld, Tsakane Clay Grassland, Soweto Highveld Grassland, Rand Highveld
+      Grassland, Carletonville Dolomite Grassland, Klerksdorp Thornveld'
+  highveld_native:
+  - *id001
+  - *id002
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape, Free State, Gauteng, Limpopo, Mpumalanga, North West'

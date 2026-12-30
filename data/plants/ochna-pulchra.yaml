@@ -1,0 +1,154 @@
+id: P0750
+botanical_name: Ochna pulchra
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/ochna-pulchra
+- https://redlist.sanbi.org/species.php?species=2925-18
+notes:
+- 'Shape derived: “It can be described as a shrublet or small to medium-sized tree of 3-8 m in height
+  with a…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “It is said that the pulp of the fruit is edible, but the seeds
+  are poisonous.”.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Ochna pulchra
+  synonyms: ''
+  family: Ochnaceae
+  common_en: peeling plane; peeling-bark ochna
+  common_af: lekkerbreek
+  common_other: monamane (Northern Sotho); mopha (Northern Sotho); nzololo (Tso); monyelewyele (Tswana);
+    musuma (Venda); murambo (Venda); tshithothonya (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Yellow
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ochna pulchra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family OCHNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: peeling plane, peeling-bark ochna (Eng.); lekkerbreek (Afr.); monyelewyele (Tswana);
+      monamane, mopha (Northern Sotho); musuma, murambo, tshithoth…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It can be described as a shrublet or small to medium-sized tree of 3-8 m in height with a spreading
+      crown.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: It can be described as a shrublet or small to medium-sized tree of 3-8 m in height with a spreading
+      crown.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Seedlings grow best planted out as soon as possible and thereafter they grow quickly.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Some bird species eat the fruit.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: It is said that the pulp of the fruit is edible, but the seeds are poisonous.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

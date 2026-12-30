@@ -1,0 +1,143 @@
+id: P0718
+botanical_name: Cussonia transvaalensis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/cussonia-transvaalensis
+- https://redlist.sanbi.org/species.php?species=4012-11
+notes:
+- Biomes derived from habitat wording.
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Cussonia transvaalensis
+  synonyms: ''
+  family: Araliaceae
+  common_en: grey cabbage tree
+  common_af: vaal kiepersol
+  common_other: motshetshe (Northern Sotho)
+  plant_type: Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Green
+  flowering_months: Feb
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cussonia transvaalensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ARALIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grey cabbage tree (Eng.); vaal kiepersol (Afr.); motshetshe (Northern Sotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs on rocky slopes in hot, dry, wooded savannah.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The grey cabbage tree is relatively easily cultivated, but does not tolerate extreme frost.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Saplings respond well to horticultural fertilizers, they grow quickly and may be ready for
+      planting into the ground after three to five years in the nursery.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: Cussonia transvaalensis is a striking, very useful tree as a focal point in the landscape,
+      due to its strong architectural form; it may also be used to good ef…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The small, green flowers are borne in dense finger-like structures and pollinated by insects,
+      followed by the production of small, purple-black berries, which …
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

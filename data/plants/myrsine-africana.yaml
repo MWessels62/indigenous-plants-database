@@ -1,0 +1,196 @@
+id: P0747
+botanical_name: Myrsine africana
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/myrsine-africana
+- https://redlist.sanbi.org/species.php?species=2568-1
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “M. africana, planted with Knowltonia capensis and Asparagus densiflorus , makes
+  a tough w…”.'
+- 'Shape derived: “The slow-growing, evergreen shrub with a rather stiff and upright shape when old, can
+  rea…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Myrsine africana
+  synonyms: ''
+  family: Myrsinaceae
+  common_en: Cape myrtle; African boxwood
+  common_af: vlieëbos; mirting
+  common_other: moroko-pheleu (Sotho); semapo (Sotho); sethakhisa (Sotho); thakisa (Sotho)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Formal, Screen
+  garden_uses: Screen, Rockery
+  flower_colour: Cream, Pink
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Myrsine africana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MYRSINACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape myrtle, African boxwood (Eng.); vlieëbos, mirting (Afr.); moroko-pheleu,
+      semapo, sethakhisa, thakisa (Southern Sotho)?'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The slow-growing, evergreen shrub with a rather stiff and upright shape when old, can reach
+      1 to 2 m high over time.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found throughout South Africa, common in the summer and winter rainfall areas, growing
+      naturally on rocky krantzes, in fynbos and forests.
+  - src: pza
+    basis: derived
+    quote: It is found throughout South Africa, common in the summer and winter rainfall areas, growing
+      naturally on rocky krantzes, in fynbos and forests.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: M. africana, planted with Knowltonia capensis and Asparagus densiflorus , makes a tough water-wise
+      combination, while creating interesting foliage contrast for…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: The slow-growing, evergreen shrub with a rather stiff and upright shape when old, can reach
+      1 to 2 m high over time.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: The slow-growing, evergreen shrub with a rather stiff and upright shape when old, can reach
+      1 to 2 m high over time.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The slow-growing, evergreen shrub with a rather stiff and upright shape when old, can reach
+      1 to 2 m high over time.
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Very adaptable, Myrsine africana is suitable for the formal garden, clipped into low hedges
+      and features, tough enough for the water-wise garden, attracts bird…
+  hedge_type:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: At Kirstenbosch, Myrsine africana grows well in dry, semi-shade under trees as well as in the
+      full sun between fynbos plants and in a rockery.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: This small shrub found in the wild from the Cape through tropical Africa to Asia, is a tough
+      plant with attractive foliage and fruit, attracts birds and is sui…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

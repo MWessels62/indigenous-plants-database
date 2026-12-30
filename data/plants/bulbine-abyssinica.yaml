@@ -123,6 +123,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is both frost and drought tolerant and can cope with a wide range of temperatures.
   drought:
   - src: rh
     basis: mapped

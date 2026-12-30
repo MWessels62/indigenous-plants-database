@@ -1,0 +1,161 @@
+id: P0732
+botanical_name: Gladiolus permeabilis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/gladiolus-permeabilis
+- https://redlist.sanbi.org/genus.php?genus=1549
+- https://redlist.sanbi.org/species.php?species=1549-133
+- https://redlist.sanbi.org/species.php?species=1549-134
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. edulis.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields: []
+values:
+  botanical_name: Gladiolus permeabilis
+  synonyms: ''
+  family: Iridaceae
+  common_en: partridge pypie; small afrikander
+  common_af: patrysuintjie; kleinafrikaner; koningaandblom; lituin
+  common_other: sidvwana (Siswati); khahla-e-nyenyane (Sotho)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos, Succulent Karoo, Nama-Karoo, Albany Thicket, Indian Ocean Coastal
+    Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream, Yellow, Purple, Green, Brown
+  flowering_months: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus permeabilis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: partridge pypie, small afrikander (Eng.); patrysuintjie, kleinafrikaner, koningaandblom,
+      lituin (Afr.); khahla-e-nyenyane (Sesotho); sidvwana (si…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Gladiolus permeabilis is a deciduous (sheds leaves annually) geophyte (has underground bulbs,
+      corms, rhizomes or tubers) that grows between 0.15 and 0.6 m tall.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. edulis: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. permeabilis: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Grassland, Indian Ocean Coastal Belt, Nama Karoo,
+      Savanna, Succulent Karoo'
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Many soils can be adapted for Gladiolus permeabilis by adding organic matter such as compost,
+      leaves, manure or even hay to the soil six months before planting.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Green, Purple, White, Cream, Yellow, Mauve/Lilac'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The distinctive shape and unusual colours of the flowers, along with the sweet scent lures
+      bees such as Anthophora diversipes and Amegilla cf. fallax .
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Gladiolus permeabilis D.Delaroche subsp. edulis (Burch. ex Ker Gawl.) Oberm.:
+      Least Concern; Gladiolus permeabilis D.Delaroche subsp. permeabilis: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: grows between 0.15 and 0.6 m tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grows between 0.15 and 0.6 m tall
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: They usually grow in late winter and spring, flower from late winter to early autumn (August-March)
+      and are dormant during the winter.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: flower from late winter to early autumn (August-March)
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

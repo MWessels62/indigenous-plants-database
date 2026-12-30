@@ -1,0 +1,150 @@
+id: P0756
+botanical_name: Rotheca hirsuta
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/rotheca-hirsuta
+- https://redlist.sanbi.org/species.php?species=7980-4
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Rotheca hirsuta is a perennial herb with many erect, unbranched, angular, annual stems
+  ar…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Growing (PZA): “This plant is not in general cultivation, presenting a challenge to the keen gardener
+  to create an environment to suit it.”'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Rotheca hirsuta
+  synonyms: Clerodendrum triphyllum
+  family: Lamiaceae
+  common_en: butterfly bush; Matabele violet; wild violet
+  common_af: Unknown
+  common_other: umathanjana (Zulu); umathanjane (Zulu); uSikisiki (Zulu); sigibanyongo (Siswati); khopha
+    (Sotho); mokata (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Purple, Blue
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rotheca hirsuta
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Clerodendrum triphyllum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: butterfly bush, Matabele violet, wild violet (Eng.); sigibanyongo (siSwati);
+      khopha, mokata (Sotho); umathanjana, umathanjane, uSikisiki (Zulu)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Rotheca hirsuta grows in full sun in rocky grassland and disturbed areas.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Rotheca hirsuta is a perennial herb with many erect, unbranched, angular, annual stems arising
+      from an underground rootstock.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Purple'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer, Autumn'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

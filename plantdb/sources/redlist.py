@@ -144,8 +144,35 @@ def parse(page: str, url: str) -> dict:
     return facts
 
 
+def _combine_taxa(facts: dict, taxa: list[dict]) -> dict:
+    """Decision W38: read the page of every listed subspecies or variety and
+    combine them. A province of any of them is a province of the species."""
+    pages = []
+    for t in taxa:
+        if t["url"] and " x " not in f" {_norm(t['label'])} ":
+            page = fetch(t["url"])
+            pages.append((t["label"], parse(page, t["url"])))
+    if not pages:
+        return facts
+    def union(key, sep):
+        out = []
+        for _, p in pages:
+            for v in (p.get(key) or "").split(sep):
+                if v.strip() and v.strip() not in out:
+                    out.append(v.strip())
+        return (sep + " ").join(out)
+    families = {p["family"] for _, p in pages if p.get("family")}
+    return {**facts,
+            "family": families.pop() if len(families) == 1 else "",
+            "provinces": union("provinces", ","),
+            "major_habitats": union("major_habitats", ","),
+            "common_names": union("common_names", ","),
+            "taxa_pages": [{"taxon": label, "url": p["url"], "provinces": p.get("provinces", "")}
+                           for label, p in pages]}
+
+
 def get(name: str, candidate_url: str | None,
-        synonyms: list[str] | None = None) -> dict | None:
+        synonyms: list[str] | None = None, all_taxa: bool = False) -> dict | None:
     """Resolve and parse the Red List page for name (or one of its synonyms,
     since the Red List may still use an older name). None if not found."""
     names = [name, *(synonyms or [])]
@@ -177,13 +204,14 @@ def get(name: str, candidate_url: str | None,
                     return facts
             if taxa:
                 statuses = sorted({t["status"] for t in taxa})
-                return {"source": "redlist", "url": genus_url, "taxon": n,
+                facts = {"source": "redlist", "url": genus_url, "taxon": n,
                         "status": statuses[0] if len(statuses) == 1 else "",
                         "status_basis": "genus listing (infraspecific taxa)",
                         "infraspecific": [f"{t['label']}: {t['status']}" for t in taxa],
                         "provinces": "", "endemism": "", "range": "", "habitat": "",
                         "major_habitats": "", "synonyms": "", "common_names": "",
                         "assessment_date": "", "population_trend": "", "matched_name": n}
+                return _combine_taxa(facts, taxa) if all_taxa else facts
         return None
 
     if not candidate_url:

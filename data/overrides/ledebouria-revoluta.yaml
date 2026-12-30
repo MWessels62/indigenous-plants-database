@@ -1,0 +1,9 @@
+# Batch 16: corrections made after reading each value against its source.
+flowering_months:
+  value: Oct, Nov
+  src: pza
+  quote: are produced mostly in spring and early summer (October to November in South Africa), but can be produced at any time of the year
+flowering_count:
+  value: 2
+  src: pza
+  quote: mostly in spring and early summer (October to November in South Africa)

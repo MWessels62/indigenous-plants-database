@@ -1,0 +1,150 @@
+id: P0709
+botanical_name: Albuca setosa
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/albuca-setosa
+- https://redlist.sanbi.org/species.php?species=3795-71
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2008/01/14.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Albuca setosa
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: thick slime-lily; bristly albuca; small white albuca; soldier-in-the-box
+  common_af: diktamarak; slymstok; slymuintjie; snotblom
+  common_other: ingcino (Zulu); mototse (Sotho); inqwebeba (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow, Green
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Albuca setosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: thick slime-lily, bristly albuca, small white albuca, soldier-in-the-box (Eng),
+      diktamarak, slymstok, slymuintjie, snotblom (Afr), mototse (Sesot…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is a deciduous perennial geophyte with strap-like leaves during active growth, and white,
+      yellow and green flowers in spring and early summer.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This bulbous plant can adapt to variety of habitats, including dry shrubland, open woodland
+      and grassland, and it grows on mountain slopes, flats, in sandy, we…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This bulbous plant is tolerant of drought and frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A deciduous perennial geophyte that grows 150-600 mm tall.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs in spring to early summer (August to January in the southern hemisphere).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers produce nectar that attracts bees.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

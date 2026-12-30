@@ -1,0 +1,149 @@
+id: P0748
+botanical_name: Nemesia fruticans
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/nemesia-fruticans
+- https://redlist.sanbi.org/species.php?species=1115-29
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA); Gauteng (PZA); KwaZulu-Natal
+  (PZA); Limpopo (PZA); Mpumalanga (PZA); North West (PZA); Western Cape (PZA).'
+- Biomes derived from habitat wording.
+- 'Frost: PZA contradicts itself (PZA → Hardy; PZA → Moderate), so no other source decides; its most conservative
+  value is used.'
+- 'Maintenance derived: “Alternatively it can be treated as a perennial and cut back after flowering each
+  year, or…”.'
+- Red List assessment date 2004/10/05.
+derived_fields:
+- biomes
+- maintenance
+values:
+  botanical_name: Nemesia fruticans
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: Cape snapdragon; mauve nemesia
+  common_af: leeubekkie; maagpynblommetjie; witleeubekkie; wildeleeubekkie
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Pink, Purple
+  flowering_months: Sep, Oct
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nemesia fruticans
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SCROPHULARIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape snapdragon, mauve nemesia (Eng.) leeubekkie, maagpynblommetjie, witleeubekkie,
+      wildeleeubekkie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Nemesia fruticans occurs naturally throughout the summer rainfall grassland areas of South
+      Africa where it grows mostly in among rocks.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost tolerant.
+  - src: pza
+    basis: mapped
+    quote: Although the upper growth is damaged by frost, the plant will resprout from the taproot.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It grows up to 600 mm in height.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Nemesia fruticans is used mostly as a flowering bedding plant and as an ornamental pot plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The mauve nemesia flowers mostly at the beginning of spring (September-October), but the flowering
+      season can extend through summer to autumn.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Alternatively it can be treated as a perennial and cut back after flowering each year, or in
+      early spring.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

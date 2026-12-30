@@ -1,0 +1,6 @@
+# Batch 16: corrections made after reading each value against its source.
+height_max:
+  value: 18.0
+  src: treesa
+  quote: This unarmed Tree is up 18m high with a trunk up to 80 cm wide.
+  note: 'Height: sources differ (PZA → 8 m; Tree SA → 18 m); the larger maximum is used.'

@@ -1,0 +1,143 @@
+id: P0733
+botanical_name: Gladiolus sericeovillosus
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/gladiolus-sericeovillosus
+- https://redlist.sanbi.org/genus.php?genus=1549
+- https://redlist.sanbi.org/species.php?species=1549-171
+- https://redlist.sanbi.org/species.php?species=1549-172
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. calvatus.'
+- Biomes derived from habitat wording.
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+values:
+  botanical_name: Gladiolus sericeovillosus
+  synonyms: ''
+  family: Iridaceae
+  common_en: large speckled gladiolus
+  common_af: bloupypie
+  common_other: sidvwana (Siswati); isidwa (Sizulu); udwendweni (Sizulu); isidwa esincane (Sizulu); umlunge
+    (Sizulu)
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.35
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Cream, Red, Pink, Purple, Green
+  flowering_months: Feb, Mar, Apr
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus sericeovillosus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large speckled gladiolus (Eng.); isidwa, udwendweni, isidwa esincane, umlunge
+      (siZulu); bloupypie (Afr.); sidvwana (isiSwazi)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. calvatus: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. sericeovillosus: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Plants can thrive in a number of habitats, but they are commonly found in light woodland, open
+      bushveld or grassland.
+  - src: pza
+    basis: derived
+    quote: Plants can thrive in a number of habitats, but they are commonly found in light woodland, open
+      bushveld or grassland.
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Plants are between 0.35-2 m high, they can grow to be quite tall.
+  height_max:
+  - *id004
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Red, Pink, Cream, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is late summer and autumn, mainly from February to April.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Gladiolus sericeovillosus Hook.f. subsp. calvatus (Baker) Goldblatt: Least
+      Concern; Gladiolus sericeovillosus Hook.f. subsp. sericeovillosus: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West,
+      Eastern Cape'

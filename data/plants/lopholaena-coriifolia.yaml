@@ -1,0 +1,189 @@
+id: P0744
+botanical_name: Lopholaena coriifolia
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/lopholaena-coriifolia
+- https://redlist.sanbi.org/species.php?species=3021-3
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Water regularly during the establishment period, allowing for drying out between
+  watering…”.'
+- 'Shape derived: “Lopholaena coriifolia is an evergreen, upright, much-branched woody shrub, usually
+  1–2 m …”.'
+- 'Birds ''Insects'' derived: “Flowers provide a potential nectar and pollen resource for insects and
+  may attract these …”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “The species also has veterinary significance because it is
+  poisonous to sheep.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Lopholaena coriifolia
+  synonyms: ''
+  family: Asteraceae
+  common_en: small-leaved fluffbush; leather-leaved fluffbush
+  common_af: geelbossie; kleinblaarpluisbos; pluisbossie
+  common_other: mugakatombo (Manyika); nyakatondo (Manyika); isanzinyana (Ndebele); chigunguru (Shona);
+    mugakatombo (Shona); mukwiradundua (Shona); nyakatondo (Shona)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen, Feature, Rockery
+  flower_colour: White, Yellow
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lopholaena coriifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: small-leaved fluffbush, leather-leaved fluffbush (Eng.); geelbossie, kleinblaarpluisbos,
+      pluisbossie (Afr.); isanzinyana (isiNdebele); mugakatomb…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Lopholaena coriifolia is an evergreen, upright, much-branched woody shrub, usually 1–2 m tall,
+      with thick, rigid and brittle branches.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species typically grows in open grassland, wooded grassland and woodland, particularly
+      on rocky hillsides, ridges, outcrops and mountain slopes.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water regularly during the establishment period, allowing for drying out between watering periods
+      and reduce watering when established.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Lopholaena coriifolia is an evergreen, upright, much-branched woody shrub, usually 1–2 m tall,
+      with thick, rigid and brittle branches.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Lopholaena coriifolia is an evergreen, upright, much-branched woody shrub, usually 1–2 m tall,
+      with thick, rigid and brittle branches.
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: Plant it towards the back or middle of a border, with smaller flowering perennials and indigenous
+      grasses around it.
+  - src: pza
+    basis: stated
+    quote: Especially in rock gardens because of its natural association with rocky hillsides and stony
+      soils.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering has been recorded in winter and early summer, from June to November.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Flowers provide a potential nectar and pollen resource for insects and may attract these to
+      a garden.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The species also has veterinary significance because it is poisonous to sheep.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

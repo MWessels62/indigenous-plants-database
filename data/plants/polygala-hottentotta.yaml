@@ -1,0 +1,87 @@
+id: P0752
+botanical_name: Polygala hottentotta
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://redlist.sanbi.org/species.php?species=3614-43
+notes:
+- Red List assessment date 2005/06/30.
+derived_fields: []
+values:
+  botanical_name: Polygala hottentotta
+  synonyms: ''
+  family: Polygalaceae
+  common_en: Small Purple Broom
+  common_af: Unknown
+  common_other: Mboboza (Zulu); Umanqandi (Zulu); Uzekane (Zulu); Lehlokoa-la-tsela (Sotho)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Polygala hottentotta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POLYGALACEAE
+  common_en:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: Common Names Lehlokoa-la-tsela (ss), Mboboza (z), Small Purple Broom (e), Umanqandi (z), Uzekane
+      (z)
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  highveld_native:
+  - *id002
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

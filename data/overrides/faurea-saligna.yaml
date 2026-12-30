@@ -1,0 +1,8 @@
+# Batch 16: corrections made after reading each value against its source.
+height_max:
+  value: 20.0
+  src: pza
+  quote: Faurea saligna is a small, willowy tree, 7-10 m tall but reaching up to 20 m in KwaZulu-Natal.
+  note: 'Height: usually 7–10 m; the 20 m maximum is from KwaZulu-Natal (PZA).'
+notes:
+- 'Space (PZA): “suitable for large gardens as it eventually grows into a big tree, so it is not suitable in areas with a limited space for spread”.'

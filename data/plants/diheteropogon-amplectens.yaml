@@ -1,0 +1,148 @@
+id: P0723
+botanical_name: Diheteropogon amplectens
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/diheteropogon-amplectens
+- https://redlist.sanbi.org/species.php?species=1371-1
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Highly water-wise, it adapts to mean annual rainfall ranges between 500 mm and
+  1 500 mm.”.'
+- 'Conservation: Red List status is for Diheteropogon amplectens (Nees) Clayton var. amplectens. Red List
+  assessment date 2005/06/30.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Diheteropogon amplectens
+  synonyms: ''
+  family: Poaceae
+  common_en: broad-leaved blue-stem grass; broad-leaved andropogon
+  common_af: breëblaarblougras; steekgras; breëblaar andropogon
+  common_other: cebe (Zulu); monasie (Sotho)
+  plant_type: Grass
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Green
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diheteropogon amplectens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: broad-leaved blue-stem grass, broad-leaved andropogon (Eng.); breëblaarblougras,
+      steekgras, breëblaar andropogon (Afr.); monasie (Sesotho); cebe …'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Further south it often grows in open grassland, sometimes in eroded and rocky places, where
+      it can be small and puny.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Highly water-wise, it adapts to mean annual rainfall ranges between 500 mm and 1 500 mm.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Diheteropogon amplectens tolerates poor, shallow, sandy, or clay soils, performing exceptionally
+      well in nutrient-deficient and stony hill slopes.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Diheteropogon amplectens is a perennial grass, 0.3–2 m high, usually glaucous; rhizomatous;
+      basal sheath glabrous, inner often shiny.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Diheteropogon amplectens flowers during summer, from November to April.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

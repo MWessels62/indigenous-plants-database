@@ -795,6 +795,26 @@ DECISIONS: list[Decision] = [
              "Pet toxicity (dogs); Notes",
              "Owner – review", "Agreed", "2026-12-30"),
 
+    Decision("W38", "Field rules",
+             "Rules added from batch 16 on. When the Red List assesses only a "
+             "plant's subspecies or varieties, the page of each one is read: a "
+             "province of any of them counts for the plant, and Notes name the ones "
+             "found in Gauteng. A plant in the grass family with no plant type in the "
+             "sources is typed Grass. 'Does not tolerate extreme frost' means "
+             "Moderate; 'frost- and drought-tolerant' means Hardy; 'cultivation in "
+             "frost-free locations' means Tender. 'Water often' and 'generous with "
+             "water' mean Medium water needs, even with a drought tag. Roots anchored "
+             "in cracks between rocks are not a root risk.",
+             "Batch 16 comes from outside the nursery catalogue, so it leans on the "
+             "Red List and PlantZAfrica. Found by reading every value against its "
+             "source sentence.",
+             "11 batch 16 plants confirmed as Gauteng natives, e.g. Protea caffra and "
+             "Lithops lesliei. Older plants with several subspecies do not have this "
+             "yet, because it needs extra downloads that the owner has not been "
+             "asked about.",
+             "Native provinces; Biomes; Family; Highveld native; Plant type; Frost; Water needs; Invasive roots",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

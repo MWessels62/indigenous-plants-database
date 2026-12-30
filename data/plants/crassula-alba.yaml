@@ -1,0 +1,220 @@
+id: P0717
+botanical_name: Crassula alba
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/crassula-alba
+- https://redlist.sanbi.org/species.php?species=3835-553
+notes:
+- 'Other types per sources: Groundcover.'
+- 'Water needs derived: “Water often and fertilize every two weeks, with a balanced liquid fertilizer
+  diluted by h…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Their profusion of small red flowers, which are produced in a huge flower
+  head, flower fo…”.'
+- 'Maintenance derived: “A low-maintenance, attractive garden plant, with enormous, scarlet flower heads
+  that offe…”.'
+- Red List assessment date 2015/06/11.
+derived_fields:
+- birds
+- flowering_months
+- maintenance
+- water
+values:
+  botanical_name: Crassula alba
+  synonyms: ''
+  family: Crassulaceae
+  common_en: grassland red crassula
+  common_af: Unknown
+  common_other: impakatha (Zulu); isidwe (Zulu); isikhelekhehlane (Zulu); feko (Sotho); khato (Sotho)
+  plant_type: Perennial, Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Yellow, Red, Pink
+  flowering_months: Feb, Mar, Apr, May
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Common Black Eye (Gonatomyrina gorgias gorgias); Tailed Black Eye (Leptomyrina hirundo)
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula alba
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CRASSULACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grassland red crassula (Eng.); feko, khato (Sesotho); impakatha, isidwe, isikhelekhehlane
+      (isiZulu)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Eastern Free State Clay Grassland, Northern Zululand Mistbelt Grassland, Leolo
+      Summit Sourveld, Lydenburg Thornveld, Northern Escarpment Dolomite Grassland, Northern Escarpment
+      Quartzite Sourveld, Northern Escarpment Afromontane Fynbos, Woodbush Granite Grassland, Wolkberg
+      Dolomite Grassland, Sekhukhune Montane Grassland, Waterberg-Magaliesberg Summit Sourveld, Barberton
+      Montane Grassland, Steenkampsberg Montane Grassland, Long Tom Pass Montane Grassland, Eastern Free
+      State Sandy Grassland, Basotho Montane Shrubland, Frankfort Highveld Grassland, Northern Free State
+      Shrubland, Soweto Highveld Grassland, Maputaland Coastal Belt, Strydpoort Summit Sourveld, Western
+      Lesotho Basalt Shrubland, Maputaland Wooded Grassland, KwaZulu-Natal Coastal Belt Grassland, Pondoland-Ugu
+      Sandstone Coastal Sourveld, Amathole Montane Grassland, Drakensberg Afroalpine Heathland, Southern
+      Drakensberg Highland Grassland, Northern Drakensberg Highland Grassland, Drakensberg-Amathole Afromontane
+      Fynbos, Senqu Montane Shrubland, Lesotho Highland Basalt Grassland, Drakensberg Foothill Moist Grassland,
+      Carletonville Dolomite Grassland, Egoli Granite Grassland, Rand Highveld Grassland, Eastern Highveld
+      Grassland, Amersfoort Highveld Clay Grassland, Wakkerstroom Montane Grassland, Paulpietersburg Moist
+      Grassland, KaNgwane Montane Grassland, uKhahlamba Basalt Grassland, Tzaneen Sour Bushveld, Tsakane
+      Clay Grassland, Swaziland Sour Bushveld, Southern Lebombo Bushveld, Lebombo Summit Sourveld, Western
+      Maputaland Clay Bushveld, Northern Zululand Sourveld, Zululand Lowveld, Zululand Coastal Thornveld,
+      Marikana Thornveld, Granite Lowveld, Sekhukhune Mountain Bushveld, Legogote Sour Bushveld, Thukela
+      Valley Bushveld, Thukela Thornveld, KwaZulu-Natal Hinterland Thornveld, Ngongoni Veld, KwaZulu-Natal
+      Sandstone Sourveld, Eastern Valley Bushveld, Bhisho Thornveld, Muzi Palm Veld and Wooded Grassland,
+      Mooi River Highland Grassland, Southern KwaZulu-Natal Moist Grassland, East Griqualand Grassland,
+      Mabela Sandy Grassland, Mthatha Moist Grassland, Ithala Quartzite Sourveld, Moist Coast Hinterland
+      Grassland, Low Escarpment Moist Grassland, Northern KwaZulu-Natal Moist Grassland, Pretoriuskop
+      Sour Bushveld, Income Sandy Grassland, South Eastern Coastal Thornveld, Midlands Mistbelt Grassland,
+      Gauteng Shale Mountain Bushveld, Loskop Mountain Bushveld, Loskop Thornveld, Springbokvlakte Thornveld,
+      Waterberg Mountain Bushveld, Soutpansberg Mountain Bushveld, Mamabolo Mountain Bushveld, KwaZulu-Natal
+      Highland Thornveld'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water often and fertilize every two weeks, with a balanced liquid fertilizer diluted by half,
+      during the growing season, from spring to summer (September to Ap…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Crassula alba can reach a height of up to 500 mm.
+  height_max:
+  - *id003
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: They vary in length and thickness, ranging from 60–170 mm long and 5–15 mm wide
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: They vary in length and thickness, ranging from 60–170 mm long and 5–15 mm wide
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: These plants are useful ground covers because of their dwarf growth habit, the ease with which
+      they establish themselves and their rapid growth rate.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In a garden, Crassula alba is an ideal specimen for a sunny rockery or mixed succulent garden
+      bed, and is a very popular choice for roof gardens, container pla…
+  - src: pza
+    basis: stated
+    quote: In a garden, Crassula alba is an ideal specimen for a sunny rockery or mixed succulent garden
+      bed, and is a very popular choice for roof gardens, container pla…
+  - src: pza
+    basis: stated
+    quote: These plants are useful ground covers because of their dwarf growth habit, the ease with which
+      they establish themselves and their rapid growth rate.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, White, Pink, Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer, Autumn'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: Crassula alba is the host plant of the Common Black Eye and Tailed Black Eye Butterfly and
+      is a favourite nectar source as the flat-topped flower heads provide a convenient landing-strip.
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: the Common Black Eye, Gonatomyrina gorgias gorgias and the Tailed Black Eye, Leptomyrina hirundo,
+      which use them as larval host plants.
+  birds:
+  - src: pza
+    basis: derived
+    quote: Their profusion of small red flowers, which are produced in a huge flower head, flower for
+      a long time, attracting a significant number of insects, especially …
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: A low-maintenance, attractive garden plant, with enormous, scarlet flower heads that offer
+      a splash of colour to our autumn grasslands, and bright green, succu…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

@@ -1,0 +1,170 @@
+id: P0735
+botanical_name: Helichrysum nudifolium
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/helichrysum-nudifolium
+- https://redlist.sanbi.org/genus.php?genus=3240
+- https://redlist.sanbi.org/species.php?species=3240-278
+- https://redlist.sanbi.org/species.php?species=3240-478
+- https://redlist.sanbi.org/species.php?species=3240-479
+notes:
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: var. nudifolium, var.
+  oxyphyllum, var. pilosellum.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Maintenance derived: “After flowering, the flowerstalks should be cut back.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields:
+- biomes
+- maintenance
+- water
+values:
+  botanical_name: Helichrysum nudifolium
+  synonyms: ''
+  family: Asteraceae
+  common_en: Hottentot's tea
+  common_af: Hottentotstee
+  common_other: icholocholo (Zulu); isidwaba-somkhovu (Zulu); umagada-emthini (Zulu); ludvutfane (Siswati);
+    letapiso (Sotho); mohlomela-tsie-oa-thaba (Sotho); icholocholo (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Helichrysum nudifolium
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Hottentot''s tea (Eng.); Hottentotstee (Afr.); letapiso, mohlomela-tsie-oa-thaba
+      (Southern Sotho); ludvutfane (Swazi); icholocholo (Xhosa, Zulu); …'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. nudifolium: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. oxyphyllum: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. pilosellum: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Helichrysum nudifolium occurs naturally in grasslands and is found from the Eastern Cape (old
+      Transkei), through the Drakensberg and Lesotho all the way up to …
+  highveld_native:
+  - *id002
+  - *id003
+  - *id004
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost- and drought-tolerant as it grows at high altitudes.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Helichrysum nudifolium is a fast-growing, perennial herb.The leaves are rough and shiny above,
+      white woolly beneath, in abasal rosette about 600 x 130 mm.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It has not enjoyed horticultural exposure; however, it is easy to grow in the garden and makes
+      a good border plant.
+  - src: pza
+    basis: stated
+    quote: Helichrysum nudifolium makes a good pot plant, the striking leaves providing an interesting
+      contrast.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers during summer and autumn (October to May).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: After flowering, the flowerstalks should be cut back.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Helichrysum nudifolium (L.) Less. var. nudifolium: Least Concern; Helichrysum
+      nudifolium (L.) Less. var. oxyphyllum (DC.) Beentje: Least Concern; Helichrysum nudifolium (L.)
+      Less. var. pilosellum (L.f.) Beentje: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

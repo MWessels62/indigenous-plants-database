@@ -1,0 +1,13 @@
+# Batch 16: corrections made after reading each value against its source.
+spread_max:
+  value: Unknown
+  src: pza
+  quote: They vary in length and thickness, ranging from 60–170 mm long and 5–15 mm wide
+butterfly_species:
+  value: Common Black Eye (Gonatomyrina gorgias gorgias); Tailed Black Eye (Leptomyrina hirundo)
+  src: pza
+  quote: the Common Black Eye, Gonatomyrina gorgias gorgias and the Tailed Black Eye, Leptomyrina hirundo, which use them as larval host plants.
+spread_min:
+  value: Unknown
+  src: pza
+  quote: They vary in length and thickness, ranging from 60–170 mm long and 5–15 mm wide

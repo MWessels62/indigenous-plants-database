@@ -1,0 +1,165 @@
+id: P0760
+botanical_name: Tulbaghia acutiloba
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/tulbaghia-acutiloba
+- https://redlist.sanbi.org/species.php?species=483-1
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It must be planted in a well-drained loam soil enriched with humus, and receive
+  water in …”.'
+- 'Shape derived: “Tulbaghia acutiloba is a small, clump-forming, bulbous perennial, 150–450 mm tall with
+  so…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/10/18.
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Tulbaghia acutiloba
+  synonyms: ''
+  family: Alliaceae
+  common_en: wild garlic
+  common_af: wildeknoffel
+  common_other: ishaladi lezinyoka (Zulu); motsuntsunyane (Sotho); sefothafotha (Sotho); isihihi (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Orange, Green
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tulbaghia acutiloba
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ALLIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild garlic (Eng.); wildeknoffel (Afr.); isihihi (Xho.); ishaladi lezinyoka
+      (Zul.); motsuntsunyane, sefothafotha (sSo.)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia acutiloba grows in dry rocky grasslands, up to 1 800 m altitude, in the summer rainfall
+      regions of southern Africa, occurring in the Eastern Cape, Kw…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost hardy, ideal for grassland and Highveld gardens with a dry winter rest period.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It must be planted in a well-drained loam soil enriched with humus, and receive water in summer,
+      although being drought tolerant, it requires minimal watering …
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Tulbaghia acutiloba is a small, clump-forming, bulbous perennial, 150–450 mm tall with soft,
+      narrow, grass-like leaves, 50–450 mm long and 3–8 mm wide.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia acutiloba is a small, clump-forming, bulbous perennial, 150–450 mm tall with soft,
+      narrow, grass-like leaves, 50–450 mm long and 3–8 mm wide.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Best planted in a sunny position among low-growing grasses or in a rockery.
+  - src: pza
+    basis: stated
+    quote: It also makes a showy pot plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Sporadic/All year'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

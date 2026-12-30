@@ -1,0 +1,191 @@
+id: P0753
+botanical_name: Protea caffra
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/protea-caffra
+- https://redlist.sanbi.org/genus.php?genus=799
+- https://redlist.sanbi.org/species.php?species=799-18
+- https://redlist.sanbi.org/species.php?species=799-222
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. caffra.'
+- 'Shape derived: “Protea afra grows as a shrub or small tree with a somewhat rounded crown and is common
+  in…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “The copious nectar (from which the plant derives its common name sugarbush)
+  attracts bird…”.'
+- 'Conservation: Red List subspecies differ – Protea caffra Meisn. subsp. caffra: Least Concern; Protea
+  caffra Meisn. subsp. falcata (Beard) M.Lötter: Near Threatened.'
+- 'Hard to grow (PZA): “Cultivation has so far proven to be difficult.” Mature trees left in gardens “also
+  eventually succumb”; avoid digging, extra water and fertiliser around the roots.'
+derived_fields:
+- birds
+- flowering_months
+- shape
+values:
+  botanical_name: Protea caffra
+  synonyms: Protea afra
+  family: Proteaceae
+  common_en: highveld sugar bush; common sugarbush
+  common_af: gewone suikerbos
+  common_other: isiQalaba (Zulu); isiQalaba (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Red, Pink, Green, Brown
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Pennington's protea butterfly (Capys penningtoni); Capys disjunctus
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea caffra
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Protea afra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: highveld sugar bush, common sugarbush (English); gewone suikerbos (Afrikaans);
+      isiQalaba (Zulu, Xhosa)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. caffra: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. falcata: Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Strydpoort Summit Sourveld, Barberton Montane Grassland, Sekhukhune Montane
+      Grassland, Leolo Summit Sourveld, Northern Escarpment Dolomite Grassland, Northern Escarpment Quartzite
+      Sourveld, Northern Escarpment Afromontane Fynbos, Maputaland Wooded Grassland, Wolkberg Dolomite
+      Grassland, Wakkerstroom Montane Grassland, Soutpansberg Summit Sourveld, Waterberg-Magaliesberg
+      Summit Sourveld, Eastern Free State Clay Grassland, Steenkampsberg Montane Grassland, Long Tom Pass
+      Montane Grassland, Eastern Free State Sandy Grassland, Basotho Montane Shrubland, Woodbush Granite
+      Grassland, Drakensberg-Amathole Afromontane Fynbos, KwaZulu-Natal Coastal Belt Grassland, Pondoland-Ugu
+      Sandstone Coastal Sourveld, Transkei Coastal Belt, KwaZulu-Natal Coastal Belt Thornveld, Amathole
+      Montane Grassland, Drakensberg Afroalpine Heathland, Amathole Mistbelt Grassland, KaNgwane Montane
+      Grassland, Northern Drakensberg Highland Grassland, Paulpietersburg Moist Grassland, uKhahlamba
+      Basalt Grassland, Vredefort Dome Granite Grassland, Carletonville Dolomite Grassland, Egoli Granite
+      Grassland, Rand Highveld Grassland, Eastern Highveld Grassland, Northern Zululand Mistbelt Grassland,
+      Southern Drakensberg Highland Grassland, Moot Plains Bushveld, Soweto Highveld Grassland, Mamabolo
+      Mountain Bushveld, Poung Dolomite Mountain Bushveld, Ohrigstad Mountain Bushveld, Sekhukhune Mountain
+      Bushveld, Zeerust Thornveld, Dwarsberg-Swartruggens Mountain Bushveld, Waterberg Mountain Bushveld,
+      Marikana Thornveld, Loskop Mountain Bushveld, Gold Reef Mountain Bushveld, Kaalrug Mountain Bushveld,
+      Swaziland Sour Bushveld, Southern Lebombo Bushveld, Northern Zululand Sourveld, Tzaneen Sour Bushveld,
+      Legogote Sour Bushveld, Pilanesberg Mountain Bushveld, Low Escarpment Moist Grassland, KwaZulu-Natal
+      Sandstone Sourveld, Drakensberg Foothill Moist Grassland, Southern KwaZulu-Natal Moist Grassland,
+      East Griqualand Grassland, Mthatha Moist Grassland, Tsomo Grassland, Dry Coast Hinterland Grassland,
+      Soutpansberg Mountain Bushveld, Moist Coast Hinterland Grassland, Tsakane Clay Grassland, Northern
+      KwaZulu-Natal Moist Grassland, KwaZulu-Natal Highland Thornveld, Mooi River Highland Grassland,
+      Midlands Mistbelt Grassland, Gauteng Shale Mountain Bushveld, Andesite Mountain Bushveld, Central
+      Sandy Bushveld, Ithala Quartzite Sourveld'
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: They reach up to 80 mm in diameter with the outer bracts (resembling petals) varying from reddish
+      to pink or cream in colour.
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: They reach up to 80 mm in diameter with the outer bracts (resembling petals)
+  shape:
+  - src: pza
+    basis: derived
+    quote: Protea afra grows as a shrub or small tree with a somewhat rounded crown and is common in the
+      natural areas of the botanical garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Green, Red, White, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: Caterpillars of Capys penningtoni (Pennington's protea) and Capys disjunctus butterflies feed
+      on the flowerbuds.
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: Caterpillars of Capys penningtoni (Pennington's protea) and Capys disjunctus butterflies feed
+      on the flowerbuds.
+  birds:
+  - src: pza
+    basis: derived
+    quote: The copious nectar (from which the plant derives its common name sugarbush) attracts birds
+      and insects such as beetles which pollinate the flowers.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

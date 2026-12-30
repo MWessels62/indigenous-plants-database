@@ -1,0 +1,131 @@
+id: P0726
+botanical_name: Faurea saligna
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/faurea-saligna
+- https://redlist.sanbi.org/species.php?species=796-4
+notes:
+- Red List assessment date 2020/04/28.
+- 'Height: usually 7–10 m; the 20 m maximum is from KwaZulu-Natal (PZA).'
+- 'Space (PZA): “suitable for large gardens as it eventually grows into a big tree, so it is not suitable
+  in areas with a limited space for spread”.'
+derived_fields: []
+values:
+  botanical_name: Faurea saligna
+  synonyms: ''
+  family: Proteaceae
+  common_en: willow beechwood; African beech
+  common_af: Bosveldboekenhout
+  common_other: iSefu (Zulu); umCalathole (Zulu); isiDwadwa (Ndebele); umOnyeli (Ndebele); mohlako (Northern
+    Sotho); mongena (Northern Sotho); muTango (Venda)
+  plant_type: Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 7.0
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Faurea saligna
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: willow beechwood, African beech (Eng.); Bosveldboekenhout (Afr.); iSefu, umCalathole
+      (Zulu); isiDwadwa, umOnyeli (Ndebele); mohlako, mongena (Nor…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Steenkampsberg Montane Grassland, KaNgwane Montane Grassland, Soutpansberg
+      Mountain Bushveld, Waterberg Mountain Bushveld, Western Sandy Bushveld, Springbokvlakte Thornveld,
+      Loskop Thornveld, Loskop Mountain Bushveld, Central Sandy Bushveld, Mamabolo Mountain Bushveld,
+      Ithala Quartzite Sourveld, Poung Dolomite Mountain Bushveld, Waterberg-Magaliesberg Summit Sourveld,
+      Soutpansberg Summit Sourveld, Strydpoort Summit Sourveld, Wolkberg Dolomite Grassland, Northern
+      Escarpment Quartzite Sourveld, Northern Escarpment Dolomite Grassland, Lydenburg Thornveld, Sekhukhune
+      Montane Grassland, Barberton Montane Grassland, Dwaalboom Thornveld, Pretoriuskop Sour Bushveld,
+      KwaZulu-Natal Hinterland Thornveld, Legogote Sour Bushveld, Tzaneen Sour Bushveld, Granite Lowveld,
+      Crocodile Gorge Mountain Bushveld, Northern Zululand Sourveld, Southern Lebombo Bushveld, Swaziland
+      Sour Bushveld, Polokwane Plateau Bushveld, Malelane Mountain Bushveld, KwaZulu-Natal Sandstone Sourveld,
+      Gold Reef Mountain Bushveld, Moot Plains Bushveld, Marikana Thornveld, Pilanesberg Mountain Bushveld,
+      Dwarsberg-Swartruggens Mountain Bushveld, Zeerust Thornveld, Sekhukhune Mountain Bushveld, Sekhukhune
+      Plains Bushveld, Ohrigstad Mountain Bushveld, Barberton Serpentine Sourveld'
+  highveld_native:
+  - *id002
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Faurea saligna is a small, willowy tree, 7-10 m tall but reaching up to 20 m in KwaZulu-Natal.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: Faurea saligna is a small, willowy tree, 7-10 m tall but reaching up to 20 m in KwaZulu-Natal.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is a moderately slow grower.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

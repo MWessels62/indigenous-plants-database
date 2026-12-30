@@ -1,0 +1,116 @@
+id: P0754
+botanical_name: Protea roupelliae
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://redlist.sanbi.org/genus.php?genus=799
+- https://redlist.sanbi.org/species.php?species=799-122
+- https://redlist.sanbi.org/species.php?species=799-123
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. roupelliae.'
+- 'Conservation: Red List subspecies differ – Protea roupelliae Meisn. subsp. hamiltonii Beard ex Rourke:
+  Critically Endangered; Protea roupelliae Meisn. subsp. roupelliae: Least Concern.'
+derived_fields: []
+values:
+  botanical_name: Protea roupelliae
+  synonyms: ''
+  family: Proteaceae
+  common_en: Hamilton's Silver Sugarbush; Drakensberg Protea; Silver Sugarbush; Silver-leaved Protea;
+    Transvaal Silver-leaf
+  common_af: Silwerblaar-suikerbos; Silwer-suikerbos; Suikerbos
+  common_other: Isiqalaba (Zulu); Uqhambathi (Zulu); Segwapi (Northern Sotho); Tshididiri (Venda); Isiqalaba
+    (Xhosa)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea roupelliae
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: Common Names Hamilton's Silver Sugarbush (e), Drakensberg Protea (e), Isiqalaba (z), Isiqalaba
+      (x), Segwapi (ns), Silver Sugarbush (e), Silver-leaved Protea (e…
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. hamiltonii: Mpumalanga'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. roupelliae: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Barberton Montane Grassland, Rand Highveld Grassland, Woodbush Granite Grassland,
+      Northern Escarpment Afromontane Fynbos, Northern Escarpment Quartzite Sourveld, Northern Escarpment
+      Dolomite Grassland, Leolo Summit Sourveld, Sekhukhune Montane Grassland, KaNgwane Montane Grassland,
+      Paulpietersburg Moist Grassland, Wakkerstroom Montane Grassland, KwaZulu-Natal Coastal Belt Grassland,
+      Eastern Highveld Grassland, Soutpansberg Summit Sourveld, Egoli Granite Grassland, Carletonville
+      Dolomite Grassland, Lesotho Highland Basalt Grassland, uKhahlamba Basalt Grassland, Drakensberg-Amathole
+      Afromontane Fynbos, Northern Drakensberg Highland Grassland, Southern Drakensberg Highland Grassland,
+      Scarp Forest, Northern Afrotemperate Forest, KwaZulu-Natal Coastal Belt Thornveld, Pondoland-Ugu
+      Sandstone Coastal Sourveld, Amersfoort Highveld Clay Grassland, Dry Coast Hinterland Grassland,
+      Northern Zululand Sourveld, Gold Reef Mountain Bushveld, Mamabolo Mountain Bushveld, Soutpansberg
+      Mountain Bushveld, Waterberg Mountain Bushveld, Andesite Mountain Bushveld, Gauteng Shale Mountain
+      Bushveld, Midlands Mistbelt Grassland, Mooi River Highland Grassland, Northern KwaZulu-Natal Moist
+      Grassland, Low Escarpment Moist Grassland, Wolkberg Dolomite Grassland, Ithala Quartzite Sourveld,
+      Strydpoort Summit Sourveld, Mthatha Moist Grassland, East Griqualand Grassland, Southern KwaZulu-Natal
+      Moist Grassland, Drakensberg Foothill Moist Grassland, Basotho Montane Shrubland, Eastern Free State
+      Sandy Grassland, Long Tom Pass Montane Grassland, Steenkampsberg Montane Grassland, Eastern Free
+      State Clay Grassland, Waterberg-Magaliesberg Summit Sourveld, Crocodile Gorge Mountain Bushveld,
+      Moist Coast Hinterland Grassland'
+  highveld_native:
+  - *id002
+  - *id003
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Mpumalanga, Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo,
+      North West'

@@ -641,6 +641,10 @@ class Builder:
             if g:
                 vals = [g.group(1).capitalize()]
                 ev.append(self.rh_ev(_short(first), "stated"))
+        # decision W38: every member of the grass family is a grass
+        if not vals and self.fields["family"].value == "Poaceae":
+            vals = ["Grass"]
+            ev.append(Evidence("redlist", "derived", "Family " + self.rl.get("family", "Poaceae")))
         self.set("plant_type", _join(vals[:2]) if vals else U, *ev[:2],
                  note="" if len(vals) <= 2 else f"Other types per sources: {', '.join(vals[2:])}")
 
@@ -686,6 +690,14 @@ class Builder:
             if extra:
                 note = ("Provinces: Red List used; also listed by other sources: " +
                         "; ".join(f"{p} ({'/'.join(v)})" for p, v in extra.items()) + ".")
+            taxa = self.rl.get("taxa_pages") or []
+            if taxa:                                             # decision W38
+                short = lambda t: re.sub(r"^.*?\b((?:subsp|var)\.\s+\S+).*$", r"\1", t["taxon"])
+                gp = [short(t) for t in taxa if "Gauteng" in t["provinces"]]
+                ev = [Evidence("redlist", "stated", f"{short(t)}: {t['provinces']}") for t in taxa]
+                note = (f"Provinces: Red List pages of {'both' if len(taxa) == 2 else f'all {len(taxa)}'} subspecies/varieties combined; "
+                        + (f"in Gauteng: {', '.join(gp)}." if gp else "none in Gauteng.")
+                        + (" " + note if note else ""))
             self.set("provinces", _join(order(rl)), *ev, note=note)
             return
         found, ev = [], []
@@ -792,7 +804,7 @@ class Builder:
                 continue
             # "protect the plants against frost"; "a tender to half-hardy perennial"; "may not be
             # frost-hardy in inland gardens"; "suitable for frost-free gardens"
-            if (re.search(r"\bprotect the plants (?:against|from) frost\b|\btender to half[- ]hardy\b|\bmay not be frost[- ]hardy\b", s, re.I)
+            if (re.search(r"\bcultivation in\b[^.]*\bfrost-free locations\b|\bprotect the plants (?:against|from) frost\b|\btender to half[- ]hardy\b|\bmay not be frost[- ]hardy\b", s, re.I)
                     or re.search(r"\b(?:suitable for|ideal situation|should do well in)\b[^.]*\bfrost[- ]free (?:areas?|gardens?)\b", s, re.I)
                     and not re.search(r"\bbetter\b|\bwithstand|\btolera|\bseeds?\b", s, re.I)):
                 cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
@@ -828,7 +840,7 @@ class Builder:
                 continue
             neg = re.search(r"\b(?:not|cannot|can't|won't|doesn't|unable to)\b[^.,;]{0,25}"
                             r"(?:tolerat|withstand|surviv|resist|hardy)[^.,;]{0,20}?"
-                            r"(severe |heavy |hard |sharp )?frost", s, re.I)
+                            r"(severe |heavy |hard |sharp |extreme )?frost", s, re.I)
             if neg:
                 # "will not tolerate severe frost" -> Moderate; "does not tolerate frost" -> Tender
                 cands.append(("Moderate" if neg.group(1) or re.match(r"young (?:trees|plants)\b", s, re.I) else "Tender", self.pza_ev(s_orig, "mapped")))
@@ -845,7 +857,7 @@ class Builder:
                 cands.append(("Moderate", self.pza_ev(s_orig, "mapped")))
             elif re.search(r"(?:young|new) plants?.{0,40}protect|protect\w* (?:the )?(?:young|new) plants?", s, re.I):
                 cands.append(("Moderate", self.pza_ev(s_orig, "derived")))
-            elif re.search(r"frost[- ]hardy|frost[- ]resistant|frost[- ]tolerant|"
+            elif re.search(r"frost[- ]hardy|frost[- ]resistant|frost[- ]tolerant|\bfrost-? and drought[- ]tolerant|\btolerant of drought and frost\b|"
                            r"(?:tolerates?|withstands?|survives?|resistant to) (?:severe |heavy |hard |sharp |extreme )?frost",
                            s, re.I):
                 cands.append(("Hardy", self.pza_ev(s_orig, "mapped")))
@@ -903,7 +915,7 @@ class Builder:
         # still about propagation; watering "until established" is not the need
         # of the established plant.
         moist = r"keep(?:s)? (?:the soil )?moist\b"
-        regular = r"(?:needs?|requires?|likes?|prefers?) (?:regular|plenty of|ample|lots of) water|(?<!hold )water (?:well|regularly)"
+        regular = r"(?:needs?|requires?|likes?|prefers?) (?:regular|plenty of|ample|lots of) water|(?<!hold )water (?:well|regularly)|^water often\b|\bbe generous with water\b"
         nursery = [x for i, x in enumerate(self.pza_sent) if re.search(moist, x, re.I)
                    and not re.search(regular, x, re.I)
                    and any(PROPAGATION.search(y) or re.search(r"\b(?:trays?|glass)\b", y, re.I)
@@ -952,7 +964,7 @@ class Builder:
                 continue
             # "do not like to grow in heavy clay soils"; "until the cuttings show new growth"
             v, e = self.text_rule(pat, val, "stated", skip=re.compile(
-                r"\b(?:do|does|will) not (?:like|grow|do well|tolerate)[^.]{0,40}\bclay\b|\buntil the cuttings?\b|"
+                r"\bseed can be sown\b|\b(?:do|does|will) not (?:like|grow|do well|tolerate)[^.]{0,40}\bclay\b|\buntil the cuttings?\b|"
                 r"\b(?:not|never|unless|avoid|cannot|don't|without)\b[^.]{0,40}(?:waterlog|marshy|boggy)|\bwaterlogged soil will kill\b", re.I)
                 if val in ("Clay", "Wet / marshy", "Moist") else None)
             if v and re.search(r"soil|grow|plant|thriv|tolerat", e.quote, re.I):
@@ -1817,7 +1829,7 @@ class Builder:
         if s:
             self.set("invasive_roots", "Low", Evidence(src_of(s), "stated", _short(s)))
         else:
-            s = _find(r"(?:aggressive|invasive) roots?|\broots?\b[^.]{0,40}(?:damage|crack|lift)|"
+            s = _find(r"(?:aggressive|invasive) roots?|\broots?\b[^.]{0,40}(?:damage|crack(?!s between)|lift)|"
                       r"root[- ]?system (?:is (?:very |extremely |highly )?|can become |may become )(?:aggressive|invasive)|"
                       r"(?:not|never) plant(?=[^.]*\broots?\b)[^.]{0,40}(?:near|close to)[^.]{0,30}(?:wall|paving|pool|house|building|foundation|pipe)",
                       # a negated statement is never evidence of aggressive roots
@@ -2053,6 +2065,7 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
     b = Builder(facts, batch_entry)
     fields = b.build()
     urls = [s["url"] for s in (b.rh, b.pza, b.rl, b.wk) if s and s.get("url")]
+    urls += [t["url"] for t in b.rl.get("taxa_pages") or []]
     # Tree SA is cited only where it supplied a value (it often has no data
     # for the gap columns)
     if b.ts.get("url") and any(e.src == "treesa" for f in fields.values() for e in f.evidence):

@@ -1,0 +1,164 @@
+id: P0722
+botanical_name: Digitaria eriantha
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/digitaria-eriantha
+- https://redlist.sanbi.org/species.php?species=1235-22
+notes:
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Digitaria eriantha is a fast-growing, perennial, sometimes stoloniferous, tufted grass,
+  3…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Digitaria eriantha
+  synonyms: ''
+  family: Poaceae
+  common_en: common finger grass; digit grass; giant pangola grass; Pongola finger grass; Smuts finger
+    grass; woolly finger grass
+  common_af: kortbeenhoenderspoor; kruisgras; Smutsvingergras; wolvingergras
+  common_other: isikonko (Zulu); mmoyane (Sotho); moeane (Sotho); mangole maseka (Tswana)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Moist, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.35
+  height_max: 1.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Brown
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Digitaria eriantha
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common finger grass, digit grass, giant pangola grass, Pongola finger grass,
+      Smuts finger grass; woolly finger grass (Eng.); kortbeenhoenderspoor…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Digitaria eriantha is a hardy, evergreen, tall grass distinguished by its special brown, digitate
+      inflorescence, which is a feature of this species.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: This grass can grow in a variety of soils, ranging from sands to heavy clay.
+  - src: pza
+    basis: stated
+    quote: This grass grows in sandy and gravelly soil in the more arid parts and in damp soil such as
+      beside vleis, in areas with a high rainfall ranging from 700 to 4 0…
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Digitaria eriantha is a fast-growing, perennial, sometimes stoloniferous, tufted grass, 350–1400
+      mm high.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Digitaria eriantha is a fast-growing, perennial, sometimes stoloniferous, tufted grass, 350–1400
+      mm high.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Digitaria eriantha is a fast-growing, perennial, sometimes stoloniferous, tufted grass, 350–1400
+      mm high.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Stolons are established to control soil erosion or good ground cover for soil conservation.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in mid to late summer, from January to April.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

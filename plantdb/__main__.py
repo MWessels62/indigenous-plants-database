@@ -43,7 +43,7 @@ def cmd_fetch(args) -> int:
 
     def red_list(sp, name, syns):
         cand = sp.get("redlist") or redlist.search_candidate(name, syns)
-        return redlist.get(name, cand, syns)
+        return redlist.get(name, cand, syns, all_taxa=bool(sp.get("subspecies_pages")))
 
     sources = [  # flag, facts key, label, text when absent, getter
         ("rh", "random_harvest", "RH", "not listed", lambda sp, n, s: random_harvest.get(n, s)),

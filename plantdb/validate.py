@@ -100,6 +100,23 @@ def _quote_in_source(quote: str, url: str, key: str = "", value=None) -> bool | 
     return probe in page
 
 
+def _in_subspecies_pages(quote: str, urls: list[str], key: str) -> bool:
+    """Decision W38: values combined from several Red List pages. Every listed
+    item (name, province, habitat) must be on one of the cited pages; a
+    subspecies' own province list must be on one page as a whole."""
+    pages = [u for u in urls if "redlist.sanbi.org/species.php" in u]
+    if len(pages) < 2:
+        return False
+    if any(_quote_in_source(quote, u, key) for u in pages):
+        return True
+    label = next((x for x in ("Provincial distribution:", "Major habitats:", "Common Names") if quote.startswith(x)), None)
+    if not label:
+        return False
+    texts = [_norm(_cache_path(u).read_text(encoding="utf-8")) for u in pages]
+    items = [_norm(x.rstrip("…")) for x in quote[len(label):].split(",") if x.strip()]
+    return bool(items) and all(any(i in t for t in texts) for i in items)
+
+
 def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
     r = Report()
     recs = load_all()
@@ -228,6 +245,8 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
                     skipped += 1
                     continue
                 found = _quote_in_source(ev["quote"], url, key, rec["values"].get(key))
+                if not found and ev["src"] == "redlist":
+                    found = _in_subspecies_pages(ev["quote"], urls, key) or found
                 if found is None:
                     skipped += 1
                 elif found:

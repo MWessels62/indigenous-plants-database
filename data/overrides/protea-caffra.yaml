@@ -1,0 +1,11 @@
+# Batch 16: corrections made after reading each value against its source.
+spread_max:
+  value: Unknown
+  src: pza
+  quote: They reach up to 80 mm in diameter with the outer bracts (resembling petals)
+butterfly_species:
+  value: Pennington's protea butterfly (Capys penningtoni); Capys disjunctus
+  src: pza
+  quote: Caterpillars of Capys penningtoni (Pennington's protea) and Capys disjunctus butterflies feed on the flowerbuds.
+notes:
+- 'Hard to grow (PZA): “Cultivation has so far proven to be difficult.” Mature trees left in gardens “also eventually succumb”; avoid digging, extra water and fertiliser around the roots.'

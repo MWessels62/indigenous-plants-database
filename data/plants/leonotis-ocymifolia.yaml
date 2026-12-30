@@ -1,0 +1,138 @@
+id: P0742
+botanical_name: Leonotis ocymifolia
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/leonotis-ocymifolia
+- https://redlist.sanbi.org/species.php?species=1702-22
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA); KwaZulu-Natal (PZA).'
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+values:
+  botanical_name: Leonotis ocymifolia
+  synonyms: ''
+  family: Lamiaceae
+  common_en: rock lion's paw; minaret flower
+  common_af: klipdagga; wildedagga
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Eastern Cape, Western Cape, Northern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Orange
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Leonotis ocymifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rock lion''s paw, minaret flower (Eng.); klipdagga, wildedagga (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, Limpopo, Mpumalanga, Northern Cape, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found growing on rocky slopes and forest margins, and depending on where it is growing,
+      it receives rainfall in winter or summer.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It is a roughly hairy shrub and grows to a height of 1–2 m.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The klipdagga is fast growing and can be propagated by cuttings or seed.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: When they are ready to plant out into the garden, they can be placed in a sunny area in the
+      garden bed or in a rockery.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers, which appear in spring in the Overberg and flower until mid to late summer (September
+      to May), are orange, velvety, 40–55 mm long and appear in we…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, Limpopo, Mpumalanga, Northern Cape, North
+      West, Western Cape'

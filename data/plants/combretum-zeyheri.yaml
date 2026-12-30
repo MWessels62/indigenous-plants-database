@@ -1,0 +1,188 @@
+id: P0716
+botanical_name: Combretum zeyheri
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/combretum-zeyheri
+- https://redlist.sanbi.org/species.php?species=2039-54
+- https://witkoppenwildflower.co.za/combretum-zeyheri-2/
+notes:
+- Biomes derived from habitat wording.
+- 'Shape derived: “Combretum zeyheri is a deciduous or semi-deciduous tree of up to 10–15 m high, with
+  a rou…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Combretum zeyheri
+  synonyms: ''
+  family: Combretaceae
+  common_en: large-fruited bushwillow; Zeyher’s bushwillow
+  common_af: raasblaar; fluisterboom
+  common_other: umbondwe wasembudwini (Isi Zulu); moduba-tshipi (Northern Sotho); mufhatelathundu (Vhenda)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 15.0
+  spread_min: 5.0
+  spread_max: 8.0
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Green
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Apricot Playboy (Deudorix dinochares); Guineafowl Butterfly (Hamanumida daedalus);
+    Niepeltia zeyheriae
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Combretum zeyheri
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family COMBRETACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large-fruited bushwillow, Zeyher’s bushwillow (Eng.); raasblaar, fluisterboom
+      (Afr.); moduba-tshipi (Sepedi); umbondwe wasembudwini (isi Zulu); m…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Combretum zeyheri is a deciduous or semi-deciduous tree of up to 10–15 m high, with a rounded
+      crown, branched and often with twisted trunks.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: These provinces have summer rainfall and it occurs in bushveld, wooded grassland, rocky slopes
+      and riverine woodland.
+  - src: pza
+    basis: derived
+    quote: These provinces have summer rainfall and it occurs in bushveld, wooded grassland, rocky slopes
+      and riverine woodland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Once established this species is both drought and frost hardy.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Combretum zeyheri is a deciduous or semi-deciduous tree of up to 10–15 m high, with a rounded
+      crown, branched and often with twisted trunks.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: wk
+    basis: stated
+    quote: 'Size: 5 – 8 m (–10 m) by 5 – 8 m.'
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Combretum zeyheri is a deciduous or semi-deciduous tree of up to 10–15 m high, with a rounded
+      crown, branched and often with twisted trunks.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: Several other lepidopteran (Butterfly’s & Moth’s) species are recorded as using unspecified
+      Combretum species as larval hosts.
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: Three species of butterfly are recorded as using this species as their larval (caterpillar)
+      food plant viz. The Apricot Playboy ( Deudorix dinochares ); Guineafowl Butterfly ( Hamanumida daedalus
+      ); and (Niepeltia zeyheriae ).
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive Ecology of Combretum zeyheri'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

@@ -1,0 +1,148 @@
+id: P0749
+botanical_name: Nerine krigei
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/nerine-krigei
+- https://redlist.sanbi.org/species.php?species=2078-20
+notes:
+- Biomes derived from habitat wording.
+- 'Birds ''Insects'' derived: “Nerine krigei may attract wildlife to the garden, such as butterflies and
+  other insects, …”.'
+- Red List assessment date 2004/06/30.
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Nerine krigei
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: corkskrew nerine; curly leaved nerine
+  common_af: draaiblaar nerine
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Mpumalanga
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nerine krigei
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AMARYLLIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: corkskrew nerine, curly leaved nerine (Eng.); draaiblaar nerine (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Nerine krigei is endemic to South Africa and is found in the Gauteng and Mpumalanga Provinces,
+      growing in damp depressions in grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: For best effect, Nerine krigei must be planted in groups, or else scatter them amongst wetland
+      grass to obtain pink splashes in summer.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Nerine krigei is a summer-growing, bulbous plant, 300–600 mm tall; the bulb produces a neck
+      up to 40 mm long.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: N. krigei is well suited to rockery pockets, whereas finer dwarf species, are best grown in
+      pots.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers are produced in late summer (January–March).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Nerine krigei may attract wildlife to the garden, such as butterflies and other insects, which
+      pollinate the flowers .
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Mpumalanga'

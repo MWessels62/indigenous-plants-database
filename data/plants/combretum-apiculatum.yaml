@@ -1,0 +1,102 @@
+id: P0715
+botanical_name: Combretum apiculatum
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://redlist.sanbi.org/species.php?species=2039-4
+- https://treesa.org/combretum-apiculatum/
+notes:
+- 'Conservation: Red List status is for Combretum apiculatum Sond. subsp. apiculatum. Red List assessment
+  date 2005/06/30.'
+- Plant type, leaf habit and height from Tree SA (no RH or PZA page).
+derived_fields: []
+values:
+  botanical_name: Combretum apiculatum
+  synonyms: ''
+  family: Combretaceae
+  common_en: Bush Willow; Red Bush Willow; Sabi Willow
+  common_af: Rooiblaar; Rooiblad; Rooibos; Rooiboswilg
+  common_other: Mogoeleri (Sotho); Xikukutsu (Tsonga); Mugavhi (Venda); Musingidzi (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Combretum apiculatum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family COMBRETACEAE
+  common_en:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: Common Names Bush Willow (e), Mogoeleri (ss), Mugavhi (v), Musingidzi (v), Red Bush Willow
+      (e), Rooiblaar (a), Rooiblad (a), Rooibos (a), Rooiboswilg (a), Sabi…
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id002
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  plant_type:
+  - src: treesa
+    basis: stated
+    quote: This usually single stemmed, deciduous Tree with a dark brown bark is up to 10m high and has
+      a trunk up to 30cm wide.
+  leaf_habit:
+  - src: treesa
+    basis: stated
+    quote: This usually single stemmed, deciduous Tree with a dark brown bark
+  height_max:
+  - src: treesa
+    basis: stated
+    quote: This usually single stemmed, deciduous Tree with a dark brown bark is up to 10m high
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

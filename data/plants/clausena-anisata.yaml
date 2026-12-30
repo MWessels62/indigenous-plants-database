@@ -13,6 +13,7 @@ notes:
   not included); PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed
   in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Hardy); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Shape derived: “Clausena anisata is a very hardy, evergreen, shrub or small tree that is spindly when
@@ -143,6 +144,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is fast growing, frost- and drought-tolerant.
   drought:
   - src: rh
     basis: mapped
