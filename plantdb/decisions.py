@@ -815,6 +815,24 @@ DECISIONS: list[Decision] = [
              "Native provinces; Biomes; Family; Highveld native; Plant type; Frost; Water needs; Invasive roots",
              "Owner – review", "Agreed", "2026-12-30"),
 
+    Decision("W39", "Field rules",
+             "Wording rules added from batch 17 on. Water needs: 'does not "
+             "require much water' or 'not a lot of water' means Low; 'moderate "
+             "water' means Medium. Frost: 'tolerant of frost' means Hardy; 'does "
+             "not handle heavy frost' means Moderate; 'needs a frost-free "
+             "environment' or 'must be protected from frost' means Tender. 'Dies "
+             "back and is not affected by frost' also means Hardy. The word "
+             "'hardy' alone, with no mention of frost, stays Unknown. Heights "
+             "printed as '1 200 mm' are now read. Sizes of cuttings, flower heads "
+             "and pots are not used as plant sizes.",
+             "Found by reading every batch 17 value against its source sentence.",
+             "Also filled gaps in six older plants: Brachylaena rotundata, "
+             "Elionurus muticus, Euphorbia clavarioides, Heteropogon contortus, "
+             "Melinis repens and Nuxia congesta. Heteropogon contortus moved from "
+             "High to Medium confidence.",
+             "Water needs; Frost; Height; Spread", "Claude – proposed",
+             "In use – not reviewed", "2026-12-30"),
+
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

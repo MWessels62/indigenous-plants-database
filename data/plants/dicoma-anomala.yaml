@@ -1,18 +1,19 @@
-id: ''
+id: P0779
 botanical_name: Dicoma anomala
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/dicoma-anomala
+- https://redlist.sanbi.org/genus.php?genus=3050
+- https://redlist.sanbi.org/species.php?species=3050-1
+- https://redlist.sanbi.org/species.php?species=3050-77
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica page lists no horticultural zones; Gauteng is listed in
-  its distribution by PZA (not confirmed by the Red List). Not found in the Gauteng nursery catalogue
-  checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. anomala, subsp.
+  gerrardii.'
 - Biomes derived from habitat wording.
 - 'Shape derived: “Dicoma anomala is a prostrate, decumbent or erect perennial herb with an underground
   tube…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
 - biomes
 - shape
@@ -26,7 +27,8 @@ values:
     (Sotho); inyongana (Xhosa)
   plant_type: Perennial, Shrub
   leaf_habit: Unknown
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
   biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
@@ -56,16 +58,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Dicoma anomala
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -85,10 +87,15 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern
-      Cape'
+    quote: 'subsp. anomala: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. gerrardii: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape,
+      North West'
   biomes:
   - src: pza
     basis: derived
@@ -100,6 +107,7 @@ evidence:
       and in savanna, on doleritic or sandy soils south of the Saha…
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -126,11 +134,20 @@ evidence:
   - src: pza
     basis: stated
     quote: Flowering occurs from November to July, with peak flowering in February and March.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Dicoma anomala Sond. subsp. anomala: Least Concern; Dicoma anomala Sond. subsp.
+      gerrardii (Harv. ex F.C.Wilson) S.Ortíz & Rodr.Oubiña: Least Concern'
   frost:
   - src: pza
     basis: stated
     quote: The above-ground parts of the plant die down in winter and are therefore not affected by frost.
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Northern Cape'

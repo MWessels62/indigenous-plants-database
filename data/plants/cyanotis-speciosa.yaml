@@ -1,16 +1,19 @@
-id: ''
+id: P0775
 botanical_name: Cyanotis speciosa
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/cyanotis-speciosa
+- https://redlist.sanbi.org/species.php?species=3574-8
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Gauteng (PZA).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “The rounded, fluffy flowers bloom all year round, providing striking colour to
   grassland …”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - water
@@ -25,10 +28,10 @@ values:
     (Xhosa)
   plant_type: Perennial, Groundcover
   leaf_habit: Unknown
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
-    Cape, Northern Cape
+  provinces: Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
   biomes: Grassland, Savanna, Fynbos
-  highveld_native: Y
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Unknown
   drought: High
@@ -43,10 +46,10 @@ values:
   growth_rate: Unknown
   hedge: Unknown
   hedge_type: Unknown
-  garden_uses: Container, Rockery
+  garden_uses: Groundcover, Container, Rockery
   flower_colour: Pink, Purple, Blue
-  flowering_months: Unknown
-  flowering_count: Unknown
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''
@@ -56,16 +59,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Cyanotis speciosa
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Commelinaceae'
+    quote: Family COMMELINACEAE
   common_en:
   - &id001
     src: pza
@@ -85,10 +88,10 @@ evidence:
     quote: 'Plant Type: Ground Cover'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -135,12 +138,7 @@ evidence:
   garden_uses:
   - src: pza
     basis: stated
-    quote: The rounded, fluffy flowers bloom all year round, providing striking colour to grassland or
-      a water-wise garden or rockery.
-  - src: pza
-    basis: stated
-    quote: It grows naturally in grassland areas with summer rainfall and thrives in a sunny flowerbed
-      or as a pot plant on a patio in a sunny spot.
+    quote: Plant Cyanotis speciosa as a ground cover in a water-wise garden, rockery or grassland garden
   flower_colour:
   - src: pza
     basis: stated
@@ -149,6 +147,18 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The rounded, fluffy flowers bloom all year round
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: The rounded, fluffy flowers bloom all year round
 inclusion:
   qualifies: true
   basis: zone4

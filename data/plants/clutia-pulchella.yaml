@@ -1,17 +1,20 @@
-id: ''
+id: P0771
 botanical_name: Clutia pulchella
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/clutia-pulchella
+- https://redlist.sanbi.org/genus.php?genus=575
+- https://redlist.sanbi.org/species.php?species=575-37
+- https://redlist.sanbi.org/species.php?species=575-38
+- https://redlist.sanbi.org/species.php?species=575-36
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: var. obtusata, var. pulchella.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Maintenance derived: “It is also easy to grow, low-maintenance and very tolerant of frost and drought
   with non-…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
 derived_fields:
 - biomes
 - maintenance
@@ -19,7 +22,7 @@ derived_fields:
 values:
   botanical_name: Clutia pulchella
   synonyms: ''
-  family: Peraceae
+  family: Euphorbiaceae
   common_en: common lightning bush; lightning bush; warty-fruited lightning bush
   common_af: gewone bliksembos; oumeisieknie; weerligbos; vratjievrug-bliksembos
   common_other: ungwaleni (Zulu); umembesa (Zulu); ikhambi lenkosi (Zulu); podimolwêtse (Tswana); iqadi
@@ -56,16 +59,16 @@ values:
   invasive_roots: Low
   maintenance: Low
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Clutia pulchella
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Peraceae'
+    quote: Family EUPHORBIACEAE
   common_en:
   - &id001
     src: pza
@@ -89,9 +92,17 @@ evidence:
     quote: It is deciduous, and its leaves turn bright orange and red in autumn.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+    quote: 'var. franksiae: KwaZulu-Natal'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. obtusata: Eastern Cape, Free State, Gauteng, KwaZulu-Natal'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. pulchella: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
       Cape'
   biomes:
   - src: pza
@@ -116,6 +127,8 @@ evidence:
       where it is widespread in in the Savanna and Indian Ocean…
   highveld_native:
   - *id002
+  - *id003
+  - *id004
   sun:
   - src: pza
     basis: mapped
@@ -147,19 +160,19 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id005
     src: pza
     basis: stated
     quote: Clutia pulchella is a shrub or small tree and can grow up to 6 m in height.
   height_max:
-  - *id003
+  - *id005
   hedge:
-  - &id004
+  - &id006
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id004
+  - *id006
   garden_uses:
   - src: pza
     basis: mapped
@@ -191,10 +204,16 @@ evidence:
     basis: derived
     quote: It is also easy to grow, low-maintenance and very tolerant of frost and drought with non-aggressive
       roots and is suitable for small gardens.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Clutia pulchella L. var. franksiae Prain: Least Concern; Clutia pulchella L.
+      var. obtusata Sond.: Least Concern; Clutia pulchella L. var. pulchella: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: KwaZulu-Natal, Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga,
+      Western Cape'

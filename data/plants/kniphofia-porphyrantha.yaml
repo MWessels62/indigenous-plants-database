@@ -1,14 +1,15 @@
-id: ''
+id: P0799
 botanical_name: Kniphofia porphyrantha
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/kniphofia-porphyrantha
+- https://redlist.sanbi.org/species.php?species=2207-40
 notes:
-- 'Highveld suitability (PZA): “It is evergreen, fast-growing and hardy, well-suited for highveld gardens.”.'
 - Biomes derived from habitat wording.
 - 'Shape derived: “Kniphofia porphyrantha is a clump-forming, small, evergreen, fast-growing perennial
   with …”.'
+- Red List assessment date 2005/10/28.
 - 'Frost: PZA only says “hardy, well-suited for highveld gardens”, without naming frost, so Frost stays
   Unknown.'
 derived_fields:
@@ -53,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Kniphofia porphyrantha
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -83,9 +84,10 @@ evidence:
     quote: It is evergreen, fast-growing and hardy, well-suited for highveld gardens.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North West'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North
+      West'
   biomes:
   - src: pza
     basis: derived
@@ -135,6 +137,10 @@ evidence:
     basis: stated
     quote: Flowers are attractive to sugarbirds and sunbirds, honeybees, butterflies, and other insects
       that pollinate the flowers while feeding on the nectar and pollen.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_min:
   - src: pza
     basis: stated
@@ -149,8 +155,9 @@ evidence:
     quote: Place them in a sunny position with lots of water during the growing season
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: It is evergreen, fast-growing and hardy, well-suited for highveld gardens.
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North
+      West'

@@ -1,18 +1,18 @@
-id: ''
+id: P0801
 botanical_name: Ledebouria cooperi
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/ledebouria-cooperi
+- https://redlist.sanbi.org/species.php?species=3800-3
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA).'
 - Biomes derived from habitat wording.
 - 'Shape derived: “One to 3, sometimes even more unbranched inflorescences are produced in spring or early
   s…”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Maintenance derived: “Ledebouria cooperi is very easy to maintain in cultivation.”.'
+- Red List assessment date 2005/09/15.
 - 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'
 derived_fields:
 - biomes
@@ -23,13 +23,13 @@ values:
   botanical_name: Ledebouria cooperi
   synonyms: ''
   family: Hyacinthaceae
-  common_en: Unknown
+  common_en: Cooper's Squill; Wild Squill
   common_af: Unknown
-  common_other: Unknown
+  common_other: Icubudwana (Zulu); Icukudwane (Zulu); Lepjetlane (Sotho); Phetola (Sotho)
   plant_type: Bulb
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
-    Cape, Northern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
   biomes: Grassland
   highveld_native: Y
   sun: Full sun
@@ -59,16 +59,29 @@ values:
   invasive_roots: Unknown
   maintenance: Low
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Ledebouria cooperi
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cooper’s African hyacinth'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Cooper's Squill (e), Icubudwana (z), Icukudwane (z), Lepjetlane (ss), Phetola
+      (ss), Wild Squill (e)
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: pza
     basis: stated
@@ -78,18 +91,18 @@ evidence:
     basis: stated
     quote: Deciduous bulbous plant, solitary but most often densely gregarious , forming dense colonies.
   provinces:
-  - &id001
-    src: pza
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
   biomes:
   - src: pza
     basis: derived
     quote: It is most abundant on the northeastern side of the country where it prefers the moister habitat
       types and is most often associated with wetland or marginal ve…
   highveld_native:
-  - *id001
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -130,6 +143,10 @@ evidence:
   - src: pza
     basis: derived
     quote: Ledebouria cooperi is very easy to maintain in cultivation.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated
@@ -140,8 +157,9 @@ evidence:
     quote: The genus is also reported as being poisonous
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

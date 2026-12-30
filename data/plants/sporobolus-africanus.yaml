@@ -1,16 +1,15 @@
-id: ''
+id: P0816
 botanical_name: Sporobolus africanus
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/sporobolus-africanus
+- https://redlist.sanbi.org/species.php?species=1185-2
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Shape derived: “Sporobolus africanus is a fast-growing, tufted, rhizomatous perennial grass, growing
   from…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - shape
 - water
@@ -19,9 +18,8 @@ values:
   synonyms: ''
   family: Poaceae
   common_en: rat’s tail dropseed; rat’s tail grass; rush grass; tough dropseed
-  common_af: Unknown
-  common_other: matshiki (Zulu); fynsaadgras (Afri); saadgras (Afri); taaipol (Afri); vleigras (Afri);
-    rotstert (Afri); taaipolfynsaadgras (Afri)
+  common_af: Fynsaadgras; Rotstert; Saadgras; Taaipol; Taaipolfynsaadgras; Vleigras
+  common_other: matshiki (Zulu)
   plant_type: Grass
   leaf_habit: Unknown
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -55,36 +53,46 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Sporobolus africanus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Poaceae'
+    quote: Family POACEAE
   common_en:
   - &id001
     src: pza
     basis: stated
     quote: 'Common names: rat’s tail dropseed, rat’s tail grass, rush grass, tough dropseed (Eng.); fynsaadgras,
       saadgras, taaipol, vleigras, rotstert, taaipolfynsaadgras …'
-  common_other:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Fynsaadgras (a), Ratstail Dropseed (e), Ratstailgrass (e), Rotstert (a), Rush
+      Grass (e), Saadgras (a), Taaipol (a), Taaipolfynsaadgras (a), Tough …
+  common_af:
   - *id001
+  - *id002
+  common_other:
+  - src: pza
+    basis: stated
+    quote: matshiki (isiZulu)
   plant_type:
   - src: pza
     basis: stated
     quote: 'Plant Type: Grass'
   provinces:
-  - &id002
-    src: pza
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -118,13 +126,13 @@ evidence:
     quote: It is mostly found in compacted damp soils, such as near water points or kraals and in wet
       swampy soil.
   height_min:
-  - &id003
+  - &id004
     src: pza
     basis: stated
     quote: Sporobolus africanus is a fast-growing, tufted, rhizomatous perennial grass, growing from 280–1
       500 mm high.
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: pza
     basis: derived
@@ -147,10 +155,15 @@ evidence:
   - src: pza
     basis: stated
     quote: Birds eat the seeds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

@@ -1,21 +1,23 @@
-id: ''
+id: P0763
 botanical_name: Alepidea amatymbica
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/alepidea-amatymbica
+- https://redlist.sanbi.org/species.php?species=2116-4002
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA); Gauteng (PZA); Limpopo (PZA);
+  Mpumalanga (PZA).'
 - 'Water needs derived: “It is best cultivated in a summer rainfall region, with moderate water in the
   spring and …”.'
 - 'Shape derived: “Alepidea amatymbica is a robust, erect perennial herb, up to 2 m tall.”.'
 - 'Birds ''Insects'' derived: “Alepidea amatymbica produces, small, white flowerheads on long stems rising
   above the sur…”.'
+- Red List assessment date 2016/11/18.
 derived_fields:
-- biomes
 - birds
 - shape
 - water
@@ -28,9 +30,9 @@ values:
   common_other: ikhathazo (Zulu); inkatsankatsa (Siswati); lesoko (Sotho); iqwili (Xhosa)
   plant_type: Perennial
   leaf_habit: Unknown
-  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  provinces: KwaZulu-Natal, Eastern Cape
   biomes: Grassland
-  highveld_native: Y
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Unknown
   drought: Unknown
@@ -58,16 +60,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Endangered
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Alepidea amatymbica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apiaceae'
+    quote: Family APIACEAE
   common_en:
   - &id001
     src: pza
@@ -84,13 +86,17 @@ evidence:
     quote: 'Plant Type: Perennial'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It is usually found in damp grassland near streams from 1 520 to 2 590 m altitude.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: KwaZulu-Natal Sandstone Sourveld, Midlands Mistbelt Grassland, Mooi River
+      Highland Grassland, Dry Coast Hinterland Grassland, Southern KwaZulu-Natal Moist Grassland, Drakensberg
+      Foothill Moist Grassland, Lesotho Highland Basalt Grassland, uKhahlamba Basalt Grassland, Southern
+      Drakensberg Highland Grassland, Amathole Mistbelt Grassland, Amathole Montane Grassland, KwaZulu-Natal
+      Coastal Belt Grassland'
   highveld_native:
   - *id002
   sun:
@@ -147,6 +153,10 @@ evidence:
     basis: derived
     quote: Alepidea amatymbica produces, small, white flowerheads on long stems rising above the surrounding
       grasses, that attract insects, including bees and butterflies…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
 inclusion:
   qualifies: true
   basis: zone4

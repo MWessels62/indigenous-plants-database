@@ -45,9 +45,16 @@ def cmd_fetch(args) -> int:
         cand = sp.get("redlist") or redlist.search_candidate(name, syns)
         return redlist.get(name, cand, syns, all_taxa=bool(sp.get("subspecies_pages")))
 
+    def pza_page(sp, name, syns):
+        facts = pza.get(sp.get("pza_page") or name, syns)
+        # filed under its subspecies name: the same plant, not a synonym
+        if facts and str(facts["matched_name"]).startswith(name + " "):
+            facts["matched_name"] = name
+        return facts
+
     sources = [  # flag, facts key, label, text when absent, getter
         ("rh", "random_harvest", "RH", "not listed", lambda sp, n, s: random_harvest.get(n, s)),
-        ("pza", "pza", "PZA", "no page", lambda sp, n, s: pza.get(sp.get("pza_page") or n, s)),
+        ("pza", "pza", "PZA", "no page", lambda sp, n, s: pza_page(sp, n, s)),
         ("wk", "witkoppen", "WK", "no post", lambda sp, n, s: witkoppen.get(n, s)),
         ("treesa", "treesa", "TreeSA", "no page", lambda sp, n, s: treesa.get(n, s)),
         ("redlist", "redlist", "RedList", "not found", red_list),

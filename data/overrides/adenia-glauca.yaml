@@ -1,0 +1,11 @@
+# Batch 17: corrections made after reading each value against its source.
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: the leaves are poisonous; they contain a cyanogenetic glucoside, and the seeds are toxic
+common_af:
+  value: bobbejaangif
+  src: pza
+  quote: The common name bobbejaangif (baboon poison)
+notes:
+- 'Strong warning (PZA): “the leaves are poisonous; they contain a cyanogenetic glucoside, and the seeds are toxic, so it is best to treat this plant as poisonous”.'

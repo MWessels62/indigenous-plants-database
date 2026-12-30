@@ -1,18 +1,21 @@
-id: ''
+id: P0806
 botanical_name: Mystroxylon aethiopicum
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/mystroxylon-aethiopicum
+- https://redlist.sanbi.org/genus.php?genus=1864
+- https://redlist.sanbi.org/species.php?species=1864-1
+- https://redlist.sanbi.org/species.php?species=1864-15
+- https://redlist.sanbi.org/species.php?species=1864-7
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: subsp. burkeanum.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: They are drought hardy and tolerate mild frost.”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “This is a must-have biodiversity attraction in the garden, as it is enjoyed
   by man, anima…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
 derived_fields:
 - biomes
 - birds
@@ -61,16 +64,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Mystroxylon aethiopicum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Celastraceae'
+    quote: Family CELASTRACEAE
   common_en:
   - &id001
     src: pza
@@ -92,10 +95,17 @@ evidence:
       tree, planted as a hedge, in groups or solitary and for attracti…
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Western Cape'
+    quote: 'subsp. aethiopicum: Eastern Cape, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. burkeanum: Free State, Gauteng, Mpumalanga, North West'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. schlechteri: KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
@@ -107,6 +117,8 @@ evidence:
       forest margins, evergreen forests, open woodland, riverine fringes a…
   highveld_native:
   - *id002
+  - *id003
+  - *id004
   sun:
   - src: pza
     basis: mapped
@@ -140,20 +152,20 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id005
     src: pza
     basis: stated
     quote: This is a small to medium-sized, multi-stemmed, evergreen tree that may grow up to 12 m tall.
   height_max:
-  - *id003
+  - *id005
   hedge:
-  - &id004
+  - &id006
     src: pza
     basis: stated
     quote: In groups, these trees form a dense and beautiful hedge that can be used as a noise, wind and
       dust barrier.
   hedge_type:
-  - *id004
+  - *id006
   flower_colour:
   - src: pza
     basis: stated
@@ -171,10 +183,17 @@ evidence:
     basis: derived
     quote: This is a must-have biodiversity attraction in the garden, as it is enjoyed by man, animals,
       insects and birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Mystroxylon aethiopicum (Thunb.) Loes. subsp. aethiopicum: Least Concern; Mystroxylon
+      aethiopicum (Thunb.) Loes. subsp. burkeanum (Sond.) R.H.Archer: Least Concern; Mystroxylon aethiopicum
+      (Thunb.) Loes. subsp. schlechteri (Loes.) R.H.Archer: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Western Cape, Free State, Gauteng, Mpumalanga, North
+      West, KwaZulu-Natal, Limpopo'

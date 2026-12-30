@@ -1,16 +1,18 @@
-id: ''
+id: P0764
 botanical_name: Aloe grandidentata
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/aloe-grandidentata
+- https://redlist.sanbi.org/species.php?species=2206-105
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - 'Water needs derived: “A low-growing, cluster-forming aloe with attractive, white-spotted leaves and
   tall inflor…”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2018/10/03.
 derived_fields:
 - flowering_months
 - water
@@ -24,7 +26,7 @@ values:
   plant_type: Succulent
   leaf_habit: Unknown
   provinces: North West, Free State, Eastern Cape, Northern Cape
-  biomes: Unknown
+  biomes: Savanna, Nama-Karoo
   highveld_native: N
   sun: Full sun
   frost: Moderate
@@ -53,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Aloe grandidentata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -79,9 +81,13 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, North West, Northern Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Nama Karoo, Savanna'
   highveld_native:
   - *id002
   sun:
@@ -131,6 +137,10 @@ evidence:
   - src: pza
     basis: stated
     quote: Flowers are nectar-rich and can provide food to many insects and birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: zone4

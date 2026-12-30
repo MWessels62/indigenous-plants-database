@@ -3,3 +3,7 @@ butterfly_host:
   value: Unknown
   src: pza
   quote: caterpillars of certain Lepidoptera feed on Ipomoea species
+butterfly_species:
+  value: ''
+  src: pza
+  quote: caterpillars of certain Lepidoptera feed on Ipomoea species

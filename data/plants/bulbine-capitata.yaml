@@ -1,16 +1,16 @@
-id: ''
+id: P0770
 botanical_name: Bulbine capitata
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/bulbine-capitata
+- https://redlist.sanbi.org/species.php?species=2212-9
 notes:
-- 'Highveld suitability (PZA): “It is common in the summer rainfall regions: Free State, Gauteng, North-West,
-  KwaZulu-Natal, Mpumalanga and Limpopo.”.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “It is perfect for waterwise gardens, grassland gardens and rock gardens, interplanted
   wit…”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - flowering_months
@@ -54,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Bulbine capitata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - src: pza
     basis: stated
@@ -77,9 +77,9 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
   biomes:
   - src: pza
     basis: derived
@@ -131,11 +131,14 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'It is common in the summer rainfall regions: Free State, Gauteng, North-West, KwaZulu-Natal,
-      Mpumalanga and Limpopo.'
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

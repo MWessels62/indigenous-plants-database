@@ -1,14 +1,15 @@
-id: ''
+id: P0778
 botanical_name: Diascia rigescens
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/diascia-rigescens
+- https://redlist.sanbi.org/species.php?species=1121-62
 notes:
 - 'Highveld suitability (PZA): “These plants thrive in Highveld gardens provided they are given enough
   water.”.'
 - Biomes derived from habitat wording.
-- 'Growing (PZA): “These plants thrive in Highveld gardens provided they are given enough water.”'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 values:
@@ -50,25 +51,25 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Diascia rigescens
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Scrophulariaceae'
+    quote: Family SCROPHULARIACEAE
   plant_type:
   - src: pza
     basis: stated
     quote: 'Plant Type: Perennial'
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
   biomes:
   - src: pza
     basis: derived
@@ -108,6 +109,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: sentence

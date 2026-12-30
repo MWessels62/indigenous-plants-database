@@ -1,0 +1,13 @@
+# Batch 17: corrections made after reading each value against its source.
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: The rounded, fluffy flowers bloom all year round
+flowering_count:
+  value: 12
+  src: pza
+  quote: The rounded, fluffy flowers bloom all year round
+garden_uses:
+  value: Groundcover, Container, Rockery
+  src: pza
+  quote: Plant Cyanotis speciosa as a ground cover in a water-wise garden, rockery or grassland garden

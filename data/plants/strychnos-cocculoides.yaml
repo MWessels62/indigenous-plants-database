@@ -1,18 +1,20 @@
-id: ''
+id: P0817
 botanical_name: Strychnos cocculoides
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/strychnos-cocculoides
+- https://redlist.sanbi.org/species.php?species=1971-1
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld). Not found
-  in the Gauteng nursery catalogue checked (Random Harvest).'
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1, Zone
+  5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Shape derived: “Strychnos cocculoides is an evergreen tree up to about 8 m tall; crown spreading in
   isola…”.'
+- Red List assessment date 2005/06/30.
 - 'Toxicity mentioned (not dog-specific): “Watt & Breyer-Brandwijk (1963) note reports that both seeds
   and bark of this tree are poisonous; it would the…”.'
 derived_fields:
@@ -57,16 +59,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Strychnos cocculoides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Loganiaceae'
+    quote: Family LOGANIACEAE
   common_en:
   - &id001
     src: pza
@@ -88,9 +90,9 @@ evidence:
       trees but narrow in clumps; bark characteristically pale grey, cor…
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
   highveld_native:
   - *id002
   sun:
@@ -149,6 +151,10 @@ evidence:
     basis: stated
     quote: Very young twigs hairy, yellowish green, soon becoming grey or brown, quite stout, corky, tips
       sometimes hardening into thorns.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: unproven

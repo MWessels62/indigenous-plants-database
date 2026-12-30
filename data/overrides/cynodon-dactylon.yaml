@@ -1,3 +1,7 @@
 # Batch 17: corrections made after reading each value against its source.
+common_other:
+  value: mohlwa (Sotho); mohlwa-tshepe (Sotho); morara (Sotho); qhaqhawe (Sotho); qhobosheane (Sotho); uqaqaqa (Xhosa); isifulwane (Zulu); isinandi (Zulu); uqambalala (Zulu); uqethu (Zulu)
+  src: pza
+  quote: isifulwane, isinandi, uqambalala, uqethu (Zulul)
 notes:
 - 'Spreads (PZA): “It can be a serious weed, rapidly invading cultivated land, and it is difficult to eradicate.”'

@@ -1,14 +1,13 @@
-id: ''
+id: P0761
 botanical_name: Adenia glauca
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/adenia-glauca
+- https://redlist.sanbi.org/species.php?species=2712-5
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (PZA); Northern Cape (PZA).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Shape derived: “Adenia glauca is a deciduous climber, sometimes shrubby, with a strikingly green, large,
@@ -16,7 +15,10 @@ notes:
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “The flowers attract bees, butterflies and other insects, as well as insect-eating
   birds.”.'
+- Red List assessment date 2005/06/30.
 - 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+- 'Strong warning (PZA): “the leaves are poisonous; they contain a cyanogenetic glucoside, and the seeds
+  are toxic, so it is best to treat this plant as poisonous”.'
 derived_fields:
 - biomes
 - birds
@@ -28,13 +30,13 @@ values:
   synonyms: ''
   family: Passifloraceae
   common_en: blue leaved elephant’s foot
-  common_af: bobbebjaangif
+  common_af: bobbejaangif
   common_other: Unknown
   plant_type: Climber, Succulent
   leaf_habit: Deciduous
-  provinces: Limpopo, Mpumalanga, North West, Northern Cape
+  provinces: Gauteng, Limpopo, North West
   biomes: Savanna
-  highveld_native: N
+  highveld_native: Y
   sun: Full sun, Partial shade
   frost: Tender
   drought: High
@@ -62,23 +64,24 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Adenia glauca
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Passifloraceae'
+    quote: Family PASSIFLORACEAE
   common_en:
-  - &id001
-    src: pza
+  - src: pza
     basis: stated
     quote: 'Common names: blue leaved elephant’s foot (Eng.); bobbebjaangif (Afr.)'
   common_af:
-  - *id001
+  - src: pza
+    basis: stated
+    quote: The common name bobbejaangif (baboon poison)
   plant_type:
   - src: pza
     basis: stated
@@ -92,16 +95,16 @@ evidence:
     quote: Adenia glauca is a deciduous climber, sometimes shrubby, with a strikingly green, large, swollen
       stem base, referred to as a caudex, that does not exceed lengt…
   provinces:
-  - &id002
-    src: pza
+  - &id001
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Limpopo, Mpumalanga, North West, Northern Cape'
+    quote: 'Provincial distribution: Gauteng, Limpopo, North West'
   biomes:
   - src: pza
     basis: derived
     quote: It grows in bushveld, in rocky places or on sandy soil.
   highveld_native:
-  - *id002
+  - *id001
   sun:
   - src: pza
     basis: mapped
@@ -169,12 +172,16 @@ evidence:
     quote: The flowers attract bees, butterflies and other insects, as well as insect-eating birds.
   pet_toxicity:
   - src: pza
-    basis: mapped
-    quote: 'Special feature: Poisonous'
+    basis: stated
+    quote: the leaves are poisonous; they contain a cyanogenetic glucoside, and the seeds are toxic
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, Limpopo, North West'

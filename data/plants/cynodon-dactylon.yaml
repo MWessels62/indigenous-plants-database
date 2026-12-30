@@ -1,15 +1,14 @@
-id: ''
+id: P0776
 botanical_name: Cynodon dactylon
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/cynodon-dactylon
+- https://redlist.sanbi.org/species.php?species=1325-3
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2006/05/22.
 - 'Spreads (PZA): “It can be a serious weed, rapidly invading cultivated land, and it is difficult to
   eradicate.”'
 derived_fields:
@@ -23,7 +22,7 @@ values:
   common_af: kweekgras; fynkweek; anosterkweek; renosterkweek; elandskweek; gemsbokkweek; kwaggakweek;
     regtekweek; Bataviesekweek; buffelskweek; kruisgras; vingergras
   common_other: mohlwa (Sotho); mohlwa-tshepe (Sotho); morara (Sotho); qhaqhawe (Sotho); qhobosheane (Sotho);
-    uqaqaqa (Xhosa); isifulwane (Zulul); isinandi (Zulul); uqambalala (Zulul); uqethu (Zulul)
+    uqaqaqa (Xhosa); isifulwane (Zulu); isinandi (Zulu); uqambalala (Zulu); uqethu (Zulu)
   plant_type: Grass, Groundcover
   leaf_habit: Unknown
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
@@ -57,16 +56,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Cynodon dactylon
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Poaceae'
+    quote: Family POACEAE
   common_en:
   - &id001
     src: pza
@@ -76,7 +75,9 @@ evidence:
   common_af:
   - *id001
   common_other:
-  - *id001
+  - src: pza
+    basis: stated
+    quote: isifulwane, isinandi, uqambalala, uqethu (Zulul)
   plant_type:
   - src: pza
     basis: stated
@@ -86,10 +87,10 @@ evidence:
     quote: 'Plant Type: Ground Cover'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -142,10 +143,15 @@ evidence:
   - src: pza
     basis: stated
     quote: Flowering time is from March to September.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

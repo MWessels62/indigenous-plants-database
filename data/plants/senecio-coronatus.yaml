@@ -1,15 +1,15 @@
-id: ''
+id: P0814
 botanical_name: Senecio coronatus
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/senecio-coronatus
+- https://redlist.sanbi.org/species.php?species=3152-97
 notes:
-- 'Highveld suitability (PZA): “Senecio coronatus is widely distributed in southern Africa, most commonly
-  found in KwaZulu-Natal, Mpumalanga, Gauteng, Eastern Cape and Limpopo, but also in Fr…”.'
 - Biomes derived from habitat wording.
 - 'Shape derived: “Senecio coronatus is an erect perennial herb with annual flowering stems from an undergro…”.'
 - 'Birds ''Insects'' derived: “The bright flowers attract many insects to a garden.”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - birds
@@ -55,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Senecio coronatus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -81,10 +81,10 @@ evidence:
     quote: 'Plant Type: Perennial'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -127,15 +127,19 @@ evidence:
   - src: pza
     basis: derived
     quote: The bright flowers attract many insects to a garden.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_max:
   - src: pza
     basis: stated
     quote: growing up to 0.75 m tall
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: Senecio coronatus is widely distributed in southern Africa, most commonly found in KwaZulu-Natal,
-      Mpumalanga, Gauteng, Eastern Cape and Limpopo, but also in Fr…
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

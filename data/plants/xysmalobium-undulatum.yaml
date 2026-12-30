@@ -1,17 +1,21 @@
-id: ''
+id: P0819
 botanical_name: Xysmalobium undulatum
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/xysmalobium-undulatum
+- https://redlist.sanbi.org/genus.php?genus=2648
+- https://redlist.sanbi.org/species.php?species=2648-85
+- https://redlist.sanbi.org/species.php?species=2648-20
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: var. undulatum. Provinces:
+  Red List used; also listed by other sources: Western Cape (PZA).'
 - Biomes derived from habitat wording.
 - 'Birds ''Insects'' derived: “Plants attract an array of insects that feed on the plant itself or the
   flowers.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- PZA prints a damaged letter in “poho-tšehla”; its character code stands for š.
 - 'Frost: it dies back in the cold season (PZA).'
 derived_fields:
 - biomes
@@ -22,11 +26,11 @@ values:
   family: Apocynaceae
   common_en: milk bush; milkwort; uzura; wild cotton; wave-leaved xysmalobium
   common_af: bitterhout; bitterwortel; bitterhoutwortel; melkbos
-  common_other: "iShongwane (Zulu); iShongwe (Zulu); iShinga (Zulu); leshokoa (Sotho); poho-t\x9Aehla\
-    \ (Sotho); iyeza elimhlophe (Xhosa); nwachaba (Xhosa); iShongwane (Xhosa)"
+  common_other: iShongwane (Zulu); iShongwe (Zulu); iShinga (Zulu); leshokoa (Sotho); poho-tšehla (Sotho);
+    iyeza elimhlophe (Xhosa); nwachaba (Xhosa); iShongwane (Xhosa)
   plant_type: Perennial
   leaf_habit: Unknown
-  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
     Cape
   biomes: Grassland
   highveld_native: Y
@@ -57,16 +61,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Xysmalobium undulatum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apocynaceae'
+    quote: Family APOCYNACEAE
   common_en:
   - &id001
     src: pza
@@ -76,17 +80,23 @@ evidence:
   common_af:
   - *id001
   common_other:
-  - *id001
+  - src: pza
+    basis: stated
+    quote: leshokoa, poho-t
   plant_type:
   - src: pza
     basis: stated
     quote: 'Plant Type: Perennial'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
-      Cape, Western Cape'
+    quote: 'var. ensifolium: Eastern Cape, Free State, Northern Cape, North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. undulatum: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape, North
+      West'
   biomes:
   - src: pza
     basis: derived
@@ -94,6 +104,7 @@ evidence:
       or moist grassland, particularly in wetlands and seepage ar…
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -118,12 +129,12 @@ evidence:
     quote: It grows at altitudes of 84-2000 m above sea level in areas with higher rainfall, in open grassland
       or moist grassland, particularly in wetlands and seepage ar…
   height_min:
-  - &id003
+  - &id004
     src: pza
     basis: stated
     quote: iShongwane is a robust geophytic herb, 0.5-2.0 m tall.
   height_max:
-  - *id003
+  - *id004
   growth_rate:
   - src: pza
     basis: stated
@@ -148,14 +159,20 @@ evidence:
   - src: pza
     basis: derived
     quote: Plants attract an array of insects that feed on the plant itself or the flowers.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Xysmalobium undulatum (L.) Aiton f. var. ensifolium Burch. ex Scott-Elliot:
+      Least Concern; Xysmalobium undulatum (L.) Aiton f. var. undulatum: Least Concern'
   water:
   - src: pza
     basis: stated
     quote: need full sun and plenty of water
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, North West, Gauteng, KwaZulu-Natal,
+      Limpopo, Mpumalanga'

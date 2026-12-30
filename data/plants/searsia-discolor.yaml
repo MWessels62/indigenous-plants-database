@@ -1,19 +1,18 @@
-id: ''
+id: P0813
 botanical_name: Searsia discolor
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/searsia-discolor
+- https://redlist.sanbi.org/species.php?species=5522-30
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Young plants need lots of water but once they are established, they do not need
   much; the…”.'
 - 'Shape derived: “Searsia discolor is a tall, robust, erect shrublet, up to 1 m high, arising from a
   large …”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2008/05/19.
 - 'Toxicity mentioned (not dog-specific): “The branches and leaves are believed to be poisonous and can
   cause death if swallowed, but not the fruit.”.'
 derived_fields:
@@ -27,8 +26,8 @@ values:
   family: Anacardiaceae
   common_en: grassveld currant
   common_af: grasveld taaibos
-  common_other: '? (Siswati); inhlangushane (Siswati); Koppshane (Sotho); mohlohlooane (Sotho); ? (Xhosa);
-    Inkobesehlungulu (Xhosa); intlokotshane (Xhosa); umnungamabele (Xhosa)'
+  common_other: inhlangushane (Siswati); Koppshane (Sotho); mohlohlooane (Sotho); Inkobesehlungulu (Xhosa);
+    intlokotshane (Xhosa); umnungamabele (Xhosa)
   plant_type: Perennial, Shrub
   leaf_habit: Unknown
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
@@ -61,16 +60,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Searsia discolor
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Anacardiaceae'
+    quote: Family ANACARDIACEAE
   common_en:
   - &id001
     src: pza
@@ -80,7 +79,9 @@ evidence:
   common_af:
   - *id001
   common_other:
-  - *id001
+  - src: pza
+    basis: stated
+    quote: Koppshane, mohlohlooane (Southern Sotho)?; inhlangushane (Sw)?
   plant_type:
   - src: pza
     basis: stated
@@ -90,10 +91,10 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
   biomes:
   - src: pza
     basis: derived
@@ -166,10 +167,15 @@ evidence:
     basis: mapped
     quote: The branches and leaves are believed to be poisonous and can cause death if swallowed, but
       not the fruit.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

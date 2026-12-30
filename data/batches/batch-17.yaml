@@ -9,7 +9,7 @@ batch: batch-17
 species:
   # Trees and large shrubs
   - {name: Strychnos cocculoides, synonyms: [], redlist: null}
-  - {name: Ozoroa paniculosa, synonyms: [], redlist: null}
+  - {name: Ozoroa paniculosa, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Ficus glumosa, synonyms: [], redlist: null}
   - {name: Euphorbia cooperi, synonyms: [], redlist: null}
   - {name: Mystroxylon aethiopicum, synonyms: [], redlist: null, subspecies_pages: true}
@@ -24,7 +24,7 @@ species:
   - {name: Athrixia phylicoides, synonyms: [], redlist: null}
   - {name: Myrothamnus flabellifolius, synonyms: [], redlist: null}
   - {name: Lasiosiphon kraussianus, synonyms: [Gnidia kraussiana], redlist: null}
-  - {name: Clutia pulchella, synonyms: [], redlist: null}
+  - {name: Clutia pulchella, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Searsia discolor, synonyms: [], redlist: null}  # page not seen
   # Grasses
   - {name: Imperata cylindrica, synonyms: [], redlist: null}
@@ -48,7 +48,7 @@ species:
   - {name: Helichrysum kraussii, synonyms: [], redlist: null}  # page not seen
   - {name: Senecio coronatus, synonyms: [], redlist: null}
   - {name: Dicoma anomala, synonyms: [], redlist: null, subspecies_pages: true}
-  - {name: Hilliardiella oligocephala, synonyms: [Vernonia oligocephala], redlist: null}
+  - {name: Hilliardiella elaeagnoides, synonyms: [Hilliardiella oligocephala, Vernonia oligocephala], redlist: null, pza_page: Hilliardiella oligocephala}
   - {name: Hilliardiella hirsuta, synonyms: [], redlist: null}
   - {name: Eriosema cordatum, synonyms: [], redlist: null}
   - {name: Sphenostylis angustifolia, synonyms: [], redlist: null}
@@ -57,7 +57,7 @@ species:
   - {name: Commelina africana, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Cyanotis speciosa, synonyms: [], redlist: null}
   - {name: Pelargonium luridum, synonyms: [], redlist: null}
-  - {name: Xysmalobium undulatum, synonyms: [], redlist: null}
+  - {name: Xysmalobium undulatum, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Salvia disermas, synonyms: [], redlist: null}
   - {name: Barleria macrostegia, synonyms: [], redlist: null}
   - {name: Ipomoea oenotheroides, synonyms: [], redlist: null}

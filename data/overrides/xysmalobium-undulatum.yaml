@@ -1,4 +1,9 @@
 # Batch 17: corrections made after reading each value against its source.
+common_other:
+  value: iShongwane (Zulu); iShongwe (Zulu); iShinga (Zulu); leshokoa (Sotho); poho-tšehla (Sotho); iyeza elimhlophe (Xhosa); nwachaba (Xhosa); iShongwane (Xhosa)
+  src: pza
+  quote: leshokoa, poho-t
+  note: PZA prints a damaged letter in “poho-tšehla”; its character code stands for š.
 water:
   value: Medium
   src: pza

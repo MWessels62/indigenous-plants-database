@@ -1,18 +1,22 @@
-id: ''
+id: P0788
 botanical_name: Gladiolus longicollis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/gladiolus-longicollis
+- https://redlist.sanbi.org/genus.php?genus=1549
+- https://redlist.sanbi.org/species.php?species=1549-99
+- https://redlist.sanbi.org/species.php?species=1549-475
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld). Not found
-  in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Western Cape, Limpopo, Mpumalanga (Gauteng
+  not included); PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery
+  catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
-- biomes
 - flowering_months
 values:
   botanical_name: Gladiolus longicollis
@@ -23,8 +27,8 @@ values:
   common_other: umbejo (Zulu); khahla-e-nyenyane (Sotho); kukhurupa (Sotho)
   plant_type: Bulb
   leaf_habit: Unknown
-  provinces: KwaZulu-Natal, Eastern Cape
-  biomes: Grassland
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Indian Ocean Coastal Belt
   highveld_native: N
   sun: Full sun
   frost: Moderate
@@ -53,16 +57,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Gladiolus longicollis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Iridaceae'
+    quote: Family IRIDACEAE
   common_en:
   - &id001
     src: pza
@@ -79,15 +83,20 @@ evidence:
     quote: 'Plant Type: Bulb'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+    quote: 'subsp. longicollis: Eastern Cape, Free State, KwaZulu-Natal, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. platypetalus: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It occurs in grassland, its predominant habitat, usually in low, open grassland.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Indian Ocean Coastal Belt, Savanna'
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -104,12 +113,12 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: pza
     basis: stated
     quote: An attractive, perennial herb, 350–600 mm tall, that is semi-hardy in temperate climates.
   height_max:
-  - *id003
+  - *id004
   garden_uses:
   - src: pza
     basis: stated
@@ -132,6 +141,11 @@ evidence:
     basis: stated
     quote: In the evening it produces a strong, sweet fragrance, which attracts hawk moth that pollinate
       the flowers.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Gladiolus longicollis Baker subsp. longicollis: Least Concern; Gladiolus longicollis
+      Baker subsp. platypetalus (Baker) Goldblatt & J.C.Manning: Least Concern'
   water:
   - src: pza
     basis: stated

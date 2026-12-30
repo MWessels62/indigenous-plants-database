@@ -1,17 +1,17 @@
-id: ''
+id: P0797
 botanical_name: Ipomoea oenotheroides
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/ipomoea-oenotheroides
+- https://redlist.sanbi.org/species.php?species=1625-153
 notes:
-- 'Highveld suitability (PZA): “Ipomoea oenotheroides is water-wise and frost hardy, and well suited to
-  grassland and Highveld gardens.”.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Ipomoea oenotheroides is water-wise and frost hardy, and well suited to grassland
   and Hig…”.'
 - 'Birds ''Insects'' derived: “The large flowers of Ipomoea oenotheroides attract insects, including ants
   and bees, that…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - birds
@@ -49,23 +49,23 @@ values:
   flowering_count: 5
   pollinators: Y
   butterfly_host: Unknown
-  butterfly_species: Unknown
+  butterfly_species: ''
   birds: Insects
   pet_toxicity: Unknown
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Ipomoea oenotheroides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Convolvulaceae'
+    quote: Family CONVOLVULACEAE
   common_en:
   - &id001
     src: pza
@@ -79,9 +79,10 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, North West, Northern Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Northern Cape,
+      North West'
   biomes:
   - src: pza
     basis: derived
@@ -142,17 +143,21 @@ evidence:
   butterfly_species:
   - src: pza
     basis: stated
-    quote: CMR beetles and caterpillars of certain Lepidoptera feed on Ipomoea species.
+    quote: caterpillars of certain Lepidoptera feed on Ipomoea species
   birds:
   - src: pza
     basis: derived
     quote: The large flowers of Ipomoea oenotheroides attract insects, including ants and bees, that pollinate
       the flowers.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: Ipomoea oenotheroides is water-wise and frost hardy, and well suited to grassland and Highveld
-      gardens.
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Northern Cape,
+      North West'
