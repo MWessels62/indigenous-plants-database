@@ -94,7 +94,9 @@ for the two SANBI sites (the project owner approved this).
   information (including Zone 4-only plants) gets a line saying whether Random Harvest,
   a Gauteng nursery, sells it. If PlantZAfrica uses a different name for a plant, that
   name is added as a synonym.
-- **Pet toxicity** is never derived. It is filled only when a source explicitly mentions dogs or pets.
+- **Pet toxicity** is Toxic or Mildly toxic only when a source mentions dogs or pets, or the plant's
+  genus is named in Botha & Penrith (2009). "Poisonous – dogs not confirmed" means a source gives a
+  poison warning without mentioning dogs; the warning is quoted in Notes. Unknown doesn't mean safe.
 - **Confidence:**
   - **Low:** only one source, or two or more key fields (frost, sun, water, drought, height, type) Unknown.
   - **Medium:** any value is derived, or the sources conflict.
