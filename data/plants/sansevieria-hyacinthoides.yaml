@@ -1,0 +1,236 @@
+id: P0673
+botanical_name: Sansevieria hyacinthoides
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/574/Plant/Sansevieria-hyacinthoides
+- https://pza.sanbi.org/sansevieria-hyacinthoides
+- https://redlist.sanbi.org/species.php?species=1787-7
+notes:
+- 'Other types per sources: Perennial.'
+- 'Provinces: Red List used; also listed by other sources: North West (PZA).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 0.3–0.5 m; PZA ?–0.6 m); widest range used.'
+- 'Birds ''Insects'' derived: “Its scented flowers also attract insects and birds to your garden.”.'
+- 'Maintenance derived: “Extensively used in traditional medicine.Makes an attractive container plant
+  that require…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Sep–May; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Sansevieria hyacinthoides
+  synonyms: Dracaena hyacinthoides
+  family: Ruscaceae
+  common_en: mother-in-law’s tongue; piles root; bowstring hemp
+  common_af: skoonma-se-tong; aambeiwortel; haasoor
+  common_other: isikholokotho (Zulu); isikwendle (Zulu); isitokotoko (Zulu); kai (Khoi); ghaiwortel (Khoi);
+    Xikwenga (Tsonga); isikholokotho (Xhosa)
+  plant_type: Groundcover, Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Feature, Container, Rockery
+  flower_colour: White, Cream, Green
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sansevieria hyacinthoides
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Dracaena hyacinthoides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUSCACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mother-in-law’s tongue, piles root, bowstring hemp (Eng.); skoonma-se-tong,
+      aambeiwortel, haasoor (Afr.); kai, ghaiwortel (Khoi); isikholokotho (…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Skoonma-se-tong, Aambeiwortel, Haasoor; Mother-in-laws Tongue, Piles root,
+      Bowstring Hemp; Isikholokotho; Xikwenga; Isikwendle, Isitokotoko'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Sansevieria hyacinthoides occurs naturally in bushveld, among rocks in the shade of trees,
+      in the Eastern Cape, KwaZulu-Natal, Mpumalanga, Swaziland, Limpopo P…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: It prefers sun or partial shade, in any soil type with added compost.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 30 to 50cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Sansevieria hyacinthoides is a robust, evergreen, perennial herb, up to 600 mm high.
+  height_max:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: This drought-resistant, attractive form plant bears, in spring and summer, gorgeous spikes
+      of showy, white flowers that attract bees and other insects.The flow…
+  - src: pza
+    basis: stated
+    quote: The fibre from the leaves is utilised by weaver birds for building nests.
+  - src: pza
+    basis: derived
+    quote: Its scented flowers also attract insects and birds to your garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Extensively used in traditional medicine.Makes an attractive container plant that requires
+      little care.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/574/Plant/Sansevieria-hyacinthoides'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

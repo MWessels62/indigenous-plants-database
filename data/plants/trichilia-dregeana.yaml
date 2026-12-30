@@ -1,0 +1,225 @@
+id: P0700
+botanical_name: Trichilia dregeana
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/110/Plant/Trichilia-dregeana
+- https://pza.sanbi.org/trichilia-dregeana
+- https://redlist.sanbi.org/species.php?species=950-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Height: sources differ (RH 10.0–30.0 m; PZA ?–35.0 m); widest range used.'
+- 'Shape derived: “Trichilia dregeana is a fairly hardy, magnificent, large, evergreen tree with a rounded
+  c…”.'
+- Red List assessment date 2008/01/15.
+- 'Flowering: PZA text says Oct–Dec; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Trichilia dregeana
+  synonyms: ''
+  family: Meliaceae
+  common_en: forest mahogany; forest Natal-mahogany; Cape mahogany; thunder tree; Christmas bells; red
+    ash
+  common_af: rooiessenhout; bosrooiessenhout; basteressenhout
+  common_other: umKhuhlu (Zulu); uMathunzini (Zulu); mmaba (Northern Sotho); mutuhu (Venda); mutshikili
+    (Venda); umKhuhlu (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: Unknown
+  water: Unknown
+  soil: Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 35.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Cream
+  flowering_months: Oct, Nov
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: White-barred Charaxes butterfly (Charaxes brutus natalensis)
+  birds: Seed, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Trichilia dregeana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MELIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest mahogany, forest Natal-mahogany, Cape mahogany, thunder tree, Christmas
+      bells, red ash (Eng.); rooiessenhout, bosrooiessenhout, basteresse…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Mahogany; Bosrooiessenhout; Mutuhu; Umkhuhlu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found in areas of high rainfall in coastal and montane evergreen forest.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: pza
+    basis: mapped
+    quote: The species is frost sensitive and is thus not recommended for very cold climates.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 10 to 30m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Impressive heights of up to 35 m have been recorded, the tall main stem assuming a relatively
+      straight and sometimes buttressed habit, up to 1.8 m in diameter.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Trichilia dregeana is a fairly hardy, magnificent, large, evergreen tree with a rounded crown
+      of very dark green, glossy leaves.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Germination times vary from around 2-4 weeks, and seedlings are relatively fast-growing.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Trichilia dregeana is a host plant to the larvae of White-barred Charaxes
+      butterfly (Charaxes brutus natalensis)'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: Flowers of Trichilia dregeana are visited by both bees and butterflies, and numerous birds
+      are known to feed on the seed of the tree (Pooley 1993).
+  - src: pza
+    basis: stated
+    quote: The tree also provides suitable nesting sites for a number of bird species.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/110/Plant/Trichilia-dregeana'
+  - src: pza
+    basis: stated
+    quote: Due to its ornamental attributes it is widely cultivated and as a result is often encountered
+      outside of its natural habitat.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

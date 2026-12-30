@@ -296,6 +296,11 @@ class Builder:
         no = [x for x in sents if re.search(r"\bunarmed\b|thornless|spineless|\black(?:s|ing)? (?:spines|thorns)\b|"
                                             r"(?:spines|thorns)[^.]{0,20}\b(?:absent|lacking)\b", x, re.I)
               and not re.search(r"\bstipules?\b", x, re.I)]
+        # "The fruit may be poisonous to man and dogs"
+        dog = next((x for x in sents if re.search(r"\bpoisonous to\b[^.]*\bdogs\b", x, re.I)), None)
+        if dog and self.fields["pet_toxicity"].value == U:
+            self.set("pet_toxicity", "Toxic", Evidence("treesa", "stated", _short(dog)),
+                     note=f"Pet toxicity (Tree SA): “{_short(dog)}”.")
         rank = {"N": 0, "Y": 1}
         if yes:
             self.merge("thorns", "Thorns", "Y", Evidence("treesa", "stated", _short(yes[0])), rank)
@@ -611,6 +616,12 @@ class Builder:
         if not vals and "Groundcovers and Perennials" in self.rh_attr.get("Plant Type", []):
             vals = ["Perennial"]
             ev.append(self.rh_ev("Plant Type: Groundcovers and Perennials", "derived"))
+        if not vals and not self.rh_attr and self.rh.get("description"):
+            first = (_sentences(self.rh["description"]) or [""])[0]
+            g = re.search(r"\bis an? [^.]{0,60}?\b(tree|shrub|perennial|succulent)\b", first)
+            if g:
+                vals = [g.group(1).capitalize()]
+                ev.append(self.rh_ev(_short(first), "stated"))
         self.set("plant_type", _join(vals[:2]) if vals else U, *ev[:2],
                  note="" if len(vals) <= 2 else f"Other types per sources: {', '.join(vals[2:])}")
 
@@ -736,6 +747,11 @@ class Builder:
                 vals.append(v)
             if v:
                 ev.append(self.pza_ev("Aspect: " + a, "mapped"))
+        if not vals and not self.rh_attr:
+            s = _find(r"\bPlant in (?:full )?sun or semi-shade\b", self.rh_sent)
+            if s:
+                vals = ["Full sun", "Partial shade"]
+                ev.append(self.rh_ev(_short(s), "stated"))
         order = [s for s in schema.LOOKUPS["sun"] if s in vals]
         self.set("sun", _join(order) if order else U, *ev)
 
@@ -1000,6 +1016,8 @@ class Builder:
                 return False                   # "short stemmed up to 15 cm high"
             if re.search(r"\bis an? [^.]{0,40}\bbulb,? (?:that|which) $", sent[:start + 0].rsplit("grow", 1)[0], re.I):
                 return True                    # "is a summer-growing bulb, that grows up to 1.2 m tall"
+            if re.search(r"\bperennial with tuberous roots that grows $", sent[:start]):
+                return True
             after = sent[start:start + 60]
             m_after = re.search(r"\b(?:mm|cm|m|metres?)\b([\s\w-]{0,25}?)\b" + PARTS.pattern[2:-2] + r"\b",
                                 after, re.I)
@@ -1040,6 +1058,9 @@ class Builder:
             # "up to 5 m in height, but can reach a height of 20 m in dry forest areas"
             for x in re.finditer(r"\bbut can reach a height of\s*" + num + unit, sent, re.I):
                 hi = max(hi, to_m(x.group(1), x.group(2)))
+            # "usually 4-7 m in height, can reach 12 m depending on the climatic conditions"
+            for x in re.finditer(r",\s*can reach\s*" + num + unit + r"\s+depending\b", sent, re.I):
+                hi = max(hi, to_m(x.group(1), x.group(2)))
             for x in re.finditer(r"\bheights? of up to\s*" + num + unit, sent, re.I):
                 hi = max(hi, to_m(x.group(1), x.group(2)))
             heights[-1] = (lo, hi, ev)
@@ -1063,6 +1084,9 @@ class Builder:
                     re.search(r"growth to a height|have (?:subsequently )?attained", s, re.I):
                 continue
             s = re.sub(r"\b(?:between|from) " + num + r"(\s*(?:cm|mm|m))? (?:and|to) (?=\d)", r"\1\2 to ", s)
+            # the stem, a fruit, or one year's growth: not the size of the plant
+            if re.search(r"^The stem of this plant\b|^They are oblong\b|\bif all lobes develop\b|\bheight of \d+ m within a year\b", s):
+                continue
             hit = False
             # "a shrub or small tree, 1-3 x 1 m" (height x spread, metres only)
             xm = re.search(num + r"\s*m?\s*(?:-|–|to)\s*" + num + r"\s*m?\s*[x×]\s*" + num +
@@ -1258,7 +1282,7 @@ class Builder:
                              r"\bpendulous,?\b[^.]{0,60}\bflowers\b", sent, re.I) and not re.search(
                                  r"\bspreading (?:succulent|shrub|plant|groundcover)\b", sent, re.I):
                     continue
-                if re.search(r"\brounded berry\b", sent, re.I):
+                if re.search(r"\brounded berry\b|\bslightly drooping,[^.]*\bleaves\b", sent, re.I):
                     continue
                 if pat.startswith("mat[") and re.search(r"\bcarpet of\b[^.]*\bflowers\b", sent, re.I):
                     continue
@@ -1344,8 +1368,8 @@ class Builder:
         for g in self.rh_attr.get("Growth Rate", []):
             if g in RH_GROWTH:
                 cands.append((RH_GROWTH[g], self.rh_ev("Growth Rate: " + g)))
-        for pat, val in ((r"slow[- ]growing|grows? slowly|slow grower", "Slow"),
-                         (r"moderate(?:ly)?[- ](?:fast[- ])?growing|moderate growth|\bmedium fast (?:grow)", "Medium"),
+        for pat, val in ((r"slow[- ]growing|grows? (?:very )?slowly|slow grower", "Slow"),
+                         (r"moderate(?:ly)?[- ](?:(?:fast|quick)[- ])?growing|moderate growth|\bmedium fast (?:grow)", "Medium"),
                          (r"fast[- ]growing|grows? (?:fast|quickly|rapidly)|quick[- ]growing|rapid growth", "Fast")):
             s = _find(pat, [x for x in self.pza_sent if not re.search(
                 r"\bfruits\b[^.]{0,60}\bgrow|\bvariegated\b|\bcultivars?\b|\bforms include\b|erroneous perception|\bnot as (?:fast|slow)|\bfor rapid growth\b", x, re.I)])
@@ -1576,7 +1600,7 @@ class Builder:
         host = re.compile(r"larval (?:food|host)|host plant|(?:food|host) (?:plant )?(?:for|to) (?:the )?(?:larvae|caterpillars?)|"
                           r"caterpillars? of|larvae of|butterfly host|host to|host, among others, to", re.I)
         cand = [x for x in allsent if host.search(x) and not PARASITE.search(x) and not CITATION.search(x)
-                and not re.search(r"\blarvae of the pollinating wasp\b|\bfeeds the host plant\b|\bcatalou?gue|\bfield guide\b|\bcarried to the nest\b|\bgrip onto\b|"
+                and not re.search(r"\blarvae of the pollinating wasp\b|\bLeaves are food for caterpillars during\b|\bfeeds the host plant\b|\bcatalou?gue|\bfield guide\b|\bcarried to the nest\b|\bgrip onto\b|"
                                   r"\blarvae of (?:the )?(?:(?!butterfl)[^.])*\bmoths?\b", x, re.I)
                 and not (re.search(r"moths?\b", x, re.I) and not re.search(r"butterfl", x, re.I))]
         named = [x for x in cand if self._butterfly_species(x) != U]
@@ -1598,7 +1622,7 @@ class Builder:
                             r"\bflowers contain nectar that attracts\b[^.]*\bbird species\b"),
                  ("Fruit", r"(?:fruits?|berr(?:y|ies)).{0,60}(?:eaten|enjoyed|relished|favoured|attract\w*|food)[^.]{0,40}\bbirds?\b|"
                            r"\bbirds?\b.{0,60}(?:eat|feed on|enjoy|relish|love)\w*[^.]{0,30}(?:fruits?|berr(?:y|ies))|fruit[- ]eating birds"),
-                 ("Seed", r"seed[- ]eating birds|\bbirds?\b.{0,50}(?:eat|feed on)\w*[^.]{0,20}seeds?|seeds?.{0,40}eaten by birds"),
+                 ("Seed", r"seed[- ]eating birds|\bbirds?\b.{0,50}(?:eat|feed on)\w*[^.]{0,20}seeds?|seeds?.{0,40}eaten by birds|\bbirds who relish the seeds\b"),
                  ("Nesting", r"\bnest(?:ing|s)?\b")]
         # not about this plant (its mistletoe), or a denial ("Birds do not find
         # the nectar-filled flowers inviting")
@@ -1629,6 +1653,7 @@ class Builder:
     @staticmethod
     def _butterfly_species(s: str) -> str:
         """Butterfly names as the source gives them; Unknown if none named."""
+        s = s.replace("Charaxesachaemenes", "Charaxes achaemenes")       # missing space in the source
         sci = r"\s*\(\s*([A-Z][a-z]+ [a-z]+(?: (?:subsp\. )?[a-z]+)?)\s*\)"
         # "one of the beautiful Charaxes butterflies"; "Charaxes butterflies use it as a host plant"
         g = re.search(r"\bone of the (?:[a-z]+ )?([A-Z][a-z]+) butterflies\b|\b([A-Z][a-z]+) butterflies use it as a host", s)
@@ -1687,6 +1712,13 @@ class Builder:
         m = re.search(r"\b[Hh]ost(?: plant)?(?:, among others,)? to (?:the )?" + nm + r"\s*[Bb]utterfl", s)
         if m:
             return m.group(1).strip().removesuffix(" Butterfly")
+        # "host plant to the Apricot and Brown Playboy Butterflies"; "is the host plant of the Club-tailed Emperor."
+        m = re.search(r"\bhost plant to the ([A-Z][a-z]+) and ([A-Z][a-z]+) ([A-Z][a-z]+) [Bb]utterflies\b", s)
+        if m:
+            return f"{m.group(1)} {m.group(3)}; {m.group(2)} {m.group(3)}"
+        m = re.search(r"\bis the host plant of the ([A-Z][\w-]+ [A-Z][a-z]+)\s*\.?\s*$", s)
+        if m:
+            return m.group(1)
         # "The African Leopard Butterfly uses the Dovyalis genus as host plants"
         m = re.search(r"\bThe ((?:[A-Z][a-z]+ ){2,3})[Bb]utterfly uses the \w+ genus as host", s)
         if m:
@@ -1742,8 +1774,8 @@ class Builder:
                       r"\b(?:no|not|without|never)\b[^.]{0,20}(?:thorn|spin|prickl)|\bwithout\b[^.]{0,40}\bspines\b|thornless|spineless|unarmed|"
                       r"(?:thorns|spines|prickles)[^.]{0,20}\b(?:absent|lacking)\b|"
                       r"\black(?:s|ing)? (?:the |any )?(?:thorns|spines|prickles)\b|"
-                      r"\b(?:most of them|(?:most|many|other) species)\b|\binflorescence its prickly\b|\bbracts with long spines\b|"
-                      r"\b(?:fruits?|follicles)\b[^.]*\bcovered (?:with|in) (?:soft )?(?:spines|prickles|spiny bristles)\b|"
+                      r"\b(?:most of them|(?:most|many|other) species)\b|\binflorescence its prickly\b|\bbracts with long spines\b|\bif all lobes develop\b|"
+                      r"\b(?:fruits?|follicles)\b[^.]*\bcovered (?:with|in) (?:(?:soft|blunt) )?(?:spines|prickles|spiny bristles)\b|"
                       r"\bthorny (?:\w+ )?(?:bushveld|bush|woodlands?|thickets?|scrub|vegetation|savannas?)\b", x, re.I)])
         self.set("thorns", "Y" if s else U,
                  *( [Evidence(src_of(s), "stated", _short(s))] if s else []),

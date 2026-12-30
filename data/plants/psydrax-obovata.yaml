@@ -1,0 +1,173 @@
+id: P0668
+botanical_name: Psydrax obovata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/845/Plant/Psydrax-obovata
+- https://redlist.sanbi.org/genus.php?genus=1417
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Birds ''Insects'' derived: “It bears dense clusters of small, white, tubular flowers from November
+  to January which a…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Psydrax obovata
+  synonyms: ''
+  family: Rubiaceae
+  common_en: Quar
+  common_af: Kwar
+  common_other: umzilambuzi (Zulu); makhulu-wa-mutomboti (Venda); umGupe (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 12.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: White
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Psydrax obovata
+  family:
+  - src: rh
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Quar; Kwar; makhulu-wa-mutomboti; umzilambuzi; umGupe'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: KwaZulu Natal, Eastern Cape Biome:Forest'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Coastal dunes, Coastal forest, Coastal Scrub, Forest margin
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 12m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It bears dense clusters of small, white, tubular flowers from November to January which are
+      sweetly scented and attract insects to the garden.
+  birds:
+  - src: rh
+    basis: stated
+    quote: These are followed by bunches of black, edible fruit that attract fruit eating birds.
+  - src: rh
+    basis: derived
+    quote: It bears dense clusters of small, white, tubular flowers from November to January which are
+      sweetly scented and attract insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/845/Plant/Psydrax-obovata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Psydrax obovata (Eckl. & Zeyh.) Bridson subsp. elliptica Bridson: Least Concern;
+      Psydrax obovata (Eckl. & Zeyh.) Bridson subsp. obovata: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

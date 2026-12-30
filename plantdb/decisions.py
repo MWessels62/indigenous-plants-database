@@ -750,6 +750,24 @@ DECISIONS: list[Decision] = [
              "for Vachellia sieberiana var. woodii now shows the second height source.",
              "Frost; Water needs; Invasive roots; Height; Spread; Butterfly species",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W35", "Field rules",
+             "Rules added from batch 15 on: Tree SA's sentence that a fruit 'may be "
+             "poisonous to man and dogs' counts as Toxic for pets; when a nursery "
+             "page has a description but no table of attributes, plant type and "
+             "sun are read from the description; 'grows very slowly' means Slow and "
+             "'moderately quick-growing' means Medium; spines on a fruit are not "
+             "thorns; 'food for caterpillars' without naming a butterfly is not "
+             "counted as a butterfly host. When the Red List treats a nursery "
+             "name as a synonym, the Red List name is used (as in W32).",
+             "These wordings were missed or misread in batch 15. The more cautious "
+             "value is used for pet safety.",
+             "Two earlier rows gain a plant type: Dianthus mooiensis (Perennial) and "
+             "Euphorbia restricta (Succulent). Rauvolfia caffra is marked Toxic. Name "
+             "examples: Canthium armatum (sold as Plectroniella armata), Ruspolia "
+             "australis (Ruspolia hypocrateriformis), Vepris trichocarpa (Teclea "
+             "gerrardii).",
+             "Pet toxicity; Plant type; Sun; Growth rate; Thorns; Butterfly host; Height; Spread",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
 
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",

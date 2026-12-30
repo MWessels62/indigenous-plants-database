@@ -1,0 +1,235 @@
+id: P0670
+botanical_name: Rauvolfia caffra
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/91/Plant/Rauvolfia-caffra
+- https://pza.sanbi.org/rauvolfia-caffra
+- https://redlist.sanbi.org/species.php?species=986-1
+- https://treesa.org/rauvolfia-caffra/
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Name: PlantZAfrica uses Rauvolfia afra; Rauvolfia caffra is kept (the name used by the SANBI Red List).'
+- 'Provinces: Red List used; also listed by other sources: Northern Cape (RH).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Height: sources differ (RH 7.0–15.0 m; PZA ?–30.0 m); widest range used.'
+- 'Shape derived: “Rauvolfia caffra is a hardy, evergreen to briefly deciduous, upright tree with beautiful
+  …”.'
+- 'Birds ''Insects'' derived: “The sweetly scented flowers attract butterflies and other insects, which
+  in turn attract …”.'
+- 'Pet toxicity (Tree SA): “The fruit may be poisonous to man and dogs.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Rauvolfia caffra
+  synonyms: Rauvolfia afra
+  family: Apocynaceae
+  common_en: quinine tree
+  common_af: kinaboom
+  common_other: umHlambamanzi (Zulu); umKhadluvungu (Zulu); Monadi (Northern Sotho); Muņadzi (Venda);
+    umJelo (Xhosa); umThundisa (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 7.0
+  height_max: 30.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Pond edge
+  flower_colour: White
+  flowering_months: May, Jun, Jul, Aug, Sep, Oct
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rauvolfia caffra
+  synonyms:
+  - src: pza
+    basis: stated
+    quote: Rauvolfia afra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APOCYNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: quinine tree (Eng.); kinaboom (Afr.); umJelo, umThundisa (isiXhosa); umHlambamanzi,
+      umKhadluvungu (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Quinine Tree; Kinaboom; Monadi; Muņadzi; UmHlambamanzi, umKhadluvungu;
+      umJelo, umThundisa'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Rauvolfia afra is restricted to coastal forests in east, central and southern Africa.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Delicate'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 7 to 15m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Rauvolfia afra is an evergreen tree, up to 30 m tall, with a roundish crown.
+  - &id006
+    src: pza
+    basis: stated
+    quote: It is usually found along wooded streams, on river banks, at margins of evergreen forest and
+      in swamp forest where it can reach up to 30 m in height.
+  height_max:
+  - *id004
+  - *id005
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Rauvolfia caffra is a hardy, evergreen to briefly deciduous, upright tree with beautiful large,
+      glossy drooping, lanceolate leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: A fine, fast-growing tree for sheltered gardens, easily grown from seed and an unusually decorative
+      tree for larger gardens and parks.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug, Sep, Oct'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The sweetly scented flowers attract butterflies and other insects, which in turn attract insect-eating
+      birds, that bring about pollination.
+  pet_toxicity:
+  - src: treesa
+    basis: stated
+    quote: The fruit may be poisonous to man and dogs.
+  invasive_roots:
+  - src: rh
+    basis: stated
+    quote: Be aware that it has an invasive root system.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/91/Plant/Rauvolfia-caffra'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

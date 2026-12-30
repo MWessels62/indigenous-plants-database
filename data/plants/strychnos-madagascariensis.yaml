@@ -1,0 +1,193 @@
+id: P0689
+botanical_name: Strychnos madagascariensis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/743/Plant/Strychnos-madagascariensis
+- https://pza.sanbi.org/strychnos-madagascariensis
+- https://redlist.sanbi.org/species.php?species=1971-6
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 3.0–6.0 m; PZA 5.0–8.0 m); widest range used.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “The pulp is edible but the seeds are said to be poisonous.”.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Strychnos madagascariensis
+  synonyms: ''
+  family: Loganiaceae
+  common_en: black monkey orange
+  common_af: swartklapper; botterklapper
+  common_other: umGluguza (Zulu); umKwakwa (Zulu); Morapa (Northern Sotho); Nkwaka (Tsonga); Mogorwagorwana
+    (Tswana); Mukwakwa (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Orange, Green
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Strychnos madagascariensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LOGANIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: black monkey orange (Eng.); swartklapper, botterklapper (Afr.); Morapa (N Sotho);
+      Nkwaka (Tsonga); Mogorwagorwana (Tswana); Mukwakwa (Venda); umG…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Black Monkey-orange; Swartklapper; mukwakwa; mogorwagorwana; umkwakwa'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is easily noticed in the Sand Forest at the coast and is also common in the woodland and
+      thornveld of the bushveld savanna.
+  - src: pza
+    basis: derived
+    quote: It is easily noticed in the Sand Forest at the coast and is also common in the woodland and
+      thornveld of the bushveld savanna.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is, however, sensitive to frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 6m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Strychnos madagascariensis is 5-8 m tall and is heavily branched.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/743/Plant/Strychnos-madagascariensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

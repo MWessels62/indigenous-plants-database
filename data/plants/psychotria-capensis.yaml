@@ -1,0 +1,246 @@
+id: P0667
+botanical_name: Psychotria capensis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/183/Plant/Psychotria-capensis
+- https://pza.sanbi.org/psychotria-capensis
+- https://redlist.sanbi.org/genus.php?genus=1442
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 2.0–4.0 m; PZA 3.0–8.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “It grows in the semi-shade and shade and bears clusters of bright yellow
+  flowers from Aug…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Psychotria capensis
+  synonyms: ''
+  family: Rubiaceae
+  common_en: black bird-berry; bird-berry; bastard lemonwood; lemon bush
+  common_af: swart-voelbessie; voelbessie; baster-lemoenhout; lemoenbos; Voëlbessie
+  common_other: iZele (Zulu); isiThitibala (Zulu); tshidiri (Venda); umGono-gono (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Not Evaluated
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Psychotria capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Rubiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: black bird-berry, bird-berry, bastard lemonwood, lemon bush (Eng.); swart-voelbessie,
+      voelbessie, baster-lemoenhout, lemoenbos (Afr.); iZele, isi…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Black Bird-berry; Voëlbessie; tshidiri; izele; umgono-gono'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Its natural habitat ranges from sea level to 1 500 m in evergreen forests, forest margins,
+      shrub and dune bush, edges of rivers and rocky outcrops in high-rain…
+  - src: pza
+    basis: derived
+    quote: Its natural habitat ranges from sea level to 1 500 m in evergreen forests, forest margins,
+      shrub and dune bush, edges of rivers and rocky outcrops in high-rain…
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: Given a thick layer of mulch it will grow in any soil and only requires additional watering
+      in summer and in dry conditions.
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 2 to 4m
+  - &id006
+    src: pza
+    basis: stated
+    quote: Psychotria capensis is an evergreen shrub or small tree, 3-8 m tall, with a slender stem, horizontal
+      branches and pale brown bark.
+  height_max:
+  - *id005
+  - *id006
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It grows in the semi-shade and shade and bears clusters of bright yellow flowers from August
+      to January which attract insects to the garden.
+  butterfly_host:
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id010
+  birds:
+  - src: rh
+    basis: stated
+    quote: The berries attract many birds to the garden.
+  - src: rh
+    basis: derived
+    quote: It grows in the semi-shade and shade and bears clusters of bright yellow flowers from August
+      to January which attract insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/183/Plant/Psychotria-capensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Psychotria capensis (Eckl.) Vatke subsp. capensis var. capensis: Not Evaluated;
+      Psychotria capensis (Eckl.) Vatke subsp. capensis var. pubescens (Sond.) E.M.A.Petit: Not Evaluated'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

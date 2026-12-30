@@ -1,0 +1,178 @@
+id: P0697
+botanical_name: Thunbergia neglecta
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/605/Plant/Thunbergia-neglecta
+- https://redlist.sanbi.org/species.php?species=3930-16
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Thunbergia neglecta is a very hardy, evergreen, low-growing, scrambling perennial with
+  at…”.'
+- 'Birds ''Insects'' derived: “They attract insects to the garden.”.'
+- 'Maintenance derived: “Prune after flowering to keep in shape and ensure masses of flowers in the next
+  season.”.'
+- Red List assessment date 2006/01/19.
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Thunbergia neglecta
+  synonyms: ''
+  family: Acanthaceae
+  common_en: Climbing Thunbergia
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Climber
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container
+  flower_colour: Yellow
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 10
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Thunbergia neglecta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Climbing Thunbergia'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Thunbergia neglecta is a very hardy, evergreen, low-growing, scrambling perennial with attractive,
+      heart-shaped leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They attract insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: They attract insects to the garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune after flowering to keep in shape and ensure masses of flowers in the next season.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/605/Plant/Thunbergia-neglecta'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

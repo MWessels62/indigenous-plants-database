@@ -1,0 +1,184 @@
+id: P0685
+botanical_name: Sterculia murex
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/105/Plant/Sterculia-murex
+- https://pza.sanbi.org/sterculia-murex
+- https://redlist.sanbi.org/species.php?species=1851-4
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Frost: sources differ (RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Sterculia murex is a fairly hardy, drought resistant, mostly deciduous tree with a
+  spread…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Sterculia murex
+  synonyms: ''
+  family: Malvaceae
+  common_en: lowveld chestnut; Lowveld Star-Chestnut
+  common_af: laeveld kastaiing; Laeveldsesterkastaiing
+  common_other: mohlatsane (Northern Sotho); umbhaba (Siswati)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 6.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Yellow, Red, Green
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sterculia murex
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: lowveld chestnut(E), laeveld kastaiing (A) umbhaba (Swazi), mohlatsane (N Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Lowveld Star-Chestnut; Laeveldsesterkastaiing'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is not frost tolerant and prefers well drained soils and a relatively high rainfall.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 6 to 8m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Sterculia murex is a fairly hardy, drought resistant, mostly deciduous tree with a spreading
+      growth form and thick ribbed grey-brown bark.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This is an unusual and quick growing tree for warm gardens.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Red, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/105/Plant/Sterculia-murex'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'

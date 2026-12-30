@@ -1,0 +1,189 @@
+id: P0688
+botanical_name: Strophanthus speciosus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/670/Plant/Strophanthus-speciosus
+- https://pza.sanbi.org/strophanthus-speciosus
+- https://redlist.sanbi.org/species.php?species=979-7
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Other types per sources: Tree.'
+- 'Water needs derived: “Water regularly but do not overwater.”.'
+- 'Shape derived: “Strophanthus speciosus is a semi-hardy, evergreen small tree, shrub or climber with
+  green…”.'
+- Red List assessment date 2017/08/31.
+- 'Toxicity mentioned (not dog-specific): “However, the seeds, foliage and latex of this plant are said
+  to be poisonous.”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Strophanthus speciosus
+  synonyms: ''
+  family: Apocynaceae
+  common_en: forest tailflower; poison rope; common poison rope; forest poison rope
+  common_af: giftou; bobbejaantou; bosgiftou; osdoring
+  common_other: amaSebele (Zulu); umHlazazane (Zulu); isihlungu (Zulu); umhlazazane (Siswati); ntsulu
+    (Tsonga); ntsulu (Tsonga Zitsonga); umkhukhumeza (Xhosa)
+  plant_type: Climber, Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Cream, Yellow, Orange
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Strophanthus speciosus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APOCYNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest tailflower, poison rope, common poison rope, forest poison rope (Eng.);
+      giftou, bobbejaantou, bosgiftou, osdoring (Afr.); umhlazazane (Swa…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bosgiftou, giftou, bobbejaantou, osdoring; Forest Poison Rope, forest
+      tailflower, poison rope, common poison rope; amaSebele, umHlazazane, isihlungu; umkhukhumeza; ntsulu;
+      umhlazazane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water regularly but do not overwater.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: This is a tree or shrub or a much-branched, scandent, scrambling woody climber, up to 10 m
+      tall.
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Strophanthus speciosus is a semi-hardy, evergreen small tree, shrub or climber with greenish
+      bark that has raised white dots.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Whether as a tree, shrub or climber, Strophanthus speciosus provides good nesting sites for
+      birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/670/Plant/Strophanthus-speciosus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

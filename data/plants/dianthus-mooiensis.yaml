@@ -15,7 +15,7 @@ values:
   common_en: Frilly Carnation
   common_af: Unknown
   common_other: Utshanibezwe (Zulu)
-  plant_type: Unknown
+  plant_type: Perennial
   leaf_habit: Unknown
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
   biomes: Unknown
@@ -64,6 +64,11 @@ evidence:
     quote: Common Names Frilly Carnation (e), Utshanibezwe (z)
   common_other:
   - *id001
+  plant_type:
+  - src: rh
+    basis: stated
+    quote: Dianthus mooiensis is a hardy, drought resistant perennial with beautiful frilly white to deep
+      pink flowers.
   provinces:
   - &id002
     src: redlist

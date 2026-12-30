@@ -1,0 +1,210 @@
+id: P0692
+botanical_name: Syzygium pondoense
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/987/Plant/Syzygium-pondoense
+- https://pza.sanbi.org/syzygium-pondoense
+- https://redlist.sanbi.org/species.php?species=2948-6
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Water needs derived: “Plant it in a sunny spot in the garden, but water well.”.'
+- 'Birds ''Insects'' derived: “Showy, fluffy white flowers that attract insects are borne from Sept.”.'
+- Red List assessment date 2005/02/14.
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Syzygium pondoense
+  synonyms: ''
+  family: Myrtaceae
+  common_en: Pondo Waterberry
+  common_af: Pondowaterhout
+  common_other: umdoni wehlathi (Zulu)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Syzygium pondoense
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MYRTACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Pondo Waterwood, Pondowaterhout (A) umdoni wehlathi (Z)'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Pondo Waterberry (e)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Eastern Valley Bushveld, Scarp Forest, Pondoland-Ugu Sandstone Coastal Sourveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: pza
+    basis: derived
+    quote: Plant it in a sunny spot in the garden, but water well.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 3m
+  - &id005
+    src: pza
+    basis: stated
+    quote: S. pondoense is a very rare shrub or a small tree that grows up to 3 m high.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: It is a good garden subject, especially in the rockery or wild fruit garden, because it attracts
+      many bird species.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: It is a good garden subject, especially in the rockery or wild fruit garden, because it attracts
+      many bird species.
+  - src: rh
+    basis: derived
+    quote: Showy, fluffy white flowers that attract insects are borne from Sept.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/987/Plant/Syzygium-pondoense'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

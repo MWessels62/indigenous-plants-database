@@ -1,0 +1,216 @@
+id: P0708
+botanical_name: Xylotheca kraussiana
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/824/Plant/Xylotheca-kraussiana
+- https://pza.sanbi.org/xylotheca-kraussiana
+- https://redlist.sanbi.org/species.php?species=3659-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo (Gauteng not included); PlantZAfrica zones: Zone 1, Zone
+  5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: RH contradicts itself (RH → Hardy; RH → Moderate), so RH is set aside for this field.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “It is a great butterfly host plant, including being the host plant for
+  the Blood-red Acra…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Xylotheca kraussiana
+  synonyms: ''
+  family: Achariaceae
+  common_en: African dog rose
+  common_af: Afrikaanse hondsroos
+  common_other: umbalekani (Zulu); isishwashwa (Zulu); umdubu (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Sep, Oct, Nov, Dec
+  flowering_count: 11
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Blood-red Acraea (Acraea petraea)
+  birds: Seed, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Xylotheca kraussiana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACHARIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: African dog rose (Eng.); umbalekani, isishwashwa (Zulu); umdubu (Xhosa); Afrikaanse
+      hondsroos (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: African dog rose; Afrikaanse hondsroos; umbalekani; umdubu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species occurs naturally in the eastern region of southern Africa, from theTranskei to
+      Mozambique, in coastal bush and forest, but also in sand forest and …
+  - src: pza
+    basis: derived
+    quote: The species occurs naturally in the eastern region of southern Africa, from theTranskei to
+      Mozambique, in coastal bush and forest, but also in sand forest and …
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is suitable for cultivation, particularly in the warmer, frost-free areas of the country.
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 5m'
+  height_max:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: stated
+    quote: It is a great butterfly host plant, including being the host plant for the Blood-red Acraea
+      ( Acraea petraea ) and attracts many birds who relish the seeds as well as insects to the flowers.
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  - *id006
+  birds:
+  - src: rh
+    basis: stated
+    quote: It is a great butterfly host plant, including being the host plant for the Blood-red Acraea
+      ( Acraea petraea ) and attracts many birds who relish the seeds as …
+  - src: rh
+    basis: derived
+    quote: It is a great butterfly host plant, including being the host plant for the Blood-red Acraea
+      ( Acraea petraea ) and attracts many birds who relish the seeds as …
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/824/Plant/Xylotheca-kraussiana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

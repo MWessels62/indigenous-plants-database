@@ -164,6 +164,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: It can tolerate less favourable sites, but then grows very slowly.
   hedge:
   - &id006
     src: rh

@@ -1,0 +1,178 @@
+id: P0679
+botanical_name: Senegalia schweinfurthii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/905/Plant/Acacia-schweinfurthii
+- https://redlist.sanbi.org/species.php?species=15469-15
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); no PlantZAfrica
+  page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Other types per sources: Tree.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “A shrub or small spreading tree, but most frequently a robust scrambler with hooked
+  thorn…”.'
+- 'Conservation: Red List status is for Senegalia schweinfurthii (Brenan & Exell) Seigler & Ebinger var.
+  schweinfurthii. Red List assessment date 2005/06/30.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Senegalia schweinfurthii
+  synonyms: Acacia schweinfurthii
+  family: Fabaceae
+  common_en: River Climbing Thorn
+  common_af: Rivierrankdoring
+  common_other: Ubophe (Zulu); Umbambangwe (Zulu); Umthathawe (Zulu); Mogakakwê (Tswana); Mogakankwê (Tswana);
+    Mogokakwê (Tswana); Mogokatau (Tswana); Muombaluwa (Venda)
+  plant_type: Climber, Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Unknown
+  frost: Unknown
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 12.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Screen
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Club-tailed emperor butterfly (Charaxes zoolina)
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia schweinfurthii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia schweinfurthii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Rivierrankdoring; River Climbing Thorn'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Mogakakwê (tw), Mogakankwê (tw), Mogokakwê (tw), Mogokatau (tw), Muombaluwa (v),
+      River Climbing Thorn (e), Rivierrankdoring (a), Rivier-rankdoring…
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 12m'
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: A shrub or small spreading tree, but most frequently a robust scrambler with hooked thorns
+      scattered along the branches.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  hedge_type:
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Dec'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: The River climbing thorn tree is a host plant to the Club-tailed emperor butterfly ( Charaxes
+      zoolina ) as it's larvae eat the leaves.
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  thorns:
+  - src: rh
+    basis: stated
+    quote: A shrub or small spreading tree, but most frequently a robust scrambler with hooked thorns
+      scattered along the branches.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/905/Plant/Acacia-schweinfurthii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

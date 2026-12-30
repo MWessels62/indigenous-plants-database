@@ -1,0 +1,170 @@
+id: P0687
+botanical_name: Streptocarpus formosus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/464/Plant/Streptocarpus-formosus
+- https://pza.sanbi.org/streptocarpus-formosus
+- https://redlist.sanbi.org/species.php?species=3652-27
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Water needs derived: “During the warm summers they are actively growing and need plenty of water, but
+  during th…”.'
+- 'Shape derived: “Streptocarpus formosus is a hardy, evergreen perennial with clumps of long, quilted,
+  stra…”.'
+- Red List assessment date 2008/06/30.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Streptocarpus formosus
+  synonyms: ''
+  family: Gesneriaceae
+  common_en: Pondo streptocarpus
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.15
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Streptocarpus formosus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GESNERIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Pondo streptocarpus'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Pondo streptocarpus'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Scarp Forest, Pondoland-Ugu Sandstone Coastal Sourveld'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Delicate'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: During the warm summers they are actively growing and need plenty of water, but during the
+      cool winters very little water should be given.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: up to 15cm'
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Streptocarpus formosus is a hardy, evergreen perennial with clumps of long, quilted, strap
+      shaped leaves that are arranged in a basal rosette.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: stated
+    quote: Looks beautiful planted alongside a shady pond or in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/464/Plant/Streptocarpus-formosus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

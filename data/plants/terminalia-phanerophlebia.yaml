@@ -1,0 +1,192 @@
+id: P0694
+botanical_name: Terminalia phanerophlebia
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/108/Plant/Terminalia-phanerophlebia
+- https://pza.sanbi.org/terminalia-phanerophlebia
+- https://redlist.sanbi.org/species.php?species=2037-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Terminalia phanerophlebia is a gorgeous, deciduous, small to medium sized, upright
+  tree t…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Terminalia phanerophlebia
+  synonyms: ''
+  family: Combretaceae
+  common_en: Lebombo cluster-leaf
+  common_af: Lebombotrosblaar
+  common_other: amaNgwe-amnyama (Zulu); amaNgwe-omphofu (Zulu); mambonjwane (Siswati)
+  plant_type: Tree, Shrub
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Terminalia phanerophlebia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family COMBRETACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Lebombo cluster-leaf (Eng.); Lebombotrosblaar (Afr.); amaNgwe-amnyama, amaNgwe-omphofu
+      (isiZulu); mambonjwane (SiSwati)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Lebombo Clusterleaf; Lebombotrosblaar; amaNgwe-amnyama, amaNgwe-omphofu;
+      mambonjwane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Trees are found in valley bushveld, along streams, and on stony hillsides and outcrops in scrub
+      and woodland.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 6m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Terminalia phanerophlebia is a gorgeous, deciduous, small to medium sized, upright tree that
+      is frost hardy and fast growing and has an interesting branching p…
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Seedlings can grow fast and it is best to sow seed in spring.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: If plants are in pots, water moderately and hardly at all if temperatures are low.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/108/Plant/Terminalia-phanerophlebia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

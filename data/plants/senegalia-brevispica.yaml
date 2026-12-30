@@ -1,0 +1,214 @@
+id: P0678
+botanical_name: Senegalia brevispica
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/116/Plant/Acacia-brevispica
+- https://redlist.sanbi.org/species.php?species=15469-22
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); no PlantZAfrica page. Sold
+  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Acacia brevispica (=Senegalia brevispica) is a hardy, semi-deciduous, robust, prickly,
+  sc…”.'
+- 'Birds ''Insects'' derived: “Attracts birds and insects to the garden and is the host plant of the Club-tailed
+  Emperor.”.'
+- 'Conservation: Red List status is for Senegalia brevispica (Harms) Seigler & Ebinger subsp. dregeana
+  (Benth.) Kyal. & Boatwr. Red List assessment date 2005/06/30.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Senegalia brevispica
+  synonyms: Acacia brevispica
+  family: Fabaceae
+  common_en: Prickly Thorn
+  common_af: Dorinkiedoring
+  common_other: Umthathawe (Zulu)
+  plant_type: Shrub, Tree
+  leaf_habit: Semi-deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Border, Screen
+  flower_colour: White
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Club-tailed Emperor
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia brevispica
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia brevispica
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Prickly Thorn; Dorinkiedoring; Umthathawe'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 1 to 8m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Acacia brevispica (=Senegalia brevispica) is a hardy, semi-deciduous, robust, prickly, scrambling
+      Acacia that can be trained into a large beautiful shrub.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id007
+    src: rh
+    basis: stated
+    quote: With its ornamental look it makes an ideal shrub for the larger garden, a useful addition to
+      a security hedge or can be used as a large shrub in an informal bo…
+  hedge_type:
+  - *id004
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: stated
+    quote: With its ornamental look it makes an ideal shrub for the larger garden, a useful addition to
+      a security hedge or can be used as a large shrub in an informal bo…
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  butterfly_host:
+  - &id008
+    src: rh
+    basis: stated
+    quote: Attracts birds and insects to the garden and is the host plant of the Club-tailed Emperor.
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  - *id009
+  birds:
+  - src: rh
+    basis: derived
+    quote: Attracts birds and insects to the garden and is the host plant of the Club-tailed Emperor.
+  thorns:
+  - src: rh
+    basis: stated
+    quote: Acacia brevispica (=Senegalia brevispica) is a hardy, semi-deciduous, robust, prickly, scrambling
+      Acacia that can be trained into a large beautiful shrub.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/116/Plant/Acacia-brevispica'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

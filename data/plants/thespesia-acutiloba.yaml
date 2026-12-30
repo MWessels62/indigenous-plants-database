@@ -1,0 +1,207 @@
+id: P0696
+botanical_name: Thespesia acutiloba
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/109/Plant/Thespesia-acutiloba
+- https://pza.sanbi.org/thespesia-acutiloba
+- https://redlist.sanbi.org/species.php?species=2604-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Height: sources differ (RH 3.0–4.0 m; PZA 3.0–6.0 m); widest range used.'
+- 'Maintenance derived: “This is a very hardy tree and generally has very little pests that attack it,
+  however, it…”.'
+- Red List assessment date 2018/11/09.
+derived_fields:
+- maintenance
+- water
+values:
+  botanical_name: Thespesia acutiloba
+  synonyms: ''
+  family: Malvaceae
+  common_en: small-leaved portia tree; wild tulip tree; small-leaved tulip tree; Tulip Tree
+  common_af: kleinblaarportiaboom; kleinblaartulpboom; wildetulpboom
+  common_other: ibicongo (Zulu); iphuphume (Zulu); umthombe (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Semi-deciduous
+  provinces: KwaZulu-Natal
+  biomes: Grassland, Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: 4.0
+  height_min: 3.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Thespesia acutiloba
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: small-leaved portia tree, wild tulip tree, small-leaved tulip tree (Eng.); kleinblaarportiaboom,
+      kleinblaartulpboom, wildetulpboom (Afr.); umthom…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Tulip Tree; Wildetulpboom; Ibicongo'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Muzi Palm Veld and Wooded Grassland, Maputaland Pallid Sandy Bushveld, Zululand
+      Coastal Thornveld, Zululand Lowveld, Makatini Clay Thicket, Western Maputaland Clay Bushveld, Western
+      Maputaland Sandy Bushveld, Tembe Sandy Bushveld, Northern Coastal Forest, Maputaland Wooded Grassland,
+      Maputaland Coastal Belt, Subtropical Dune Thicket'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: This tree can also handle light frost well.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: Thespesia acutiloba is a low-growing, semi-deciduous tree; it only reaches a height of 3–4
+      m in the home garden, but may grow up to 6 m high in its natural env…
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 4m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Thespesia acutiloba is a low-growing, semi-deciduous tree; it only reaches a height of 3–4
+      m in the home garden, but may grow up to 6 m high in its natural env…
+  height_max:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Nov, Dec'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Many fruit-eating birds are attracted to the bright red fruits, and are particularly popular
+      with the Redwinged and Blackbellied Starlings, and Crowned Hornbil…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This is a very hardy tree and generally has very little pests that attack it, however, it needs
+      a regular pruning to keep it in shape, because it can grow a bi…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/109/Plant/Thespesia-acutiloba'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

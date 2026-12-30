@@ -1,0 +1,222 @@
+id: P0706
+botanical_name: Warburgia salutaris
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/736/Plant/Warburgia-salutaris
+- https://pza.sanbi.org/warburgia-salutaris
+- https://redlist.sanbi.org/species.php?species=925-2
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Gauteng (PZA).'
+- 'Frost: sources differ (RH → Moderate; RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–8.0 m; PZA 5.0–10.0 m); widest range used.'
+- Red List assessment date 2022/10/18.
+derived_fields:
+- water
+values:
+  botanical_name: Warburgia salutaris
+  synonyms: ''
+  family: Canellaceae
+  common_en: pepper-bark tree
+  common_af: peperbasboom
+  common_other: isibhaha (Zulu); shibaha (Tsonga); manaka (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Screen, Feature, Container
+  flower_colour: White, Cream, Green
+  flowering_months: Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Warburgia salutaris
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CANELLACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pepper-bark tree (Eng.); peperbasboom (Afr.); isibhaha (Zulu); manaka (Venda);
+      shibaha (Tsonga)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Pepperbark Tree; Peperbasboom'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Maputaland Pallid Sandy Bushveld, Zululand Lowveld, Kaalrug Mountain Bushveld,
+      Ohrigstad Mountain Bushveld, Poung Dolomite Mountain Bushveld, Soutpansberg Mountain Bushveld, Ironwood
+      Dry Forest, Sand Forest, Northern Coastal Forest, Scarp Forest, Northern Mistbelt Forest, Northern
+      Afrotemperate Forest, Lowveld Riverine Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: pza
+    basis: mapped
+    quote: The pepper-bark tree is sensitive to frost and should be protected when young.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 – 8M
+  - &id005
+    src: pza
+    basis: stated
+    quote: This is an evergreen, slender tree that grows from 5 to 10 m tall.
+  height_max:
+  - *id004
+  - *id005
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id008
+    src: pza
+    basis: stated
+    quote: It is also a suitable plant for hedge as it responds well to pruning.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep, Oct, Nov, Dec'
+  invasive_roots:
+  - src: rh
+    basis: stated
+    quote: This beautiful, neatly shaped tree with a non-aggressive root system makes a great garden plant.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/736/Plant/Warburgia-salutaris'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

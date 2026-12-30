@@ -1,0 +1,219 @@
+id: P0691
+botanical_name: Syzygium guineense
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/857/Plant/Syzygium-guineense
+- https://pza.sanbi.org/syzygium-guineense
+- https://redlist.sanbi.org/genus.php?genus=2948
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2,
+  Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Height: sources differ (RH ?–10.0 m; PZA 15.0–20.0 m); widest range used.'
+- 'Shape derived: “Syzygium guineense is a hardy, small to medium sized, fast-growing, very attractive,
+  ever…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- 'Flowering: PZA text says Aug–Dec; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): “However, the bark can be toxic, and deaths from its use have
+  been recorded.”.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Syzygium guineense
+  synonyms: ''
+  family: Myrtaceae
+  common_en: woodland waterberry; waterpear; Pale-barked Waterberry
+  common_af: waterpeer; Bleekbaswaterbessie
+  common_other: ithintane (Zulu); umdoni (Ndebele)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Apricot Playboy; Brown Playboy
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Syzygium guineense
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Myrtaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: woodland waterberry, waterpear (Eng.); waterpeer (Afr.); umdoni (isiNdebele)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Pale-barked Waterberry; Bleekbaswaterbessie; ithintane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Habitat:Woodland'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The woodland waterberry usually occurs in lowland forests, in areas close to swamps and sometimes
+      along river banks.
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size up to 10 m
+  - &id006
+    src: pza
+    basis: stated
+    quote: Syzygium guineense is a medium-sized to large evergreen tree and usually grows up to 15-20m
+      high.
+  height_max:
+  - *id005
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Syzygium guineense is a hardy, small to medium sized, fast-growing, very attractive, evergreen
+      tree with a weeping habit, that can be grown in wet areas and ev…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: stated
+    quote: It is the host plant to the Apricot and Brown Playboy Butterflies.
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  - *id008
+  birds:
+  - src: rh
+    basis: stated
+    quote: Birds such as bulbuls, starlings, mousebirds and barbets relish the fruit while the fallen
+      fruit is eaten by guinea fowl and francolin.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/857/Plant/Syzygium-guineense'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Syzygium guineense (Willd.) DC. subsp. barotsense F.White: Least Concern; Syzygium
+      guineense (Willd.) DC. subsp. guineense: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

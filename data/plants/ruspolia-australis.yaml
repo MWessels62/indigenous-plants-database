@@ -1,0 +1,184 @@
+id: P0672
+botanical_name: Ruspolia australis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/510/Plant/Ruspolia-hypocrateriformis
+- https://redlist.sanbi.org/species.php?species=3903-4002
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Frost: RH contradicts itself (RH → Moderate; RH → Tender), so no other source decides; its most conservative
+  value is used.'
+- 'Shape derived: “Ruspolia hypocrateriformis is a fairly hardy, evergreen, scrambling woody shrub with
+  brig…”.'
+- Red List assessment date 2005/02/07.
+derived_fields:
+- shape
+values:
+  botanical_name: Ruspolia australis
+  synonyms: Ruspolia hypocrateriformis
+  family: Acanthaceae
+  common_en: Red Ruspolia
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Climber, Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ruspolia australis
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Ruspolia hypocrateriformis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Red Ruspolia'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: 1m'
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Ruspolia hypocrateriformis is a fairly hardy, evergreen, scrambling woody shrub with bright
+      green foliage.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id003
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  hedge_type:
+  - *id003
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Butterflies are attracted to the garden by the large amount of nectar that these flowers produce.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/510/Plant/Ruspolia-hypocrateriformis'
+  - src: rh
+    basis: stated
+    quote: It is not readily available in nurseries.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

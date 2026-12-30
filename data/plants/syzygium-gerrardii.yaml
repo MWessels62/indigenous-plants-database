@@ -1,0 +1,130 @@
+id: P0690
+botanical_name: Syzygium gerrardii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1707/Plant/Syzygium-gerrardii
+- https://redlist.sanbi.org/species.php?species=2948-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); no PlantZAfrica
+  page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Red List assessment date 2005/06/30.
+derived_fields: []
+values:
+  botanical_name: Syzygium gerrardii
+  synonyms: ''
+  family: Myrtaceae
+  common_en: Bush-waterwood; Forest Waterberry; Forest Waterwood; Water Pear
+  common_af: Boswaterhout; Waterhout; Waterhoutboom; Waterpeer
+  common_other: Mupone (Venda); Mutuwi (Venda)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Wet / marshy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 16.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Syzygium gerrardii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MYRTACEAE
+  common_en:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: Common Names Boswaterhout (a), Bush-waterwood (e), Forest Waterberry (e), Forest Waterwood
+      (e), Mupone (v), Mutuwi (v), Water Pear (e), Waterhout (a), Waterhou…
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: stated
+    quote: Syzigium gerrardii is a hardy, medium to large sized evergreen tree with a dense crown of bright
+      green, glossy leaves.
+  leaf_habit:
+  - src: rh
+    basis: stated
+    quote: Syzigium gerrardii is a hardy, medium to large sized evergreen tree with a dense crown of bright
+      green, glossy leaves.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: stated
+    quote: Plant in sun or semi-shade.
+  soil:
+  - src: rh
+    basis: stated
+    quote: This attractive tree tolerates seasonally waterlogged soils, so is ideal for a rainwater harvesting
+      garden or an area that is particularly wet during the rainy…
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 4 to 16m
+  height_max:
+  - *id003
+  flower_colour:
+  - src: rh
+    basis: stated
+    quote: white flowers
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The flowers are a good source of pollen for bees.
+  birds:
+  - src: rh
+    basis: stated
+    quote: The purple-black berries are borne almost all year round and are relished by fruit eating birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1707/Plant/Syzygium-gerrardii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

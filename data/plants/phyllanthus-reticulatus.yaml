@@ -1,0 +1,214 @@
+id: P0666
+botanical_name: Phyllanthus reticulatus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1694/Plant/Phyllanthus-reticulatus
+- https://pza.sanbi.org/phyllanthus-reticulatus
+- https://redlist.sanbi.org/species.php?species=586-28
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (RH).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–8.0 m; PZA 1.0–8.0 m); widest range used.'
+- 'Shape derived: “Phyllanthus reticulatus var. reticulatus is a drought hardy, deciduous multi-stemmed,
+  scr…”.'
+- 'Growth rate: RH contradicts itself (RH → Fast; RH → Medium), so no other source decides; its most conservative
+  value is used.'
+- 'Conservation: Red List status is for Phyllanthus reticulatus Poir. var. reticulatus. Red List assessment
+  date 2005/07/29.'
+derived_fields:
+- shape
+values:
+  botanical_name: Phyllanthus reticulatus
+  synonyms: ''
+  family: Phyllanthaceae
+  common_en: potato plant; roast potato plant; Potato bush
+  common_af: aartappelbos
+  common_other: intaba-yengwe (Zulu); umchumelo (Zulu); thethenya (Tsonga)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Yellow, Red, Pink, Green
+  flowering_months: Sep, Oct
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Phyllanthus reticulatus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PHYLLANTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: potato plant, roast potato plant (Eng); aartappelbos (Afr); intaba-yengwe, umchumelo
+      (isiZulu); thethenya (xiTsonga)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: potato plant, Potato bush, roast potato plant; aartappelbos; intaba-yengwe,
+      umchumelo; thethenya'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: Potato bush grows best in deep moist soil, but can also tolerate sandy but not too dry conditions.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 8m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Phyllanthus reticulatus is a many branched shrub, sometimes partially scrambling, usually 1-5
+      m high, or a small twiggy tree that grows up to 8 m in height.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Phyllanthus reticulatus var. reticulatus is a drought hardy, deciduous multi-stemmed, scrambling
+      shrub or small tree with long, thin, arching branches.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from September to October, but the flowering season can extend from July onwards.
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Birds, monkeys and small antelope love this fruit, and the flowers are visited by many pollinating
+      insects.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The purplish-black fruits are eaten by vervet monkeys, birds and small browsers.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1694/Plant/Phyllanthus-reticulatus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

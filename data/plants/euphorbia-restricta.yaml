@@ -27,7 +27,7 @@ values:
   common_en: Unknown
   common_af: Unknown
   common_other: Unknown
-  plant_type: Unknown
+  plant_type: Succulent
   leaf_habit: Unknown
   provinces: Limpopo
   biomes: Grassland, Savanna
@@ -69,6 +69,11 @@ evidence:
   - src: redlist
     basis: stated
     quote: Family EUPHORBIACEAE
+  plant_type:
+  - src: rh
+    basis: stated
+    quote: Euphorbia restricta is an extremely drought hardy, low growing, branched succulent shrub or
+      subshrub.
   provinces:
   - &id001
     src: redlist

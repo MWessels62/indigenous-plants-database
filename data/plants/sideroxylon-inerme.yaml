@@ -1,0 +1,224 @@
+id: P0682
+botanical_name: Sideroxylon inerme
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/104/Plant/Sideroxylon-inerme
+- https://pza.sanbi.org/sideroxylon-inerme
+- https://redlist.sanbi.org/species.php?species=3380-1
+notes:
+- 'Highveld suitability (RH): “The White Milkwood makes a good garden and container subject, and grows
+  well on the Highveld in sun or semi-shade if protected from wind.”.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 4.0–15.0 m; PZA 10.0–15.0 m); widest range used.'
+- 'Shape derived: “The tree has a sturdy trunk that is normally 600mm in diameter, and a large, dense,
+  round…”.'
+- 'Conservation: Red List status is for Sideroxylon inerme L. subsp. inerme. Red List assessment date
+  2005/06/30.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Sideroxylon inerme
+  synonyms: ''
+  family: Sapotaceae
+  common_en: white milkwood
+  common_af: witmelkhout; melkhoutboom; melkbessie
+  common_other: aMasethole-amhlope (Zulu); uMakhwela-fingqane (Zulu); Mutaladzi-Vhufa (Venda); aMasethole
+    (Xhosa); umQwashu (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Cream, Green
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sideroxylon inerme
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SAPOTACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: white milkwood ( Eng. ); witmelkhout, melkhoutboom, melkbessie (Afr.); aMasethole,
+      umQwashu (Xhosa); aMasethole-amhlope, uMakhwela-fingqane (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: White Milkwood; Witmelkhout; Mutaladzi-Vhufa; Umakhwelafingqane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species is commonly found in dune forests, almost always in coastal woodlands and also
+      in littoral forests (forests along the sea shore).
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 4 to 15m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A small to medium evergreen tree, which grows to a height of 10-15 m.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: The tree has a sturdy trunk that is normally 600mm in diameter, and a large, dense, rounded
+      crown.
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds, bats, monkeys and bush pigs eat the fruit.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/104/Plant/Sideroxylon-inerme'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: rh
+    basis: stated
+    quote: The White Milkwood makes a good garden and container subject, and grows well on the Highveld
+      in sun or semi-shade if protected from wind.

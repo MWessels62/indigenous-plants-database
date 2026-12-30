@@ -1,0 +1,198 @@
+id: P0683
+botanical_name: Spirostachys africana
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/782/Plant/Spirostachys-africana
+- https://pza.sanbi.org/spirostachys-africana
+- https://redlist.sanbi.org/species.php?species=600-1
+notes:
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 4.0–8.0 m; PZA ?–18.0 m); widest range used.'
+- 'Shape derived: “Spirostachys africana is a hardy, deciduous to semi deciduous, medium sized, tree with
+  a …”.'
+- Red List assessment date 2005/07/29.
+- 'Toxicity mentioned (not dog-specific): “It is not suitable as firewood because the smoke is toxic and
+  will cause diarrhoea if meat roasted on the coa…”.'
+derived_fields:
+- shape
+values:
+  botanical_name: Spirostachys africana
+  synonyms: ''
+  family: Euphorbiaceae
+  common_en: tamboti
+  common_af: tambotie
+  common_other: umThombothi (Zulu); Modiba (Northern Sotho); umThombotsi (Siswati); Ndzopfori (Tsonga);
+    Morukuru (Tswana); Muonze (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 18.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Cream, Red, Pink
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Spirostachys africana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family EUPHORBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: tamboti (Eng.); tambotie (Afr.); umThombothi (Zulu); Modiba (Northern Sotho);
+      umThombotsi (siSwati); Ndzopfori (Tsonga); Morukuru (Tswana); Muonz…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Tamboti; Tambotie; Muonze; morukuru; umthombothi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The tree is fairly drought and frost resistant, but grows very slowly.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It is common in the Lowveld and occurs in all soil types.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 4 to 8m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Spirostachys africana can grow up to 18 m in height.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Spirostachys africana is a hardy, deciduous to semi deciduous, medium sized, tree with a dense
+      round crown.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The tree is fairly drought and frost resistant, but grows very slowly.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/782/Plant/Spirostachys-africana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
