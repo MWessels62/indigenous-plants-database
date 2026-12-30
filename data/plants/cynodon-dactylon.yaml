@@ -1,0 +1,151 @@
+id: ''
+botanical_name: Cynodon dactylon
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/cynodon-dactylon
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Spreads (PZA): “It can be a serious weed, rapidly invading cultivated land, and it is difficult to
+  eradicate.”'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Cynodon dactylon
+  synonyms: ''
+  family: Poaceae
+  common_en: couch grass; quick grass; Bermunda quick grass; finger grass; running grass
+  common_af: kweekgras; fynkweek; anosterkweek; renosterkweek; elandskweek; gemsbokkweek; kwaggakweek;
+    regtekweek; Bataviesekweek; buffelskweek; kruisgras; vingergras
+  common_other: mohlwa (Sotho); mohlwa-tshepe (Sotho); morara (Sotho); qhaqhawe (Sotho); qhobosheane (Sotho);
+    uqaqaqa (Xhosa); isifulwane (Zulul); isinandi (Zulul); uqambalala (Zulul); uqethu (Zulul)
+  plant_type: Grass, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos, Nama-Karoo
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Mar, Apr, May, Jun, Jul, Aug, Sep
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cynodon dactylon
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: couch grass, quick grass, Bermunda quick grass, finger grass, running grass
+      (Eng.); kweekgras, fynkweek, anosterkweek, renosterkweek, elandskweek…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is widely distributed in southern African countries, in biomes such as Grassland, Savanna,
+      Nama-Karoo and Fynbos.
+  - src: pza
+    basis: derived
+    quote: It is widely distributed in southern African countries, in biomes such as Grassland, Savanna,
+      Nama-Karoo and Fynbos.
+  - src: pza
+    basis: derived
+    quote: It is widely distributed in southern African countries, in biomes such as Grassland, Savanna,
+      Nama-Karoo and Fynbos.
+  - src: pza
+    basis: derived
+    quote: It is widely distributed in southern African countries, in biomes such as Grassland, Savanna,
+      Nama-Karoo and Fynbos.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Cynodon dactylon occurs on almost all soil types, especially in fertile soil, e.g. loamy soil.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: While it does not produce much bulk, its feeding value is high and it grows fast.
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is from March to September.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

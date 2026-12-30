@@ -1,0 +1,162 @@
+id: ''
+botanical_name: Grewia flavescens
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/grewia-flavescens
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld); Gauteng
+  is listed in its distribution by PZA (not confirmed by the Red List). Not found in the Gauteng nursery
+  catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils,
+  from c…”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Grewia flavescens
+  synonyms: ''
+  family: Malvaceae
+  common_en: sandpaper raisin; rough-leaved raisinbush; square-stemmed raisin
+  common_af: skurweblaarrosyntjie
+  common_other: ilalanyathi (Zulu); mogwane (Northern Sotho); loklolo (Siswati); nsihana (Tsonga); nciwana
+    (Tsonga); mokgomphatha (Tswana); motsotsojane (Tswana); motuu (Tswana); mupharasheni (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: Low
+  soil: Sandy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Yellow, Pink
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Grewia flavescens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sandpaper raisin, rough-leaved raisinbush, square-stemmed raisin (Eng.); skurweblaarrosyntjie
+      (Afr.); mogwane (N. Sotho); loklolo (Swazi); nsihan…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Grewia flavescens naturally occurs in bushveld, open woodland and thicket.
+  - src: pza
+    basis: derived
+    quote: It is frequently associated with termite mounds, rocky koppies, riverine fringes and the margins
+      of forests.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  - src: pza
+    basis: mapped
+    quote: They do not require much water and are frost-hardy.
+  water:
+  - src: pza
+    basis: derived
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Grewia flavescens is a multi-stemmed shrub or small tree, up to 5 m high.
+  height_max:
+  - *id003
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering time is December-March.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Wild animals such as warthogs, antelopes and baboons, as well as birds, eat the fruits.
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

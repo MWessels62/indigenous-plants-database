@@ -1,0 +1,145 @@
+id: ''
+botanical_name: Monocymbium ceresiiforme
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/monocymbium-ceresiiforme
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Monocymbium ceresiiforme is a water-wise and drought-tolerant grass.”.'
+- 'Shape derived: “Monocymbium ceresiiforme is a loosely or densely tufted, graceful perennial 300–1 000
+  mm …”.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Monocymbium ceresiiforme
+  synonyms: ''
+  family: Poaceae
+  common_en: boat grass; oat grass; wild oatgrass
+  common_af: bootjiegras; hawergras; wildehawergras
+  common_other: meseletso (Sotho); mobeseletso (Sotho); tshinwamulwadze (Venda)
+  plant_type: Grass
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Unknown
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Monocymbium ceresiiforme
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: boat grass, oat grass, wild oatgrass (Eng.); bootjiegras, hawergras, wildehawergras
+      (Afr.); meseletso, mobeseletso (Sesotho); tshinwamulwadze (Ts…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Boat grass grows on slopes in high altitude grassland with high rainfall.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Monocymbium ceresiiforme is a water-wise and drought-tolerant grass.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: Monocymbium ceresiiforme is easy to grow, planted in full sun and survives in a variety of
+      soils, especially those found in grasslands, and shallow stony soils…
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Monocymbium ceresiiforme is a loosely or densely tufted, graceful perennial 300–1 000 mm high;
+      sometimes shortly rhizomatous; the plant turns reddish or purple…
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Monocymbium ceresiiforme is a loosely or densely tufted, graceful perennial 300–1 000 mm high;
+      sometimes shortly rhizomatous; the plant turns reddish or purple…
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Boat grass grows fast and forms clumps.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Plant these individual sections in pots
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Monocymbium ceresiiforme flowers from midsummer to winter (January to June).
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

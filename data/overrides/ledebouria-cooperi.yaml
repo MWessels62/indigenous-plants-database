@@ -1,0 +1,14 @@
+# Batch 17: corrections made after reading each value against its source.
+shape:
+  value: Unknown
+  src: pza
+  quote: in some populations can be somewhat erect when young
+water:
+  value: Medium
+  src: pza
+  quote: Bulbs can be planted in full sun anywhere in the garden under normal irrigated conditions
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: The genus is also reported as being poisonous
+  note: 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'

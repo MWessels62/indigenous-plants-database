@@ -1,0 +1,150 @@
+id: ''
+botanical_name: Tritonia nelsonii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/tritonia-nelsonii
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Frost: derived; PZA says it survives winters that “sometimes” bring frost by going dormant.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Tritonia nelsonii
+  synonyms: ''
+  family: Iridaceae
+  common_en: Nelson’s tritonia; stripe-leaf triton
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Orange
+  flowering_months: Feb, Mar
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tritonia nelsonii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Nelson’s tritonia, stripe-leaf triton (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Tritonia nelsonii is an herbaceous, deciduous, perennial plant about 300 to 600 mm tall that
+      grows from an underground storage organ, called a corm.
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in rocky grasslands and savanna in well-drained, often quartzitic soil, and often
+      wedged between rocks and in crevices.
+  - src: pza
+    basis: derived
+    quote: It grows in rocky grasslands and savanna in well-drained, often quartzitic soil, and often
+      wedged between rocks and in crevices.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Tritonia nelsonii is an herbaceous, deciduous, perennial plant about 300 to 600 mm tall that
+      grows from an underground storage organ, called a corm.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: They can be planted in pots or directly in the ground, in either full sun or semi-shade, in
+      well-drained, humus-rich soil.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering period is in late summer (February to March).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Tritonia nelsonii flowers are pollinated by Long-tongued Bees foraging for nectar.
+  frost:
+  - src: pza
+    basis: stated
+    quote: In order to survive the frosty and dry conditions, they shed their above ground parts and go
+      dormant in winter.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

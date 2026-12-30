@@ -1,0 +1,156 @@
+id: ''
+botanical_name: Alepidea amatymbica
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/alepidea-amatymbica
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is best cultivated in a summer rainfall region, with moderate water in the
+  spring and …”.'
+- 'Shape derived: “Alepidea amatymbica is a robust, erect perennial herb, up to 2 m tall.”.'
+- 'Birds ''Insects'' derived: “Alepidea amatymbica produces, small, white flowerheads on long stems rising
+  above the sur…”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Alepidea amatymbica
+  synonyms: ''
+  family: Apiaceae
+  common_en: giant alepidea; larger tinsel flower
+  common_af: kalmoes; slangwortel
+  common_other: ikhathazo (Zulu); inkatsankatsa (Siswati); lesoko (Sotho); iqwili (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Alepidea amatymbica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: giant alepidea, larger tinsel flower (Eng.); kalmoes, slangwortel (Afr.); iqwili
+      (isiXhosa); ikhathazo (isiZulu); lesoko (South Sotho), inkatsank…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is usually found in damp grassland near streams from 1 520 to 2 590 m altitude.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is best cultivated in a summer rainfall region, with moderate water in the spring and summer
+      growing season, and kept dry during winter.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Alepidea amatymbica is a robust, erect perennial herb, up to 2 m tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Alepidea amatymbica is a robust, erect perennial herb, up to 2 m tall.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Once potted into individual pots
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is in late summer to autumn (January – April).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Alepidea amatymbica produces, small, white flowerheads on long stems rising above the surrounding
+      grasses, that attract insects, including bees and butterflies…
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

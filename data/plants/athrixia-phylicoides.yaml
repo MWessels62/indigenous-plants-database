@@ -1,0 +1,131 @@
+id: ''
+botanical_name: Athrixia phylicoides
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/athrixia-phylicoides
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+derived_fields:
+- biomes
+values:
+  botanical_name: Athrixia phylicoides
+  synonyms: ''
+  family: Asteraceae
+  common_en: Bushman's tea
+  common_af: Boesmanstee
+  common_other: Icholocholo (Zulu); itshelo (Zulu); umthsanelo (Zulu)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Purple
+  flowering_months: Mar, Apr, May
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Athrixia phylicoides
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Bushman''s tea (Eng.); Boesmanstee (Afr.); Icholocholo, itshelo, umthsanelo
+      (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This shrub is found in grassland, forests, bushveld, rocky and sloping habitats.
+  - src: pza
+    basis: derived
+    quote: This shrub is found in grassland, forests, bushveld, rocky and sloping habitats.
+  - src: pza
+    basis: derived
+    quote: This shrub is found in grassland, forests, bushveld, rocky and sloping habitats.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Athrixia phylicoides is a shrub of 1 m in height, with leafy stems throughout.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: This shrub will flower throughout the year depending on the area but the best flowering time
+      is from March to May.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

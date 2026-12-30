@@ -1,0 +1,158 @@
+id: ''
+botanical_name: Cyanotis speciosa
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/cyanotis-speciosa
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “The rounded, fluffy flowers bloom all year round, providing striking colour to
+  grassland …”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Cyanotis speciosa
+  synonyms: ''
+  family: Commelinaceae
+  common_en: doll’s powderpuff
+  common_af: bloupoeierkwassie
+  common_other: inkombo (Zulu); ingonga (Zulu); umakhothigobile (Zulu); umakotigoyile (Zulu); udabulamafu
+    (Zulu); insonga (Zulu); khopo (Sotho); theepe-balingoana (Sotho); ndou muhulu (Venda); umagoswana
+    (Xhosa)
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Pink, Purple, Blue
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cyanotis speciosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Commelinaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: doll’s powderpuff (Eng.), bloupoeierkwassie (Afr.), khopo, theepe-balingoana
+      (seSotho), inkombo, ingonga, umakhothigobile, umakotigoyile, udabula…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in shallow soils amongst rocks, in grassland, bushveld, fynbos and coastal areas.
+  - src: pza
+    basis: derived
+    quote: Cyanotis speciosa is widespread in the summer rainfall grasslands in South Africa, occurring
+      from the Riversdale District in the Western Cape, through the East…
+  - src: pza
+    basis: derived
+    quote: It grows in shallow soils amongst rocks, in grassland, bushveld, fynbos and coastal areas.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: The rounded, fluffy flowers bloom all year round, providing striking colour to grassland or
+      a water-wise garden or rockery.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: The leaves form dense clumps up to 300 mm high.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The rounded, fluffy flowers bloom all year round, providing striking colour to grassland or
+      a water-wise garden or rockery.
+  - src: pza
+    basis: stated
+    quote: It grows naturally in grassland areas with summer rainfall and thrives in a sunny flowerbed
+      or as a pot plant on a patio in a sunny spot.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Purple, Pink, Mauve/Lilac'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

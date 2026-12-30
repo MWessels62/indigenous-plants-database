@@ -1,0 +1,155 @@
+id: ''
+botanical_name: Morella pilulifera
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/morella-pilulifera
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “The upright, anthers on the short filaments of the male flowers unfold through openings
+  t…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Height: usually 3–4 m, but may reach 12 m (PZA).'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Morella pilulifera
+  synonyms: ''
+  family: Myricaceae
+  common_en: broad-leaved waxberry
+  common_af: breëblaarwasbessie
+  common_other: umbhemiso (Zulu); nyamvura (Shona); maluleka (Siswati); meluleka (Siswati); tshifhangwana
+    (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 12.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Cream, Brown
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Morella pilulifera
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Myricaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: broad-leaved waxberry (Eng.); breëblaarwasbessie (Afr.); umbhemiso (isiZulu);
+      maluleka, meluleka (siSwati); tshifhangwana (Tshivenda); nyamvura (…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Common habitats for the tree include the edges of forests, mountain slopes, open grasslands,
+      kloofs, stream banks and high-altitude forests.
+  - src: pza
+    basis: derived
+    quote: Common habitats for the tree include the edges of forests, mountain slopes, open grasslands,
+      kloofs, stream banks and high-altitude forests.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: It usually reaches a height of 3–4 m, but it may reach up to 12 m.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: It usually reaches a height of 3–4 m, but it may reach up to 12 m.
+  shape:
+  - src: pza
+    basis: stated
+    quote: The upright, anthers on the short filaments of the male flowers
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Winter'
+  butterfly_host:
+  - &id003
+    src: pza
+    basis: stated
+    quote: In addition, larvae of multiple Athene species of butterflies feed on the leaves of Morella
+      pilulifera .
+  butterfly_species:
+  - *id003
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

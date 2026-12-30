@@ -1,0 +1,147 @@
+id: ''
+botanical_name: Crassula setulosa
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/crassula-setulosa
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Plants do not require much water and are resilient to dry spells.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Crassula setulosa
+  synonyms: ''
+  family: Crassulaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: None (Proposed Name Hairy Cushion Crassula)
+  plant_type: Succulent, Groundcover
+  leaf_habit: Unknown
+  provinces: Limpopo, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: 0.05
+  height_max: 0.1
+  spread_min: Unknown
+  spread_max: 0.4
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Red
+  flowering_months: Feb, Mar, Apr, May
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula setulosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: "Common names: None (proposed name \x96 hairy-cushion Crassula)"
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Plants do not require much water and are resilient to dry spells.
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Crassula setulosa grows naturally as a dense mat, forming a convex cushion sometimes up to
+      40 cm wide and 5-10 cm high (25 cm in flower), usually in crevices a…
+  height_max:
+  - *id002
+  spread_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Crassula setulosa grows naturally as a dense mat, forming a convex cushion sometimes up to
+      40 cm wide and 5-10 cm high (25 cm in flower), usually in crevices a…
+  spread_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: will grow faster under moister conditions
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: An attractive flowering dwarf cushion-succulent, drought tolerant and excellent for rockeries
+      and living walls.
+  - src: pza
+    basis: stated
+    quote: This species is grown primarily for its very dense carpet-like cushions of bright green or
+      grey foliage which looks very appealing in a rockery or container.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer, Autumn'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

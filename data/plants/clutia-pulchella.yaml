@@ -1,0 +1,200 @@
+id: ''
+botanical_name: Clutia pulchella
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/clutia-pulchella
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Maintenance derived: “It is also easy to grow, low-maintenance and very tolerant of frost and drought
+  with non-…”.'
+derived_fields:
+- biomes
+- maintenance
+- water
+values:
+  botanical_name: Clutia pulchella
+  synonyms: ''
+  family: Peraceae
+  common_en: common lightning bush; lightning bush; warty-fruited lightning bush
+  common_af: gewone bliksembos; oumeisieknie; weerligbos; vratjievrug-bliksembos
+  common_other: ungwaleni (Zulu); umembesa (Zulu); ikhambi lenkosi (Zulu); podimolwêtse (Tswana); iqadi
+    (Xhosa); ufiyo (Xhosa); umsipane (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Nama-Karoo, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: White, Cream
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Clutia pulchella
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Peraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common lightning bush, lightning bush, warty-fruited lightning bush (Eng); gewone
+      bliksembos, oumeisieknie, weerligbos, vratjievrug-bliksembos (A…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is deciduous, and its leaves turn bright orange and red in autumn.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In South Africa, it can be found in the Eastern Cape, KwaZulu-Natal, Free State and Gauteng,
+      where it is predominant in the Albany Thicket, Savanna and Nama Ka…
+  - src: pza
+    basis: derived
+    quote: In South Africa, this variety is widespread in various biomes such as grassland and savanna,
+      and particularly in vegetation types with karroid scrub, and occur…
+  - src: pza
+    basis: derived
+    quote: In South Africa, it can be found in the Eastern Cape, KwaZulu-Natal, Free State and Gauteng,
+      where it is predominant in the Albany Thicket, Savanna and Nama Ka…
+  - src: pza
+    basis: derived
+    quote: In South Africa, it can be found in the Eastern Cape, KwaZulu-Natal, Free State and Gauteng,
+      where it is predominant in the Albany Thicket, Savanna and Nama Ka…
+  - src: pza
+    basis: derived
+    quote: The variety franksiae is the sole variety that is endemic to South Africa, occurring in KwaZulu-Natal
+      where it is widespread in in the Savanna and Indian Ocean…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is also easy to grow, low-maintenance and very tolerant of frost and drought with non-aggressive
+      roots and is suitable for small gardens.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Clutia pulchella is a shrub or small tree and can grow up to 6 m in height.
+  height_max:
+  - *id003
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Clutia pulchella is dioecious, producing unisexual, white, inconspicuous flowers in spring
+      to mid-summer (November to January).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: These varieties offer shelter and nesting sites for birds and insects.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It is also easy to grow, low-maintenance and very tolerant of frost and drought with non-aggressive
+      roots and is suitable for small gardens.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It is also easy to grow, low-maintenance and very tolerant of frost and drought with non-aggressive
+      roots and is suitable for small gardens.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

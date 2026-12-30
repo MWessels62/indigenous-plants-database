@@ -1,0 +1,162 @@
+id: ''
+botanical_name: Crassula vaginata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/crassula-vaginata-subsp-vaginata
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Birds ''Insects'' derived: “The bright yellow, scented flowers attract insects, such as cetoniine beetles,
+  which feed…”.'
+- 'Cold (PZA): “if you live in a cold area, it is better to plant Yellow Crassula in an indoor environment”;
+  frost itself is not mentioned, so Frost stays Unknown.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Crassula vaginata
+  synonyms: Crassula vaginata subsp. vaginata
+  family: Crassulaceae
+  common_en: yellow stonecrop; yellow crassula
+  common_af: Unknown
+  common_other: umdumbukane (Zulu); umakhulefingqana (Zulu); erekisienyane (Sotho); uphuncuka (Xhosa)
+  plant_type: Perennial, Succulent
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container
+  flower_colour: White, Cream, Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula vaginata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Crassula vaginata subsp. vaginata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: yellow stonecrop, yellow crassula (Eng.), uphuncuka (isiXhosa), umdumbukane,
+      umakhulefingqana (isiZulu), erekisienyane (Sesotho)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: A widespread species in damp grassland, on slopes, often among rocks, in the provinces of Limpopo,
+      Mpumalanga, Free State, KwaZulu-Natal, and Eastern Cape in S…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is a nice addition to a collection of grassland plants, is also suitable for containers
+      and when mass planted makes a useful ground cover because of their d…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is a nice addition to a collection of grassland plants, is also suitable for containers
+      and when mass planted makes a useful ground cover because of their d…
+  - src: pza
+    basis: stated
+    quote: It is a nice addition to a collection of grassland plants, is also suitable for containers
+      and when mass planted makes a useful ground cover because of their d…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers are star-shaped, ± 8mm in diameter, with parts in fives, and appear in early summer
+      to late autumn (September to May) arranged in flat-topped, terminal…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The bright yellow, scented flowers attract insects, such as cetoniine beetles, which feed on
+      the pollen and nectar or on the petals, as well as nectar loving i…
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grows about 500 mm tall
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

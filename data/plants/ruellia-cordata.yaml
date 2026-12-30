@@ -1,0 +1,157 @@
+id: ''
+botanical_name: Ruellia cordata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/ruellia-cordata
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “This species grows in grassland and woodland, often in rocky areas, it prefers
+  well-drain…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Toxicity mentioned (not dog-specific): “…some are used as medicinal plants but many are known or suspected
+  to be poisonous.”.'
+derived_fields:
+- biomes
+- flowering_months
+- water
+values:
+  botanical_name: Ruellia cordata
+  synonyms: ''
+  family: Acanthaceae
+  common_en: veld violet
+  common_af: grasveldviooltjie
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: White, Purple, Blue
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ruellia cordata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Acanthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: veld violet (Eng.); grasveldviooltjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species grows in grassland and woodland, often in rocky areas, it prefers well-drained
+      soil and full sun, and is a water wise plant.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This species grows in grassland and woodland, often in rocky areas, it prefers well-drained
+      soil and full sun, and is a water wise plant.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Ruellia cordata is a perennial herb up to 300 mm tall, with 4-angled stems branching from near
+      the base, the stems staying closely and neatly together.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Ruellia cordata can be used in landscaping as a colourful bedding plant or in mixed borders,
+      it is also water-wise and is well-suited to sunny grassland garden…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Purple, White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id004
+    src: pza
+    basis: stated
+    quote: The leaves are food for the caterpillars of several Lepidoptera (butterflies and moths).
+  butterfly_species:
+  - *id004
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Ruellias are ornamental plants, some are used as medicinal plants but many are known or suspected
+      to be poisonous.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

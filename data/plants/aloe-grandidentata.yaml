@@ -1,0 +1,140 @@
+id: ''
+botanical_name: Aloe grandidentata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/aloe-grandidentata
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “A low-growing, cluster-forming aloe with attractive, white-spotted leaves and
+  tall inflor…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Aloe grandidentata
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: dwarf soap aloe
+  common_af: bontaalwyn; kleinbontaalwyn; kanniedood
+  common_other: lekghala (Sotho)
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: North West, Free State, Eastern Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Orange, Red
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe grandidentata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dwarf soap aloe (Eng.); bontaalwyn, kleinbontaalwyn, kanniedood (Afr.); lekghala
+      (Sso.)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, North West, Northern Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: They will thrive in hot, dry conditions and should withstand moderate frost and are well-suited
+      to water-wise gardens, rockeries and containers.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: A low-growing, cluster-forming aloe with attractive, white-spotted leaves and tall inflorescences
+      of pinkish red, tubular flowers in early spring; well suited …
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: They will thrive in hot, dry conditions and should withstand moderate frost and are well-suited
+      to water-wise gardens, rockeries and containers.
+  - src: pza
+    basis: stated
+    quote: They will thrive in hot, dry conditions and should withstand moderate frost and are well-suited
+      to water-wise gardens, rockeries and containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Flowers are nectar-rich and can provide food to many insects and birds.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

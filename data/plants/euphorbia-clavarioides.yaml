@@ -16,6 +16,7 @@ notes:
 - Biomes partly derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It needs well-drained soil with moderate water in summer and a dry winter.”.'
 - 'Height: sources differ (RH 0.06–0.15 m; PZA 0.05–0.07 m); widest range used.'
 - 'Shape derived: “The clump is composed of masses of cylindric, spineless, leafless, succulent stems,
   the t…”.'
@@ -32,6 +33,7 @@ derived_fields:
 - birds
 - pet_toxicity
 - shape
+- water
 values:
   botanical_name: Euphorbia clavarioides
   synonyms: ''
@@ -48,7 +50,7 @@ values:
   sun: Full sun
   frost: Hardy
   drought: Medium
-  water: Unknown
+  water: Medium
   soil: Well-drained, Sandy
   garden_height_max: Unknown
   height_min: 0.05
@@ -138,6 +140,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It needs well-drained soil with moderate water in summer and a dry winter.
   soil:
   - src: rh
     basis: mapped

@@ -1,0 +1,5 @@
+# Batch 17: corrections made after reading each value against its source.
+growth_rate:
+  value: Unknown
+  src: pza
+  quote: will grow faster under moister conditions

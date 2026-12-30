@@ -1,0 +1,117 @@
+id: ''
+botanical_name: Diascia rigescens
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/diascia-rigescens
+notes:
+- 'Highveld suitability (PZA): “These plants thrive in Highveld gardens provided they are given enough
+  water.”.'
+- Biomes derived from habitat wording.
+- 'Growing (PZA): “These plants thrive in Highveld gardens provided they are given enough water.”'
+derived_fields:
+- biomes
+values:
+  botanical_name: Diascia rigescens
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Pink
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diascia rigescens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In these areas it is usually found in damp places on grassy mountain slopes, often among rocks
+      or in full sun at forest margins.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: D. rigescens is a showy perennial herb that grows up to 600 mm tall.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Easy to grow and long-flowering, this is an ideal plant for the front of a mixed border, a
+      rocky bank or a container.
+  - src: pza
+    basis: stated
+    quote: Easy to grow and long-flowering, this is an ideal plant for the front of a mixed border, a
+      rocky bank or a container.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: These plants thrive in Highveld gardens provided they are given enough water.

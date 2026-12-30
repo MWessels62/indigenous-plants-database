@@ -1,7 +1,7 @@
 id: P0054
 botanical_name: Melinis repens
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/473/Plant/Melinis-repens
 - https://pza.sanbi.org/melinis-repens
@@ -12,6 +12,7 @@ notes:
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–0.4 m; PZA 0.25–1.5 m); widest range used.'
 - 'Shape derived: “Melinis repens is a hardy, tufted, weakly perennial grass with greyish green leaves.”.'
 - 'Maintenance derived: “An attractive, yet hardy tufted grass, which requires little maintenance for
   a showy disp…”.'
@@ -39,8 +40,8 @@ values:
   water: Unknown
   soil: Well-drained, Sandy, Loamy, Clay
   garden_height_max: Unknown
-  height_min: Unknown
-  height_max: 0.4
+  height_min: 0.25
+  height_max: 1.5
   spread_min: Unknown
   spread_max: Unknown
   shape: Clumping
@@ -150,8 +151,14 @@ evidence:
     src: rh
     basis: stated
     quote: Size up to 40cm
+  - &id004
+    src: pza
+    basis: stated
+    quote: Natal Red Top is a short-lived perennial or an annual in certain geographical areas, which
+      grows up to 250–1 500 mm high.
   height_max:
   - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived

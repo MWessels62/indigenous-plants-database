@@ -1,0 +1,123 @@
+id: ''
+botanical_name: Lasiosiphon kraussianus
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/lasiosiphon-kraussianus
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Toxicity mentioned (not dog-specific): “Lasiosiphon kraussianus is a useful medicinal plant, but it
+  can be very poisonous to humans.”.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Lasiosiphon kraussianus
+  synonyms: Gnidia kraussiana
+  family: Thymelaeaceae
+  common_en: yellow heads
+  common_af: harige gifbossie
+  common_other: isidikili (Zulu); imfuzane (Zulu); umsilawengwe (Zulu); umarhedeni (Xhosa)
+  plant_type: Perennial, Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lasiosiphon kraussianus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Gnidia kraussiana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Thymelaeaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: yellow heads (English); harige gifbossie (Afr.); isidikili, imfuzane, umsilawengwe
+      (isiZulu); umarhedeni (isiXhosa)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In South Africa, it occurs naturally in grassland areas in the eastern and northern parts of
+      the country.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Lasiosiphon kraussianus is a robust, small, grassland shrublet, up to 0.5 m in height.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Lasiosiphon kraussianus is a useful medicinal plant, but it can be very poisonous to humans.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -10,6 +10,7 @@ notes:
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Moderate; PZA → Hardy); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “They do not require much water and are frost-hardy.”.'
 - 'Height: sources differ (RH 3.0–8.0 m; PZA 2.0–20.0 m); widest range used.'
 - 'Shape derived: “On the Magaliesburg it grows into a small dense rounded tree.”.'
 - 'Birds ''Insects'' derived: “The brittle wood''s lovely scented flowers attract a parade of bees and
@@ -22,6 +23,7 @@ derived_fields:
 - birds
 - maintenance
 - shape
+- water
 values:
   botanical_name: Nuxia congesta
   synonyms: ''
@@ -38,7 +40,7 @@ values:
   sun: Full sun, Partial shade
   frost: Moderate
   drought: Medium
-  water: Unknown
+  water: Low
   soil: Well-drained, Sandy, Loamy, Clay
   garden_height_max: Unknown
   height_min: 2.0
@@ -145,6 +147,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: They do not require much water and are frost-hardy.
   soil:
   - src: rh
     basis: mapped

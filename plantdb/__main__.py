@@ -47,7 +47,7 @@ def cmd_fetch(args) -> int:
 
     sources = [  # flag, facts key, label, text when absent, getter
         ("rh", "random_harvest", "RH", "not listed", lambda sp, n, s: random_harvest.get(n, s)),
-        ("pza", "pza", "PZA", "no page", lambda sp, n, s: pza.get(n, s)),
+        ("pza", "pza", "PZA", "no page", lambda sp, n, s: pza.get(sp.get("pza_page") or n, s)),
         ("wk", "witkoppen", "WK", "no post", lambda sp, n, s: witkoppen.get(n, s)),
         ("treesa", "treesa", "TreeSA", "no page", lambda sp, n, s: treesa.get(n, s)),
         ("redlist", "redlist", "RedList", "not found", red_list),

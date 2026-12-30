@@ -1,0 +1,149 @@
+id: ''
+botanical_name: Hilliardiella oligocephala
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/hilliardiella-oligocephala
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It requires minimal maintenance and grows well, relying on rainwater alone, making
+  it use…”.'
+- 'Birds ''Insects'' derived: “Hilliardiella oligocephala attracts many insects especially bees and butterflies
+  to its c…”.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Hilliardiella oligocephala
+  synonyms: Vernonia oligocephala
+  family: Asteraceae
+  common_en: bicoloured-leaved vernonia
+  common_af: groenamarabossie
+  common_other: Ihlambihloshane (Zulu)
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: Low
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Purple
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hilliardiella oligocephala
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Vernonia oligocephala
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bicoloured-leaved vernonia (Eng.); groenamarabossie (Afr.); Ihlambihloshane
+      (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is resistant to frost as it is deciduous.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Hilliardiella oligocephala is widely distributed in South Africa, it occurs in wooded rocky
+      grassland areas in Mpumalanga, Gauteng, North-West, KwaZulu-Natal a…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is resistant to frost as it is deciduous.
+  water:
+  - src: pza
+    basis: derived
+    quote: It requires minimal maintenance and grows well, relying on rainwater alone, making it useful
+      for water-wise gardening.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It grows up to 300-800 mm high.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from August to December.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Hilliardiella oligocephala attracts many insects especially bees and butterflies to its colourful
+      flowers.
+  birds:
+  - src: pza
+    basis: derived
+    quote: Hilliardiella oligocephala attracts many insects especially bees and butterflies to its colourful
+      flowers.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

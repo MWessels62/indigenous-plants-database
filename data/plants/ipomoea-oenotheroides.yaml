@@ -1,0 +1,158 @@
+id: ''
+botanical_name: Ipomoea oenotheroides
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/ipomoea-oenotheroides
+notes:
+- 'Highveld suitability (PZA): “Ipomoea oenotheroides is water-wise and frost hardy, and well suited to
+  grassland and Highveld gardens.”.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Ipomoea oenotheroides is water-wise and frost hardy, and well suited to grassland
+  and Hig…”.'
+- 'Birds ''Insects'' derived: “The large flowers of Ipomoea oenotheroides attract insects, including ants
+  and bees, that…”.'
+derived_fields:
+- biomes
+- birds
+- drought
+- water
+values:
+  botanical_name: Ipomoea oenotheroides
+  synonyms: ''
+  family: Convolvulaceae
+  common_en: Christmas flower
+  common_af: krismisblom
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ipomoea oenotheroides
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Convolvulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Christmas flower (Eng.); krismisblom (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, North West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in grassland, koppies and semi-karroid areas often along the road, in the central
+      parts of South Africa, in the Free State (Fauresmith, Bloemfontein, …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Ipomoea oenotheroides is water-wise and frost hardy, and well suited to grassland and Highveld
+      gardens.
+  drought:
+  - src: pza
+    basis: derived
+    quote: An eye-catching, drought-resistant shrublet with bright pink ‘morning glory’ flowers in summer
+      and silvery stems sprouting from inedible tuberous roots.
+  water:
+  - src: pza
+    basis: derived
+    quote: Ipomoea oenotheroides is water-wise and frost hardy, and well suited to grassland and Highveld
+      gardens.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Ipomoea oenotheroides is a much-branched shrublet, up to 1 m high.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It produces funnel-shaped flowers, 30–60 mm long and wide, with 5 corolla lobes, bright pink
+      with dark purple centres in summer (November–March).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: caterpillars of certain Lepidoptera feed on Ipomoea species
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: CMR beetles and caterpillars of certain Lepidoptera feed on Ipomoea species.
+  birds:
+  - src: pza
+    basis: derived
+    quote: The large flowers of Ipomoea oenotheroides attract insects, including ants and bees, that pollinate
+      the flowers.
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: Ipomoea oenotheroides is water-wise and frost hardy, and well suited to grassland and Highveld
+      gardens.

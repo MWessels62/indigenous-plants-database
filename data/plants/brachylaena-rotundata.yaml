@@ -1,7 +1,7 @@
 id: P0181
 botanical_name: Brachylaena rotundata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/738/Plant/Brachylaena-rotundata
 - https://pza.sanbi.org/brachylaena-rotundata
@@ -9,12 +9,14 @@ source_urls:
 notes:
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
+- 'Water needs derived: “This tree is very hardy, wind resistant and does not need a lot of water.”.'
 - 'Height: sources differ (RH 4.0–5.0 m; PZA 3.0–8.0 m); widest range used.'
 - 'Shape derived: “Brachylaena rotundata is a hardy, semi-deciduous to deciduous, medium sized, drought
   resi…”.'
 - Red List assessment date 2005/06/30.
 derived_fields:
 - shape
+- water
 values:
   botanical_name: Brachylaena rotundata
   synonyms: ''
@@ -30,7 +32,7 @@ values:
   sun: Full sun, Partial shade
   frost: Hardy
   drought: Medium
-  water: Unknown
+  water: Low
   soil: Well-drained, Sandy, Loamy
   garden_height_max: 5.0
   height_min: 3.0
@@ -119,6 +121,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This tree is very hardy, wind resistant and does not need a lot of water.
   soil:
   - src: rh
     basis: mapped

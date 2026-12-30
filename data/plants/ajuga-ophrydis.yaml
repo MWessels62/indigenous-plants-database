@@ -1,0 +1,159 @@
+id: ''
+botanical_name: Ajuga ophrydis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/ajuga-ophrydis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It should receive summer rainfall, with moderate water during the spring and
+  summer growi…”.'
+- 'Birds ''Insects'' derived: “Ajuga produces beautiful mauve, white or blue flowers that attract insects,
+  including bee…”.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Ajuga ophrydis
+  synonyms: ''
+  family: Lamiaceae
+  common_en: bugle plant
+  common_af: Unknown
+  common_other: moonyane (Sotho); se-nyarela (Sotho)
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.06
+  height_max: 0.25
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover
+  flower_colour: White, Purple, Blue
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ajuga ophrydis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bugle plant (Eng.); moonyane, se-nyarela (S. Sotho)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species is found mainly in grassland or bushveld on rocky slopes and open grassland, occurring
+      at an altitude of 0–2 700 m.
+  - src: pza
+    basis: derived
+    quote: The species is found mainly in grassland or bushveld on rocky slopes and open grassland, occurring
+      at an altitude of 0–2 700 m.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It should receive summer rainfall, with moderate water during the spring and summer growing
+      season, and kept dry during winter.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A perennial herb that can grow 60–250 mm high, with beautiful mauve, white or blue flowers.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is an ideal addition to a grassland garden and should be inter-planted with grass species,
+      and can also be used as a groundcover and in herbaceous mixed bor…
+  - src: pza
+    basis: stated
+    quote: It is an ideal addition to a grassland garden and should be inter-planted with grass species,
+      and can also be used as a groundcover and in herbaceous mixed bor…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is in summer, from October to February.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Ajuga produces beautiful mauve, white or blue flowers that attract insects, including bees
+      and butterflies, which assist with pollination.
+  frost:
+  - src: pza
+    basis: stated
+    quote: Ajuga ophrydis is very hardy and cold resistant.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

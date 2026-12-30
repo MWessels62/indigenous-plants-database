@@ -1,0 +1,164 @@
+id: ''
+botanical_name: Osyris lanceolata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/osyris-lanceolata
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Osyris lanceolata
+  synonyms: ''
+  family: Santalaceae
+  common_en: rock tannin-bush; transvaal sumach
+  common_af: bergbas; rotslooibas
+  common_other: intshakasa (Zulu); ingondotha-mpete (Zulu); umbulunyathi (Zulu); umBulunyati (Siswati);
+    mpere (Tsonga); mpeta (Venda); umbulunyathi (Xhosa); intekeza (Xhosa); utekeza (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Unknown
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Green
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: dotted border butterfly
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Osyris lanceolata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Santalaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rock tannin-bush, transvaal sumach (Eng.); bergbas, rotslooibas (Afr.); intshakasa,
+      ingondotha-mpete (Zulu); umbulunyathi (Zulu/Xhosa); intekeza,…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The evergreen, winter-flowering Osyris lanceolata is a blue-green hardy shrub or small tree.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Osyris lanceolata occurs naturally on rocky outcrops and mountain slopes in bushveld, wooded
+      grassland, woodland and on the margins of forests, from the Easter…
+  - src: pza
+    basis: derived
+    quote: Osyris lanceolata occurs naturally on rocky outcrops and mountain slopes in bushveld, wooded
+      grassland, woodland and on the margins of forests, from the Easter…
+  - src: pza
+    basis: derived
+    quote: Osyris lanceolata occurs naturally on rocky outcrops and mountain slopes in bushveld, wooded
+      grassland, woodland and on the margins of forests, from the Easter…
+  highveld_native:
+  - *id002
+  frost:
+  - src: pza
+    basis: mapped
+    quote: They grow very slowly, and are frost- and drought-tolerant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Osyris lanceolata is a large, multi-stemmed, evergreen hardy shrub or small tree, 2-6 m high.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: They grow very slowly, and are frost- and drought-tolerant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is September-February.
+  butterfly_host:
+  - &id004
+    src: pza
+    basis: stated
+    quote: The rock tannin-bush is the larval food plant for the dotted border butterfly, Mylothris chloris
+      agathina, and is utilised by many beetles, but no serious damage has ever been reported.
+  butterfly_species:
+  - *id004
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

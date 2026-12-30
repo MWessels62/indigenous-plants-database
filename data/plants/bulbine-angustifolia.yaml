@@ -1,0 +1,152 @@
+id: ''
+botanical_name: Bulbine angustifolia
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/bulbine-angustifolia
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Bulbine angustifolia is an herbaceous tufted perennial with a woody rhizome, that produce…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “It is a low-maintenance plant that is easy to cultivate, which has led to it
+  becoming inc…”.'
+- Height includes the flower stalks.
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Bulbine angustifolia
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: narrow-leaved bulbine; slender bulbine; golden lily
+  common_af: rooistamper; kopieva; katstert; koorsbossie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Free State, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.7
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bulbine angustifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: narrow-leaved bulbine, slender bulbine, golden lily (Eng.); rooistamper, kopieva,
+      katstert, koorsbossie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, Limpopo, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It can be found growing in rocky outcrops, sandstones slopes, and grasslands.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Bulbine angustifolia is an herbaceous tufted perennial with a woody rhizome, that produces
+      tall, slender, branching flower stalks that can reach up to 700 mm i…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The plant’s succulent leaves provide a source of moisture, while the seeds are an important
+      source of food for seed-eating birds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It is a low-maintenance plant that is easy to cultivate, which has led to it becoming increasingly
+      popular among gardeners, landscapers, and herbalists.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: branching flower stalks that can reach up to 700 mm in height
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,142 @@
+id: ''
+botanical_name: Gladiolus longicollis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/gladiolus-longicollis
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld). Not found
+  in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Gladiolus longicollis
+  synonyms: ''
+  family: Iridaceae
+  common_en: honey flower
+  common_af: aandblom
+  common_other: umbejo (Zulu); khahla-e-nyenyane (Sotho); kukhurupa (Sotho)
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.35
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Cream
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus longicollis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: honey flower (Eng.); aandblom (Afr.); umbejo (Zulu); khahla-e-nyenyane, kukhurupa
+      (Southern Sotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in grassland, its predominant habitat, usually in low, open grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: An attractive, perennial herb, 350–600 mm tall, that is semi-hardy in temperate climates.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: An attractive, perennial herb, 350–600 mm tall, that is semi-hardy in temperate climates.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is not a showy species, but is an interesting addition to a grassland garden or sunny rockery,
+      and is suitable for containers.
+  - src: pza
+    basis: stated
+    quote: It is not a showy species, but is an interesting addition to a grassland garden or sunny rockery,
+      and is suitable for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: In the evening it produces a strong, sweet fragrance, which attracts hawk moth that pollinate
+      the flowers.
+  water:
+  - src: pza
+    basis: stated
+    quote: give plenty of water all through the growing season
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,137 @@
+id: ''
+botanical_name: Brachiaria serrata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/brachiaria-serrata
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Brachiaria serrata is a densely or loosely tufted rhizomatous perennial grass, 300-750
+  mm…”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Brachiaria serrata
+  synonyms: ''
+  family: Poaceae
+  common_en: red top grass; velvet signal
+  common_af: rooisinjaalgras
+  common_other: Unknown
+  plant_type: Grass, Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.75
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Red, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Brachiaria serrata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red top grass, velvet signal (Eng.) ; rooisinjaalgras (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In South Africa Brachiaria serrata is widespread and also occurs northwards into tropical Africa,
+      where it is commonly a species of open savanna woodland that …
+  - src: pza
+    basis: derived
+    quote: In South Africa Brachiaria serrata is widespread and also occurs northwards into tropical Africa,
+      where it is commonly a species of open savanna woodland that …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Brachiaria serrata is a densely or loosely tufted rhizomatous perennial grass, 300-750 mm high,
+      with the vegetative parts very variable and the basal sheath si…
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Brachiaria serrata is a densely or loosely tufted rhizomatous perennial grass, 300-750 mm high,
+      with the vegetative parts very variable and the basal sheath si…
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is slow-growing, but may form dense clumps where it becomes established.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Red'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: 'Flowering time: October to May.'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,124 @@
+id: ''
+botanical_name: Gerbera ambigua
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/gerbera-ambigua
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+derived_fields:
+- biomes
+values:
+  botanical_name: Gerbera ambigua
+  synonyms: ''
+  family: Asteraceae
+  common_en: pink and white gerbera
+  common_af: botterblom; Griekwateebossie
+  common_other: ucabazane (Zulu); moarubetso (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery
+  flower_colour: White, Yellow, Pink, Purple
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gerbera ambigua
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pink and white gerbera (E), botterblom, Griekwateebossie (A), moarubetso (SS),
+      ucabazane (Z).'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Widespread throughout Africa from the coast to about 1900 m, this species is found in grassland,
+      open woodland and damp areas.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Gerbera ambigua is a low-growing perennial daisy which makes an excellent edging plant for
+      a border, or a contrast plant for grasses in a natural garden.
+  - src: pza
+    basis: stated
+    quote: It is also a useful rock garden subject.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Pink, Yellow'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The inflorescence of Gerbera ambigua is not specialised for a specific pollinator, and many
+      different flying insects have been observed visiting the flowerhead…
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

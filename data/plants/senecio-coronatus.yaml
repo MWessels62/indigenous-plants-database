@@ -1,0 +1,141 @@
+id: ''
+botanical_name: Senecio coronatus
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/senecio-coronatus
+notes:
+- 'Highveld suitability (PZA): “Senecio coronatus is widely distributed in southern Africa, most commonly
+  found in KwaZulu-Natal, Mpumalanga, Gauteng, Eastern Cape and Limpopo, but also in Fr…”.'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Senecio coronatus is an erect perennial herb with annual flowering stems from an undergro…”.'
+- 'Birds ''Insects'' derived: “The bright flowers attract many insects to a garden.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Senecio coronatus
+  synonyms: ''
+  family: Asteraceae
+  common_en: woolly grassland senecio
+  common_af: sybossie
+  common_other: izonkozonko (Zulu); ubulibazi (Zulu); lehlomanyane/lehlomane (Sotho); moremoholo (Sotho);
+    motabo (Sotho); ikhubalo lesikhova (Xhosa); indlebe yebokwe (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.75
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio coronatus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: woolly grassland senecio (Eng.); sybossie (Afr.); lehlomanyane/lehlomane, moremoholo,
+      motabo (Southern Sotho); ikhubalo lesikhova, indlebe yebokw…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Senecio coronatus is common in the grassland biome but also found in transitional areas with
+      other biomes.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Senecio coronatus is an erect perennial herb with annual flowering stems from an underground
+      rootstock, growing up to 0.75 m tall.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Plants flower in spring and early summer, from August to December.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The bright flowers attract many insects to a garden.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: growing up to 0.75 m tall
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: Senecio coronatus is widely distributed in southern Africa, most commonly found in KwaZulu-Natal,
+      Mpumalanga, Gauteng, Eastern Cape and Limpopo, but also in Fr…

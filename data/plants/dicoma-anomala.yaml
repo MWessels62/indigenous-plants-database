@@ -1,0 +1,136 @@
+id: ''
+botanical_name: Dicoma anomala
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/dicoma-anomala
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica page lists no horticultural zones; Gauteng is listed in
+  its distribution by PZA (not confirmed by the Red List). Not found in the Gauteng nursery catalogue
+  checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Dicoma anomala is a prostrate, decumbent or erect perennial herb with an underground
+  tube…”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Dicoma anomala
+  synonyms: ''
+  family: Asteraceae
+  common_en: fever bush; stomach bush
+  common_af: maagbitterwortel; kalwerbossie; koorsbossie; gryshout; maagbossie
+  common_other: isihlabamakhondlwane (Zulu); umuna (Zulu); inyongana (Siswati); hloenya (Sotho); mohlasetse
+    (Sotho); inyongana (Xhosa)
+  plant_type: Perennial, Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dicoma anomala
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: fever bush, stomach bush (Eng.); maagbitterwortel, kalwerbossie, koorsbossie,
+      gryshout, maagbossie (Afr.); hloenya, mohlasetse (South Sotho); iny…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in the summer-rainfall areas and occurs in stony grasslands, hillsides or flat grassland
+      and in savanna, on doleritic or sandy soils south of the Saha…
+  - src: pza
+    basis: derived
+    quote: It grows in the summer-rainfall areas and occurs in stony grasslands, hillsides or flat grassland
+      and in savanna, on doleritic or sandy soils south of the Saha…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: stated
+    quote: Dicoma anomala is a prostrate, decumbent or erect perennial herb
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs from November to July, with peak flowering in February and March.
+  frost:
+  - src: pza
+    basis: stated
+    quote: The above-ground parts of the plant die down in winter and are therefore not affected by frost.
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

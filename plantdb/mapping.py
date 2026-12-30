@@ -804,7 +804,8 @@ class Builder:
                 continue
             # "protect the plants against frost"; "a tender to half-hardy perennial"; "may not be
             # frost-hardy in inland gardens"; "suitable for frost-free gardens"
-            if (re.search(r"\bcultivation in\b[^.]*\bfrost-free locations\b|\bprotect the plants (?:against|from) frost\b|\btender to half[- ]hardy\b|\bmay not be frost[- ]hardy\b", s, re.I)
+            if (re.search(r"\bcultivation in\b[^.]*\bfrost-free locations\b|\bprotect the plants (?:against|from) frost\b|\btender to half[- ]hardy\b|\bmay not be frost[- ]hardy\b|"
+                          r"\brequire a frost-free environment\b|\bneeds to be protected from\b[^.]*\bfrost\b", s, re.I)
                     or re.search(r"\b(?:suitable for|ideal situation|should do well in)\b[^.]*\bfrost[- ]free (?:areas?|gardens?)\b", s, re.I)
                     and not re.search(r"\bbetter\b|\bwithstand|\btolera|\bseeds?\b", s, re.I)):
                 cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
@@ -839,7 +840,7 @@ class Builder:
                     r"seedling|cutting|sow|germinat|frost[- ]free|zone", s, re.I):
                 continue
             neg = re.search(r"\b(?:not|cannot|can't|won't|doesn't|unable to)\b[^.,;]{0,25}"
-                            r"(?:tolerat|withstand|surviv|resist|hardy)[^.,;]{0,20}?"
+                            r"(?:tolerat|withstand|surviv|resist|hardy|handle)[^.,;]{0,20}?"
                             r"(severe |heavy |hard |sharp |extreme )?frost", s, re.I)
             if neg:
                 # "will not tolerate severe frost" -> Moderate; "does not tolerate frost" -> Tender
@@ -857,7 +858,7 @@ class Builder:
                 cands.append(("Moderate", self.pza_ev(s_orig, "mapped")))
             elif re.search(r"(?:young|new) plants?.{0,40}protect|protect\w* (?:the )?(?:young|new) plants?", s, re.I):
                 cands.append(("Moderate", self.pza_ev(s_orig, "derived")))
-            elif re.search(r"frost[- ]hardy|frost[- ]resistant|frost[- ]tolerant|\bfrost-? and drought[- ]tolerant|\btolerant of drought and frost\b|"
+            elif re.search(r"frost[- ]hardy|frost[- ]resistant|frost[- ]tolerant|\bfrost-? and drought[- ]tolerant|\btolerant of (?:drought and )?frost\b|"
                            r"(?:tolerates?|withstands?|survives?|resistant to) (?:severe |heavy |hard |sharp |extreme )?frost",
                            s, re.I):
                 cands.append(("Hardy", self.pza_ev(s_orig, "mapped")))
@@ -915,7 +916,7 @@ class Builder:
         # still about propagation; watering "until established" is not the need
         # of the established plant.
         moist = r"keep(?:s)? (?:the soil )?moist\b"
-        regular = r"(?:needs?|requires?|likes?|prefers?) (?:regular|plenty of|ample|lots of) water|(?<!hold )water (?:well|regularly)|^water often\b|\bbe generous with water\b"
+        regular = r"(?:needs?|requires?|likes?|prefers?) (?:regular|plenty of|ample|lots of) water|(?<!hold )water (?:well|regularly)|^water often\b|\bbe generous with water\b|\bwith moderate water\b"
         nursery = [x for i, x in enumerate(self.pza_sent) if re.search(moist, x, re.I)
                    and not re.search(regular, x, re.I)
                    and any(PROPAGATION.search(y) or re.search(r"\b(?:trays?|glass)\b", y, re.I)
@@ -930,7 +931,7 @@ class Builder:
             v, e = "Medium", self.rh_ev("Hardiness - Drought: Needs Watering", "derived")
         if not v:
             v, e = self.text_rule(r"(?<!the )water[- ]?wise|little water|(?:very )?little watering|"
-                                  r"\blow water|minimal water|once (?:they are |it is )?established[^.]{0,30}not need much",
+                                  r"\blow water|minimal water|\b(?:do|does) not (?:require|need) (?:much|a lot of) water\b|once (?:they are |it is )?established[^.]{0,30}not need much",
                                   "Low", skip=re.compile(PROPAGATION.pattern + r"|\bsugar\b|" + book, re.I))
         dry = _find(r"dry out completely between water", self.rh_sent + self.pza_sent)
         if dry and v in ("Medium", U, None, ""):          # "Water well but let the soil dry out completely"
@@ -1110,6 +1111,10 @@ class Builder:
                                  r"\bsaplings?\b|\bone of the (?:smallest|largest) bulbs\b", s, re.I):
                 continue
             s = re.sub(r"\d[\d\s.,–-]*m(?:et(?:re|er)s?)?\s+(?:above sea level|a\.?s\.?l)", "", s)
+            s = re.sub(r"(?<=\d) (?=\d{3}\s*mm\b)", "", s)      # "100–1 200 mm high" -> 1200 mm
+            # the size of a cutting, a flower head or a pot is not the size of the plant
+            if re.search(r"\btruncheons?\b|\bthe panicle is\b|\bbigger pots\b", s, re.I):
+                continue
             # growth measurements and stem thickness are not plant sizes
             if re.search(r"\bin (?:one|two|three|four|five|\d+) (?:years?|seasons?)\b", s, re.I) and \
                     re.search(r"growth to a height|have (?:subsequently )?attained", s, re.I):
@@ -1462,7 +1467,7 @@ class Builder:
             v = PZA_FEATURE_USE.get(f)
             if v and v not in vals:
                 vals.append(v); ev.append(self.pza_ev("Special feature: " + f, "mapped"))
-        for pat, val in ((r"\bborders?\b", "Border"), (r"\brocker(?:y|ies)\b|\brock[- ]gardens?\b", "Rockery"),
+        for pat, val in ((r"(?<!dotted )\bborders?\b", "Border"), (r"\brocker(?:y|ies)\b|\brock[- ]gardens?\b", "Rockery"),
                          (r"\bcontainers?\b|\bpots?\b|\btubs?\b", "Container"),
                          (r"\bgroundcover\b|ground cover", "Groundcover"),
                          (r"\bponds?\b|water's edge|water features?", "Pond edge")):
@@ -1786,7 +1791,7 @@ class Builder:
             self.set("pet_toxicity", U)
             p = _find(r"\b(?:is|are|be|considered|reputedly|may be|can be)\s+(?:\w+\s+)?(?:poisonous|toxic)\b|"
                       r"\bcontains?\b[^.]{0,40}\btoxi",
-                      [x for x in allsent if not re.search(r"poisoning|antidote|treat", x, re.I)])
+                      [x for x in allsent if not re.search(r"poisoning|antidote|treat|\bnot (?:poisonous|toxic)\b", x, re.I)])
             if p:
                 self.notes.append(f"Toxicity mentioned (not dog-specific): “{_short_tail(p, "toxi|poison")}”.")
                 self.poison.append(Evidence(src_of(p), "mapped", _short(p)))

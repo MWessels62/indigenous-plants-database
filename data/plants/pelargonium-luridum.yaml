@@ -1,0 +1,142 @@
+id: ''
+botanical_name: Pelargonium luridum
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/pelargonium-luridum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Pelargonium luridum performs best when grown in well-drained soil with moderate
+  water and…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- biomes
+- flowering_months
+- water
+values:
+  botanical_name: Pelargonium luridum
+  synonyms: ''
+  family: Geraniaceae
+  common_en: starburst pelargonium; waving pelargonium; stalk-flowered pelargonium
+  common_af: wildemalva; rabassam
+  common_other: inyonkulu (Zulu); isandla sonwabu (Zulu); umsongelo (Zulu); unyawolwenkuku (Zulu); uvendle
+    (Zulu); ishaqa (Zulu)
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Cream, Pink
+  flowering_months: Dec
+  flowering_count: 1
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium luridum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Geraniaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: starburst pelargonium, waving pelargonium, stalk-flowered pelargonium (Eng.);
+      wildemalva, rabassam (Afr.); inyonkulu, isandla sonwabu, umsongelo,…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Pelargonium luridum is a summer-growing, deciduous, perennial herb, up to 1 m tall, with an
+      annual stem that arises from a woody, tuberous rootstock.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is widespread over a large area, in grassland, in the Provinces of Free State, Gauteng,
+      KwaZulu-Natal, Mpumalanga, Eastern Cape and North West, as well as i…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  water:
+  - src: pza
+    basis: derived
+    quote: Pelargonium luridum performs best when grown in well-drained soil with moderate water and lots
+      of sun.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Pelargonium luridum is a summer-growing, deciduous, perennial herb, up to 1 m tall, with an
+      annual stem that arises from a woody, tuberous rootstock.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is also suitable for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

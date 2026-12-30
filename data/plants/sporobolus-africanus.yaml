@@ -1,0 +1,156 @@
+id: ''
+botanical_name: Sporobolus africanus
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/sporobolus-africanus
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Sporobolus africanus is a fast-growing, tufted, rhizomatous perennial grass, growing
+  from…”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Sporobolus africanus
+  synonyms: ''
+  family: Poaceae
+  common_en: rat’s tail dropseed; rat’s tail grass; rush grass; tough dropseed
+  common_af: Unknown
+  common_other: matshiki (Zulu); fynsaadgras (Afri); saadgras (Afri); taaipol (Afri); vleigras (Afri);
+    rotstert (Afri); taaipolfynsaadgras (Afri)
+  plant_type: Grass
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: 0.28
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Green
+  flowering_months: Apr, May, Jun, Jul, Aug, Sep, Oct
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sporobolus africanus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rat’s tail dropseed, rat’s tail grass, rush grass, tough dropseed (Eng.); fynsaadgras,
+      saadgras, taaipol, vleigras, rotstert, taaipolfynsaadgras …'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It is mostly found in compacted damp soils, such as near water points or kraals and in wet
+      swampy soil.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Sporobolus africanus is a fast-growing, tufted, rhizomatous perennial grass, growing from 280–1
+      500 mm high.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Sporobolus africanus is a fast-growing, tufted, rhizomatous perennial grass, growing from 280–1
+      500 mm high.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Sporobolus africanus is a fast-growing, tufted, rhizomatous perennial grass, growing from 280–1
+      500 mm high.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from autumn to early summer, from April to October.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds eat the seeds.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

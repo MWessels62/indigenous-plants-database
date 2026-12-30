@@ -1,0 +1,13 @@
+# Batch 17: corrections made after reading each value against its source.
+height_max:
+  value: 0.9
+  src: pza
+  quote: aerial stems up to 0.9 m high
+garden_uses:
+  value: Unknown
+  src: pza
+  quote: it won't be a quick fix for a garden in need of a ground
+growth_rate:
+  value: Slow
+  src: pza
+  quote: E. elephantina grows rather slowly

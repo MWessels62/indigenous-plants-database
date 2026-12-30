@@ -4,6 +4,7 @@
 # Native status, names and all values are checked at fetch time (S08, W23). Names whose Red List
 # genus page is not downloaded yet may still change to the Red List's accepted name.
 # subspecies_pages: read every listed subspecies page on the Red List (W38).
+# pza_page: the name PlantZAfrica files the plant under, where it differs.
 batch: batch-17
 species:
   # Trees and large shrubs
@@ -66,7 +67,7 @@ species:
   - {name: Diascia rigescens, synonyms: [], redlist: null}
   # Succulents and caudex plants
   - {name: Crassula setulosa, synonyms: [], redlist: null}
-  - {name: Crassula vaginata, synonyms: [], redlist: null}
+  - {name: Crassula vaginata, synonyms: [], redlist: null, pza_page: Crassula vaginata subsp. vaginata}
   - {name: Euphorbia schinzii, synonyms: [], redlist: null}
   - {name: Brachystelma barberae, synonyms: [], redlist: null}
   - {name: Adenia glauca, synonyms: [], redlist: null}

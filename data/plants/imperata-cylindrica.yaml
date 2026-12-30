@@ -1,0 +1,144 @@
+id: ''
+botanical_name: Imperata cylindrica
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/imperata-cylindrica
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Established plants are drought tolerant.”.'
+- 'Spreads (PZA): “it can become an aggressive weed as rhizomes make it difficult to eradicate”.'
+derived_fields:
+- drought
+- water
+values:
+  botanical_name: Imperata cylindrica
+  synonyms: ''
+  family: Poaceae
+  common_en: silver-spike; cogon grass; cottonwool grass; beady grass; bedding grass; Ramsammy grass;
+    river grass; silky grass; susenke; sword grass
+  common_af: donsgras; sygras; beddingsgras; lalanggras; palinggras; silweraargras
+  common_other: umthente (Zulu); kxokwane (Sotho); mohlaba-lerumo (Sotho); mohlorumo (Sotho); mothlorumo
+    (Sotho); qheme (Sotho); tlhoromo (Sotho)
+  plant_type: Grass
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 11
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Imperata cylindrica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: silver-spike, cogon grass, cottonwool grass, beady grass, bedding grass, Ramsammy
+      grass, river grass, silky grass, susenke, sword grass (Eng.); d…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: derived
+    quote: Established plants are drought tolerant.
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Established plants are drought tolerant.'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Silver-spike grass grows in poorly drained, damp soil such as vleis and riverbanks where it
+      can form dense stands.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Imperata cylindrica is a perennial grass, growing 100–1 200 mm high, with strong rhizomatous
+      roots.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Imperata cylindrica flowers almost throughout the year, from August to June.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

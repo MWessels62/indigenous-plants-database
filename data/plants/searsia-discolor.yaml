@@ -1,0 +1,175 @@
+id: ''
+botanical_name: Searsia discolor
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/searsia-discolor
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Young plants need lots of water but once they are established, they do not need
+  much; the…”.'
+- 'Shape derived: “Searsia discolor is a tall, robust, erect shrublet, up to 1 m high, arising from a
+  large …”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Toxicity mentioned (not dog-specific): “The branches and leaves are believed to be poisonous and can
+  cause death if swallowed, but not the fruit.”.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Searsia discolor
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: grassveld currant
+  common_af: grasveld taaibos
+  common_other: '? (Siswati); inhlangushane (Siswati); Koppshane (Sotho); mohlohlooane (Sotho); ? (Xhosa);
+    Inkobesehlungulu (Xhosa); intlokotshane (Xhosa); umnungamabele (Xhosa)'
+  plant_type: Perennial, Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Low
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: White, Cream, Green
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia discolor
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Anacardiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grassveld currant ( Eng. ); grasveld taaibos (Afr.); Koppshane, mohlohlooane
+      (Southern Sotho)?; inhlangushane (Sw)?; Inkobesehlungulu, intlokotsh…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Occurs in rocky grassland in the eastern Free State, Gauteng, Limpopo, KwaZulu-Natal, the Eastern
+      Cape, Lesotho and Swaziland .
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This plant can tolerate some frost if it is grown between other plants as it is normally protected
+      by the grasses in its natural habitat.
+  water:
+  - src: pza
+    basis: derived
+    quote: Young plants need lots of water but once they are established, they do not need much; they
+      are therefore a good subject for water-wise gardening.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Searsia discolor is a tall, robust, erect shrublet, up to 1 m high, arising from a large woody
+      rootstock, bark smooth, the many stems densely covered with hair…
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Searsia discolor is a tall, robust, erect shrublet, up to 1 m high, arising from a large woody
+      rootstock, bark smooth, the many stems densely covered with hair…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is effective when planted in masses in the garden, as a border or background plant; or it
+      could be grown as a pot plant in a large container.
+  - src: pza
+    basis: stated
+    quote: It is effective when planted in masses in the garden, as a border or background plant; or it
+      could be grown as a pot plant in a large container.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Ants are the seed dispersal agents and bees and small beetles are the main pollinators of this
+      plant.
+  birds:
+  - src: pza
+    basis: stated
+    quote: They can grow in almost any kind of soil and are of much importance in nature because of the
+      berries they produce which are a source of food to birds, certain …
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The branches and leaves are believed to be poisonous and can cause death if swallowed, but
+      not the fruit.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

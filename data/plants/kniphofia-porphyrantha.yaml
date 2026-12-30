@@ -1,0 +1,156 @@
+id: ''
+botanical_name: Kniphofia porphyrantha
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/kniphofia-porphyrantha
+notes:
+- 'Highveld suitability (PZA): “It is evergreen, fast-growing and hardy, well-suited for highveld gardens.”.'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Kniphofia porphyrantha is a clump-forming, small, evergreen, fast-growing perennial
+  with …”.'
+- 'Frost: PZA only says “hardy, well-suited for highveld gardens”, without naming frost, so Frost stays
+  Unknown.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Kniphofia porphyrantha
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: dwarf red-hot poker; highveld red-hot poker
+  common_af: hoëveld vuurpyl
+  common_other: icacane (Zulu); umathunga (Zulu); leloele (Sotho)
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Yellow, Orange
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia porphyrantha
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dwarf red-hot poker, highveld red-hot poker (Eng.), hoëveld vuurpyl (Afr.),
+      icacane, umathunga (isiZulu), leloele (Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is evergreen, fast-growing and hardy, well-suited for highveld gardens.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Kniphofia porphyrantha is widespread inland between 1 300 and 2 300 m altitude, in moist areas,
+      appearing in small clusters in grassy vleis and on damp grassy …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Kniphofia porphyrantha is a clump-forming, small, evergreen, fast-growing perennial with numerous
+      stems that are 400–600 mm high.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is evergreen, fast-growing and hardy, well-suited for highveld gardens.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is in late spring and early summer, from October to December, and can extend
+      into midsummer, to January and February.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Flowers are attractive to sugarbirds and sunbirds, honeybees, butterflies, and other insects
+      that pollinate the flowers while feeding on the nectar and pollen.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: numerous stems that are 400–600 mm high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: numerous stems that are 400–600 mm high
+  water:
+  - src: pza
+    basis: stated
+    quote: Place them in a sunny position with lots of water during the growing season
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It is evergreen, fast-growing and hardy, well-suited for highveld gardens.

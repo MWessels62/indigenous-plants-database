@@ -1,0 +1,10 @@
+# Batch 17: corrections made after reading each value against its source.
+height_max:
+  value: 12.0
+  src: pza
+  quote: It usually reaches a height of 3–4 m, but it may reach up to 12 m.
+  note: 'Height: usually 3–4 m, but may reach 12 m (PZA).'
+shape:
+  value: Unknown
+  src: pza
+  quote: The upright, anthers on the short filaments of the male flowers

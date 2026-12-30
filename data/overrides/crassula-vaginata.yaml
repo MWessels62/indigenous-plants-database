@@ -1,0 +1,7 @@
+# Batch 17: corrections made after reading each value against its source.
+height_max:
+  value: 0.5
+  src: pza
+  quote: grows about 500 mm tall
+notes:
+- 'Cold (PZA): “if you live in a cold area, it is better to plant Yellow Crassula in an indoor environment”; frost itself is not mentioned, so Frost stays Unknown.'

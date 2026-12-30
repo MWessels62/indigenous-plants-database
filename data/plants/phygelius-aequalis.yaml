@@ -1,0 +1,163 @@
+id: ''
+botanical_name: Phygelius aequalis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/phygelius-aequalis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “If situated far from water, it will need regular watering during the summer months.”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Phygelius aequalis
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: river bell; wild fuchsia
+  common_af: foksia; rivierklokkie
+  common_other: metsi-matso (Sotho)
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Cream, Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Phygelius aequalis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: river bell, wild fuchsia (Eng.); foksia, rivierklokkie (Afr.); metsi-matso (Southern
+      Sotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: A beautiful, lush, fast-growing, evergreen perennial, with spikes of showy trumpet-shaped,
+      red or yellow flowers and a long blooming season.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Phygelius aequalis occurs along rocky stream banks in open woodland and forests, at altitudes
+      of 1200-2200 m in the Northern Province, Mpumalanga, Free State, …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: If situated far from water, it will need regular watering during the summer months.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Phygelius aequalis is a robust, herbaceous perennial that grows up to 1m tall.
+  - &id004
+    src: pza
+    basis: stated
+    quote: It goes well in mixed borders, where it can grow to 1 m tall but it also looks great in hanging
+      baskets, and large pots.
+  height_max:
+  - *id003
+  - *id004
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: A beautiful, lush, fast-growing, evergreen perennial, with spikes of showy trumpet-shaped,
+      red or yellow flowers and a long blooming season.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It goes well in mixed borders, where it can grow to 1 m tall but it also looks great in hanging
+      baskets, and large pots.
+  - src: pza
+    basis: stated
+    quote: It goes well in mixed borders, where it can grow to 1 m tall but it also looks great in hanging
+      baskets, and large pots.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from early summer to autumn (November to May).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The bright red or yellow flowers of Phygelius attract pollinators such as bees, butterflies
+      and birds, especially sunbirds.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

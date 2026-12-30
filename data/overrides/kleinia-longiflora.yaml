@@ -1,0 +1,9 @@
+# Batch 17: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: reaching a height of up to 1 m
+shape:
+  value: Unknown
+  src: pza
+  quote: erect or sprawling, cylindrical
