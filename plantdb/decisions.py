@@ -813,7 +813,7 @@ DECISIONS: list[Decision] = [
              "yet, because it needs extra downloads that the owner has not been "
              "asked about.",
              "Native provinces; Biomes; Family; Highveld native; Plant type; Frost; Water needs; Invasive roots",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
 
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
