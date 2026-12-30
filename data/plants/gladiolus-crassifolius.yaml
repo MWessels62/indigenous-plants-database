@@ -1,0 +1,205 @@
+id: P0399
+botanical_name: Gladiolus crassifolius
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/353/Plant/Gladiolus-crassifolius
+- https://pza.sanbi.org/gladiolus-crassifolius
+- https://redlist.sanbi.org/species.php?species=1549-43
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It is well suited to water-wise, grassland gardens in the summer-rainfall region.”.'
+- 'Height: sources differ (RH ?–0.75 m; PZA 0.25–1.2 m); widest range used.'
+- 'Birds ''Insects'' derived: “The insects that visit the flowers attract birds to the garden.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Gladiolus crassifolius
+  synonyms: ''
+  family: Iridaceae
+  common_en: thick-leaved gladiolus
+  common_af: Unknown
+  common_other: igulusha (Zulu); ingangulazi (Zulu); sidvwana (Siswati); khahla-e-nyenyane (Sotho)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus crassifolius
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: thick-leaved gladiolus (Eng.); igulusha, ingangulazi (isiZulu); sidvwana (isiSwazi);
+      khahla-e-nyenyane (Southern Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Thick Leaved Gladiolus'
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Grassland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is well suited to water-wise, grassland gardens in the summer-rainfall region.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 75cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Gladiolus crassifolius is usually a solitary, herbaceous, cormous perennial, 0.25–1.2m high,
+      sometimes producing 2 or 3, rarely 5 stems per corm.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The insects that visit the flowers attract birds to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The insects that visit the flowers attract birds to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/353/Plant/Gladiolus-crassifolius'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

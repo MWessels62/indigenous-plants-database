@@ -1,0 +1,191 @@
+id: P0394
+botanical_name: Freesia grandiflora
+confidence: High
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/688/Plant/Freesia-grandiflora
+- https://pza.sanbi.org/freesia-grandiflora
+- https://redlist.sanbi.org/species.php?species=1543-4002
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- Red List assessment date 2023/05/29.
+- 'Flowering: PZA text says Oct–Apr; RH''s flowering calendar is used.'
+derived_fields: []
+values:
+  botanical_name: Freesia grandiflora
+  synonyms: ''
+  family: Iridaceae
+  common_en: forest freesia; forest kammetjie; Small Red Iris
+  common_af: Rooipypie
+  common_other: Unknown
+  plant_type: Bulb, Groundcover
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Red
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Freesia grandiflora
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest freesia, forest kammetjie (Eng.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Rooipypie; Small Red Iris'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Grassland, Savanna'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: grandiflora in medium-textured, moderately fertile, loamy or clay soils with a pH between 6.3-7.5.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size to 45cm
+  height_max:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits are believed to be dispersed by fruit-eating birds because they look like small
+      orange or red-brown berries.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/688/Plant/Freesia-grandiflora'
+  - src: pza
+    basis: stated
+    quote: leichtlinii ) which are widely cultivated in The Netherlands, Japan and England, amongst others.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

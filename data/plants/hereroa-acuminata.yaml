@@ -1,0 +1,138 @@
+id: P0411
+botanical_name: Hereroa acuminata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1688/Plant/Hereroa-acuminata
+- https://redlist.sanbi.org/species.php?species=183-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Western Cape (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed
+  in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Hereroa acuminata is an extremely drought hardy succulent with angular, finger-like
+  grey-…”.'
+- Red List assessment date 2006/02/23.
+derived_fields:
+- shape
+values:
+  botanical_name: Hereroa acuminata
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.05
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hereroa acuminata
+  family:
+  - src: rh
+    basis: stated
+    quote: Family AIZOACEAE
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: up to 5cm'
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Hereroa acuminata is an extremely drought hardy succulent with angular, finger-like grey-green
+      leaves that curve upward to give it a coarsely tufted appearance.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1688/Plant/Hereroa-acuminata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

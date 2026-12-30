@@ -1,0 +1,207 @@
+id: P0415
+botanical_name: Hyparrhenia tamba
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/723/Plant/Hyparrhenia-tamba
+- https://redlist.sanbi.org/species.php?species=1217-25
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Maintenance derived: “This grass should be cut back every two or three years and raked to remove the
+  thatch.”.'
+- Red List assessment date 2020/02/20.
+derived_fields:
+- maintenance
+- water
+values:
+  botanical_name: Hyparrhenia tamba
+  synonyms: ''
+  family: Poaceae
+  common_en: Blue Thatching Grass
+  common_af: Bloutamboekiegras
+  common_other: uqunga (Zulu)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 2.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Blue
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hyparrhenia tamba
+  family:
+  - src: rh
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Blue Thatching Grass; Bloutamboekiegras; uqunga'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Eastern Highveld Grassland, Andesite Mountain Bushveld, Central Sandy Bushveld,
+      Drakensberg Foothill Moist Grassland, Mooi River Highland Grassland, Sekhukhune Montane Grassland,
+      KwaZulu-Natal Highland Thornveld, Gauteng Shale Mountain Bushveld, Northern KwaZulu-Natal Moist
+      Grassland, Gold Reef Mountain Bushveld, Rand Highveld Grassland, Eastern Free State Sandy Grassland,
+      Southern KwaZulu-Natal Moist Grassland, Marikana Thornveld, Carletonville Dolomite Grassland, Basotho
+      Montane Shrubland, Low Escarpment Moist Grassland, Legogote Sour Bushveld, Midlands Mistbelt Grassland,
+      Lydenburg Thornveld, Long Tom Pass Montane Grassland, Eastern Free State Clay Grassland, Soweto
+      Highveld Grassland, Tsakane Clay Grassland, Wolkberg Dolomite Grassland, Northern Escarpment Dolomite
+      Grassland, Paulpietersburg Moist Grassland, Wakkerstroom Montane Grassland, Amersfoort Highveld
+      Clay Grassland, Egoli Granite Grassland, Central Free State Grassland, Lesotho Highland Basalt Grassland,
+      Northern Drakensberg Highland Grassland, Southern Drakensberg Highland Grassland, Drakensberg Afroalpine
+      Heathland, Northern Escarpment Quartzite Sourveld, Dwarsberg-Swartruggens Mountain Bushveld, Thukela
+      Thornveld, Thukela Valley Bushveld, Tzaneen Sour Bushveld, Granite Lowveld, Crocodile Gorge Mountain
+      Bushveld, Swaziland Sour Bushveld, Pretoriuskop Sour Bushveld, Makuleke Sandy Bushveld, Moot Plains
+      Bushveld, Dry Coast Hinterland Grassland, Pilanesberg Mountain Bushveld, East Griqualand Grassland,
+      Zeerust Thornveld, Sekhukhune Mountain Bushveld, Ohrigstad Mountain Bushveld, Poung Dolomite Mountain
+      Bushveld, Loskop Mountain Bushveld, Income Sandy Grassland, KwaZulu-Natal Hinterland Thornveld,
+      Moist Coast Hinterland Grassland, KwaZulu-Natal Coastal Belt Thornveld, Mabela Sandy Grassland,
+      Norite Koppies Bushveld'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 2 to 2.5m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id004
+  - *id005
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun'
+  butterfly_host:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: This grass should be cut back every two or three years and raked to remove the thatch.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/723/Plant/Hyparrhenia-tamba'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

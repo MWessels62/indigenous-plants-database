@@ -1,0 +1,210 @@
+id: P0413
+botanical_name: Heteropyxis canescens
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/63/Plant/Heteropyxis-canescens
+- https://pza.sanbi.org/heteropyxis-canescens
+- https://redlist.sanbi.org/species.php?species=2949-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 5 (not Zone
+  4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 3.0–5.0 m; PZA ?–5.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Fast; PZA → Medium); slower value Medium used.'
+- 'Birds ''Insects'' derived: “The flowers are small, yellow-green and appear in dense clusters on terminal
+  heads, which…”.'
+- Red List assessment date 2005/02/23.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Heteropyxis canescens
+  synonyms: ''
+  family: Heteropyxidaceae
+  common_en: forest lavender tree
+  common_af: boslaventelboom
+  common_other: inkunzana (Siswati)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Mpumalanga
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Cream, Yellow, Green
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Heteropyxis canescens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Heteropyxidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest lavender tree (Eng.); boslaventelboom (Afr.); inkunzana (Siswati)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Lavender Tree; Boslaventelboom; iNkunzana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This rare plant is hardy, and occurs in forests and forest margins in a limited range.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It grows reasonably fast and does not have a very aggressive root system, can tolerate some
+      frost and can also survive infrequent drought, but does not flouris…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Heteropyxis canescens is an evergreen or semi-deciduous, small tree, that grows up to 5 m high.
+  - &id006
+    src: pza
+    basis: stated
+    quote: The species is moderately fast growing and may reach a mature height of 5 m in as many years,
+      if given sufficient water.
+  height_max:
+  - *id004
+  - *id005
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The species is moderately fast growing and may reach a mature height of 5 m in as many years,
+      if given sufficient water.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The flowers are small, yellow-green and appear in dense clusters on terminal heads, which attract
+      butterflies and other insects.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/63/Plant/Heteropyxis-canescens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

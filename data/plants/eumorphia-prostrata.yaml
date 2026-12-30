@@ -1,0 +1,207 @@
+id: P0377
+botanical_name: Eumorphia prostrata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/150/Plant/Eumorphia-prostrata
+- https://pza.sanbi.org/eumorphia-prostrata
+- https://redlist.sanbi.org/species.php?species=3000-4
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Limpopo (RH).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Water well and then allow the soil to dry in between watering.”.'
+- 'Shape derived: “Eumorphia prostrata is a low-growing shrub with arching stems and a spreading habit,
+  up t…”.'
+- 'Maintenance derived: “Prune after flowering to shape, although it needs little attention once established.”.'
+- Red List assessment date 2019/04/10.
+- 'Flowering: PZA text says Dec–Apr; RH''s flowering calendar is used.'
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Eumorphia prostrata
+  synonyms: ''
+  family: Asteraceae
+  common_en: Silver cloud
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub, Groundcover
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery
+  flower_colour: White, Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eumorphia prostrata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: silver cloud'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Silver cloud'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Lesotho Highland Basalt Grassland, uKhahlamba Basalt Grassland'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The plant is drought-, wind- and frost tolerant when established.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: Water well and then allow the soil to dry in between watering.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size .5 to 1m
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Eumorphia prostrata is a low-growing shrub with arching stems and a spreading habit, up to
+      600 mm high and 500 mm wide.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: Use as a groundcover, edging plant, in borders.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Insects are responsible for the pollination of this plant.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Prune after flowering to shape, although it needs little attention once established.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/150/Plant/Eumorphia-prostrata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

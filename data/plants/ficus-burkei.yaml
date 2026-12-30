@@ -1,0 +1,271 @@
+id: P0390
+botanical_name: Ficus burkei
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/971/Plant/Ficus-burkei
+- https://pza.sanbi.org/ficus-burkei
+- https://redlist.sanbi.org/species.php?species=1906-6
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (RH).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Hardy); conservative value Moderate used.'
+- 'Water needs derived: “In botanical gardens, it can be planted near paths to highlight wildlife interactions
+  wit…”.'
+- 'Height: sources differ (RH 8.0–15.0 m; PZA 15.0–18.0 m; PZA 6.0–12.0 m); widest range used.'
+- 'Shape derived: “Ficus burkei is a medium sized, spreading tree, 15-18 m high, and it can be twice as
+  wide…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “phytotoxicity,
+  with Euphorbia pulcherrima and Ficus spp. predominating.”.'
+- Red List assessment date 2005/07/12.
+derived_fields:
+- biomes
+- drought
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Ficus burkei
+  synonyms: ''
+  family: Moraceae
+  common_en: common wild fig; strangler fig; Burke’s fig
+  common_af: gewone wildevy; wurgvy
+  common_other: umbombe (Zulu); umthombe (Zulu); intenjane (Ndebele); umtende (Ndebele); moumo (Northern
+    Sotho); mmadintana (Tswana); moomo (Tswana); moumo (Tswana); muomo (Tswana); xirhomberhome (Tswana);
+    muumo (Venda); uluzi (Xhosa); umthombe (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 6.0
+  height_max: 18.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Pink, Green
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Nesting
+  pet_toxicity: Mildly toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ficus burkei
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Moraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common wild fig, strangler fig, Burke’s fig (Eng.); gewone wildevy, wurgvy (Afr.);
+      uluzi, umthombe (isiXhosa); umbombe, umthombe (isiZulu); inten…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Common Wild Fig; Gewone Wildevy; moumo; umthombe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: stated
+    quote: Ficus burkei [ = thonningii ] is a hardy, evergreen to briefly deciduous medium to large fig
+      tree.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It typically grows in woodland and wooded grassland, savanna woodland, bushveld, dry and riverine
+      forests, rocky hillsides, hill slopes, the edge of slightly d…
+  - src: pza
+    basis: derived
+    quote: It typically grows in woodland and wooded grassland, savanna woodland, bushveld, dry and riverine
+      forests, rocky hillsides, hill slopes, the edge of slightly d…
+  - src: pza
+    basis: derived
+    quote: It typically grows in woodland and wooded grassland, savanna woodland, bushveld, dry and riverine
+      forests, rocky hillsides, hill slopes, the edge of slightly d…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Ficus burkei is also moderately frost tolerant.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: derived
+    quote: Once established, it is relatively drought tolerant due to its deep and extensive root system,
+      which allows it to access moisture from deeper soil layers.
+  water:
+  - src: pza
+    basis: derived
+    quote: In botanical gardens, it can be planted near paths to highlight wildlife interactions with
+      its figs, and its tolerance of dry periods makes it suitable for wat…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 8 to 15m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ficus burkei is a medium sized, spreading tree, 15-18 m high, and it can be twice as wide,
+      often with at least some to many aerial roots.
+  - &id006
+    src: pza
+    basis: stated
+    quote: The species is tolerant of occasional frost and harsh conditions and it grows fast, potentially
+      reaching 6–12 m in height in favorable conditions.
+  height_max:
+  - *id004
+  - *id005
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Ficus burkei is a medium sized, spreading tree, 15-18 m high, and it can be twice as wide,
+      often with at least some to many aerial roots.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Its rapid growth and prolific fruiting allow it to recover quickly after disturbances such
+      as fire and it can provide shelter and microhabitats for other plant…
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  hedge_type:
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id008
+    src: rh
+    basis: stated
+    quote: It is also the host plant to various butterflies.
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  - *id009
+  birds:
+  - src: pza
+    basis: stated
+    quote: Its sweet fruits attract monkeys, baboons and a wide variety of birds, turning the tree into
+      a lively hub of wildlife activity.
+  - src: pza
+    basis: stated
+    quote: In addition to its mutualistic pollination system and seed dispersal relationships, Ficus burkei
+      often hosts insects, birds and small mammals that use it for n…
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: phytotoxicity, with Euphorbia pulcherrima and Ficus spp. predominating.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/971/Plant/Ficus-burkei'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

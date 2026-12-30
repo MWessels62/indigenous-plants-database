@@ -1,7 +1,7 @@
 id: P0274
 botanical_name: Asparagus asparagoides
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/581/Plant/Asparagus-asparagoides
 - https://pza.sanbi.org/asparagus-asparagoides
@@ -53,7 +53,7 @@ values:
   butterfly_species: ''
   birds: Fruit
   pet_toxicity: Unknown
-  thorns: Unknown
+  thorns: N
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Common
@@ -195,6 +195,11 @@ evidence:
     basis: stated
     quote: It produces bright red berries, which are eaten by birds, and other animals, enabling it to
       be spread long distances.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Asparagus asparagoides is an herbaceous, scrambling or climbing, much-branched perennial with
+      twisting, wiry, spineless stems that can grow up to 3 m in length.
   nursery:
   - src: rh
     basis: stated

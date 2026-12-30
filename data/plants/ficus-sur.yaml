@@ -1,0 +1,235 @@
+id: P0391
+botanical_name: Ficus sur
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/775/Plant/Ficus-sur
+- https://pza.sanbi.org/ficus-sur
+- https://redlist.sanbi.org/species.php?species=1906-44
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Height: sources differ (RH 10.0–35.0 m; PZA ?–35.0 m); widest range used.'
+- 'Shape derived: “Ficus sur is a large, fast-growing, evergreen tree, reaching up to 35 m high, with
+  large,…”.'
+- 'Birds ''Insects'' derived: “The sweet, edible, insect-filled fruits attract a myriad of birds to the
+  garden.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “phytotoxicity,
+  with Euphorbia pulcherrima and Ficus spp. predominating.”.'
+- Red List assessment date 2005/07/12.
+derived_fields:
+- biomes
+- birds
+- pet_toxicity
+- shape
+values:
+  botanical_name: Ficus sur
+  synonyms: ''
+  family: Moraceae
+  common_en: broom cluster fig
+  common_af: besem-trosvy
+  common_other: umkhiwane (Zulu); mogo-tshetlo (Northern Sotho); muhuyu-ngala (Venda); umkhiwane (Xhosa)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 35.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Green
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Fig Tree Blue
+  birds: Fruit, Insects
+  pet_toxicity: Mildly toxic
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ficus sur
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Moraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: broom cluster fig (Eng.); besem-trosvy (Afr.); mogo-tshetlo (North Sotho); umkhiwane
+      (Xhosa); umkhiwane (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Broomcluster Fig; Besemtrosvy; muhuyu-ngala; umkhiwane; umkhiwane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is usually found on riverbanks or in riverine forest but can also be found in drier woodlands.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: In areas with light frost it is best to allow saplings to attain a height of 2 m plus in the
+      nursery before planting out after which they should be protected f…
+  - src: pza
+    basis: mapped
+    quote: The broom cluster fig will not tolerate moderate or severe frost.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 10 to 35m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ficus sur is a large, fast-growing, evergreen tree, reaching up to 35 m high, with large, oval,
+      green leaves borne on a massive, spreading crown.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Ficus sur is a large, fast-growing, evergreen tree, reaching up to 35 m high, with large, oval,
+      green leaves borne on a massive, spreading crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Ficus sur is a large, fast-growing, evergreen tree, reaching up to 35 m high, with large, oval,
+      green leaves borne on a massive, spreading crown.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Ficus sur is a butterfly host plant to Fig Tree Blue butterfly species'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: rh
+    basis: stated
+    quote: The sweet, edible, insect-filled fruits attract a myriad of birds to the garden.
+  - src: rh
+    basis: derived
+    quote: The sweet, edible, insect-filled fruits attract a myriad of birds to the garden.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: phytotoxicity, with Euphorbia pulcherrima and Ficus spp. predominating.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: They exert tremendous hydraulic pressure with their roots splitting the rocks apart to make
+      space for their expanding and aggressive root system.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/775/Plant/Ficus-sur'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

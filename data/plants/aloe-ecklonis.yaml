@@ -1,7 +1,7 @@
 id: P0171
 botanical_name: Aloe ecklonis
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/830/Plant/Aloe-ecklonis
 - https://pza.sanbi.org/aloe-ecklonis
@@ -37,7 +37,7 @@ values:
   frost: Hardy
   drought: Low
   water: Medium
-  soil: Loamy, Clay, Moist, Adaptable
+  soil: Loamy, Clay, Moist
   garden_height_max: Unknown
   height_min: 0.4
   height_max: 1.0
@@ -146,9 +146,6 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Soil type: Clay'
-  - src: pza
-    basis: stated
-    quote: Aloe ecklonis is easy to grow and adaptable.
   - src: rh
     basis: stated
     quote: Plant in full sun or light semi-shade, and if not in moist soil, water well and regularly.

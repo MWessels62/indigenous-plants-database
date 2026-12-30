@@ -1,7 +1,7 @@
 id: P0081
 botanical_name: Clematis brachiata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/430/Plant/Clematis-brachiata
 - https://pza.sanbi.org/clematis-brachiata
@@ -36,7 +36,7 @@ values:
   frost: Hardy
   drought: Medium
   water: Unknown
-  soil: Well-drained, Sandy, Loamy
+  soil: Well-drained, Sandy, Loamy, Adaptable
   garden_height_max: Unknown
   height_min: Unknown
   height_max: 5.0
@@ -141,6 +141,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: It would also be ideal for a wild garden where it could be allowed to scramble and climb amongst
+      the trees and shrubs, or be grown over tree stumps or left tra…
   height_min:
   - &id004
     src: rh

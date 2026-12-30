@@ -1,0 +1,218 @@
+id: P0412
+botanical_name: Hermannia saccifera
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/283/Plant/Hermannia-saccifera
+- https://pza.sanbi.org/hermannia-saccifera
+- https://redlist.sanbi.org/species.php?species=1852-197
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It also qualifies as a water-wise (drought tolerant) plant, and when established
+  tolerate…”.'
+- 'Shape derived: “Hermannia saccifera is a hardy, compact, low, spreading, evergreen, drought resistant
+  gro…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Aug–Oct; RH''s flowering calendar is used.'
+derived_fields:
+- drought
+- shape
+- water
+values:
+  botanical_name: Hermannia saccifera
+  synonyms: ''
+  family: Malvaceae
+  common_en: cumin hermannia
+  common_af: komynbossie
+  common_other: Unknown
+  plant_type: Groundcover, Shrub
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Tender
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Aug, Sep
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Southey's Copper (Aloeides trimenii southeyae)
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hermannia saccifera
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: cumin hermannia (Eng.); komynbossie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Komynbossie; Cumin hermannia'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Hermannia saccifera is wind tolerant, but is sensitive to frost and requires protection in
+      the colder regions of South Africa.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: derived
+    quote: It also qualifies as a water-wise (drought tolerant) plant, and when established tolerates
+      the winter rainfall - summer drought conditions in the Western Cape …
+  water:
+  - src: pza
+    basis: derived
+    quote: It also qualifies as a water-wise (drought tolerant) plant, and when established tolerates
+      the winter rainfall - summer drought conditions in the Western Cape …
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 10 to 20cm
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Hermannia saccifera is a hardy, compact, low, spreading, evergreen, drought resistant groundcover
+      with shiny bright green leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Hermannia saccifera is a medium to fast growing, evergreen, prostrate, mat-forming herbaceous
+      perennial.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Retaining wall blocks'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: Hermannia saccifera is the larval host plant of the butterfly Aloeides
+      trimenii southeyae (Southey''s Copper).'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  - *id006
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/283/Plant/Hermannia-saccifera'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

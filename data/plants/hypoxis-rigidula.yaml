@@ -1,0 +1,198 @@
+id: P0417
+botanical_name: Hypoxis rigidula
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/356/Plant/Hypoxis-rigidula
+- https://redlist.sanbi.org/species.php?species=1603-4004
+notes:
+- 'Provinces: Red List used; also listed by other sources: Northern Cape (RH).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “They attract insects to the garden and in the wild are utilised by many
+  different creatur…”.'
+- Red List assessment date 2017/09/22.
+derived_fields:
+- birds
+values:
+  botanical_name: Hypoxis rigidula
+  synonyms: ''
+  family: Hypoxidaceae
+  common_en: Silver-leaved Star Flower
+  common_af: Unknown
+  common_other: inkomfe (Zulu); moli-teane (Sotho)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.9
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hypoxis rigidula
+  family:
+  - src: rh
+    basis: stated
+    quote: Family HYPOXIDACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Silver-leaved Star Flower; inkomfe; moli-teane'
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern KwaZulu-Natal Moist Grassland, Frankfort Highveld Grassland, Wakkerstroom
+      Montane Grassland, Tsakane Clay Grassland, Paulpietersburg Moist Grassland, KaNgwane Montane Grassland,
+      Andesite Mountain Bushveld, Gauteng Shale Mountain Bushveld, Midlands Mistbelt Grassland, Rand Highveld
+      Grassland, KwaZulu-Natal Highland Thornveld, Eastern Highveld Grassland, Low Escarpment Moist Grassland,
+      Sekhukhune Montane Grassland, Eastern Free State Clay Grassland, Steenkampsberg Montane Grassland,
+      Eastern Free State Sandy Grassland, East Griqualand Grassland, Soweto Highveld Grassland, Drakensberg
+      Foothill Moist Grassland, Mooi River Highland Grassland, KwaZulu-Natal Sandstone Sourveld, Thukela
+      Thornveld, Egoli Granite Grassland, Southern Drakensberg Highland Grassland, Northern Drakensberg
+      Highland Grassland, Pondoland-Ugu Sandstone Coastal Sourveld, Gold Reef Mountain Bushveld, Vaal-Vet
+      Sandy Grassland, Eastern Valley Bushveld, Carletonville Dolomite Grassland, Central Free State Grassland,
+      Sekhukhune Mountain Bushveld, Maputaland Wooded Grassland, Bhisho Thornveld, Basotho Montane Shrubland,
+      Long Tom Pass Montane Grassland, Maputaland Coastal Belt, KwaZulu-Natal Coastal Belt Grassland,
+      Lydenburg Thornveld, Amersfoort Highveld Clay Grassland, Amathole Montane Grassland, Barberton Montane
+      Grassland, uKhahlamba Basalt Grassland, Lesotho Highland Basalt Grassland, Klerksdorp Thornveld,
+      Northern Coastal Forest, Income Sandy Grassland, Marikana Thornveld, Barberton Serpentine Sourveld,
+      Swaziland Sour Bushveld, Northern Zululand Mistbelt Grassland, Western Maputaland Clay Bushveld,
+      Northern Zululand Sourveld, Waterberg Mountain Bushveld, Moot Plains Bushveld, Central Sandy Bushveld,
+      Moist Coast Hinterland Grassland, Ithala Quartzite Sourveld, Tsomo Grassland, Southern KwaZulu-Natal
+      Moist Grassland, Legogote Sour Bushveld, KwaZulu-Natal Hinterland Thornveld, Dry Coast Hinterland
+      Grassland, Tarkastad Montane Shrubland, Mabela Sandy Grassland, Mthatha Moist Grassland, Loskop
+      Mountain Bushveld, Pretoriuskop Sour Bushveld, Kaalrug Mountain Bushveld, Drakensberg-Amathole Afromontane
+      Fynbos, Hamburg Dune Thicket, Stormberg Plateau Grassland, Highveld Alluvial Vegetation, Tzaneen
+      Sour Bushveld, KwaZulu-Natal Coastal Belt Thornveld, Transkei Coastal Belt, Subtropical Alluvial
+      Vegetation, Zeerust Thornveld, Zululand Lowveld, Amathole Mistbelt Grassland, Mamabolo Mountain
+      Bushveld, Escarpment Mesic Thicket, Queenstown Thornveld, Waterberg-Magaliesberg Summit Sourveld,
+      Wolkberg Dolomite Grassland, Woodbush Granite Grassland, Northern Escarpment Quartzite Sourveld,
+      Northern Escarpment Dolomite Grassland, Besemkaree Koppies Shrubland, Soutpansberg Mountain Bushveld,
+      Vredefort Dome Granite Grassland, Poung Dolomite Mountain Bushveld, Zastron Moist Grassland, Winburg
+      Grassy Shrubland, Bloemfontein Dry Grassland, Northern Free State Shrubland, Aliwal North Dry Grassland,
+      Dwarsberg-Swartruggens Mountain Bushveld, Western Highveld Sandy Grassland, Loskop Thornveld'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size Up to 90cm
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They attract insects to the garden and in the wild are utilised by many different creatures.
+  birds:
+  - src: rh
+    basis: derived
+    quote: They attract insects to the garden and in the wild are utilised by many different creatures.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/356/Plant/Hypoxis-rigidula'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

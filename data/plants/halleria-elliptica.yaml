@@ -1,0 +1,263 @@
+id: P0407
+botanical_name: Halleria elliptica
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/163/Plant/Halleria-elliptica
+- https://pza.sanbi.org/halleria-elliptica
+- https://redlist.sanbi.org/species.php?species=1097-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2 (not
+  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “As a Western Cape endemic, it has moderate to low water requirements and is well
+  adapted …”.'
+- 'Height: sources differ (RH ?–1.5 m; PZA 1.0–2.0 m); widest range used.'
+- 'Shape derived: “A long-lived, erect shrub or small tree, growing 1–2 m tall.”.'
+- 'Birds ''Insects'' derived: “Rich in nectar, it attracts insects, particularly bees and butterflies.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Apr–Oct; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Halleria elliptica
+  synonyms: ''
+  family: Stilbaceae
+  common_en: rock tree-fuchsia; bush honeysuckle; wild fuschia
+  common_af: kinderbessie; bergnotsung; klipnotsung
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Orange, Red
+  flowering_months: Jan, Jun, Jul, Aug, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Halleria elliptica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Stilbaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rock tree-fuchsia, bush honeysuckle, wild fuschia (Eng.); kinderbessie, bergnotsung,
+      klipnotsung (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Kinderbessie; Rock Tree Fuchsia'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is often found in montane to riverine forest, scrub and bush.
+  - src: pza
+    basis: derived
+    quote: It occurs in mixed bush or on lower slopes, often near streams, from Algeria in the Cedarberg
+      Mountains to Swellendam, within the Fynbos Biome.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: As a Western Cape endemic, it has moderate to low water requirements and is well adapted to
+      summer drought and is winter rainfall-waterwise.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 1,5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: A long-lived, erect shrub or small tree, growing 1–2 m tall.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: A long-lived, erect shrub or small tree, growing 1–2 m tall.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  - &id010
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id011
+    src: pza
+    basis: stated
+    quote: Halleria elliptica may need tidying up to remove dead and twiggy growth, and it can be pruned
+      to shape and clipped into a hedge, it makes a wonderful screening…
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  - *id011
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Jun, Jul, Aug, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Pretty, orange, fuchsia-like flowers, burgeoning with nectar and irresistible to insects and
+      birds, on a neat, shade-loving, versatile shrub or small tree, all…
+  - src: pza
+    basis: stated
+    quote: Halleria elliptica is valuable in horticultural due to its versatility, pretty fuchsia-like
+      flowers and attractiveness to both nectar- and fruit-eating birds, …
+  - src: pza
+    basis: derived
+    quote: Rich in nectar, it attracts insects, particularly bees and butterflies.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Although in nature they often grow in colonies, spreading by means of an underground rootstock,
+      they have a non-aggressive root system, and lend themselves to …
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/163/Plant/Halleria-elliptica'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

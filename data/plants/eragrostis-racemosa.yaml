@@ -1,0 +1,175 @@
+id: P0370
+botanical_name: Eragrostis racemosa
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1249/Plant/Eragrostis-racemosa
+- https://redlist.sanbi.org/species.php?species=1367-82
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “Eragrostis racemosa is a hardy, small and densely tufted perennial grass that occupies
+  a …”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Eragrostis racemosa
+  synonyms: ''
+  family: Poaceae
+  common_en: Narrow Heart Love Grass
+  common_af: Smalhartjiesgras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Pond edge
+  flower_colour: Brown
+  flowering_months: Jan, Feb, Mar, Apr, May, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 10
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eragrostis racemosa
+  family:
+  - src: rh
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Narrow Heart Love Grass; Smalhartjiesgras'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Moist areas, open grassland in high rainfall areas, vleis and on riverbanks.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: up to 50cm'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Eragrostis racemosa is a hardy, small and densely tufted perennial grass that occupies a very
+      useful groundcover role in Highveld landscapes as it seldom flowe…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: rh
+    basis: stated
+    quote: Eragrostis racemosa is a hardy, small and densely tufted perennial grass that occupies a very
+      useful groundcover role in Highveld landscapes as it seldom flowe…
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Aug, Sep, Oct, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Also suitable for containers and wildlife gardens, where birds will eat the seed.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1249/Plant/Eragrostis-racemosa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

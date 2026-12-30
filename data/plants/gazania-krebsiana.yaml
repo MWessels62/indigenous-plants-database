@@ -1,7 +1,7 @@
 id: P0043
 botanical_name: Gazania krebsiana
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/748/Plant/Gazania-krebsiana
 - https://pza.sanbi.org/gazania-krebsiana
@@ -40,7 +40,7 @@ values:
   frost: Hardy
   drought: Medium
   water: Low
-  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  soil: Well-drained, Sandy, Loamy, Clay
   garden_height_max: Unknown
   height_min: Unknown
   height_max: 0.3
@@ -168,10 +168,6 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Soil type: Clay'
-  - src: pza
-    basis: stated
-    quote: Plants are adaptable and flourish in a host of habitats but are mostly found along roadsides,
-      on flats or lower slopes, exposed hills and rocky outcrops and st…
   height_min:
   - &id005
     src: rh

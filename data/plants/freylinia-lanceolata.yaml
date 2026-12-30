@@ -1,7 +1,7 @@
 id: P0193
 botanical_name: Freylinia lanceolata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/154/Plant/Freylinia-lanceolata
 - https://pza.sanbi.org/freylinia-lanceolata
@@ -39,7 +39,7 @@ values:
   frost: Hardy
   drought: Medium
   water: Medium
-  soil: Well-drained, Sandy, Loamy, Wet / marshy, Adaptable
+  soil: Well-drained, Sandy, Loamy, Wet / marshy
   garden_height_max: Unknown
   height_min: 2.0
   height_max: 4.5
@@ -142,9 +142,6 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Soil: Well-drained'
-  - src: pza
-    basis: stated
-    quote: Prune this adaptable plant whenever necessary to keep it neat.
   - src: pza
     basis: stated
     quote: This plant occurs in moist areas, along streams or on the edge of marshes or vleis from Namaqualand

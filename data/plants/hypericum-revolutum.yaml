@@ -1,0 +1,227 @@
+id: P0416
+botanical_name: Hypericum revolutum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/488/Plant/Hypericum-revolutum
+- https://pza.sanbi.org/hypericum-revolutum
+- https://redlist.sanbi.org/genus.php?genus=2573
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- 'Water needs derived: “Plant in well-composted soil and water regularly.”.'
+- 'Birds ''Insects'' derived: “Wildlife Garden addition: Open, pollen-rich flowers attract many pollinating
+  insects, inc…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Hypericum revolutum
+  synonyms: ''
+  family: Hypericaceae
+  common_en: curry bush; forest primrose
+  common_af: kerriebos
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Screen, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hypericum revolutum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hypericaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: curry bush, forest primrose (Eng.); kerriebos (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Kerriebos; Curry Bush'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Gauteng, Mpumalanga, KwaZulu Natal, Eastern Cape'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Hypericum revolutum is found naturally in cool and damp areas, growing along stream banks and
+      at the edges of forests.
+  - src: rh
+    basis: derived
+    quote: Along rivers and streams, Forest margin, Grassland
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in well-composted soil and water regularly.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: up to 3m'
+  - &id004
+    src: pza
+    basis: stated
+    quote: This often multi-stemmed shrub or small tree is fast-growing, evergreen and grows up to 3 m
+      high, and spreads about the same width.
+  height_max:
+  - *id003
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This often multi-stemmed shrub or small tree is fast-growing, evergreen and grows up to 3 m
+      high, and spreads about the same width.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: pza
+    basis: stated
+    quote: It can be used in containers, for mass planting as an informal hedge, and as a pioneer plant.
+  hedge_type:
+  - *id005
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Wildlife Garden addition: Open, pollen-rich flowers attract many pollinating insects, including
+      bees.Dense growth of thin branches attracts shy birds where the…'
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Wildlife Garden addition: Open, pollen-rich flowers attract many pollinating insects, including
+      bees.Dense growth of thin branches attracts shy birds where the…'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/488/Plant/Hypericum-revolutum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Hypericum revolutum Vahl subsp. revolutum: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

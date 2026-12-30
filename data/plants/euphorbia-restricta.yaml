@@ -1,0 +1,126 @@
+id: P0383
+botanical_name: Euphorbia restricta
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1701/Plant/Euphorbia-restricta
+- https://redlist.sanbi.org/species.php?species=574-310
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed
+  in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Shape derived: “The spiny blue-grey to grey-green branches have attractive patterns of lighter grey
+  green…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “The toxic principles
+  in the latex of euphorbias are diterpenoid esters that cause increased salivation, vomiting, and rarely
+  diarrhoea”.'
+- Red List assessment date 2019/04/03.
+derived_fields:
+- pet_toxicity
+- shape
+values:
+  botanical_name: Euphorbia restricta
+  synonyms: ''
+  family: Euphorbiaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Limpopo
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Mildly toxic
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euphorbia restricta
+  family:
+  - src: rh
+    basis: stated
+    quote: Family EUPHORBIACEAE
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Poung Dolomite Mountain Bushveld, Strydpoort Summit Sourveld, Wolkberg Dolomite
+      Grassland'
+  highveld_native:
+  - *id001
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: to 30cm'
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: The spiny blue-grey to grey-green branches have attractive patterns of lighter grey green and
+      are mostly angular, forming low clumps or mats.
+  garden_uses:
+  - src: rh
+    basis: stated
+    quote: A most worthwhile container plant for hot, West facing balconies and patios, or plant in a
+      rock garden where it prefers very well drained soil and infrequent w…
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They provide valuable pollen and nectar for pollinating insects in a water-scarce environment.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: The toxic principles in the latex of euphorbias are diterpenoid esters that cause increased
+      salivation, vomiting, and rarely diarrhoea
+  thorns:
+  - src: rh
+    basis: stated
+    quote: The spiny blue-grey to grey-green branches have attractive patterns of lighter grey green and
+      are mostly angular, forming low clumps or mats.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1701/Plant/Euphorbia-restricta'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

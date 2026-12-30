@@ -1,0 +1,198 @@
+id: P0372
+botanical_name: Erythrina zeyheri
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/814/Plant/Erythrina-zeyheri
+- https://pza.sanbi.org/erythrina-zeyheri
+- https://redlist.sanbi.org/species.php?species=341-31
+- https://treesa.org/erythrina-zeyheri/
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+values:
+  botanical_name: Erythrina zeyheri
+  synonyms: ''
+  family: Fabaceae
+  common_en: harrow-breaker; plough-breaker
+  common_af: ploegbreker
+  common_other: umnsinsana (Zulu); khungoana (Sotho); motumo (Sotho)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Red
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Erythrina zeyheri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: harrow-breaker, plough-breaker (Eng.); ploegbreker (Afr.); khungoana, motumo
+      (Southern Sotho?); umnsinsana (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: ploegbreker; harrow-breaker, plough-breaker; khungoana, motumo; umnsinsana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern Cape, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in grassland, but more frequently in moist vleis with clay soils, sometimes in sandy
+      soils throughout the old Transvaal (the North-West, Gauteng and …
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: It is a very low-growing, deciduous, suffruticose (woody stem only extends a few inches above
+      ground) shrublet not reaching more than 300-600 mm in height.
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Erythrinas are normally pollinated by insects and sunbirds.
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Nectar rich flowers: The nectar rich flowers are visited by Sunbirds and many pollinating
+      insects.'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: They are light green, compound, with three leaflets, are covered by rough hairs and large,
+      recurved prickles on the midrib and larger side veins.
+  - src: treesa
+    basis: stated
+    quote: The enormous, trifoliate Leaves have recurved spines on all veins on both leaf sides.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/814/Plant/Erythrina-zeyheri'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern Cape, North
+      West'

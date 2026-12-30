@@ -1,0 +1,244 @@
+id: P0410
+botanical_name: Helichrysum splendidum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/507/Plant/Helichrysum-splendidum
+- https://pza.sanbi.org/helichrysum-splendidum
+- https://redlist.sanbi.org/species.php?species=3240-397
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “Plant in sun or semi-shade and water regularly in very well-drained soil or,
+  in less well…”.'
+- 'Height: sources differ (RH ?–1.0 m; PZA ?–1.5 m); widest range used.'
+- 'Birds ''Insects'' derived: “Insect food plant: Many small pollinating insects are attracted to the
+  flowers”.'
+- 'Maintenance derived: “This easy-to-grow shrub requires very little maintenance provided that it is
+  given a larg…”.'
+- Red List assessment date 2020/02/20.
+derived_fields:
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Helichrysum splendidum
+  synonyms: ''
+  family: Asteraceae
+  common_en: cape gold
+  common_af: geelsewejaartjie
+  common_other: phefo-ea-loti (Sotho); toanae-moru (Sotho)
+  plant_type: Groundcover, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Feature, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Helichrysum splendidum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: cape gold (Eng.); geelsewejaartjie (Afr.); phefo-ea-loti, toanae-moru (S.Sotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Geelsewejaartjie; Cape Gold; phefo-ea-loti, toanae-moru'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Lesotho Highland Basalt Grassland, Woodbush Granite Grassland, Northern Escarpment
+      Quartzite Sourveld, Lydenburg Thornveld, KaNgwane Montane Grassland, Paulpietersburg Moist Grassland,
+      Wakkerstroom Montane Grassland, Steenkampsberg Montane Grassland, Western Lesotho Basalt Shrubland,
+      Barberton Montane Grassland, uKhahlamba Basalt Grassland, Northern Drakensberg Highland Grassland,
+      Southern Drakensberg Highland Grassland, Amathole Mistbelt Grassland, Drakensberg Afroalpine Heathland,
+      Amathole Montane Grassland, Karoo Escarpment Grassland, Drakensberg Foothill Moist Grassland, Eastern
+      Free State Sandy Grassland, Northern KwaZulu-Natal Moist Grassland, Basotho Montane Shrubland, KwaZulu-Natal
+      Highland Thornveld, Long Tom Pass Montane Grassland, East Griqualand Grassland, Low Escarpment Moist
+      Grassland, Drakensberg-Amathole Afromontane Fynbos, Tarkastad Montane Shrubland, Tsomo Grassland,
+      Stormberg Plateau Grassland, Eastern Highveld Grassland, Northern Zululand Mistbelt Grassland, Midlands
+      Mistbelt Grassland, North Swartberg Sandstone Fynbos, Northern Escarpment Dolomite Grassland, Frankfort
+      Highveld Grassland, Mooi River Highland Grassland, Kouga Grassy Sandstone Fynbos, Income Sandy Grassland,
+      North Kammanassie Sandstone Fynbos, South Outeniqua Sandstone Fynbos, Suurberg Quartzite Fynbos,
+      Ithala Quartzite Sourveld, Leolo Summit Sourveld, Zastron Moist Grassland, Rand Highveld Grassland,
+      Amersfoort Highveld Clay Grassland, Grahamstown Grassland Thicket, Tsakane Clay Grassland, Soweto
+      Highveld Grassland, Wolkberg Dolomite Grassland, Eastern Free State Clay Grassland, Aliwal North
+      Dry Grassland'
+  - src: redlist
+    basis: stated
+    quote: It occurs on rocky slopes along forest margins, in stream gullies and near mountain tops.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Along this wide distribution, this evergreen and frost-hardy shrub can be found on rocky slopes,
+      forest margins, stream gullies and mountain tops.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in sun or semi-shade and water regularly in very well-drained soil or, in less well-drained
+      soil, allow to dry out between waterings.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A fast-growing shrub, Helichrysum splendidum can grow to 1.5 m x 1 m within 2 years, forming
+      a dense grey mound.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: A fast-growing shrub, Helichrysum splendidum can grow to 1.5 m x 1 m within 2 years, forming
+      a dense grey mound.
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: A fast-growing shrub, Helichrysum splendidum can grow to 1.5 m x 1 m within 2 years, forming
+      a dense grey mound.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Insect food plant: Many small pollinating insects are attracted to the flowers'
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Insect food plant: Many small pollinating insects are attracted to the flowers'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This easy-to-grow shrub requires very little maintenance provided that it is given a large
+      enough area to spread without smothering its neighbours.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/507/Plant/Helichrysum-splendidum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'

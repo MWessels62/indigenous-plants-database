@@ -1,0 +1,197 @@
+id: P0368
+botanical_name: Elionurus muticus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/817/Plant/Elionurus-muticus
+- https://pza.sanbi.org/elionurus-muticus
+- https://redlist.sanbi.org/species.php?species=1376-4
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “The water requirement of this grass are low, making it water-wise in gardens.”.'
+- 'Shape derived: “Elionurus muticus is a densely tufted perennial, growing 200–1 200 mm high.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Elionurus muticus
+  synonyms: ''
+  family: Poaceae
+  common_en: wire grass; wire lemongrass; lemon grass; lemon-scented grass; matrass grass; silky grass;
+    simon grass; sour grass; wine grass
+  common_af: elsgras; haasgras; kleinhaasgras; koperdraadgras; krulgras; laventalgras; lekkerruikgras;
+    lemoengras; matrasgras; polgras; suurgras; suurpol; wildebeesgras; Kaperdraadgras
+  common_other: isinama (Zulu); isitshube (Zulu); hlooko (Sotho); motintsane (Sotho); sehloko (Sotho)
+  plant_type: Grass, Groundcover
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.9
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Brown
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Elionurus muticus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wire grass, wire lemongrass, lemon grass, lemon-scented grass, matrass grass,
+      silky grass, simon grass, sour grass, wine grass (Eng.); elsgras, h…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wire Grass; Kaperdraadgras'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is a dryland grass species that prefers to grow in an open sour grassland, in sandy acid
+      soils at higher altitudes, but is also found in mixed bushveld and …
+  - src: pza
+    basis: derived
+    quote: It is a dryland grass species that prefers to grow in an open sour grassland, in sandy acid
+      soils at higher altitudes, but is also found in mixed bushveld and …
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: The water requirement of this grass are low, making it water-wise in gardens.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Up to 90cm'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Elionurus muticus is a densely tufted perennial, growing 200–1 200 mm high.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds collect the seed heads for nesting material.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/817/Plant/Elionurus-muticus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

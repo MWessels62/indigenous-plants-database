@@ -662,6 +662,18 @@ DECISIONS: list[Decision] = [
              "from Synonyms.",
              "Biomes; Water needs; Height; Shape; Pollinators; Synonyms",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W29", "Field rules",
+             "Reading rules added from batch 9 on: 'adaptable' counts as a soil "
+             "type only where the sentence is about soil; soft spines on a fruit "
+             "are not Thorns; 'spineless stems' means Thorns N; warnings such as "
+             "'never waterlogged' are not a wet-soil preference; bulb and "
+             "sapling sizes are not the plant's size; guesses about pollinators "
+             "are not used; where the nursery's colour tag (White - Cream) "
+             "contradicts its own text ('blue daisies'), the text is used and noted.",
+             "Found by reading every new value against its source sentence.",
+             "Nine earlier rows corrected (mostly the Adaptable soil label).",
+             "Soil; Thorns; Height; Spread; Pollinators; Flower colour",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

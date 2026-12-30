@@ -1,0 +1,224 @@
+id: P0401
+botanical_name: Gloriosa superba
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/354/Plant/Gloriosa-superba
+- https://pza.sanbi.org/gloriosa-superba
+- https://redlist.sanbi.org/species.php?species=3993-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes partly derived from habitat wording.
+- 'Frost: RH contradicts itself (RH → Hardy; RH → Tender), so no other source decides; its most conservative
+  value is used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “Gloriosa superba in fertile, well-composted soil in a sunny, semi-shaded or lightly
+  shade…”.'
+- 'Height: sources differ (RH ?–2.0 m; PZA ?–1.5 m); widest range used.'
+- 'Shape derived: “Gloriosa superba is a deciduous, summer-growing climber up to 1.5 m tall, with tuberous
+  r…”.'
+- Red List assessment date 2022/03/07.
+- 'Toxicity mentioned (not dog-specific): “…are extremely poisonous, and ingestion could be fatal.”.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Gloriosa superba
+  synonyms: ''
+  family: Colchicaceae
+  common_en: flame lily; climbing lily; Turk’s cap; superb lily; glory lily; gloriosa lily
+  common_af: vlamlelie; boslelie; geelboslelie; rooiboslelie
+  common_other: ihlamvu (Zulu); ihlamvu-labafana (Zulu); ihlamvu -lomfana nentombazana (Zulu); ihlamvu
+    lasolwandle (Zulu); isikwali sasolwandle (Zulu); isimiselo (Zulu)
+  plant_type: Bulb, Climber
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gloriosa superba
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Colchicaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: flame lily, climbing lily, Turk’s cap, superb lily, glory lily, gloriosa lily
+      (Eng.); vlamlelie, boslelie, geelboslelie, rooiboslelie (Afr.); ihl…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Flame lily; Vlamlelie; Ihlamvu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Forest, Savanna'
+  - src: redlist
+    basis: stated
+    quote: It grows in coastal and inland scrub or bush and savanna, often in sandy soil but also occurs
+      on calcareous substrates. It is mainly found in the Indian Ocean …
+  - src: pza
+    basis: derived
+    quote: Gloriosa superba occurs in semi-shade or sun in bushveld, coastal dunes, coastal woodlands,
+      forest, thicket, grassland and savanna-forest boundaries, in the Ea…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: Gloriosa superba in fertile, well-composted soil in a sunny, semi-shaded or lightly shaded
+      position, and water well in spring and summer.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 2m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Gloriosa superba is a deciduous, summer-growing climber up to 1.5 m tall, with tuberous roots.
+  - &id006
+    src: pza
+    basis: stated
+    quote: Gloriosa superba is a deciduous, summer-growing climber up to 1.5 m tall, with tuberous roots.
+  height_max:
+  - *id004
+  - *id005
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Gloriosa superba is a deciduous, summer-growing climber up to 1.5 m tall, with tuberous roots.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Young plants grow rapidly, but a plant takes 3–4 years to flower for the first time from seed.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/354/Plant/Gloriosa-superba'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

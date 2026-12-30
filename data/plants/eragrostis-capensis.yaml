@@ -1,0 +1,210 @@
+id: P0369
+botanical_name: Eragrostis capensis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/501/Plant/Eragrostis-capensis
+- https://pza.sanbi.org/eragrostis-capensis
+- https://redlist.sanbi.org/species.php?species=1367-17
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Height: sources differ (RH ?–0.5 m; PZA ?–0.9 m); widest range used.'
+- 'Shape derived: “Eragrostis capensis is a very hardy, evergreen to semi-deciduous, densely-tufted, small
+  p…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- drought
+- shape
+- water
+values:
+  botanical_name: Eragrostis capensis
+  synonyms: ''
+  family: Poaceae
+  common_en: Cape love grass; small heart-seed grass
+  common_af: bosluisgras; hartjiegras; hartjie eragrostis; Hartjiesgras
+  common_other: umbimbane (Zulu); Umbhimbane (Zulu); baroa (Sotho); baroana (Sotho); la-barao (Sotho);
+    la-baroana (Sotho); senana (Sotho)
+  plant_type: Grass
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.9
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery, Pond edge
+  flower_colour: Yellow, Purple, Brown
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eragrostis capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape love grass, small heart-seed grass (Eng.), bosluisgras, hartjiegras, hartjie
+      eragrostis (Afr.); baroa, baroana, la-barao, la-baroana, senana…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Hartjiesgras; Small Heart Seed Grass; Umbhimbane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In temperate South Africa is also found on drier soils in sour highveld grassland.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  - src: pza
+    basis: derived
+    quote: Once established, Eragrostis capensis generally becomes more drought-tolerant and requires
+      minimal maintenance.
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: rh
+    basis: stated
+    quote: Plant in sun or semi-shade in moist soil or in a normally-irrigated garden.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 50 cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Eragrostis capensis is a tufted perennial, growing up to 900 mm high, with short, horizontal
+      rhizomes.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Eragrostis capensis is a very hardy, evergreen to semi-deciduous, densely-tufted, small perennial
+      grass.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: stated
+    quote: This grass prefers growing in moist areas and is particularly pretty when grown around ponds.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: An attractive garden subject that will encourage seed-eating birds to visit the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/501/Plant/Eragrostis-capensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
