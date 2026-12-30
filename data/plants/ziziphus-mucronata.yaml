@@ -1,23 +1,22 @@
 id: P0070
 botanical_name: Ziziphus mucronata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/114/Plant/Ziziphus-mucronata
 - https://pza.sanbi.org/ziziphus-mucronata
-- https://redlist.sanbi.org/genus.php?genus=4058
+- https://redlist.sanbi.org/species.php?species=4058-4
 - https://witkoppenwildflower.co.za/ziziphus-mucronata/
 - https://treesa.org/ziziphus-mucronata/
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (RH).'
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Ziziphus mucronata is a small to medium-sized tree, 3-10(-20) m high; with a spreading
   ca…”.'
 - 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
-- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+- 'Conservation: Red List status is for Ziziphus mucronata Willd. subsp. mucronata. Red List assessment
+  date 2005/06/30.'
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
@@ -33,8 +32,8 @@ values:
     mutshetshete (Venda); umphafa (Xhosa)
   plant_type: Tree
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
-    Cape, Northern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
   biomes: Grassland, Forest
   highveld_native: Y
   sun: Full sun, Partial shade
@@ -71,9 +70,9 @@ evidence:
     basis: stated
     quote: Ziziphus mucronata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rhamnaceae'
+    quote: Family RHAMNACEAE
   common_en:
   - &id001
     src: pza
@@ -100,14 +99,11 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
-      Cape, Eastern Cape, Western Cape Biome:Thicket Habitat:Along rivers…'
-  - src: pza
-    basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
   biomes:
   - src: pza
     basis: derived
@@ -121,6 +117,7 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -154,19 +151,19 @@ evidence:
     quote: It is also found in a wide range of habitats such as woodlands, open scrubland, on rocky koppies,
       open grasslands, on a variety of soils along streams, nutrien…
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size 3 to 10m
   height_max:
-  - *id003
+  - *id004
   spread_min:
-  - &id004
+  - &id005
     src: wk
     basis: stated
     quote: 'Size: 6 – 9 m (–17 m) by 5 – 9 m.'
   spread_max:
-  - *id004
+  - *id005
   shape:
   - src: pza
     basis: derived
@@ -195,17 +192,17 @@ evidence:
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id005
+  - &id006
     src: rh
     basis: stated
     quote: It is a host plant to several species of butterfly.
-  - &id006
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id005
   - *id006
+  - *id007
   thorns:
   - src: pza
     basis: stated
@@ -232,11 +229,12 @@ evidence:
   conservation:
   - src: redlist
     basis: stated
-    quote: 'Genus listing: Ziziphus mucronata Willd. subsp. mucronata: Least Concern'
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

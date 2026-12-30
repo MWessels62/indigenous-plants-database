@@ -1,21 +1,21 @@
 id: P0046
 botanical_name: Grewia occidentalis
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/162/Plant/Grewia-occidentalis
 - https://pza.sanbi.org/grewia-occidentalis
-- https://redlist.sanbi.org/genus.php?genus=933
+- https://redlist.sanbi.org/species.php?species=933-26
 - https://witkoppenwildflower.co.za/grewia-occidentalis/
 - https://treesa.org/grewia-occidentalis/
 notes:
-- 'Highveld suitability (PZA): “On the Highveld, mainly grows in clumps of bush and rocky places, often
-  in the shade of trees - it occurs naturally in the Witwatersrand National Botanical Gar…”.'
+- 'Provinces: Red List used; also listed by other sources: Northern Cape (PZA).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 2.0–6.0 m; PZA ?–3.0 m); widest range used.'
 - 'Shape derived: “It is a scrambling deciduous shrub or small tree reaching up to 3m in height.”.'
-- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+- 'Conservation: Red List status is for Grewia occidentalis L. var. occidentalis. Red List assessment
+  date 2005/06/30.'
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
@@ -32,7 +32,7 @@ values:
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
-    Cape, Northern Cape
+    Cape
   biomes: Grassland, Savanna, Forest
   highveld_native: Y
   sun: Full sun, Partial shade, Shade
@@ -69,9 +69,9 @@ evidence:
     basis: stated
     quote: Grewia occidentalis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Malvaceae'
+    quote: Family MALVACEAE
   common_en:
   - &id001
     src: pza
@@ -100,14 +100,11 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Eastern
-      Cape, Western Cape'
-  - src: pza
-    basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -124,6 +121,7 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -163,24 +161,24 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size 2 to 6m
-  - &id004
+  - &id005
     src: pza
     basis: stated
     quote: It is a scrambling deciduous shrub or small tree reaching up to 3m in height.
   height_max:
-  - *id003
   - *id004
+  - *id005
   spread_min:
-  - &id005
+  - &id006
     src: wk
     basis: stated
     quote: 'Size: 2 – 4 m (–7 m) by 2 – 3 m.'
   spread_max:
-  - *id005
+  - *id006
   shape:
   - src: pza
     basis: derived
@@ -190,12 +188,12 @@ evidence:
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id006
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - large'
   hedge_type:
-  - *id006
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped
@@ -216,18 +214,18 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id007
+  - &id008
     src: pza
     basis: stated
     quote: Larvae of the rufous-winged elfin butterfly ( Eagris nottoana) and buff-tipped skipper ( Netrobalane
       canopus ) feed on the leaves of this species.
-  - &id008
+  - &id009
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id007
   - *id008
+  - *id009
   birds:
   - src: pza
     basis: stated
@@ -258,12 +256,12 @@ evidence:
   conservation:
   - src: redlist
     basis: stated
-    quote: 'Genus listing: Grewia occidentalis L. var. occidentalis: Least Concern'
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: On the Highveld, mainly grows in clumps of bush and rocky places, often in the shade of trees
-      - it occurs naturally in the Witwatersrand National Botanical Gar…
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

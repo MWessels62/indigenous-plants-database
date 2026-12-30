@@ -768,6 +768,18 @@ DECISIONS: list[Decision] = [
              "gerrardii).",
              "Pet toxicity; Plant type; Sun; Growth rate; Thorns; Butterfly host; Height; Spread",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W36", "Field rules",
+             "The Red List page of a plant's only listed subspecies or variety (W32) "
+             "is now used for batches 2-5 as well, so the rule covers the whole Sheet.",
+             "13 plants from batches 2-5 had only the genus list, which gives no "
+             "provinces. The owner approved the 13 extra downloads.",
+             "Apodytes dimidiata and Crocosmia aurea are now confirmed as Gauteng "
+             "natives and are no longer NOT YET PROVEN. Gladiolus dalenii changes from "
+             "native to not native: Random Harvest calls it local to Gauteng, but the "
+             "Red List leaves Gauteng out. Provinces corrected in eight of the 13 rows; "
+             "provinces only another source gives are named in the Notes.",
+             "Native provinces; Biomes; Highveld native; Conservation status",
+             "Owner – review", "Agreed", "2026-12-30"),
 
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",

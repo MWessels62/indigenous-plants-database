@@ -1,15 +1,15 @@
 id: P0094
 botanical_name: Dovyalis caffra
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/142/Plant/Dovyalis-caffra
 - https://pza.sanbi.org/dovyalis-caffra
-- https://redlist.sanbi.org/genus.php?genus=3670
+- https://redlist.sanbi.org/species.php?species=3670-1
 - https://witkoppenwildflower.co.za/dovyalis-caffra/
 - https://treesa.org/dovyalis-caffra/
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Name: PlantZAfrica uses Dovyalis afra; Dovyalis caffra is kept (the name used by the SANBI Red List).'
@@ -22,7 +22,7 @@ notes:
   birds.”.'
 - 'Maintenance derived: “It will grow well in either full sun or light shade, and will also need regular
   trimming …”. Maintenance: sources differ (PZA → Medium; WK → Low); more cautious value Medium used.'
-- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+- Red List assessment date 2005/06/30.
 - 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
 derived_fields:
 - biomes
@@ -79,9 +79,9 @@ evidence:
     basis: stated
     quote: Dovyalis afra
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Salicaceae'
+    quote: Family SALICACEAE
   common_en:
   - &id001
     src: pza
@@ -111,14 +111,9 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape, Western Cape Natural Habitat:
-      Bushveld, Forest margin, Wooded Grassland'
-  - &id004
-    src: pza
-    basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -134,7 +129,6 @@ evidence:
       Eastern Cape through KwaZulu-Natal to Swaziland, into Limpopo and Zi…
   highveld_native:
   - *id003
-  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -182,17 +176,17 @@ evidence:
     basis: mapped
     quote: 'Soil type: Sandy'
   height_min:
-  - &id005
+  - &id004
     src: rh
     basis: stated
     quote: Size 2 to 5m
-  - &id006
+  - &id005
     src: pza
     basis: stated
     quote: Dovyalis afra is usually 3-5 m in height, but sometimes reaches 8 m with a much branched crown.
   height_max:
+  - *id004
   - *id005
-  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -202,38 +196,38 @@ evidence:
     quote: It is a tree or spiny shrub of moderate growth rate that may be planted close together to form
       a good hedge.
   hedge:
-  - &id007
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge - clipped'
-  - &id008
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id009
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - medium'
-  - &id010
+  - &id009
     src: rh
     basis: mapped
     quote: 'Garden Uses: Security barrier'
-  - &id011
+  - &id010
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id012
+  - &id011
     src: pza
     basis: stated
     quote: It is a tree or spiny shrub of moderate growth rate that may be planted close together to form
       a good hedge.
   hedge_type:
+  - *id006
   - *id007
   - *id008
   - *id009
   - *id010
   - *id011
-  - *id012
   garden_uses:
   - src: rh
     basis: mapped
@@ -264,17 +258,17 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id013
+  - &id012
     src: rh
     basis: stated
     quote: 'Butterfly Host Plant: The African Leopard Butterfly larvae feed on plants of the genus Dovyalis.'
-  - &id014
+  - &id013
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
+  - *id012
   - *id013
-  - *id014
   birds:
   - src: pza
     basis: stated
@@ -313,7 +307,7 @@ evidence:
   conservation:
   - src: redlist
     basis: stated
-    quote: 'Genus listing: Dovyalis caffra (Hook.f. & Harv.) Warb.: Least Concern'
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: zone4
