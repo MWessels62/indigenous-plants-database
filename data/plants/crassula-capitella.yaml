@@ -1,0 +1,178 @@
+id: P0325
+botanical_name: Crassula capitella
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/crassula-capitella
+- https://redlist.sanbi.org/genus.php?genus=3835
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Other types per sources: Groundcover.'
+- 'Water needs derived: “It is recommended as a water-wise plant.”.'
+- 'Height: sources differ (PZA 0.15–0.4 m; PZA ?–0.4 m); widest range used.'
+- 'Shape derived: “It is upright or decumbent, 150 to 400 mm tall and can form mats up to 1 m in diameter.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “The plant deteriorates after flowering which is a good time to prune and replant.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (5 taxa).'
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Crassula capitella
+  synonyms: ''
+  family: Crassulaceae
+  common_en: red flames
+  common_af: aanteelrosie
+  common_other: bohobe babadisana (Sotho)
+  plant_type: Perennial, Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Mat-forming
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula capitella
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red flames (Eng.); aanteelrosie (Afr.); bohobe babadisana (Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Crassula capitella can withstand frost but not a hard freeze.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is recommended as a water-wise plant.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It is upright or decumbent, 150 to 400 mm tall and can form mats up to 1 m in diameter.
+  - &id004
+    src: pza
+    basis: stated
+    quote: sessilicymula , a perennial shrublet with a somewhat woody base, up to 400 mm tall.
+  height_max:
+  - *id003
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: It is upright or decumbent, 150 to 400 mm tall and can form mats up to 1 m in diameter.
+  spread_max:
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: It is upright or decumbent, 150 to 400 mm tall and can form mats up to 1 m in diameter.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Crassula capitella is a stunning succulent that looks fantastic in rockeries and landscape
+      gardens.
+  - src: pza
+    basis: stated
+    quote: It is also an excellent indoor container plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: The plant deteriorates after flowering which is a good time to prune and replant.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Crassula capitella Thunb. subsp. capitella: Least Concern; Crassula capitella
+      Thunb. subsp. meyeri (Harv.) Toelken: Least Concern; Crassula capitella Thunb. subsp. nodulosa (Schönland)
+      Toelken: Least Concern; Crassula capitella Thunb. subsp. sessilicymula (Mogg) Toelken: Least Concern;
+      Crassula capitella Thunb. subsp. thyrsiflora (Thunb.) Toelken: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

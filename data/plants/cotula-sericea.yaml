@@ -1,0 +1,231 @@
+id: P0322
+botanical_name: Cotula sericea
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/490/Plant/Cotula-sericea
+- https://pza.sanbi.org/cotula-sericea
+- https://redlist.sanbi.org/species.php?species=3162-45
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Name: PlantZAfrica uses Cotula discolor; Cotula sericea is kept (the name used by the SANBI Red List).'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA).'
+- 'Water needs derived: “This cotula is quite water-wise even though it prefers regular watering.”.'
+- 'Shape derived: “Plants can be 20-40 mm high, but usually have a low, spreading habit.”.'
+- 'Birds ''Insects'' derived: “The flowers attract many insects to the garden.”.'
+- 'Maintenance derived: “Prune regularly to keep it strong and in shape.”.'
+- Red List assessment date 2015/07/12.
+- 'Height: RH''s “Size: 20 to 40m” is not plausible for this plant type (probably a typing error), so
+  it is not used.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Cotula sericea
+  synonyms: Cotula discolor
+  family: Asteraceae
+  common_en: silky cotula; beach buttons; Silky Buttons
+  common_af: knoppies
+  common_other: Unknown
+  plant_type: Groundcover
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.02
+  height_max: 0.04
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cotula sericea
+  synonyms:
+  - src: pza
+    basis: stated
+    quote: Cotula discolor
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: silky cotula, beach buttons (Eng.); knoppies (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Silky Buttons'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Matjiesfontein Shale Renosterveld, Ceres Shale Renosterveld, Kouebokkeveld
+      Shale Fynbos, Northern Inland Shale Band Vegetation'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: pza
+    basis: derived
+    quote: This cotula is quite water-wise even though it prefers regular watering.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: Cotula discolor tolerates quite a wide range of soils but seems to thrive best in well-drained,
+      humus-rich soils.
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Plants can be 20-40 mm high, but usually have a low, spreading habit.
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Plants can be 20-40 mm high, but usually have a low, spreading habit.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: They are particularly fast growing plants and although single plants are short-lived, around
+      2 years, their sprawling stems root when they touch soil, perpetua…
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract many insects to the garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune regularly to keep it strong and in shape.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/490/Plant/Cotula-sericea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

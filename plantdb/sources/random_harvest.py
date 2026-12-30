@@ -63,7 +63,7 @@ def build_index(letters: str = string.ascii_uppercase) -> dict[str, dict]:
 def lookup(name: str, synonyms: list[str] | None = None) -> dict | None:
     """Find a plant in the index by botanical name or any synonym."""
     index = json.loads(INDEX_PATH.read_text()) if INDEX_PATH.exists() else {}
-    lowered = {k.lower(): v for k, v in index.items()}
+    lowered = {k.lower().strip(): v for k, v in index.items()}
     for candidate in [name, *(synonyms or [])]:
         hit = lowered.get(candidate.lower())
         if hit:

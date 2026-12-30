@@ -11,7 +11,7 @@ species:
   - {name: Otholobium decumbens, synonyms: [], redlist: null}
   - {name: Othonna capensis, synonyms: [Crassothonna capensis], redlist: null}
   - {name: Othonna dentata, synonyms: [], redlist: null}
-  - {name: Othonna triplinerva, synonyms: [], redlist: null}
+  - {name: Othonna triplinervia, synonyms: [Othonna triplinerva], redlist: null}
   - {name: Oxalis purpurea, synonyms: [], redlist: null}
   - {name: Panicum maximum, synonyms: [Megathyrsus maximus], redlist: null}
   - {name: Papaver aculeatum, synonyms: [], redlist: null}
@@ -37,21 +37,21 @@ species:
   - {name: Plectranthus hadiensis, synonyms: [Coleus hadiensis], redlist: null}
   - {name: Plectranthus hereroensis, synonyms: [Coleus hereroensis], redlist: null}
   - {name: Plectranthus oertendahlii, synonyms: [], redlist: null}
-  - {name: Plectranthus saccatus, synonyms: [], redlist: null}
+  - {name: Plectranthus saccatus, synonyms: [Plectranthus saccatus Purple], redlist: null}
   - {name: Pogonarthria squarrosa, synonyms: [], redlist: null}
   - {name: Pollichia campestris, synonyms: [], redlist: null}
   - {name: Polygala fruticosa, synonyms: [], redlist: null}
   - {name: Ptaeroxylon obliquum, synonyms: [], redlist: null}
   - {name: Raphionacme velutina, synonyms: [], redlist: null}
-  - {name: Resnova megaphylla, synonyms: [], redlist: null}
+  - {name: Resnova megaphylla, synonyms: [Ledebouria megaphylla], redlist: null}
   - {name: Rhoicissus sekhukhuniensis, synonyms: [], redlist: null}
   - {name: Ruschia hamata, synonyms: [], redlist: null}
   - {name: Ruschia lineolata, synonyms: [], redlist: null}
   - {name: Ruschia macowanii, synonyms: [], redlist: null}
-  - {name: Salvia africana-caerulea, synonyms: [Salvia africana caerulea], redlist: null}
+  - {name: Salvia africana-caerulea, synonyms: [Salvia africana caerulea, Salvia africana], redlist: null}
   - {name: Salvia dolomitica, synonyms: [], redlist: null}
   - {name: Salvia muirii, synonyms: [], redlist: null}
   - {name: Salvia namaensis, synonyms: [], redlist: null}
   - {name: Salvia radula, synonyms: [], redlist: null}
   - {name: Sansevieria aethiopica, synonyms: [Dracaena aethiopica], redlist: null}
-  - {name: Sarcocaulon vanderietiae, synonyms: [Sarcocaulon vanderitae], redlist: null}
+  - {name: Sarcocaulon vanderietiae, synonyms: [Sarcocaulon vanderitae, Monsonia vanderietiae], redlist: null}

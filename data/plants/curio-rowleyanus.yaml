@@ -1,0 +1,168 @@
+id: P0338
+botanical_name: Curio rowleyanus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/552/Plant/Curio-rowleyanus
+- https://redlist.sanbi.org/species.php?species=15410-24
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed
+  in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (RH).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Curio [=Senecio] rowleyanus is a hardy, evergreen, mat-forming, succulent groundcover
+  wit…”.'
+- 'Birds ''Insects'' derived: “From spring to autumn it bears masses of pretty, brush-like white flowers
+  on and off that…”.'
+- Red List assessment date 2012/10/16.
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Curio rowleyanus
+  synonyms: Senecio rowleyanus
+  family: Asteraceae
+  common_en: String of Pearls; string-of-beads
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Data Deficient (DDT)
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Curio rowleyanus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Senecio rowleyanus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: String of Pearls, string-of-beads'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: 1m'
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Curio [=Senecio] rowleyanus is a hardy, evergreen, mat-forming, succulent groundcover with
+      long creeping, trailing stems.Pea-like, perfectly round leaves with …
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: From spring to autumn it bears masses of pretty, brush-like white flowers on and off that attract
+      tiny, pollinating insects.The flowers are faintly cinnamon-sc…
+  birds:
+  - src: rh
+    basis: derived
+    quote: From spring to autumn it bears masses of pretty, brush-like white flowers on and off that attract
+      tiny, pollinating insects.The flowers are faintly cinnamon-sc…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/552/Plant/Curio-rowleyanus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Data Deficient (DDT)'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

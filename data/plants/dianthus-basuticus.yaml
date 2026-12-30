@@ -1,0 +1,174 @@
+id: P0350
+botanical_name: Dianthus basuticus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/825/Plant/Dianthus-basuticus
+- https://redlist.sanbi.org/genus.php?genus=3958
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Dianthus basuticus is a delicate looking almost tufted evergreen to deciduous perennial
+  t…”.'
+- 'Birds ''Insects'' derived: “It bears masses of delicate, scented pink or white flowers with carnation-like
+  fringed pe…”.'
+- 'Conservation: Red List subspecies differ – Dianthus basuticus Burtt Davy subsp. basuticus: Least Concern;
+  Dianthus basuticus Burtt Davy subsp. basuticus var. basuticus: Not Evaluated; Dianthus basuticus Burtt
+  Davy subsp. basuticus var. grandiflorus S.S.Hooper: Not Evaluated; Dianthus basuticus Burtt Davy subsp.
+  fourcadei S.S.Hooper: Vulnerable.'
+derived_fields:
+- birds
+- plant_type
+- shape
+values:
+  botanical_name: Dianthus basuticus
+  synonyms: ''
+  family: Caryophyllaceae
+  common_en: Dianthus
+  common_af: Lesothose Grootblom
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.25
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dianthus basuticus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family CARYOPHYLLACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Dianthus; Lesothose Grootblom'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: KwaZulu Natal, Lesotho Biome:Grassland Natural Habitat: Grassland and rocky
+      slopes'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: Up to 25cm'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Dianthus basuticus is a delicate looking almost tufted evergreen to deciduous perennial that
+      is extremely hardy.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: stated
+    quote: Use in a border, in amongst rocks or in containers.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It bears masses of delicate, scented pink or white flowers with carnation-like fringed petals
+      from October to February which attract insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: It bears masses of delicate, scented pink or white flowers with carnation-like fringed petals
+      from October to February which attract insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/825/Plant/Dianthus-basuticus'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

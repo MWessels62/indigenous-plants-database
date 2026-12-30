@@ -1,0 +1,257 @@
+id: P0320
+botanical_name: Coleus livingstonei
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/476/Plant/Coleus-livingstonei
+- https://pza.sanbi.org/coleus-livingstonei
+- https://redlist.sanbi.org/species.php?species=1669-9
+- https://witkoppenwildflower.co.za/pycnostachs-urticifolia/
+notes:
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA/RH); KwaZulu-Natal (PZA/RH).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 1.0–2.0 m; PZA 1.0–2.5 m); widest range used.'
+- 'Shape derived: “Coleus livingstonei is an erect herbaceous perennial or soft shrub, 1–2.5 m high with
+  a w…”.'
+- 'Birds ''Insects'' derived: “The beautiful deep blue to mauve flowers attract bees and other pollinating
+  insects to th…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Coleus livingstonei
+  synonyms: Pycnostachys urticifolia
+  family: Lamiaceae
+  common_en: hedgehog sage; large hedgehog flower; prickly sage; blue boys; nettle-leaf pycnostachys;
+    dark blue pycnostachys
+  common_af: ystervarksalie; groot ystervarksalie
+  common_other: unkungwini (Zulu); amadata (Zulu); gogodza (Venda)
+  plant_type: Shrub, Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.5
+  spread_min: 1.0
+  spread_max: 1.5
+  shape: Upright
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Border, Screen, Container
+  flower_colour: Purple, Blue
+  flowering_months: Apr, May, Jun
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Coleus livingstonei
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Pycnostachys urticifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: hedgehog sage, large hedgehog flower, prickly sage, blue boys, nettle-leaf pycnostachys,
+      dark blue pycnostachys (Eng.); ystervarksalie, groot yst…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Groot ystervarksalie; Hedgehog Sage, dark blue pycnostachys; unkungwini;
+      gogodza'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The hedgehog sage occurs in grassland and bushveld areas, usually in marshy places, along stream
+      banks or forest margins.
+  - src: pza
+    basis: derived
+    quote: The hedgehog sage occurs in grassland and bushveld areas, usually in marshy places, along stream
+      banks or forest margins.
+  - src: pza
+    basis: derived
+    quote: The hedgehog sage occurs in grassland and bushveld areas, usually in marshy places, along stream
+      banks or forest margins.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 2m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Coleus livingstonei is an erect herbaceous perennial or soft shrub, 1–2.5 m high with a woody
+      base, often multi-stemmed from the base and well-branched especia…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: wk
+    basis: stated
+    quote: 'Size: 1 – 2 m by 1 – 1.5 m.'
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Coleus livingstonei is an erect herbaceous perennial or soft shrub, 1–2.5 m high with a woody
+      base, often multi-stemmed from the base and well-branched especia…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: Coleus livingstonei forms a large bush and is suitable for the back of an informal border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Purple, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: The beautiful deep blue to mauve flowers attract bees and other pollinating insects to the
+      garden.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/476/Plant/Coleus-livingstonei'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'

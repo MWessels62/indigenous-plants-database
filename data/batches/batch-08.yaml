@@ -1,12 +1,14 @@
-# Batch 8: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 8: 48 species. Approved by the owner; fetched 2026-12-29, added 2026-12-30.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
 # time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+# Left out at fetch time: Dyschoriste thunbergiiflora (the nursery gives East Africa and
+# Mozambique) and Dyschoriste nova (no source gives an origin; not on the Red List).
 batch: batch-08
 species:
-  - {name: Coleus livingstonei, synonyms: [], redlist: null}
-  - {name: Coleus madagascariensis, synonyms: [Coleus madagascariensis aliciae], redlist: null}
+  - {name: Coleus livingstonei, synonyms: [Pycnostachys urticifolia], redlist: null}
+  - {name: Plectranthus aliciae, synonyms: [Coleus madagascariensis aliciae], redlist: null}
   - {name: Combretum hereroense, synonyms: [], redlist: null}
   - {name: Cotula sericea, synonyms: [], redlist: null}
   - {name: Cotyledon barbeyi, synonyms: [], redlist: null}
@@ -27,19 +29,19 @@ species:
   - {name: Curio rowleyanus, synonyms: [Senecio rowleyanus], redlist: null}
   - {name: Curtisia dentata, synonyms: [], redlist: null}
   - {name: Cyperus albostriatus, synonyms: [], redlist: null}
-  - {name: Cyperus alternifolius, synonyms: [], redlist: null}
+  - {name: Cyperus alternifolius, synonyms: [Cyperus involucratus], redlist: null}
   - {name: Cyperus laevigatus, synonyms: [], redlist: null}
   - {name: Cyrtanthus breviflorus, synonyms: [], redlist: null}
   - {name: Cyrtanthus mackenii, synonyms: [], redlist: null}
   - {name: Delosperma echinatum, synonyms: [], redlist: null}
   - {name: Delosperma lavisiae, synonyms: [], redlist: null}
-  - {name: Delosperma lydenbergense, synonyms: [], redlist: null}
+  - {name: Delosperma lydenburgense, synonyms: [Delosperma lydenbergense], redlist: null}
   - {name: Delosperma scabripes, synonyms: [], redlist: null}
   - {name: Delosperma versicolor, synonyms: [], redlist: null}
   - {name: Dianthus basuticus, synonyms: [], redlist: null}
   - {name: Dianthus mooiensis, synonyms: [], redlist: null}
   - {name: Dianthus namaensis, synonyms: [], redlist: null}
-  - {name: Diascia integerrima, synonyms: [], redlist: null}
+  - {name: Diascia integerrima, synonyms: [Diascia integerrima Pink], redlist: null}
   - {name: Dichrostachys cinerea, synonyms: [], redlist: null}
   - {name: Dicliptera clinopodia, synonyms: [], redlist: null}
   - {name: Dioscorea dregeana, synonyms: [], redlist: null}
@@ -50,8 +52,6 @@ species:
   - {name: Dovyalis rhamnoides, synonyms: [], redlist: null}
   - {name: Dovyalis zeyheri, synonyms: [], redlist: null}
   - {name: Drosanthemum hispidum, synonyms: [], redlist: null}
-  - {name: Duvernoia aconitiflora, synonyms: [], redlist: null}
-  - {name: Dyschoriste nova, synonyms: [], redlist: null}
-  - {name: Dyschoriste thunbergiiflora, synonyms: [], redlist: null}
+  - {name: Duvernoia aconitiflora, synonyms: [Justicia aconitiflora], redlist: null}
   - {name: Elegia capensis, synonyms: [], redlist: null}
   - {name: Elegia tectorum, synonyms: [Chondropetalum tectorum], redlist: null}

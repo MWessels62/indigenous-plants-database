@@ -1,0 +1,273 @@
+id: P0361
+botanical_name: Dovyalis rhamnoides
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/143/Plant/Dovyalis-rhamnoides
+- https://pza.sanbi.org/dovyalis-rhamnoides
+- https://redlist.sanbi.org/species.php?species=3670-4
+- https://treesa.org/dovyalis-rhamnoides/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng not included);
+  PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in
+  Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: North West (RH); Gauteng (RH).'
+- Biomes derived from habitat wording.
+- 'Highveld native: RH tags it ''Local to Gauteng'' but the Red List distribution excludes Gauteng; conservative
+  value N used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Dovyalis rhamnoides is a fairly hardy, evergreen bushy shrub or slender small tree
+  with g…”.'
+- 'Birds ''Insects'' derived: “It attracts insects because of its fruits.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Dovyalis rhamnoides
+  synonyms: ''
+  family: Salicaceae
+  common_en: common sourberry; Sourberry
+  common_af: gewone suurbessie; Suurbessies
+  common_other: ukhamgwindi (Zulu); umkhamgwinqi (Zulu); umqaqoba (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Cream, Green
+  flowering_months: Jun, Jul, Aug, Sep
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dovyalis rhamnoides
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Salicaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common sourberry (Eng.); gewone suurbessie (Afr.); ukhamgwindi (Zulu); umqaqoba
+      (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Sourberry; Suurbessies; umkhamgwinqi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in a well-drained soil in bushveld and on forest margins or in riverine environment.
+  - src: pza
+    basis: derived
+    quote: It grows in a well-drained soil in bushveld and on forest margins or in riverine environment.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 7m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Dovyalis rhamnoides is an evergreen shrub or a small tree 1-7 m high.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Dovyalis rhamnoides is a fairly hardy, evergreen bushy shrub or slender small tree with grey
+      bark.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id010
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id011
+    src: pza
+    basis: stated
+    quote: The plant can be used as a hedge or can be planted as a tree.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  - *id011
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id012
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id012
+  birds:
+  - src: pza
+    basis: stated
+    quote: Female trees bear red oval berry fruits which are relished by birds.
+  - src: pza
+    basis: stated
+    quote: It also makes a good nesting site for some bird species as it has thorns that can help to protect
+      the bird from threats.
+  - src: pza
+    basis: derived
+    quote: It attracts insects because of its fruits.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: This is a spiny, evergreen shrub or tree bearing edible fruit.
+  - src: treesa
+    basis: stated
+    quote: The small, dioecious Tree + a slender trunk with long sharp single spines & smooth bark + lenticels.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/143/Plant/Dovyalis-rhamnoides'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

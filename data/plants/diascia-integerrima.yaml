@@ -1,0 +1,216 @@
+id: P0353
+botanical_name: Diascia integerrima
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/259/Plant/Diascia-integerrima-Pink
+- https://pza.sanbi.org/diascia-integerrima
+- https://redlist.sanbi.org/species.php?species=1121-37
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Northern Cape (PZA/RH).'
+- 'Water needs derived: “Although this species is more tolerant of dry conditions than most twinspurs,
+  it still re…”.'
+- 'Shape derived: “Diascia integerrima pink is a very hardy, bushy, evergreen, drought resistant, perennial
+  …”.'
+- 'Birds ''Insects'' derived: “It bears masses of pretty pink flower spikes from November to May that
+  attract insects to…”.'
+- 'Maintenance derived: “If established plants are cut back they will shoot out afresh the next summer,
+  but for th…”.'
+- Red List assessment date 2005/04/05.
+- 'Flowering: RH text says Nov–May; RH''s flowering calendar is used.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Diascia integerrima
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: twinspurs; Twinspur
+  common_af: horinkies; Pensies
+  common_other: Bolao-ba-litoeba (Sotho); Leilanenyana (Sotho)
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Medium
+  soil: Well-drained, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diascia integerrima
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: twinspurs (Eng.); horinkies (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Twinspur; Pensies'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: Common Names Bolao-ba-litoeba (ss), Leilanenyana (ss), Pensies (a), Twinspur (e), Upright Twinspur
+      (e)
+  common_af:
+  - *id001
+  - *id002
+  - *id003
+  common_other:
+  - *id001
+  - *id002
+  - *id003
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal'
+  highveld_native:
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Although this species is more tolerant of dry conditions than most twinspurs, it still requires
+      regular watering throughout the year.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: It requires well-drained, compost rich, moist soil.
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 25 to 30cm
+  height_max:
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Diascia integerrima pink is a very hardy, bushy, evergreen, drought resistant, perennial groundcover,
+      with fine narrow leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: stated
+    quote: Perfect as a border, an element of a colourful cottage garden or grassland garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: It bears masses of pretty pink flower spikes from November to May that attract insects to the
+      garden.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: If established plants are cut back they will shoot out afresh the next summer, but for the
+      best display they should be propagated and replanted every year.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/259/Plant/Diascia-integerrima-Pink'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

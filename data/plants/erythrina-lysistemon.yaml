@@ -1,7 +1,7 @@
 id: P0038
 botanical_name: Erythrina lysistemon
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/48/Plant/Erythrina-lysistemon
 - https://pza.sanbi.org/erythrina-lysistemon
@@ -11,6 +11,8 @@ notes:
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Height: sources differ (RH 3.0–6.0 m; PZA ?–12.0 m); widest range used.'
+- 'Shape derived: “Erythrina lysistemon is a lovely, small to medium-sized, deciduous tree with a spreading
+  …”.'
 - 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
 - 'Birds ''Insects'' derived: “The flowers produce abundant nectar that attracts many nectar-feeding birds
   and insects, …”.'
@@ -21,6 +23,7 @@ derived_fields:
 - biomes
 - birds
 - drought
+- shape
 values:
   botanical_name: Erythrina lysistemon
   synonyms: ''
@@ -44,7 +47,7 @@ values:
   height_max: 12.0
   spread_min: Unknown
   spread_max: Unknown
-  shape: Unknown
+  shape: Spreading
   growth_rate: Medium
   hedge: Unknown
   hedge_type: Unknown
@@ -159,6 +162,11 @@ evidence:
   height_max:
   - *id004
   - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Erythrina lysistemon is a lovely, small to medium-sized, deciduous tree with a spreading crown
+      and brilliant red flowers.
   growth_rate:
   - src: rh
     basis: mapped

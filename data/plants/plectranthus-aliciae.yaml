@@ -1,0 +1,198 @@
+id: P0367
+botanical_name: Plectranthus aliciae
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/314/Plant/Coleus-madagascariensis-aliciae
+- https://redlist.sanbi.org/species.php?species=1671-120
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); no PlantZAfrica page. Sold
+  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “It attracts insects and butterflies and therefore also birds to the garden.”.'
+- 'Maintenance derived: “Prune back after flowering.”.'
+- Red List assessment date 2006/12/05.
+derived_fields:
+- birds
+- maintenance
+values:
+  botanical_name: Plectranthus aliciae
+  synonyms: Coleus madagascariensis aliciae
+  family: Lamiaceae
+  common_en: Madagascar Spurflower; thicket spurflower; candle plant
+  common_af: ruigte spoorsalie; Madagaskarmuishondblaar
+  common_other: iboza lehlathi (Zulu); ilozane (Zulu)
+  plant_type: Groundcover
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Purple, Blue
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 10
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Bush Bronze; Mocker Blue; Eyed Pansy; Garden Inspector; March Commodor; African Leaf
+    Commodor
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Plectranthus aliciae
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Coleus madagascariensis aliciae
+  family:
+  - src: rh
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Madagascar Spurflower, thicket spurflower, candle plant; ruigte spoorsalie,
+      Madagaskarmuishondblaar; iboza lehlathi, ilozane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size Up to 40cm
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It attracts insects and butterflies and therefore also birds to the garden.
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: This is a butterfly larval host plant to a number of butterfly species, including the Bush
+      Bronze, Mocker Blue, Eyed Pansy, Garden Inspector, March Commodor and the African Leaf Commodor.
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  birds:
+  - src: rh
+    basis: derived
+    quote: It attracts insects and butterflies and therefore also birds to the garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune back after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/314/Plant/Coleus-madagascariensis-aliciae'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

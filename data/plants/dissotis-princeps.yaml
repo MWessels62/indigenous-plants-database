@@ -1,0 +1,187 @@
+id: P0358
+botanical_name: Dissotis princeps
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/878/Plant/Dissotis-princeps
+- https://pza.sanbi.org/dissotis-princeps
+- https://redlist.sanbi.org/genus.php?genus=871
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Maintenance derived: “For best results prune back hard in winter and make sure it has sufficient water.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- maintenance
+- water
+values:
+  botanical_name: Dissotis princeps
+  synonyms: ''
+  family: Melastomataceae
+  common_en: purple dissotis; royal dissotis; wild tibouchina; purple wild tibouchina
+  common_af: kalwerbossie
+  common_other: sichobochobo (Siswati); umpongamponga (Siswati)
+  plant_type: Shrub, Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Loamy, Moist, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Pond edge
+  flower_colour: White, Pink, Purple
+  flowering_months: Sep
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dissotis princeps
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Melastomataceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: purple dissotis, royal dissotis, wild tibouchina, purple wild tibouchina (Eng.);
+      kalwerbossie (Afr.); sichobochobo, umpongamponga (Swazi)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, Mpumalanga, Limpopo Biome:Forest Natural Habitat: Forest margin, Marsh
+      edges, Moist grassland'
+  - src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Limpopo'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: stated
+    quote: 'Landscaping: Beautiful flowering plant for damp, sunny areas.Plant in marshy areas next to
+      or in a water feature, pond or natural pool.Makes a good container p…'
+  - src: rh
+    basis: stated
+    quote: It is a must for any kind of water garden, planted in damp soil e.g. in the overflow from a
+      pond or beside a stream.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: rh
+    basis: stated
+    quote: It can be planted in the regular garden or herbaceous border but to perform at its best it
+      must be well-watered.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: 'Plants for Pollinators: Pollen rich flowers are visited by a variety on pollinating insects.'
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: For best results prune back hard in winter and make sure it has sufficient water.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/878/Plant/Dissotis-princeps'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Dissotis princeps (Kunth) Triana var. candolleana (Cogn.) A.& R.Fern.: Least
+      Concern; Dissotis princeps (Kunth) Triana var. princeps: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,292 @@
+id: P0354
+botanical_name: Dichrostachys cinerea
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/866/Plant/Dichrostachys-cinerea
+- https://pza.sanbi.org/dichrostachys-cinerea
+- https://redlist.sanbi.org/genus.php?genus=448
+- https://witkoppenwildflower.co.za/dichrostachys-cinerea-2/
+- https://treesa.org/dichrostachys-cinerea/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 5 (not Zone
+  4, Highveld); Gauteng is listed in its distribution by PZA/RH (not confirmed by the Red List). Sold
+  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “It requires little water and full sun; mature plants can withstand moderate frost,
+  but yo…”.'
+- 'Height: sources differ (RH 3.0–7.0 m; PZA ?–7.0 m); widest range used.'
+- 'Spread: sources differ (PZA ?–3.0 m; WK 2.0–5.0 m); widest range used.'
+- 'Shape derived: “Dichrostachys cinerea is a spiny, deciduous shrub or small tree, up to 7 m high, with
+  a r…”.'
+- 'Birds ''Insects'' derived: “Pollen rich flowers: Pollen rich flowers attract insects to the garden,
+  which, in turn, a…”.'
+- 'Maintenance derived: “Plant this drought-resistant plant in full sun or partial shade and prune regularly
+  to ke…”. Maintenance: sources differ (RH → Medium; WK → Low); more cautious value Medium used.'
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+- 'Conservation: Red List subspecies differ – Dichrostachys cinerea (L.) Wight & Arn. subsp. africana
+  Brenan & Brummitt: Least Concern; Dichrostachys cinerea (L.) Wight & Arn. subsp. africana Brenan & Brummitt
+  var. africana: Not Evaluated; Dichrostachys cinerea (L.) Wight & Arn. subsp. africana Brenan & Brummitt
+  var. pubescens Brenan & Brummitt: Not Evaluated; Dichrostachys cinerea (L.) Wight & Arn. subsp. africana
+  Brenan & Brummitt var. setulosa (Welw. ex Oliv.) Brenan & Brummitt: Not Evaluated; Dichrostachys cinerea
+  (L.) Wight & Arn. subsp. nyassana (Taub.) Brenan: Least Concern.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Dichrostachys cinerea
+  synonyms: ''
+  family: Fabaceae
+  common_en: sickle bush
+  common_af: sekelbos
+  common_other: uGagane (Zulu); Keye (Tswana)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 7.0
+  spread_min: 2.0
+  spread_max: 5.0
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Yellow, Pink
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Low
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dichrostachys cinerea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sickle bush (Eng.); sekelbos (Afr.); uGagane (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Sickle Bush; Sekelbos; uGagane; Keye'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State Biome Grassland,
+      Savanna Habitat Wooded grassland and dry savanna.'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It requires little water and full sun; mature plants can withstand moderate frost, but young
+      plants must be protected from frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It requires little water and full sun; mature plants can withstand moderate frost, but young
+      plants must be protected from frost.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 7 m'
+  - &id006
+    src: pza
+    basis: stated
+    quote: Dichrostachys cinerea is a spiny, deciduous shrub or small tree, up to 7 m high, with a rounded
+      crown, 3 m wide.
+  height_max:
+  - *id005
+  - *id006
+  spread_min:
+  - &id007
+    src: pza
+    basis: stated
+    quote: Dichrostachys cinerea is a spiny, deciduous shrub or small tree, up to 7 m high, with a rounded
+      crown, 3 m wide.
+  - &id008
+    src: wk
+    basis: stated
+    quote: 'Size: 2 – 6 m by 2 – 5 m.'
+  spread_max:
+  - *id007
+  - *id008
+  shape:
+  - src: pza
+    basis: derived
+    quote: Dichrostachys cinerea is a spiny, deciduous shrub or small tree, up to 7 m high, with a rounded
+      crown, 3 m wide.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id011
+    src: rh
+    basis: stated
+    quote: Excellent plant for a security hedge or barrier planting.
+  hedge_type:
+  - *id009
+  - *id010
+  - *id011
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Nesting: The dense, thorny branches create safe nesting sites for smaller birds.'
+  - src: rh
+    basis: derived
+    quote: 'Pollen rich flowers: Pollen rich flowers attract insects to the garden, which, in turn, attract
+      insetivorous birds to the garden.'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Dichrostachys cinerea is a spiny, deciduous shrub or small tree, up to 7 m high, with a rounded
+      crown, 3 m wide.
+  - src: wk
+    basis: stated
+    quote: 'Thorns: Side-shoots are modified to form long, sharp, vicious spines.'
+  - src: treesa
+    basis: stated
+    quote: This small, rounded Tree is up to 7m high, with single spines originating from hardened branches.
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Plant this drought-resistant plant in full sun or partial shade and prune regularly to keep
+      in shape.
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance garden tree.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/866/Plant/Dichrostachys-cinerea'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

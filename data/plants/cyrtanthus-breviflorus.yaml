@@ -1,0 +1,215 @@
+id: P0343
+botanical_name: Cyrtanthus breviflorus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/621/Plant/Cyrtanthus-breviflorus
+- https://pza.sanbi.org/cyrtanthus-breviflorus
+- https://redlist.sanbi.org/species.php?species=2088-8
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 0.1–0.3 m; PZA ?–0.3 m); widest range used.'
+- 'Birds ''Insects'' derived: “It attracts insects to the garden when in flower.”.'
+- Red List assessment date 2004/06/30.
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Cyrtanthus breviflorus
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: yellow fire lily; wild crocus
+  common_af: geelvuurlelie; wildekrokus
+  common_other: injobo (Zulu); uvelabahleke (Zulu); umpimpilizi (Siswati)
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cyrtanthus breviflorus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: yellow fire lily, wild crocus (Eng.); geelvuurlelie, wildekrokus (Afr.); umpimpilizi
+      (SiSwati); injobo, uvelabahleke (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Crocus; Geelvuurlelie; injobo; umpimpilizi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is mainly found growing in coastal and inland grasslands that are damp, where they have
+      a vigorous growth, or dry, where they are thinner and shorter.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: Its growth habit depends on where it is growing; the ones that grow in the coastal and inland
+      grasslands have short stems which tend to be frail, while the one…
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 10 to 30cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Cyrtanthus breviflorus is a sturdy, perennial bulb that grows up to 300 mm high.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: rh
+    basis: stated
+    quote: A versatile garden subject that can be planted in marshy areas, or as a border, or as an element
+      of a grassland garden, or in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers are visited by many flying insects that collect the pollen, including honey bees.
+  birds:
+  - src: rh
+    basis: derived
+    quote: It attracts insects to the garden when in flower.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/621/Plant/Cyrtanthus-breviflorus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

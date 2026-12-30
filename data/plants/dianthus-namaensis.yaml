@@ -1,0 +1,148 @@
+id: P0352
+botanical_name: Dianthus namaensis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/809/Plant/Dianthus-namaensis
+- https://redlist.sanbi.org/genus.php?genus=3958
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Dianthus namaensis is an extremely hardy almost tufted evergreen perennial with narrow
+  gr…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields:
+- plant_type
+- shape
+values:
+  botanical_name: Dianthus namaensis
+  synonyms: ''
+  family: Caryophyllaceae
+  common_en: Grass carnation
+  common_af: Grasangeliertjie
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dianthus namaensis
+  family:
+  - src: rh
+    basis: stated
+    quote: Family CARYOPHYLLACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Grass carnation; Grasangeliertjie'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: stated
+    quote: Dianthus namaensis is an extremely hardy almost tufted evergreen perennial with narrow grey
+      green leaves and masses of pale-yellow flowers.
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Northern Cape Biome:Grassland Natural Habitat: Grassland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  shape:
+  - src: rh
+    basis: derived
+    quote: Dianthus namaensis is an extremely hardy almost tufted evergreen perennial with narrow grey
+      green leaves and masses of pale-yellow flowers.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: stated
+    quote: Use in a border, in amongst rocks or in containers.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/809/Plant/Dianthus-namaensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Dianthus namaensis Schinz var. dinteri (Schinz) S.S.Hooper: Least Concern;
+      Dianthus namaensis Schinz var. junceus (Burtt Davy) S.S.Hooper: Least Concern; Dianthus namaensis
+      Schinz var. namaensis: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

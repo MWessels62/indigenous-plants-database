@@ -22,7 +22,7 @@ species:
   - {name: Kniphofia pauciflora, synonyms: [], redlist: null}
   - {name: Kniphofia uvaria, synonyms: [], redlist: null}
   - {name: Kyllinga alba, synonyms: [], redlist: null}
-  - {name: Lampranthus aureus, synonyms: [], redlist: null}
+  - {name: Lampranthus aureus, synonyms: [Lampranthus aureus Orange], redlist: null}
   - {name: Lampranthus coccineus, synonyms: [], redlist: null}
   - {name: Lampranthus godmaniae, synonyms: [], redlist: null}
   - {name: Lampranthus multiradiatus, synonyms: [], redlist: null}

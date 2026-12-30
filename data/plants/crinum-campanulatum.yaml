@@ -1,0 +1,215 @@
+id: P0334
+botanical_name: Crinum campanulatum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/840/Plant/Crinum-campanulatum
+- https://pza.sanbi.org/crinum-campanulatum
+- https://redlist.sanbi.org/species.php?species=2087-7
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- Biomes partly derived from habitat wording (Grassland).
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- Water needs derived from RH 'Water Plants' category.
+- 'Shape derived: “Crinum campanulatum is a large to small, evergreen or deciduous perennial that often
+  form…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Phenanthridine
+  alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil, daffodil; Tulipa
+  – tulip; Amaryllis – amaryllis, crinum; Hyac…”. Severity: “in severe cases ataxia, collapse, hypothermia,
+  hypotension, bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and
+  the affected…”.'
+- Red List assessment date 2005/05/26.
+derived_fields:
+- biomes
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Crinum campanulatum
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: water crinum; marsh lily
+  common_af: vleilelie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Eastern Cape
+  biomes: Grassland, Albany Thicket
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: High
+  soil: Well-drained, Sandy, Clay, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: White, Pink
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crinum campanulatum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: water crinum, marsh lily (Eng.); vleilelie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Water Crinum; Vleilelie'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket'
+  - src: pza
+    basis: derived
+    quote: Crinum campanulatum is endemic to the Albany floristic region of the Eastern Cape where it
+      occurs in temporary pools and seasonal marshes in grasslands.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: Due to the aquatic and semi-aquatic habitats, the soils vary from clay to fine-grained mud
+      and silt-like soils.
+  - src: pza
+    basis: stated
+    quote: The rootstocks are typical bulbs, which are able to survive permanent water or waterlogged
+      soils as well as seasonal dry spells.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 30cm'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Crinum campanulatum is a large to small, evergreen or deciduous perennial that often forms
+      clumps when well established.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Insects pollinate all species of Crinum.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil,
+      daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can cause mild
+      to severe gastrointestinal signs depending on the amount ingested
+  - src: botha2009
+    basis: derived
+    quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
+      hyperglycaemia and dehydration may be present, and the affected animal may not recover
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/840/Plant/Crinum-campanulatum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

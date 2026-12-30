@@ -1,0 +1,253 @@
+id: P0362
+botanical_name: Dovyalis zeyheri
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/826/Plant/Dovyalis-zeyheri
+- https://pza.sanbi.org/dovyalis-zeyheri
+- https://redlist.sanbi.org/species.php?species=3670-6
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Birds ''Insects'' derived: “A great bird tree, as the flowers attract insects which, in turn, attract
+  birds as do the…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Aug–Dec; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Dovyalis zeyheri
+  synonyms: ''
+  family: Salicaceae
+  common_en: wild apricot; Apricot Sourberry
+  common_af: wilde-appelkoos; Wildeappelkoss
+  common_other: umNyazuma (Zulu); morethema (Northern Sotho); mokee (Tswana); tshinwevha (Venda); umQokokolo
+    (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 13.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: White, Green
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: African Leopard Butterfly (Phalanta phalantha)
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dovyalis zeyheri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Salicaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild apricot (E), wilde-appelkoos (A), umNyazuma (Z), umQokokolo (X), morethema
+      (NS)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Apricot Sourberry; Wildeappelkoss; mokee; tshinwevha; umnyazuma'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The wild apricot is widespread and occurs in bushveld and woodlands, especially in rocky areas.
+  - src: pza
+    basis: derived
+    quote: It also sometimes occurs in evergreen forest margins.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: In the garden, Dovyalis zeyheri is tolerant of moderate frost, although young plants should
+      be protected for the first two years.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 2 to 13m'
+  height_max:
+  - *id004
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: stated
+    quote: The spines make this a good addition to a security hedge.
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: A female plant could make an interesting and colourful container plant when in fruit.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: A great bird tree, as the flowers attract insects which, in turn, attract birds as do the fruits.
+  butterfly_host:
+  - &id008
+    src: pza
+    basis: stated
+    quote: The caterpillars of the African Leopard Butterfly ( Phalanta phalantha ) feed on the leaves.
+  butterfly_species:
+  - *id008
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds such as barbets, louries, hornbills and mousebirds relish the fruit.
+  - src: pza
+    basis: stated
+    quote: The thorns which provide protection for birds' nests, as well as the fruit, make this an excellent
+      wildlife garden tree.
+  - src: rh
+    basis: derived
+    quote: A great bird tree, as the flowers attract insects which, in turn, attract birds as do the fruits.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Young branches are covered with hairs, and long, straight spines are usually present.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: The wild apricot does not have an aggressive root system.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/826/Plant/Dovyalis-zeyheri'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

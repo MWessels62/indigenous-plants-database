@@ -1,0 +1,225 @@
+id: P0323
+botanical_name: Cotyledon barbeyi
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/537/Plant/Cotyledon-barbeyi
+- https://pza.sanbi.org/cotyledon-barbeyi
+- https://redlist.sanbi.org/genus.php?genus=3834
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 5 (not Zone
+  4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is also a good plant for low maintenance and waterwise gardening as it can
+  withstand a…”.'
+- 'Height: sources differ (RH ?–1.0 m; PZA 1.0–2.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Attracts insects and birds: They attract insects and bees.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
+  Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
+  with small amounts of plants ingested being able to induce severe illness.”.'
+- 'Maintenance derived: “It is also a good plant for low maintenance and waterwise gardening as it can
+  withstand a…”.'
+- 'Toxicity mentioned (not dog-specific): “This plant has been reported to be toxic to livestock.”.'
+- 'Conservation: Red List subspecies differ – Cotyledon barbeyi Schweinf. ex Baker var. barbeyi: Least
+  Concern; Cotyledon barbeyi Schweinf. ex Baker var. soutpansbergensis Van Jaarsv. & A.E.van Wyk: Critically
+  Rare.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+- pet_toxicity
+- water
+values:
+  botanical_name: Cotyledon barbeyi
+  synonyms: ''
+  family: Crassulaceae
+  common_en: bushveld cotyledon
+  common_af: plakkie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow, Red, Pink
+  flowering_months: Mar, Apr, May, Jun, Jul, Aug, Sep
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cotyledon barbeyi
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bushveld cotyledon (Eng.); plakkie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Plakkie; bushveld cotyledon'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Habitat:Bushveld, Rocky Outcrops, Scrub,
+      Woodland'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is naturally distributed in woodland and scrub in the Northern province and Mpumalanga in
+      bushveld and rocky outcrops.
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is also a good plant for low maintenance and waterwise gardening as it can withstand a long
+      period of drought.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 1m'
+  - &id006
+    src: pza
+    basis: stated
+    quote: Cotyledon barbeyi is a robust, much branched, perennial, succulent herb that grows to a height
+      of 1-2m.
+  height_max:
+  - *id005
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: stated
+    quote: This drought-hardy shrub makes a good addition to a succulent garden or rockery and is lovely
+      in a container.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Mar, Apr, May, Jun, Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Attracts insects and birds: They attract insects and bees.'
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  - src: botha2009
+    basis: derived
+    quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
+      illness.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It is also a good plant for low maintenance and waterwise gardening as it can withstand a long
+      period of drought.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/537/Plant/Cotyledon-barbeyi'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

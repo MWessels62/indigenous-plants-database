@@ -1,0 +1,248 @@
+id: P0324
+botanical_name: Cotyledon velutina
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/760/Plant/Cotyledon-velutina
+- https://pza.sanbi.org/cotyledon-velutina
+- https://redlist.sanbi.org/species.php?species=3834-83
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 5 (not
+  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: KwaZulu-Natal (PZA/RH).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “This showy plant is the largest of the cotyledons, and it is low-maintenance,
+  water-wise,…”.'
+- 'Height: sources differ (RH ?–1.0 m; PZA 1.0–3.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Cotyledon velutina uses its brightly coloured, nectar-rich flowers to attract
+  ants, bees,…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
+  Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
+  with small amounts of plants ingested being able to induce severe illness.”.'
+- 'Maintenance derived: “This showy plant is the largest of the cotyledons, and it is low-maintenance,
+  water-wise,…”.'
+- Red List assessment date 2005/03/08.
+- 'Toxicity mentioned (not dog-specific): “Cotyledon velutina is poisonous if eaten, but in gardens it
+  is planted as an ornamental plant mostly in succu…”.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+- pet_toxicity
+- water
+values:
+  botanical_name: Cotyledon velutina
+  synonyms: ''
+  family: Crassulaceae
+  common_en: velvet pig’s ear; velvet cotyledon
+  common_af: plakkie; varkoor
+  common_other: Unknown
+  plant_type: Succulent, Shrub
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Albany Thicket
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Feature, Container, Rockery
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cotyledon velutina
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: velvet pig’s ear, velvet cotyledon (Eng.); plakkie, varkoor (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Velvet Cotyledon; Plakkie'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Cotyledon velutina is found growing in the drier Albany Thicket regions of the Eastern Cape
+      and in parts of southern KwaZulu Natal in habitats that have shallo…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The plant can tolerate light frosts.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This showy plant is the largest of the cotyledons, and it is low-maintenance, water-wise, resistant
+      to drought and frost, and grows well in rocky and shallow s…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 1m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Cotyledon velutina is a sparsely branched, succulent shrub, 1-2 m tall, that can reach up to
+      3 m in height.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: The nectar in the flowers attracts birds, bees, butterflies, and other insects.
+  - src: pza
+    basis: derived
+    quote: Cotyledon velutina uses its brightly coloured, nectar-rich flowers to attract ants, bees, butterflies
+      and other insects, and sunbirds, which pollinate them.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  - src: botha2009
+    basis: derived
+    quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
+      illness.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This showy plant is the largest of the cotyledons, and it is low-maintenance, water-wise, resistant
+      to drought and frost, and grows well in rocky and shallow s…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/760/Plant/Cotyledon-velutina'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

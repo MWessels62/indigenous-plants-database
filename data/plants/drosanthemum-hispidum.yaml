@@ -1,0 +1,224 @@
+id: P0363
+botanical_name: Drosanthemum hispidum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/492/Plant/Drosanthemum-hispidum
+- https://pza.sanbi.org/drosanthemum-hispidum
+- https://redlist.sanbi.org/species.php?species=170-53
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, Northern Cape, Western Cape (Gauteng not included);
+  PlantZAfrica zones: Zone 2, Zone 3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- 'Other types per sources: Shrub.'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It is a drought-tolerant plant with low water requirements and plants are best
+  watered on…”.'
+- 'Height: sources differ (RH 0.35–0.5 m; PZA ?–0.6 m); widest range used.'
+- 'Shape derived: “It is a spreading succulent that is a carpet of magnificent, glistening, cerise-pink
+  flow…”.'
+- 'Birds ''Insects'' derived: “Flowers attract bees and other pollinators such as beetles and small insects.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Drosanthemum hispidum
+  synonyms: ''
+  family: Aizoaceae
+  common_en: hairy dew flower
+  common_af: skaapvygie; fynt'nouroebos
+  common_other: Unknown
+  plant_type: Groundcover, Succulent
+  leaf_habit: Evergreen
+  provinces: Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Succulent Karoo
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.35
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Purple
+  flowering_months: Jan, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Drosanthemum hispidum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Aizoaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: hairy dew flower (Eng.), skaapvygie, fynt''nouroebos (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Skaapvygie; Hairy Dew Flower'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It primarily grows in the Succulent Karoo, a hot, dry, semi-desert biome, on rocky slopes.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Drosanthemum hispidum should be protected in areas where severe frost occurs, but light frost
+      can be tolerated.
+  - src: pza
+    basis: mapped
+    quote: It tolerates light frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is a drought-tolerant plant with low water requirements and plants are best watered only
+      when the soil is completely dry.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 35 to 50 cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Drosanthemum hispidum is an evergreen, erect, low-growing shrublet with a moderate growth rate,
+      it can reach a height of up to 600 mm and can spread to cover a…
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: It is a spreading succulent that is a carpet of magnificent, glistening, cerise-pink flowers
+      in spring and summer.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Drosanthemum hispidum is an evergreen, erect, low-growing shrublet with a moderate growth rate,
+      it can reach a height of up to 600 mm and can spread to cover a…
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Flowers attract bees and other pollinators such as beetles and small insects.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/492/Plant/Drosanthemum-hispidum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

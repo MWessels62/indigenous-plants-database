@@ -1,0 +1,213 @@
+id: P0321
+botanical_name: Combretum hereroense
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/652/Plant/Combretum-hereroense
+- https://pza.sanbi.org/combretum-hereroense
+notes:
+- 'Highveld suitability (PZA): “The russet bushwillow is common in the Highveld and Lowveld, and grows
+  on flat slopes, in rocky woodlands and sometimes on stream banks, often in groups, and i…”.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 3.0–5.0 m; PZA 5.0–12.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Fast; PZA → Slow); slower value Slow used.'
+- 'Birds ''Insects'' derived: “Flowers attract many insects, including butterflies and wasps.”.'
+- 'Toxicity mentioned (not dog-specific): “The gum produced in the stem is eaten by lesser bushbaby and
+  even though the winged fruits can be poisonous, …”.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Combretum hereroense
+  synonyms: ''
+  family: Combretaceae
+  common_en: russet bushwillow; mouse-eared combretum
+  common_af: kierieklapper
+  common_other: umhlalavane (Zulu); mokabi (Northern Sotho); mokabi (Tswana); mugavhi (Venda)
+  plant_type: Tree, Shrub
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 12.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Cream, Yellow
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Combretum hereroense
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Combretaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: russet bushwillow, mouse-eared combretum (Eng.); kierieklapper (Afr.); mokabi
+      (Northern Sotho); mugavhi (Venda); umhlalavane (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Russet Bushwillow; Kierieklapper; mokabi; mugavhi; umhlalavane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In southern Africa, Combretum hereroense occurs naturally in the bushveld of Namibia, Botswana,
+      Zimbabwe, Swaziland, Mozambique and South Africa, where it occu…
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It grows well in most gardens, in sun or semi-shade, and is drought-resistant and frost hardy.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 5m'
+  - &id006
+    src: pza
+    basis: stated
+    quote: Combretum hereroense is a semi-deciduous shrub or small tree that grows 5–12 m tall.
+  height_max:
+  - *id005
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Combretum hereroense is a slow-growing plant; it can reach 4 m in 12 years.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Combretum hereroense is a valuable species that has interesting horticultural characters all
+      year round; the leaves and seed pods turn coppery, and a touch of …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Flowers attract many insects, including butterflies and wasps.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/652/Plant/Combretum-hereroense'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: The russet bushwillow is common in the Highveld and Lowveld, and grows on flat slopes, in rocky
+      woodlands and sometimes on stream banks, often in groups, and i…

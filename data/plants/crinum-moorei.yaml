@@ -1,0 +1,207 @@
+id: P0336
+botanical_name: Crinum moorei
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/681/Plant/Crinum-moorei
+- https://pza.sanbi.org/crinum-moorei
+- https://redlist.sanbi.org/species.php?species=2087-21
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Water needs derived: “Plant in compost-rich soil in shade or semi-shade and water well in summer.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Phenanthridine
+  alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil, daffodil; Tulipa
+  – tulip; Amaryllis – amaryllis, crinum; Hyac…”. Severity: “in severe cases ataxia, collapse, hypothermia,
+  hypotension, bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and
+  the affected…”.'
+- Red List assessment date 2022/07/21.
+- 'Flowering: PZA text says Sep–Oct; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+derived_fields:
+- pet_toxicity
+- water
+values:
+  botanical_name: Crinum moorei
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: Natal lily; Moore's crinum; Ngomi lily; Inanda lily
+  common_af: boslelie; Natallelie; Ngomilelie; rivierlelie
+  common_other: umnduze (Zulu)
+  plant_type: Bulb
+  leaf_habit: Semi-deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Pond edge
+  flower_colour: White, Pink
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crinum moorei
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Natal lily, Moore''s crinum, Ngomi lily, Inanda lily (Eng.); boslelie, Natallelie,
+      Ngomilelie, rivierlelie (Afr.); umnduze (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Boslelie; Moore’s Crinum; umnduze'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Coastal Forest, Southern Coastal Forest, Scarp Forest, Southern Mistbelt
+      Forest, Northern Afrotemperate Forest, Subtropical Dune Thicket, Hamburg Dune Thicket'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in compost-rich soil in shade or semi-shade and water well in summer.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 1m'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Phenanthridine alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil,
+      daffodil; Tulipa – tulip; Amaryllis – amaryllis, crinum; Hyacinthus – hyacinth) that can cause mild
+      to severe gastrointestinal signs depending on the amount ingested
+  - src: botha2009
+    basis: derived
+    quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
+      hyperglycaemia and dehydration may be present, and the affected animal may not recover
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/681/Plant/Crinum-moorei'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

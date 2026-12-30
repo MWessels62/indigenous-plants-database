@@ -1,0 +1,257 @@
+id: P0357
+botanical_name: Diospyros austro-africana
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/715/Plant/Diospyros-austro-africana
+- https://pza.sanbi.org/diospyros-austro-africana
+- https://redlist.sanbi.org/genus.php?genus=3697
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Generally this is a water-wise plant that can tolerate cold temperatures and
+  severe frost.”.'
+- 'Height: sources differ (RH 6.0–10.0 m; PZA 2.0–10.0 m); widest range used.'
+- 'Shape derived: “Diospyros austro-africana is a multistemmed shrub or small tree, somewhat rounded,
+  2 to 1…”.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
+- 'Birds ''Insects'' derived: “The flowers attract insects and they are eaten by Southern Boubou, flycatchers,
+  white-eye…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (4 taxa).'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Diospyros austro-africana
+  synonyms: ''
+  family: Ebenaceae
+  common_en: fire-sticks; star-apple
+  common_af: kritikom; jakkalsbos; vuurmaakbossie; kraaibessie
+  common_other: liperekisi-tsa-makhoaba (Sotho); senokonoko (Sotho); umbhongisa (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen, Feature, Container, Rockery
+  flower_colour: White, Cream, Orange, Red, Pink
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Natal Copper butterfly
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diospyros austro-africana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Ebenaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: fire-sticks, star-apple (Eng.); kritikom, jakkalsbos, vuurmaakbossie, kraaibessie
+      (Afr.); liperekisi-tsa-makhoaba, senokonoko (South Sotho), umbh…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Star-apple; Jakkalsbos'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Gauteng, North West, Free State, Mpumalanga, Cape Peninsula, Northern Cape,
+      Eastern Cape Natural Habitat: Rocky hillsides and on Mountain stream …'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North West,
+      Northern Cape, Western Cape'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Generally this is a water-wise plant that can tolerate cold temperatures and severe frost.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 6 to 10m'
+  - &id006
+    src: pza
+    basis: stated
+    quote: Diospyros austro-africana is a multistemmed shrub or small tree, somewhat rounded, 2 to 10
+      m high.
+  height_max:
+  - *id005
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Diospyros austro-africana is a multistemmed shrub or small tree, somewhat rounded, 2 to 10
+      m high.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Diospyros austro-africana is slow growing, a good rockery plant and can be used in a mixed
+      border or as a screening shrub.
+  hedge:
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: Diospyros austro-africana is slow growing, a good rockery plant and can be used in a mixed
+      border or as a screening shrub.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id008
+    src: pza
+    basis: stated
+    quote: The larvae of the Natal Copper butterfly feed off this plant.
+  butterfly_species:
+  - *id008
+  birds:
+  - src: pza
+    basis: derived
+    quote: The flowers attract insects and they are eaten by Southern Boubou, flycatchers, white-eyes,
+      robins and thrushes.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/715/Plant/Diospyros-austro-africana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Diospyros austro-africana De Winter var. austro-africana: Least Concern; Diospyros
+      austro-africana De Winter var. microphylla (Burch.) De Winter: Least Concern; Diospyros austro-africana
+      De Winter var. rubriflora (De Winter) De Winter: Least Concern; Diospyros austro-africana De Winter
+      var. rugosa (E.Mey. ex A.DC.) De Winter: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

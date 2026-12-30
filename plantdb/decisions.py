@@ -649,6 +649,19 @@ DECISIONS: list[Decision] = [
              "Three earlier rows gain December as a flowering month.",
              "Flowering months; Water needs; Shape; Frost tolerance",
              "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+    Decision("W28", "Field rules",
+             "Reading rules added from batch 8 on: denials ('never in "
+             "grassland', 'bees do not visit') are not read as facts; "
+             "sentences about a subspecies, a look-alike or watering in the "
+             "first weeks after planting are skipped; impossible nursery sizes "
+             "are treated as typing errors; a crown named anywhere on the "
+             "PlantZAfrica page counts for Shape; hyphen and spelling variants "
+             "of a plant's own name are not listed as synonyms.",
+             "Found by reading every new value against its source sentence.",
+             "Shape filled for 2 earlier rows; 1 spelling variant removed "
+             "from Synonyms.",
+             "Biomes; Water needs; Height; Shape; Pollinators; Synonyms",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

@@ -1,7 +1,7 @@
 id: P0061
 botanical_name: Salvia africana-lutea
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/772/Plant/Salvia-africana-lutea
 - https://pza.sanbi.org/salvia-africana-lutea
@@ -25,7 +25,7 @@ derived_fields:
 - shape
 values:
   botanical_name: Salvia africana-lutea
-  synonyms: Salvia africana lutea; Salvia aurea
+  synonyms: Salvia aurea
   family: Lamiaceae
   common_en: golden sage; beach sage; dune sage; sand sage; Wild Sage
   common_af: bruinsalie; sandsalie; strandsalie; geelblomsalie
@@ -69,9 +69,6 @@ evidence:
     basis: stated
     quote: Salvia africana-lutea
   synonyms:
-  - src: batch
-    basis: stated
-    quote: Salvia africana lutea
   - src: batch
     basis: stated
     quote: Salvia aurea
