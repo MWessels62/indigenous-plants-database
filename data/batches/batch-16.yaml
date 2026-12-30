@@ -1,0 +1,64 @@
+# Batch 16 (DRAFT, waiting for the owner's approval; nothing fetched yet).
+# First batch from outside the Random Harvest catalogue, which is used up (batches 6-15).
+# Chosen from general knowledge as plants that grow wild on or near the Highveld.
+# Names, native status and suitability are all checked at fetch time (S08, W23).
+batch: batch-16
+species:
+  # Trees
+  - {name: Protea caffra, synonyms: [], redlist: null}
+  - {name: Protea roupelliae, synonyms: [], redlist: null}
+  - {name: Faurea saligna, synonyms: [], redlist: null}
+  - {name: Ochna pulchra, synonyms: [], redlist: null}
+  - {name: Burkea africana, synonyms: [], redlist: null}
+  - {name: Combretum zeyheri, synonyms: [], redlist: null}
+  - {name: Combretum apiculatum, synonyms: [], redlist: null}
+  - {name: Cussonia transvaalensis, synonyms: [], redlist: null}
+  - {name: Ficus salicifolia, synonyms: [], redlist: null}
+  - {name: Euclea undulata, synonyms: [], redlist: null}
+  # Shrubs
+  - {name: Searsia magalismontana, synonyms: [Rhus magalismontana], redlist: null}
+  - {name: Myrsine africana, synonyms: [], redlist: null}
+  - {name: Protea welwitschii, synonyms: [], redlist: null}
+  - {name: Lopholaena coriifolia, synonyms: [], redlist: null}
+  - {name: Rotheca hirsuta, synonyms: [Clerodendrum triphyllum], redlist: null}
+  - {name: Leonotis ocymifolia, synonyms: [], redlist: null}
+  - {name: Athrixia elata, synonyms: [], redlist: null}
+  - {name: Polygala hottentotta, synonyms: [], redlist: null}
+  # Grasses
+  - {name: Cymbopogon caesius, synonyms: [], redlist: null}
+  - {name: Digitaria eriantha, synonyms: [], redlist: null}
+  - {name: Tristachya leucothrix, synonyms: [], redlist: null}
+  - {name: Loudetia simplex, synonyms: [], redlist: null}
+  - {name: Trachypogon spicatus, synonyms: [], redlist: null}
+  - {name: Diheteropogon amplectens, synonyms: [], redlist: null}
+  # Bulbs
+  - {name: Haemanthus humilis, synonyms: [], redlist: null}
+  - {name: Brunsvigia radulosa, synonyms: [], redlist: null}
+  - {name: Gladiolus permeabilis, synonyms: [], redlist: null}
+  - {name: Gladiolus elliotii, synonyms: [], redlist: null}
+  - {name: Gladiolus sericeovillosus, synonyms: [], redlist: null}
+  - {name: Hypoxis iridifolia, synonyms: [], redlist: null}
+  - {name: Ledebouria revoluta, synonyms: [], redlist: null}
+  - {name: Albuca setosa, synonyms: [], redlist: null}
+  - {name: Tulbaghia acutiloba, synonyms: [], redlist: null}
+  - {name: Moraea pallida, synonyms: [], redlist: null}
+  - {name: Cyrtanthus tuckii, synonyms: [], redlist: null}
+  - {name: Nerine krigei, synonyms: [], redlist: null}
+  # Perennials
+  - {name: Dimorphotheca jucunda, synonyms: [Osteospermum jucundum], redlist: null}
+  - {name: Gerbera viridifolia, synonyms: [], redlist: null}
+  - {name: Helichrysum nudifolium, synonyms: [], redlist: null}
+  - {name: Helichrysum rugulosum, synonyms: [], redlist: null}
+  - {name: Berkheya radula, synonyms: [], redlist: null}
+  - {name: Pentanisia prunelloides, synonyms: [], redlist: null}
+  - {name: Felicia muricata, synonyms: [], redlist: null}
+  - {name: Ipomoea ommanneyi, synonyms: [], redlist: null}
+  - {name: Nemesia fruticans, synonyms: [], redlist: null}
+  # Succulents
+  - {name: Khadia acutipetala, synonyms: [], redlist: null}
+  - {name: Frithia pulchra, synonyms: [], redlist: null}
+  - {name: Lithops lesliei, synonyms: [], redlist: null}
+  - {name: Kalanchoe paniculata, synonyms: [], redlist: null}
+  - {name: Crassula alba, synonyms: [], redlist: null}
+  - {name: Aloe zebrina, synonyms: [Aloe transvaalensis], redlist: null}
+  - {name: Delosperma herbeum, synonyms: [], redlist: null}
