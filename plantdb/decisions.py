@@ -720,7 +720,7 @@ DECISIONS: list[Decision] = [
              "synonym: Silene bellidioides is entered as Silene undulata.",
              "Frost; Thorns; Spread; Butterfly species; Botanical name; Family; "
              "Native provinces; Highveld native",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W33", "Field rules",
              "Rules added from batch 13 on: advice to 'protect the plants against "
              "frost', 'tender to half-hardy', 'may not be frost-hardy' and "
@@ -736,7 +736,7 @@ DECISIONS: list[Decision] = [
              "Erythrophysa transvaalensis change from Hardy to Tender; five rows "
              "gain a flower colour.",
              "Frost; Flower colour; Height; Growth rate; Thorns; Garden uses",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W34", "Field rules",
              "Rules added from batch 14 on: 'semi-hardy' and 'half-hardy' in "
              "PlantZAfrica's text mean Moderate frost tolerance, and 'not resistant "
@@ -749,7 +749,7 @@ DECISIONS: list[Decision] = [
              "Crassula spathulata and Ornithogalum conicum (Hardy to Moderate). The note "
              "for Vachellia sieberiana var. woodii now shows the second height source.",
              "Frost; Water needs; Invasive roots; Height; Spread; Butterfly species",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W35", "Field rules",
              "Rules added from batch 15 on: Tree SA's sentence that a fruit 'may be "
              "poisonous to man and dogs' counts as Toxic for pets; when a nursery "
@@ -767,7 +767,7 @@ DECISIONS: list[Decision] = [
              "australis (Ruspolia hypocrateriformis), Vepris trichocarpa (Teclea "
              "gerrardii).",
              "Pet toxicity; Plant type; Sun; Growth rate; Thorns; Butterfly host; Height; Spread",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W36", "Field rules",
              "The Red List page of a plant's only listed subspecies or variety (W32) "
              "is now used for batches 2-5 as well, so the rule covers the whole Sheet.",
