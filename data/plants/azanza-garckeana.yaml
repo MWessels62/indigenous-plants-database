@@ -1,0 +1,218 @@
+id: P0572
+botanical_name: Azanza garckeana
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/742/Plant/Azanza-garckeana
+- https://pza.sanbi.org/azanza-garckeana
+- https://redlist.sanbi.org/species.php?species=2575-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (PZA/RH).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 3.0–13.0 m; PZA 3.0–10.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Fast; PZA → Slow); slower value Slow used.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- drought
+- water
+values:
+  botanical_name: Azanza garckeana
+  synonyms: Thespesia garckeana
+  family: Malvaceae
+  common_en: azanza; quarters; Rhodesian tree-hibiscus; slime-apple; snot-apple; tree-hibiscus
+  common_af: slymappel; snotappel
+  common_other: caglacagla (Nnd); ixaguxagu (Nnd); ixakuxaku (Nnd); ixhakhukhaku (Nnd); uxaguxagu (Nnd);
+    uxakuxaku (Nnd); uxhakhuxhaku (Nnd); monatô (Northern Sotho); munego (Tng); morojwa (Tswana); morôbja
+    (Tswana); morôja (Tswana); morôjwa (Tswana); mutogwe (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 13.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Azanza garckeana
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Thespesia garckeana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: azanza, quarters, Rhodesian tree-hibiscus, slime-apple, snot-apple, tree-hibiscus
+      (Eng.); slymappel, snotappel (Afr.); caglacagla, ixaguxagu, ixa…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Azanza, quarters, Rhodesian tree-hibiscus, slime-apple, snot-apple, tree-hibiscus;
+      Slymappel, snotappel; morojwa, morôbja, morôja, morôjwa; mutogwe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Azanza garckeana can be found from Sudan in the north, to Mpumalanga in the south and is found
+      growing in open woodland and bushveld.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: pza
+    basis: mapped
+    quote: Azanza garckeana is drought resistant but does very well during the rainy season and can also
+      withstand mild frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: derived
+    quote: Azanza garckeana with its non-aggressive root system, large leaves and crinkled yellow flowers,
+      makes a beautiful shade tree which has the added bonus of being…
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: pza
+    basis: stated
+    quote: This tree grows on a wide variety of soils, but is more commonly found growing on clay soil.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 13m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Azanza garckeana is a small shrub or semi-deciduous tree, 3–10 m tall, with a roundish crown.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Azanza garckeana grows quickly in the first season and is slow growing thereafter, only growing
+      up to 600 mm per year in warmer areas and up to 400 mm in areas…
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Dec'
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Azanza garckeana with its non-aggressive root system, large leaves and crinkled yellow flowers,
+      makes a beautiful shade tree which has the added bonus of being…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/742/Plant/Azanza-garckeana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

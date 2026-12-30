@@ -1,0 +1,231 @@
+id: P0593
+botanical_name: Commiphora woodii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1697/Plant/Commiphora-woodii
+- https://pza.sanbi.org/commiphora-woodii
+- https://redlist.sanbi.org/species.php?species=1511-45
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (RH).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- 'Birds ''Insects'' derived: “The flowers attract many pollinating insects.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Commiphora woodii
+  synonyms: ''
+  family: Burseraceae
+  common_en: forest corkwood
+  common_af: boskanniedood
+  common_other: iminyela (Zulu); umdewehlathi (Zulu); umubu (Zulu); umunde wehlathi (Zulu); iminele (Xhosa);
+    wehlathi (Xhosa); umhlunguthi (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Unknown
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container, Rockery
+  flower_colour: Cream, Yellow, Green
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Commiphora woodii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BURSERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest corkwood (Eng.); boskanniedood (Afr.); iminele, wehlathi, umhlunguthi
+      (isiXhosa); iminyela, umdewehlathi, umubu, umunde wehlathi (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Corkwood; boskanniedood; iminele, wehlathi, umhlunguthi; iminyela,
+      umdewehlathi, umubu, umunde wehlathi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Commiphora woodii is found in the Forest, Thicket and Savanna Biomes, occurring on mountain
+      slopes or in kloofs, in forest, dense valley bushveld and in thornv…
+  - src: pza
+    basis: derived
+    quote: Commiphora woodii is found in the Forest, Thicket and Savanna Biomes, occurring on mountain
+      slopes or in kloofs, in forest, dense valley bushveld and in thornv…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 15m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Commiphora woodii is a dioecious, medium-sized to large, deciduous tree that can grow up to
+      15 m tall.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Commiphora woodii is a fast-growing species that can be propagated both sexually (by seed)
+      and asexually (vegetatively).
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: rh
+    basis: stated
+    quote: A striking specimen tree, particularly in a rock-garden feature, and makes a wonderful container
+      plant or bonsai.
+  - src: rh
+    basis: stated
+    quote: A striking specimen tree, particularly in a rock-garden feature, and makes a wonderful container
+      plant or bonsai.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Pollination of the flowers is done by small insects such as bees and some beetles that visit
+      the tree when it is in bloom.
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Fruit for birds: Many bird species relish the fruit.'
+  - src: rh
+    basis: derived
+    quote: The flowers attract many pollinating insects.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1697/Plant/Commiphora-woodii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

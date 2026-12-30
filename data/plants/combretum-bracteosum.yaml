@@ -1,0 +1,235 @@
+id: P0586
+botanical_name: Combretum bracteosum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/586/Plant/Combretum-bracteosum
+- https://pza.sanbi.org/combretum-bracteosum
+- https://redlist.sanbi.org/species.php?species=2039-7
+notes:
+- 'Highveld suitability (PZA): “Although its natural habitat is in a warm climate, Denzil Carr writes
+  that he grew the hiccup nut fairy successfully on the highveld but comments that it will …”.'
+- 'Other types per sources: Tree.'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–8.0 m; PZA 2.0–4.0 m); widest range used.'
+- 'Spread: sources differ (PZA 4.0–5.0 m; PZA ?–5.0 m); widest range used.'
+- 'Shape derived: “Combretum bracteosum is a fairly hardy, deciduous scrambler has unusual, dull olive-green…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Watt & Breyer-Brandwijk (1932), report that the plant does
+  contain a toxic substance, saponin.”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Combretum bracteosum
+  synonyms: ''
+  family: Combretaceae
+  common_en: hiccough-nut; hiccup nut; hiccough creeper
+  common_af: hikklimop
+  common_other: uQotha (Xhosa); uqotho (Xhosa)
+  plant_type: Climber, Shrub
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 8.0
+  spread_min: 4.0
+  spread_max: 5.0
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Container
+  flower_colour: Orange, Red
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Striped Policeman butterfly
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Combretum bracteosum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family COMBRETACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: hiccough-nut, hiccup nut, hiccough creeper (Eng.); hikklimop (Afr.); uQotha
+      (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Hiccupnut; Hikklimop; uqotho'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in sand close to the sea, favouring dune forest and riverine forest (and their margins).
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Climbs up to 8m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: It grows up to between 2 and 4 m high, although if it has support from other trees it can reach
+      up to 8 m.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: It spreads to between 4 and 5 m wide.
+  - &id007
+    src: pza
+    basis: stated
+    quote: The spectacular blaze of flowers make Combretum bracteosum a sought-after plant, especally
+      in medium to large gardens (remember it can reach 5 m in diameter!).
+  spread_max:
+  - *id006
+  - *id007
+  shape:
+  - src: rh
+    basis: derived
+    quote: Combretum bracteosum is a fairly hardy, deciduous scrambler has unusual, dull olive-green leaves,
+      and is a particularly attractive foliage plant.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id009
+    src: pza
+    basis: stated
+    quote: The hiccup nut is a host plant for the Striped Policeman butterfly, Coeliades forestan, which
+      has a very strikingly marked caterpillar, yellowish white with dark brown to black stripes and an
+      orange head.
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id009
+  - *id010
+  birds:
+  - src: pza
+    basis: stated
+    quote: For gardeners wishing to attract birds, this thick, tangled scrambling plant creates good nesting
+      sites.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Some of the stems are armed with curved spines.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/586/Plant/Combretum-bracteosum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: Although its natural habitat is in a warm climate, Denzil Carr writes that he grew the hiccup
+      nut fairy successfully on the highveld but comments that it will …

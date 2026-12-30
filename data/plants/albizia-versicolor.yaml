@@ -1,0 +1,218 @@
+id: P0570
+botanical_name: Albizia versicolor
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/12/Plant/Albizia-versicolor
+- https://pza.sanbi.org/albizia-versicolor
+- https://redlist.sanbi.org/species.php?species=278-30
+- https://treesa.org/albizia-versicolor/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 7.0–20.0 m; PZA 8.0–20.0 m); widest range used.'
+- 'Shape derived: “The crown is rounded to spreading, and may be twice as wide as the tree is tall.”.'
+- 'Birds ''Insects'' derived: “Nectar attracts the bees and other insects, which pollinate the flowers.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Seeds and pods are poisonous to livestock and the young pods
+  are the most toxic.”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Albizia versicolor
+  synonyms: ''
+  family: Fabaceae
+  common_en: poison-pod albizia; large-leaved albizia; large-leaved false-thorn
+  common_af: grootblaarvalsdoring; sandkiaat
+  common_other: umphiso (Zulu); umbhangazi (Zulu); umvangazi (Zulu); umnonjwana (Ndebele); mohlabafota
+    (Northern Sotho); mohlalabata (Northern Sotho); sivangatsane (Siswati); umvangatana (Siswati); mbheswi
+    (Tsonga); mmola (Tswana); mokgobongo (Tswana); muvhamba-ngoma (Venda); mutamba-pfunda (Venda); Muţamba-pfunda
+    (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 7.0
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Cream
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Albizia versicolor
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: poison-pod albizia, large-leaved albizia, large-leaved false-thorn, (Eng.);
+      umphiso, umbhangazi, umvangazi (isiZulu); grootblaarvalsdoring, sandk…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Poison Pod Albizia; Grootblaarvalsdoring; Muţamba-pfunda; Mmola; Umvangazi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The tree is common in the lowveld, it grows in mixed woodland, deciduous woodland, bushveld
+      and wooded grassland up to 1 700 m altitude, in sand and on stony h…
+  - src: pza
+    basis: derived
+    quote: The tree is common in the lowveld, it grows in mixed woodland, deciduous woodland, bushveld
+      and wooded grassland up to 1 700 m altitude, in sand and on stony h…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 7 to 20m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Albizia versicolor is a medium to large, deciduous tree, 8–10 m tall and may reach up to 20
+      m high, but is smaller when growing in poor soil.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: The crown is rounded to spreading, and may be twice as wide as the tree is tall.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Nectar attracts the bees and other insects, which pollinate the flowers.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This impressive spineless Tree has a rough barked cylindrical trunk & is up 20m high.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/12/Plant/Albizia-versicolor'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

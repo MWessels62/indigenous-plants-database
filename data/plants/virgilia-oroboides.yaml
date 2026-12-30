@@ -1,0 +1,177 @@
+id: P0606
+botanical_name: Virgilia oroboides
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/732/Plant/Virgilia-oroboides
+- https://redlist.sanbi.org/genus.php?genus=401
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Birds ''Insects'' derived: “They are rich in nectar and attract many pollinating insects and birds.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Virgilia oroboides
+  synonyms: ''
+  family: Fabaceae
+  common_en: Blossom Tree
+  common_af: Keurboom
+  common_other: Unknown
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Unknown
+  biomes: Unknown
+  highveld_native: Unknown
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Lucerne Blue butterfly
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Virgilia oroboides
+  family:
+  - src: rh
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Blossom Tree; Keurboom'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: up to 10m'
+  height_max:
+  - *id002
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id003
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id003
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They are rich in nectar and attract many pollinating insects and birds.
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: It is the host plant for the Lucerne Blue butterfly – Lampides boeticus.
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  birds:
+  - src: rh
+    basis: stated
+    quote: They are rich in nectar and attract many pollinating insects and birds.
+  - src: rh
+    basis: derived
+    quote: They are rich in nectar and attract many pollinating insects and birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/732/Plant/Virgilia-oroboides'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Virgilia oroboides (P.J.Bergius) T.M.Salter subsp. ferruginea B.-E.van Wyk:
+      Least Concern; Virgilia oroboides (P.J.Bergius) T.M.Salter subsp. oroboides: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

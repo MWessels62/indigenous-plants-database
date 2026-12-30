@@ -1,0 +1,172 @@
+id: P0569
+botanical_name: Albizia adianthifolia
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/649/Plant/Albizia-adianthifolia
+- https://redlist.sanbi.org/species.php?species=278-1
+- https://treesa.org/albizia-adianthifolia/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); no PlantZAfrica
+  page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Albizia adianthifolia is a magnificent, semi-hardy, large, deciduous, wide-spreading,
+  dis…”.'
+- 'Conservation: Red List status is for Albizia adianthifolia (Schumach.) W.Wight var. adianthifolia.
+  Red List assessment date 2007/03/22.'
+derived_fields:
+- shape
+values:
+  botanical_name: Albizia adianthifolia
+  synonyms: ''
+  family: Fabaceae
+  common_en: Flatcrown
+  common_af: Platkroon
+  common_other: usolo (Zulu); muelela (Venda); umhlandlothi (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 25.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Green
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Albizia adianthifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Flatcrown; Platkroon; muelela; usolo; umhlandlothi'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 10 to 25m'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Albizia adianthifolia is a magnificent, semi-hardy, large, deciduous, wide-spreading, distinctively
+      flat topped tree.The rough, grey-brown bark splits into squ…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: This lovely tree bears masses of sweetly-scented, greenish-white flowers with long stamens
+      giving them a ‘half round puffball’ look from August to December.The…
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  birds:
+  - src: rh
+    basis: stated
+    quote: This lovely tree bears masses of sweetly-scented, greenish-white flowers with long stamens
+      giving them a ‘half round puffball’ look from August to December.The…
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This spineless Tree with a wide spreading crown is 25m+ high.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/649/Plant/Albizia-adianthifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

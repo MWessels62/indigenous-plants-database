@@ -1,0 +1,223 @@
+id: P0571
+botanical_name: Allophylus natalensis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/871/Plant/Allophylus-natalensis
+- https://pza.sanbi.org/allophylus-natalensis
+- https://redlist.sanbi.org/species.php?species=3846-10
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate; PZA → Moderate); conservative value Moderate used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 2.0–5.0 m; PZA ?–5.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Massed clusters of small whitish green, sweetly scented flowers are borne
+  from March to J…”.'
+- Red List assessment date 2018/11/09.
+derived_fields:
+- birds
+values:
+  botanical_name: Allophylus natalensis
+  synonyms: ''
+  family: Sapindaceae
+  common_en: dune false-currant; Dune False Crowberry
+  common_af: duinevalstaaibos
+  common_other: isihlohlela (Zulu); umgqalagquzu (Xhosa); uzingathi (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature
+  flower_colour: White, Cream, Green
+  flowering_months: Mar, Apr, May, Jun, Jul
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Pearl Charaxes (Charaxes varanes)
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Allophylus natalensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SAPINDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dune false-currant (Eng.); duinevalstaaibos (Afr.); umgqalagquzu, uzingathi
+      (Xhosa); isihlohlela (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Dune False Crowberry; Duinevalstaaibos; isihlohlela; umgqalagquzu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Forest, Indian Ocean Coastal Belt'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: This genus is adaptable to a wide range of habitats and tolerates slight frost.
+  - src: pza
+    basis: mapped
+    quote: This tree will survive short periods of winter drought and slight frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 2 to 5 m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Allophylus natalensis may be grown as a shrub due to its multi-stemmed growth habit, or a small
+      tree that will reach a height of 5 m.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Mar, Apr, May, Jun, Jul'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id007
+    src: pza
+    basis: stated
+    quote: The species of Allophylus in southern Africa, makes a good food source for the larvae of the
+      butterfly, known as the Pearl Emperor, Karkloof Emperor or Pearl Charaxes ( Charaxes varanes ).
+  butterfly_species:
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: The dispersal of seed is facilitated by birds eating the berries.
+  - src: rh
+    basis: derived
+    quote: Massed clusters of small whitish green, sweetly scented flowers are borne from March to July
+      and attract butterflies and other insects.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/871/Plant/Allophylus-natalensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

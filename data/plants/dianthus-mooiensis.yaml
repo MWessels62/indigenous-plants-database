@@ -35,7 +35,7 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Unknown
-  flower_colour: Unknown
+  flower_colour: White, Pink
   flowering_months: Unknown
   flowering_count: Unknown
   pollinators: Unknown
@@ -79,6 +79,10 @@ evidence:
     quote: Size up to 30cm
   height_max:
   - *id003
+  flower_colour:
+  - src: rh
+    basis: stated
+    quote: white to deep pink flowers
   nursery:
   - src: rh
     basis: stated

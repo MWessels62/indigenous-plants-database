@@ -47,7 +47,7 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Container, Rockery
-  flower_colour: Unknown
+  flower_colour: Yellow
   flowering_months: Unknown
   flowering_count: Unknown
   pollinators: Y
@@ -102,6 +102,10 @@ evidence:
     basis: stated
     quote: A most worthwhile container plant for hot, West facing balconies and patios, or plant in a
       rock garden where it prefers very well drained soil and infrequent w…
+  flower_colour:
+  - src: rh
+    basis: stated
+    quote: yellow flowers
   pollinators:
   - src: rh
     basis: stated

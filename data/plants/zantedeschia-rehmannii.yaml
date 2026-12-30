@@ -1,0 +1,170 @@
+id: P0614
+botanical_name: Zantedeschia rehmannii
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/705/Plant/Zantedeschia-rehmannii
+- https://redlist.sanbi.org/species.php?species=3626-13
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- Biomes derived from habitat wording.
+- Water needs derived from RH 'Water Plants' category.
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Zantedeschia
+  aethiopica Arum lily, varkoor”. Severity: “Swelling and oedema of the oral mucous membranes are often
+  evident and in a severe fatal case extensive mucosal necrosis with acute respiratory distress was re…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: RH text says Oct–Mar; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- pet_toxicity
+- water
+values:
+  botanical_name: Zantedeschia rehmannii
+  synonyms: ''
+  family: Araceae
+  common_en: Pink Arum Lily; Pink Calla Lily
+  common_af: Pienk Varkblom
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, Free State, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: High
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: Pink
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Zantedeschia rehmannii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ARACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Pink Arum Lily, Pink Calla Lily; Pienk Varkblom'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Among rocks on grassy slopes, forest margins
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: up to 50cm'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Nov, Dec'
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Zantedeschia aethiopica Arum lily, varkoor
+  - src: botha2009
+    basis: derived
+    quote: Swelling and oedema of the oral mucous membranes are often evident and in a severe fatal case
+      extensive mucosal necrosis with acute respiratory distress was reported
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/705/Plant/Zantedeschia-rehmannii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Mpumalanga'

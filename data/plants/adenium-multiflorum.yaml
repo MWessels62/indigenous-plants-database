@@ -1,0 +1,184 @@
+id: P0568
+botanical_name: Adenium multiflorum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1004/Plant/Adenium-multiflora
+- https://pza.sanbi.org/adenium-multiflorum
+- https://redlist.sanbi.org/species.php?species=997-3
+- https://treesa.org/adenium-multiflorum/
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Other types per sources: Tree.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2008/03/05.
+- 'Toxicity mentioned (not dog-specific): “Leaves and flowers are poisonous to goats and cattle, but the
+  plants are sometimes heavily browsed and are no…”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Adenium multiflorum
+  synonyms: Adenium multiflora
+  family: Apocynaceae
+  common_en: impala lily; Sabie star; kudu lily
+  common_af: impalalelie
+  common_other: Isigubengubu (Zulu)
+  plant_type: Shrub, Succulent
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: White, Pink
+  flowering_months: May, Jun, Jul, Aug, Sep
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Adenium multiflorum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Adenium multiflora
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APOCYNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: impala lily, Sabie star, kudu lily (Eng.); impalalelie (Afr.)'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Impala Lily (e), Impalalelie (a), Isigubengubu (z), Sabi Star (e)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Adenium multiflorum is a deciduous succulent shrub or small tree, 0.5-3 m tall, the shape resembling
+      a miniature baobab.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: These plants are usually found in sandy soil or in alluvium in rocky habitats, in dry woodland
+      or open grassland, on brackish flats.
+  highveld_native:
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: As container plants they may be kept in cooler places, but do not water them when they are
+      dormant and protect the plants against frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Adenium multiflorum is a deciduous succulent shrub or small tree, 0.5-3 m tall, the shape resembling
+      a miniature baobab.
+  height_max:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: They are ideal subjects for a dry rockery, giving a warm colourful display of bright flowers
+      in winter.
+  - src: pza
+    basis: stated
+    quote: As container plants they may be kept in cooler places, but do not water them when they are
+      dormant and protect the plants against frost.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs in winter to spring (from May to September).
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: ': summary This spineless Plant has a smooth, grey-green bark and thickset succulent stem with
+      watery toxic latex, rarely reaching 3,6m high.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1004/Plant/Adenium-multiflora'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

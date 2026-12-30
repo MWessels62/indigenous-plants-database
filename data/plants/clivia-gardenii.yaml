@@ -1,0 +1,216 @@
+id: P0581
+botanical_name: Clivia gardenii
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/338/Plant/Clivia-gardenii
+- https://pza.sanbi.org/clivia-gardenii
+- https://redlist.sanbi.org/species.php?species=2081-2
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Other types per sources: Perennial.'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA/RH).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “This makes it a wonderful waterwise garden plant.”.'
+- 'Shape derived: “It sends out side shoots to form quite large clumps.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Clivia miniata
+  (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine, miniatine, hippeastrine)
+  in the leaves, stems and bulbs”. Severity: “in severe cases ataxia, collapse, hypothermia, hypotension,
+  bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and the affected…”.'
+- Red List assessment date 2022/07/21.
+- 'Flowering: PZA text says Apr–Jun; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): “PLEASE NOTE that Clivia belong to the family Amaryllidaceae
+  of which many species are poisonous and it is adv…”.'
+derived_fields:
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Clivia gardenii
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: Major Garden's clivia; Natal drooping clivia
+  common_af: boslelie; Herfs-Boslelie
+  common_other: umayime (Zulu)
+  plant_type: Bulb, Groundcover
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal
+  biomes: Forest
+  highveld_native: N
+  sun: Shade
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Feature, Container, Rockery
+  flower_colour: Orange, Green
+  flowering_months: Jun, Jul, Aug, Sep
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Clivia gardenii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AMARYLLIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Major Garden''s clivia, Natal drooping clivia (English); boslelie (Afrikaans);
+      umayime (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Major Garden''s Clivia; Herfs-Boslelie; umayime'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Coastal Forest, Scarp Forest, Southern Mistbelt Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: This makes it a wonderful waterwise garden plant.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: The clumps reach up to 60 cm in height.
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: It sends out side shoots to form quite large clumps.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: Like all Clivia , C. gardenii grows in the shade of forests and is a clump-forming perennial
+      plant which, although slow growing, can attain a great age.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug, Sep'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Bright red fleshy berries follow the flowers and are eaten by birds.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Clivia miniata (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine,
+      miniatine, hippeastrine) in the leaves, stems and bulbs
+  - src: botha2009
+    basis: derived
+    quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
+      hyperglycaemia and dehydration may be present, and the affected animal may not recover
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/338/Plant/Clivia-gardenii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

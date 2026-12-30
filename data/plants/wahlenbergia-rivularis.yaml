@@ -1,0 +1,187 @@
+id: P0607
+botanical_name: Wahlenbergia rivularis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/779/Plant/Wahlenbergia-rivularis
+- https://redlist.sanbi.org/species.php?species=915-142
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga (Gauteng not included); no
+  PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Plant in full sun or semi-shade, water regularly and prune back in winter as
+  it can look …”.'
+- 'Birds ''Insects'' derived: “The flowers attract insects to the garden.”.'
+- 'Maintenance derived: “Plant in full sun or semi-shade, water regularly and prune back in winter as
+  it can look …”.'
+- Red List assessment date 2018/07/05.
+derived_fields:
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Wahlenbergia rivularis
+  synonyms: ''
+  family: Campanulaceae
+  common_en: Bell Flower; White African Bluebell
+  common_af: Unknown
+  common_other: ipipiyo (Xhosa)
+  plant_type: Groundcover
+  leaf_habit: Semi-deciduous
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Pond edge
+  flower_colour: White
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Wahlenbergia rivularis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CAMPANULACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bell Flower, White African Bluebell; ipipiyo'
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Drakensberg Foothill Moist Grassland, Amathole Mistbelt Grassland, Drakensberg-Amathole
+      Afromontane Fynbos, uKhahlamba Basalt Grassland, Lesotho Highland Basalt Grassland, Karoo Escarpment
+      Grassland, Barberton Montane Grassland, Steenkampsberg Montane Grassland, Amathole Montane Grassland,
+      Basotho Montane Shrubland, Midlands Mistbelt Grassland, Southern KwaZulu-Natal Moist Grassland,
+      East Griqualand Grassland, Mthatha Moist Grassland, Tsomo Grassland, Moist Coast Hinterland Grassland,
+      Northern KwaZulu-Natal Moist Grassland, Mooi River Highland Grassland, Long Tom Pass Montane Grassland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant in full sun or semi-shade, water regularly and prune back in winter as it can look a
+      bit untidy.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 30 to 40cm'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: rh
+    basis: stated
+    quote: This beautiful plant looks great planted in amongst grasses in a grassland garden, planted
+      as a border, along the edge of a pond and also makes a lovely additi…
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The flowers attract insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract insects to the garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Plant in full sun or semi-shade, water regularly and prune back in winter as it can look a
+      bit untidy.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/779/Plant/Wahlenbergia-rivularis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

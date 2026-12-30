@@ -1,0 +1,186 @@
+id: P0567
+botanical_name: Adenia digitata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1003/Plant/Adenia-digitata
+- https://redlist.sanbi.org/species.php?species=2712-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- 'Frost: RH contradicts itself (RH → Tender; RH → Moderate), so no other source decides; its most conservative
+  value is used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “It scrambles up vegetation or a trellis with the aid of tendrils.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “PLEASE NOTE THAT ALL PARTS OF THIS PLANT ARE HIGHLY POISONOUS.”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Adenia digitata
+  synonyms: ''
+  family: Passifloraceae
+  common_en: Wild Granadilla
+  common_af: Bobejaangif
+  common_other: Isifulwane (Zulu); Umaphatha (Zulu); Umbulelo (Zulu); Utshwala Benyoni (Zulu); Golobaje
+    (Ndebele); Bovokgotlhlohlo (Sotho); Mojaja (Tswana)
+  plant_type: Climber
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Cream, Yellow
+  flowering_months: Oct, Nov
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Common
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Adenia digitata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PASSIFLORACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Granadilla; Bobejaangif'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Bobbejaangif (a), Bovokgotlhlohlo (ss), Golobaje (nd), Isifulwane (z), Mojaja
+      (tw), Umaphatha (z), Umbulelo (z), Utshwala Benyoni (z), Wild Granad…
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Savannah,bushland, dry rocky or grassy localities, on termite mounds and along forest fringes,
+      on stony, sandy, or clayish soils at elevations
+  - src: rh
+    basis: derived
+    quote: Savannah,bushland, dry rocky or grassy localities, on termite mounds and along forest fringes,
+      on stony, sandy, or clayish soils at elevations
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Delicate'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 3m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: It scrambles up vegetation or a trellis with the aid of tendrils.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1003/Plant/Adenia-digitata'
+  - src: rh
+    basis: stated
+    quote: 'Landscaping: Although highly toxic, this plant is widely grown around the world as an interesting
+      ornamental, with its swollen tuber and attractive but poisono…'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

@@ -40,7 +40,7 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Groundcover, Container, Pond edge
-  flower_colour: Unknown
+  flower_colour: Green
   flowering_months: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec
   flowering_count: 9
   pollinators: Unknown
@@ -130,6 +130,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: stated
+    quote: green flowers
   flowering_months:
   - src: rh
     basis: stated

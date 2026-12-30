@@ -1,0 +1,208 @@
+id: P0597
+botanical_name: Croton sylvaticus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/777/Plant/Croton-sylvaticus
+- https://pza.sanbi.org/croton-sylvaticus
+- https://redlist.sanbi.org/species.php?species=583-13
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: RH contradicts itself (RH → Moderate; RH → Tender), so no other source decides; its most conservative
+  value is used.'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Height: sources differ (RH 7.0–13.0 m; PZA ?–21.0 m); widest range used.'
+- Red List assessment date 2008/01/15.
+- 'Toxicity mentioned (not dog-specific): “Croton sylvaticus fruits are poisonous, but are eaten by birds
+  such as Forest Weavers, Cinnamon Doves, Green …”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Croton sylvaticus
+  synonyms: ''
+  family: Euphorbiaceae
+  common_en: forest fever-berry; woodland croton
+  common_af: boskoorsbessie
+  common_other: umHloshazane (Zulu); uGebeleweni (Zulu); umZilanyoni (Zulu); inDumbahlozi (Zulu); umhloshazana
+    (Zulu); moema (Northern Sotho); moema-tswetsi (Northern Sotho); mula-thoho (Venda); muima-vanda (Venda);
+    mula-thobo (Venda); umFeze (Xhosa); uMagwaqane (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Shade
+  frost: Tender
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 7.0
+  height_max: 21.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Cream, Green
+  flowering_months: Jan, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Koppie and Green-veined Charaxes butterfly
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Croton sylvaticus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family EUPHORBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest fever-berry, woodland croton (Eng.); boskoorsbessie (Afr.), umFeze, uMagwaqane
+      (Xhosa); umHloshazane, uGebeleweni, umZilanyoni, inDumbahlo…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest feverberry; Boskoorsbessie; mula-thobo; umfeze; umhloshazana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Croton sylvaticus grows in coastal and inland forests, in scrub, often along streams from Port
+      St.
+  highveld_native:
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 7 to 13m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Croton sylvaticus is a beautiful, spreading, leafy tree, up to 21 m, high sometimes less, usually
+      with a tall, straight trunk up to 1 m in diameter.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is an attractive, fast-growing decorative shade tree for warmer gardens.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: 'Butterfly host plant: Larvae of the Koppie and Green-veined Charaxes butterfly, as well as
+      the White Ringed Atlas moth feed on the leaves of the Forest Fever Berry.'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: Croton sylvaticus fruits are poisonous, but are eaten by birds such as Forest Weavers, Cinnamon
+      Doves, Green Pigeons and Hornbills.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/777/Plant/Croton-sylvaticus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

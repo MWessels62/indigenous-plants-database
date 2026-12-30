@@ -1,7 +1,7 @@
 id: P0308
 botanical_name: Chionanthus foveolatus
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/27/Plant/Chionanthus-foveolatus
 - https://redlist.sanbi.org/genus.php?genus=1949
@@ -43,7 +43,7 @@ values:
   hedge: Unknown
   hedge_type: Unknown
   garden_uses: Feature
-  flower_colour: Unknown
+  flower_colour: White, Pink
   flowering_months: Jan, Sep, Oct, Nov, Dec
   flowering_count: 5
   pollinators: Unknown
@@ -129,6 +129,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: stated
+    quote: white to pale pink flowers
   flowering_months:
   - src: rh
     basis: stated

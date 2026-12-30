@@ -1,8 +1,9 @@
-# Batch 13: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 13: 50 species. Approved by the owner; fetched 2026-12-29, added 2026-12-30.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
 # time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+# Barleria prionitis delagoense is entered under its Red List name, Barleria delagoensis.
 batch: batch-13
 species:
   - {name: Vepris lanceolata, synonyms: [], redlist: null}
@@ -25,7 +26,7 @@ species:
   - {name: Allophylus natalensis, synonyms: [], redlist: null}
   - {name: Azanza garckeana, synonyms: [Thespesia garckeana], redlist: null}
   - {name: Baphia racemosa, synonyms: [], redlist: null}
-  - {name: Barleria prionitis, synonyms: [Barleria prionitis delagoense], redlist: null}
+  - {name: Barleria delagoensis, synonyms: [Barleria prionitis delagoense], redlist: null}
   - {name: Boscia albitrunca, synonyms: [], redlist: null}
   - {name: Brachylaena discolor, synonyms: [], redlist: null}
   - {name: Buxus natalensis, synonyms: [], redlist: null}

@@ -1,0 +1,195 @@
+id: P0566
+botanical_name: Adansonia digitata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/647/Plant/Adansonia-digitata
+- https://pza.sanbi.org/adansonia-digitata
+- https://redlist.sanbi.org/species.php?species=215-1
+- https://treesa.org/adansonia-digitata/
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1, Zone
+  5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Frost: sources differ (RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 10.0–15.0 m; PZA ?–25.0 m); widest range used.'
+- Red List assessment date 2023/08/15.
+derived_fields: []
+values:
+  botanical_name: Adansonia digitata
+  synonyms: ''
+  family: Malvaceae
+  common_en: baobab; Cream of Tartar tree; monkey-bread tree; lemonade tree
+  common_af: kremetartboom
+  common_other: isimuku (Zulu); umShimulu (Zulu); isiMuhu (Zulu); ximuwu (Tsonga); mowana (Tswana); muvhuyu
+    (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 25.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Adansonia digitata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: baobab, Cream of Tartar tree, monkey-bread tree, lemonade tree (Eng.); kremetartboom(Afr.);
+      isimuku, umShimulu, isiMuhu (Zulu); ximuwu (Tsonga); …'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Baobab, Cream of Tartar tree, monkey-bread tree, lemonade tree; Kremetartboom;
+      mowana; muvhuyu; isimuku, umShimulu, isiMuhu; ximuwu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Mopane Basalt Shrubland, Musina Mopane Bushveld, Granite Lowveld, Soutpansberg
+      Mountain Bushveld, Limpopo Sweet Bushveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Baobabs cannot tolerate even mild frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 10 to 15m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Although baobab trees seldom exceed a height of 25 m.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: This tree is slow growing, mainly due to the low rainfall it receives.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Bats primarily pollinate the large white flowers with their ruffled petals at night, although
+      many different insects and other creatures such as birds will vis…
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This pachycaul & spineless Tree has smooth bark may reach 15+m high & 12+m wide.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/647/Plant/Adansonia-digitata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

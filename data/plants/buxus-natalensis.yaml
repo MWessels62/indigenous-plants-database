@@ -1,0 +1,225 @@
+id: P0577
+botanical_name: Buxus natalensis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1709/Plant/Buxus-natalensis
+- https://pza.sanbi.org/buxus-natalensis
+- https://redlist.sanbi.org/species.php?species=3773-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Hardy); conservative value Moderate used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–5.0 m; PZA 3.0–5.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “This beautiful plant’s glossy leaves and the bright flowers, attract small
+  insects and bi…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Buxus natalensis
+  synonyms: ''
+  family: Buxaceae
+  common_en: large-leaved box; Natal box; box-wattle; Large-leaf Box
+  common_af: grootblaarbuksboom; Natalsebuksboom; Natalbuksboom
+  common_other: igudlangulubi (Zulu); umgalagala (Zulu); umhlulambazo (Zulu); umhluhlumbazi (Zulu); umphicamaguma
+    (Zulu); igudlangulube (Zulu); umgalagala (Xhosa); isixesa (Xhosa); umngquzu (Xhosa); ukuxeka (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Formal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Yellow, Green
+  flowering_months: Aug, Sep
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Buxus natalensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BUXACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large-leaved box, Natal box, box-wattle (Eng.); grootblaarbuksboom, Natalsebuksboom
+      (Afr.); umgalagala, isixesa, umngquzu (isiXhosa); igudlangulu…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Large-leaf Box, Natal Box; Natalbuksboom, grootblaarbuksboom; isixesa,
+      ukuxeka, umgalagala; igudlangulube, umhlulambazo, umphicamaguma'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Buxus natalensis is native to the coastal region of the Eastern Cape and KwaZulu-Natal; it
+      usually occurs in colonies in coastal, evergreen forest and bush as …
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Cultivation of Buxus natalensis is best in a well-watered environment, with humid climatic
+      conditions and temperatures ranging from 11ºC to 28ºC, and it can to…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 5m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A shrub or small tree, 3-5 m tall.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is a slow-growing shrub or small tree and thus has good longevity.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  hedge_type:
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: This beautiful plant’s glossy leaves and the bright flowers, attract small insects and birds
+      to the garden.
+  birds:
+  - src: pza
+    basis: derived
+    quote: This beautiful plant’s glossy leaves and the bright flowers, attract small insects and birds
+      to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1709/Plant/Buxus-natalensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

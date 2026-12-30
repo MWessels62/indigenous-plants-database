@@ -1,0 +1,253 @@
+id: P0576
+botanical_name: Brachylaena discolor
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/21/Plant/Brachylaena-discolor
+- https://pza.sanbi.org/brachylaena-discolor
+- https://redlist.sanbi.org/species.php?species=2977-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Frost: RH contradicts itself (RH → Moderate; RH → Tender), so RH is set aside for this field.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–6.0 m; PZA 4.0–10.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Being nectar rich they attract bees, birds and other insects that come
+  to feed on the nec…”.'
+- 'Maintenance derived: “With regular pruning it can be kept to any size you want and makes a great windbreak
+  and …”.'
+- Red List assessment date 2018/11/07.
+derived_fields:
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Brachylaena discolor
+  synonyms: ''
+  family: Asteraceae
+  common_en: Coast silver oak; Coastal silver-oak
+  common_af: Kusvaalbos
+  common_other: Phahla (Zulu); iPhahla (Zulu); Mphahla (Northern Sotho); umPhahla (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: 10.0
+  height_min: 4.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: White, Cream
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Brachylaena discolor
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Coast silver oak (E), Kusvaalbos (Afr.), Phahla (isiZulu), Mphahla (N.Sotho),
+      umPhahla (isiXhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Coastal silver-oak; Kusvaalbos; Umphahla; iPhahla'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Forest, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is drought- and frost resistant and will grow well in shade or full sun.
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: In the garden this tree grows to a height of 4-10 m but can reach up to 27 m in a forest.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 6m
+  - &id005
+    src: pza
+    basis: stated
+    quote: In the garden this tree grows to a height of 4-10 m but can reach up to 27 m in a forest.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This fast growing evergreen has a silvery-blue appearance from a distance so that it stands
+      out amongst other vegetation.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: The coast silver oak tolerates pruning and coastal conditions and makes excellent hedge or
+      windbreak and is often used to stabilise dunes.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: stated
+    quote: It grows best in sandy to loamy soils and makes a good container plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Being nectar rich they attract bees, birds and other insects that come to feed on the nectar
+      or on the insects attracted by the nectar.
+  - src: pza
+    basis: derived
+    quote: Being nectar rich they attract bees, birds and other insects that come to feed on the nectar
+      or on the insects attracted by the nectar.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: In a garden situation, it reaches a height of 4-10 m and has a non-invasive root system, thus
+      making it ideal for coastal gardens, parks and schools.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: With regular pruning it can be kept to any size you want and makes a great windbreak and screen.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/21/Plant/Brachylaena-discolor'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

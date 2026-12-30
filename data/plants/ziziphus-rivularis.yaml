@@ -1,0 +1,230 @@
+id: P0615
+botanical_name: Ziziphus rivularis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/115/Plant/Ziziphus-rivularis
+- https://pza.sanbi.org/ziziphus-rivularis
+- https://redlist.sanbi.org/species.php?species=4058-6
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Maintenance derived: “It grows in full sun and is a low maintenance plant, requiring moderate watering.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Nov–Jan; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- drought
+- maintenance
+- water
+values:
+  botanical_name: Ziziphus rivularis
+  synonyms: ''
+  family: Rhamnaceae
+  common_en: false buffalo-thorn; river buffalo thorn; river jujube
+  common_af: rivierblinkblaar; vals-wag-’n-bietjie
+  common_other: mukhalu-vhufa (Venda); mulalantsa (Venda)
+  plant_type: Tree, Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: 4.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Yellow, Green
+  flowering_months: Nov
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Seed
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ziziphus rivularis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RHAMNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: false buffalo-thorn, river buffalo thorn, river jujube (Eng.); rivierblinkblaar,
+      vals-wag-’n-bietjie (Afr.); mukhalu-vhufa, mulalantsa (Tshivenda)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: False buffalo thorn, River Jujube; Mukhalu-vhufa, Mulalantsa; Vals-wag-''n-bietjie,
+      Rivierblinkblaar'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Ziziphus rivularis commonly occurs in bushveld, along stream banks and watercourses, often
+      among rocks.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: derived
+    quote: Ziziphus rivularis is drought-resistant and has attractive, glossy, olive-green foliage with
+      variable venation, as well as an attractive grey stem.
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Sow fresh seed in spring or autumn in any type of soil, as they grow in most types of soils.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 7m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ziziphus rivularis is a fast-growing, small tree or large shrub that grows up to 7 m tall,
+      with a spread of up to 4 m .
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Ziziphus rivularis is a fast-growing, small tree or large shrub that grows up to 7 m tall,
+      with a spread of up to 4 m .
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Ziziphus rivularis is a fast-growing, small tree or large shrub that grows up to 7 m tall,
+      with a spread of up to 4 m .
+  hedge:
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id007
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits of Ziziphus species are an important source of food for birds.
+  - src: pza
+    basis: stated
+    quote: This type of seed dispersal is called ornithochory, where birds eat and disperse seeds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It grows in full sun and is a low maintenance plant, requiring moderate watering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/115/Plant/Ziziphus-rivularis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,215 @@
+id: P0582
+botanical_name: Clivia nobilis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/341/Plant/Clivia-nobilis
+- https://pza.sanbi.org/clivia-nobilis
+- https://redlist.sanbi.org/species.php?species=2081-6
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “C. nobilis is a plant which requires very little water to survive.”.'
+- 'Shape derived: “Clivia nobilis is a hardy, evergreen, drought resistant, clump forming perennial with
+  dar…”.'
+- 'Growth rate: sources differ (RH → Fast; PZA → Slow); slower value Slow used.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Clivia miniata
+  (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine, miniatine, hippeastrine)
+  in the leaves, stems and bulbs”. Severity: “in severe cases ataxia, collapse, hypothermia, hypotension,
+  bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and the affected…”.'
+- Red List assessment date 2022/07/21.
+derived_fields:
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Clivia nobilis
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: Eastern Cape clivia; Eastern Cape bush lily
+  common_af: boslelie
+  common_other: umayime (Zulu); umayime (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Shade
+  frost: Tender
+  drought: Medium
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Orange, Red, Green
+  flowering_months: Apr, May, Jun, Jul, Aug
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Fruit
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Clivia nobilis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AMARYLLIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Eastern Cape clivia, Eastern Cape bush lily (Eng.); boslelie (Afr.); umayime
+      (isiXhosa & isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Eastern Cape Clivia; Boslelie'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Southern Coastal Forest, Scarp Forest, Southern Mistbelt Forest, Hamburg Dune
+      Thicket, Umtiza Forest Thicket, Nanaga Savanna Thicket, Kasouga Dune Thicket, Buffels Valley Thicket,
+      Albany Valley Thicket, Albany Mesic Thicket'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Deep'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Light shade is an ideal situation for this species, with good drainage in a frost-free area.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: C. nobilis is a plant which requires very little water to survive.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 60cm
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Clivia nobilis is a hardy, evergreen, drought resistant, clump forming perennial with dark,
+      strap-shaped leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Clivia nobilis is not very well known horticulturally, possibly as it is so slow-growing and
+      not as spectacular as C. miniata.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Red, Orange'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: However, the flowers produce copious amounts of nectar so bees and sunbirds could also be pollinators
+      of this fascinating plant.
+  birds:
+  - src: pza
+    basis: stated
+    quote: However, the flowers produce copious amounts of nectar so bees and sunbirds could also be pollinators
+      of this fascinating plant.
+  - src: rh
+    basis: stated
+    quote: Birds relish the berries.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Clivia miniata (clivia) (Fig. 6), contains phenanthridine alkaloids (lycorine, clivonine, clivatine,
+      miniatine, hippeastrine) in the leaves, stems and bulbs
+  - src: botha2009
+    basis: derived
+    quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
+      hyperglycaemia and dehydration may be present, and the affected animal may not recover
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/341/Plant/Clivia-nobilis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -40,7 +40,7 @@ values:
   hedge: Good
   hedge_type: Formal, Informal
   garden_uses: Screen
-  flower_colour: Unknown
+  flower_colour: Yellow
   flowering_months: Jan, Feb, Mar
   flowering_count: 3
   pollinators: Y
@@ -138,6 +138,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: stated
+    quote: yellowish flowers
   flowering_months:
   - src: rh
     basis: stated

@@ -721,6 +721,23 @@ DECISIONS: list[Decision] = [
              "Frost; Thorns; Spread; Butterfly species; Botanical name; Family; "
              "Native provinces; Highveld native",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W33", "Field rules",
+             "Rules added from batch 13 on: advice to 'protect the plants against "
+             "frost', 'tender to half-hardy', 'may not be frost-hardy' and "
+             "'suitable for frost-free gardens' all mean Tender; one grower's "
+             "report of no frost damage is not used. When no source gives a flower "
+             "colour field, the colour is read from Random Harvest's description "
+             "('greenish-yellow flowers'). A maximum height given as 'but can reach "
+             "a height of 20 m' counts.",
+             "These wordings were missed or misread in batch 13. The most "
+             "conservative frost value is used where sources conflict, as asked in "
+             "the brief.",
+             "Eight earlier rows corrected: Cotyledon barbeyi, Elegia capensis and "
+             "Erythrophysa transvaalensis change from Hardy to Tender; five rows "
+             "gain a flower colour.",
+             "Frost; Flower colour; Height; Growth rate; Thorns; Garden uses",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

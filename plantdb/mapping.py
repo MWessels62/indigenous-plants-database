@@ -291,7 +291,7 @@ class Builder:
             return
         sents = [x.strip() for x in re.split(r"(?<=[.;])\s+", summ) if x.strip()]
         yes = [x for x in sents if re.search(r"\bspines?\b|\bthorns?\b|spinescent|\bprickles?\b", x, re.I)
-               and not re.search(r"\black(?:s|ing)? (?:spines|thorns)|\bno (?:spines|thorns)\b|without (?:spines|thorns)|"
+               and not re.search(r"\bnon-spinescent\b|\black(?:s|ing)? (?:spines|thorns)|\bno (?:spines|thorns)\b|without (?:spines|thorns)|"
                                  r"(?:spines|thorns)[^.]{0,20}\b(?:absent|lacking)\b", x, re.I)]
         no = [x for x in sents if re.search(r"\bunarmed\b|thornless|spineless|\black(?:s|ing)? (?:spines|thorns)\b|"
                                             r"(?:spines|thorns)[^.]{0,20}\b(?:absent|lacking)\b", x, re.I)
@@ -533,7 +533,9 @@ class Builder:
         if cn:
             ev.append(self.pza_ev("Common names: " + cn))
         for lang, names in (self.rh.get("common_names") or {}).items():
-            for n in re.split(r",|;|\s/\s|\s+or\s+", names):
+            # "Yellow or Golden Arum Lily": the colour shares the head noun, keep the phrase whole
+            whole = re.fullmatch(r"(?:" + "|".join(COLOURS) + r") or \w+(?: \w+)+", names.strip())
+            for n in [names] if whole else re.split(r",|;|\s/\s|\s+or\s+", names):
                 n = n.strip(" (") if n.count("(") > n.count(")") else n.strip()
                 if n:
                     by_lang.setdefault(self._lang(lang), []).append(n)
@@ -752,6 +754,16 @@ class Builder:
                 continue
             if re.fullmatch(r"\s*Protect from frost\.?\s*", s) or re.search(r"\bneeds? protection from frost\b(?![^.]{0,20}\b(?:when|while|until|in the first))", s, re.I):
                 cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
+                continue
+            # "protect the plants against frost"; "a tender to half-hardy perennial"; "may not be
+            # frost-hardy in inland gardens"; "suitable for frost-free gardens"
+            if (re.search(r"\bprotect the plants (?:against|from) frost\b|\btender to half[- ]hardy\b|\bmay not be frost[- ]hardy\b", s, re.I)
+                    or re.search(r"\b(?:suitable for|ideal situation|should do well in)\b[^.]*\bfrost[- ]free (?:areas?|gardens?)\b", s, re.I)
+                    and not re.search(r"\bbetter\b|\bwithstand|\btolera|\bseeds?\b", s, re.I)):
+                cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
+                continue
+            # "It apparently was not damaged by frost, although ...": one grower's report
+            if re.search(r"\bnot damaged by frost\b", s, re.I):
                 continue
             # "very sensitive to frost and grows best in frost-free areas"
             if re.search(r"\b(?:very|extremely|highly) (?:sensitive to frost|frost[- ]sensitive)\b", s, re.I) \
@@ -1013,6 +1025,9 @@ class Builder:
                                  + num + unit, sent, re.I):
                 g = [y for y in x.groups() if y]
                 hi = max(hi, to_m(g[0], g[1]))
+            # "up to 5 m in height, but can reach a height of 20 m in dry forest areas"
+            for x in re.finditer(r"\bbut can reach a height of\s*" + num + unit, sent, re.I):
+                hi = max(hi, to_m(x.group(1), x.group(2)))
             for x in re.finditer(r"\bheights? of up to\s*" + num + unit, sent, re.I):
                 hi = max(hi, to_m(x.group(1), x.group(2)))
             heights[-1] = (lo, hi, ev)
@@ -1308,7 +1323,7 @@ class Builder:
                          (r"moderate(?:ly)?[- ](?:fast[- ])?growing|moderate growth", "Medium"),
                          (r"fast[- ]growing|grows? (?:fast|quickly|rapidly)|quick[- ]growing|rapid growth", "Fast")):
             s = _find(pat, [x for x in self.pza_sent if not re.search(
-                r"\bfruits\b[^.]{0,60}\bgrow|\bvariegated\b|\bcultivars?\b|\bforms include\b|erroneous perception|\bnot as (?:fast|slow)", x, re.I)])
+                r"\bfruits\b[^.]{0,60}\bgrow|\bvariegated\b|\bcultivars?\b|\bforms include\b|erroneous perception|\bnot as (?:fast|slow)|\bfor rapid growth\b", x, re.I)])
             if s:
                 cands.append((val, self.pza_ev(s)))
                 break
@@ -1425,6 +1440,16 @@ class Builder:
             if s:
                 vals = ["Inconspicuous"]
                 ev.append(Evidence("pza" if s in self.pza_sent else "rh", "stated", _short(s)))
+        if not vals:
+            # no colour field anywhere: "The umbels of greenish-yellow flowers appear from ..."
+            word = r"(?:creamy|cream|white|whitish|greenish|green|yellowish|yellow|orange|red|reddish|pink|pinkish|purple|purplish|mauve|blue)"
+            m = re.search(r"\b(" + word + r"(?:(?:[- ]| to | or | and )(?:(?:pale|light|deep|dark|bright) )?" + word + r")*),?(?: [\w-]+ed)? flowers\b",
+                          self.rh.get("description", ""), re.I)
+            if m:
+                root = {"creamy": "Cream", "whitish": "White", "greenish": "Green", "yellowish": "Yellow",
+                        "reddish": "Red", "pinkish": "Pink", "purplish": "Purple", "mauve": "Purple"}
+                vals = [root.get(w.lower(), w.capitalize()) for w in re.findall(word, m.group(1), re.I)]
+                ev.append(self.rh_ev(m.group(0), "stated"))
         order = [c for c in schema.LOOKUPS["flower_colour"] if c in vals]
         self.set("flower_colour", _join(order) if order else U, *ev)
 
@@ -1637,6 +1662,9 @@ class Builder:
         m = re.search(r"\b[Hh]ost(?: plant)?(?:, among others,)? to (?:the )?" + nm + r"\s*[Bb]utterfl", s)
         if m:
             return m.group(1).strip().removesuffix(" Butterfly")
+        m = re.search(r"\bhost plant of the ((?:[A-Z][a-z]+ ){2,3})butterly\b", s)      # (sic)
+        if m:
+            return m.group(1).strip()
         m = re.search(r"\b[Bb]oth the ((?:[A-Z][a-z-]+ ?){1,3}) and the ((?:[A-Z][a-z-]+ ?){1,3}) butterfl", s)
         if m:
             return f"{m.group(1).strip()}; {m.group(2).strip()}"
@@ -1681,7 +1709,7 @@ class Builder:
                       r"\b(?:no|not|without|never)\b[^.]{0,20}(?:thorn|spin|prickl)|\bwithout\b[^.]{0,40}\bspines\b|thornless|spineless|unarmed|"
                       r"(?:thorns|spines|prickles)[^.]{0,20}\b(?:absent|lacking)\b|"
                       r"\black(?:s|ing)? (?:the |any )?(?:thorns|spines|prickles)\b|"
-                      r"\b(?:most of them|(?:most|many|other) species)\b|\binflorescence its prickly\b|"
+                      r"\b(?:most of them|(?:most|many|other) species)\b|\binflorescence its prickly\b|\bbracts with long spines\b|"
                       r"\b(?:fruits?|follicles)\b[^.]*\bcovered (?:with|in) (?:soft )?(?:spines|prickles|spiny bristles)\b|"
                       r"\bthorny (?:\w+ )?(?:bushveld|bush|woodlands?|thickets?|scrub|vegetation|savannas?)\b", x, re.I)])
         self.set("thorns", "Y" if s else U,
@@ -1909,7 +1937,7 @@ KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 # first in Notes, so it stands out when planning a Joburg garden.
 NOT_GARDEN_USE = {
     "Groundcover": re.compile(r"\blegumes\b|\bstoloniferous ground cover\b", re.I),
-    "Container": re.compile(r"\b(?:seeds?|seedlings?|cuttings?|germinat\w*|transplant\w*|sown?|sowing|rooted|root[- ]?bound\w*|pot[- ]?bound|(?:larger|bigger) containers|pot(?:ted)? (?:them )?up)\b", re.I),
+    "Container": re.compile(r"\b(?:seeds?|seedlings?|cuttings?|germinat\w*|transplant\w*|sown?|sowing|rooted|root[- ]?bound\w*|pot[- ]?bound|(?:larger|bigger|kitchen) containers|pot(?:ted)? (?:them )?up)\b", re.I),
     "Border": re.compile(r"\bborders? (?:with|between|of(?! (?:the )?(?:\w+ )?(?:gardens?|beds?|lawns?|paths?))|into|to the)\b|\bborders? (?:on|of) (?:Lesotho|Swaziland|Mozambique|the)\b|"
                          r"\b(?:Lesotho|Swaziland|eSwatini|Mozambi\w+|Zimbabwe\w*|Botswana|Namibia\w*|Cape|Natal|Africa\w*|"
                          r"provinc\w+|international|country's)\b[^.,;]{0,20}\bborders?\b|\bnorthern border|\beastern border", re.I)}

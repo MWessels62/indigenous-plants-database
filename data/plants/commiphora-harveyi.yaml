@@ -1,0 +1,217 @@
+id: P0589
+botanical_name: Commiphora harveyi
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/653/Plant/Commiphora-harveyi
+- https://pza.sanbi.org/commiphora-harveyi
+- https://redlist.sanbi.org/species.php?species=1511-19
+- https://treesa.org/commiphora-harveyi/
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Water well and harden off in a semi-shaded area with free flowing air and apply
+  a suitabl…”.'
+- 'Height: sources differ (RH 4.0–13.0 m; PZA 4.0–18.0 m); widest range used.'
+- Red List assessment date 2005/10/20.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Commiphora harveyi
+  synonyms: ''
+  family: Burseraceae
+  common_en: copper-stem corkwood; red-stem corkwood; Copper-stemmed Corkwood
+  common_af: koperstamkanniedood; rooistamkanniedood
+  common_other: iminyela (Zulu); umbumbungane (Zulu); ihlunguthi (Zulu); umumbu (Zulu); umnumbi (Siswati);
+    umbangandlala (Siswati); umhlunguthi (Xhosa); ulonwabo (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 18.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Cream
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Commiphora harveyi
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BURSERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: copper-stem corkwood, red-stem corkwood (Eng.); koperstamkanniedood, rooistamkanniedood
+      (Afr.); umhlunguthi, ulonwabo (isiXhosa); iminyela, umbum…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Copper-stemmed Corkwood; koperstamkanniedood; iminyela; umhlunguthi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Commiphora harveyi occurs in hot, rocky valleys, in bushveld, coastal dune forest and dry forest.
+  - src: pza
+    basis: derived
+    quote: Commiphora harveyi occurs in hot, rocky valleys, in bushveld, coastal dune forest and dry forest.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Commiphora harveyi can be cultivated in most areas of South Africa, but not in areas where
+      frost is prominent, as it is frost sensitive.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water well and harden off in a semi-shaded area with free flowing air and apply a suitable
+      slow release fertiliser to promote further growth.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 4 to 13m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Commiphora harveyi is a small to medium-sized, single-stemmed, deciduous tree, about 4–18 m
+      tall.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: The attractive pinkish-red round fruits split to reveal beautiful red and black seeds which
+      attract birds.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This spineless, medium sized Tree has a papery flaking bark.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/653/Plant/Commiphora-harveyi'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

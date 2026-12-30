@@ -1,0 +1,185 @@
+id: P0598
+botanical_name: Cryptocarya latifolia
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1681/Plant/Cryptocarya-latifolia
+- https://redlist.sanbi.org/species.php?species=1018-3
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); no PlantZAfrica page. Sold
+  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Shape derived: “Cryptocarya latifolia is a hardy, evergreen, large, handsome tree with a spreading
+  crown …”.'
+- 'Birds ''Insects'' derived: “In September and October, it has creamy-white, sweetly-scented flowers
+  that attract insec…”.'
+- Red List assessment date 2022/07/21.
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Cryptocarya latifolia
+  synonyms: ''
+  family: Lauraceae
+  common_en: Bastard Stinkwood; Broad-leaved Laurel; Broad-leaved Quince; Broad-leaved Wild-quince; Wild
+    Quince
+  common_af: Baster-stinkhout; Basterswartstinkhout; Basterswartysterhout; Breëblaarkweper; Pondo-kweper;
+    Wildekweper
+  common_other: Umdlangwenya (Zulu); Umhlangwenya (Zulu); Umkhondweni (Zulu); Umthungwa (Zulu); Umgxaleba
+    (Xhosa); Umgxobothi (Xhosa); Umncatyana (Xhosa); Umthongwa (Xhosa); Umthongwane (Xhosa); Umthungwa
+    (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Cream
+  flowering_months: Sep, Oct
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Charaxes and Swallowtail butterflies
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cryptocarya latifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAURACEAE
+  common_en:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: Common Names Bastard Stinkwood (e), Baster-stinkhout (a), Basterswartstinkhout (a), Basterswartysterhout
+      (a), Breëblaarkweper (a), Breëblaar-kweper (a), Broad-…
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: Grows best in full sun and semi-shade in compost-rich, moist soil.
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: up to 20m'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Cryptocarya latifolia is a hardy, evergreen, large, handsome tree with a spreading crown of
+      beautiful blue-green leaves.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: stated
+    quote: creamy-white, sweetly-scented flowers
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: In September and October, it has creamy-white, sweetly-scented flowers that attract insects
+      to the garden.
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Birds and antelope relish the seeds and it is also the host plant for the Charaxes and Swallowtail
+      butterflies.
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  birds:
+  - src: rh
+    basis: derived
+    quote: In September and October, it has creamy-white, sweetly-scented flowers that attract insects
+      to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1681/Plant/Cryptocarya-latifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -7,9 +7,11 @@ source_urls:
 - https://pza.sanbi.org/elegia-capensis
 - https://redlist.sanbi.org/species.php?species=2551-8
 notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
 - Water needs derived from RH 'Water Plants' category.
 - 'Height: sources differ (RH ?–2.0 m; PZA ?–3.0 m; PZA ?–1.0 m; PZA ?–2.5 m); widest range used.'
 - 'Maintenance derived: “The golden-brown flowers are carried at the tip of the tall stems in Octocber
@@ -31,7 +33,7 @@ values:
   biomes: Unknown
   highveld_native: N
   sun: Full sun, Partial shade
-  frost: Hardy
+  frost: Tender
   drought: Low
   water: High
   soil: Well-drained, Sandy, Loamy, Adaptable
@@ -116,6 +118,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: As long as the plants have a regular supply of water in the form of groundwater or irrigation,
+      a well-drained soil and full sun or very light shade, they shoul…
   drought:
   - src: rh
     basis: mapped
