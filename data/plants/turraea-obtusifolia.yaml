@@ -1,7 +1,7 @@
 id: P0118
 botanical_name: Turraea obtusifolia
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/800/Plant/Turraea-obtusifolia
 - https://pza.sanbi.org/turraea-obtusifolia
@@ -54,7 +54,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -221,6 +221,10 @@ evidence:
     basis: stated
     quote: The flowers are completely unscented during the day, slightly fragrant at night, and are pollinated
       by moths.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: All parts of this plant are poisonous.
   nursery:
   - src: rh
     basis: stated

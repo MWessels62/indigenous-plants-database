@@ -1,0 +1,10 @@
+# Poison warnings the reading rules miss, added by hand after the owner saw the
+# list (decision W37). Each quote is word for word from the plant's source page.
+# src: pza = PlantZAfrica, treesa = Tree SA.
+plants:
+  Asparagus densiflorus: {src: pza, quote: "The berries cause only low toxicity if eaten."}
+  Chironia laxa: {src: pza, quote: "Chironias should be treated with caution as they are potentially toxic if ingested."}
+  Hypericum revolutum: {src: pza, quote: "Species of Hypericum contain the active principle hypericin which renders the plants poisonous to stock."}
+  Philenoptera violacea: {src: treesa, quote: "Bark and roots are toxic."}
+  Phyllanthus reticulatus: {src: pza, quote: "There are reports from Tanzania that the fruits and the leaves may cause poisoning when browsed in large quantities."}
+  Stapelia gigantea: {src: pza, quote: "Plants are apparently also traditionally used as poison that may lead to death."}

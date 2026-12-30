@@ -55,7 +55,7 @@ values:
   butterfly_host: Y
   butterfly_species: Striped Policeman butterfly
   birds: Nesting
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
@@ -213,6 +213,10 @@ evidence:
     basis: stated
     quote: For gardeners wishing to attract birds, this thick, tangled scrambling plant creates good nesting
       sites.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Watt & Breyer-Brandwijk (1932), report that the plant does contain a toxic substance, saponin.
   thorns:
   - src: pza
     basis: stated

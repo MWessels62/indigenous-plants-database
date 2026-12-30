@@ -56,7 +56,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -197,6 +197,10 @@ evidence:
     basis: stated
     quote: The clusters of beautiful white flowers are sweetly scented and borne from October to February
       and attract bees to the garden.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
   nursery:
   - src: rh
     basis: stated

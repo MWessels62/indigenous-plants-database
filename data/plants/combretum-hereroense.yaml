@@ -53,7 +53,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -199,6 +199,11 @@ evidence:
   - src: pza
     basis: derived
     quote: Flowers attract many insects, including butterflies and wasps.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The gum produced in the stem is eaten by lesser bushbaby and even though the winged fruits
+      can be poisonous, the monkeys don’t seem to suffer from any illness …
   nursery:
   - src: rh
     basis: stated

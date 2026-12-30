@@ -1,7 +1,7 @@
 id: P0220
 botanical_name: Acokanthera oppositifolia
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/117/Plant/Acokanthera-oppositifolia
 - https://pza.sanbi.org/acokanthera-oppositifolia
@@ -53,7 +53,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: N
   invasive_roots: Unknown
   maintenance: Unknown
@@ -214,6 +214,10 @@ evidence:
     basis: stated
     quote: Clusters of pinkish white, sweetly scented flowers are borne in late winter and spring and
       are followed by large plum coloured berry-like fruits which are reli…
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: All parts of the plant are highly poisonous with the possible exception of the ripe fruits.
   thorns:
   - src: treesa
     basis: stated

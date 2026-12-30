@@ -58,7 +58,7 @@ values:
   butterfly_host: Y
   butterfly_species: Koppie and Green-veined Charaxes butterfly
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -189,6 +189,11 @@ evidence:
   birds:
   - src: pza
     basis: stated
+    quote: Croton sylvaticus fruits are poisonous, but are eaten by birds such as Forest Weavers, Cinnamon
+      Doves, Green Pigeons and Hornbills.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
     quote: Croton sylvaticus fruits are poisonous, but are eaten by birds such as Forest Weavers, Cinnamon
       Doves, Green Pigeons and Hornbills.
   nursery:

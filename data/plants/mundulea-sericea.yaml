@@ -58,7 +58,7 @@ values:
   butterfly_host: Y
   butterfly_species: Unknown
   birds: Nectar, Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Low
   maintenance: Unknown
@@ -224,6 +224,10 @@ evidence:
   - src: pza
     basis: derived
     quote: In spring this silvery bush is covered in masses of purple flowers, attracting birds and insects.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
   invasive_roots:
   - src: pza
     basis: stated

@@ -53,7 +53,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -176,6 +176,10 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Oct, Nov, Dec'
+  pet_toxicity:
+  - src: rh
+    basis: mapped
+    quote: The pulp is edible but the seeds are said to be poisonous.
   nursery:
   - src: rh
     basis: stated

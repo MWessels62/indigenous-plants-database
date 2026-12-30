@@ -58,7 +58,7 @@ values:
   butterfly_host: Y
   butterfly_species: Unknown
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
@@ -186,6 +186,10 @@ evidence:
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
   - *id006
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
   thorns:
   - src: pza
     basis: stated

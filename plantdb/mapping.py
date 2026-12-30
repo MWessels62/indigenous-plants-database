@@ -92,6 +92,7 @@ PROVINCE_NAMES = {
     "kzn": "KwaZulu-Natal", "natal": "KwaZulu-Natal", "eastern cape": "Eastern Cape",
     "western cape": "Western Cape", "northern cape": "Northern Cape",
 }
+POISON_NO_DOGS = "Poisonous – dogs not confirmed"       # decision W37
 FROST_RANK = {"Tender": 0, "Moderate": 1, "Hardy": 2}
 LEVEL_RANK = {"Low": 0, "Medium": 1, "High": 2}
 GROWTH_RANK = {"Slow": 0, "Medium": 1, "Fast": 2}
@@ -189,6 +190,7 @@ class Builder:
         self.fields: dict[str, Field] = {}
         self.notes: list[str] = []
         self.extra_urls: list[str] = []
+        self.poison: list[Evidence] = []      # poison warnings that do not mention dogs (W37)
         sec = self.pza.get("sections", {}) if self.pza else {}
         # each section ends with a full stop, so sentences never run across
         # section boundaries (e.g. a reference list into the next section)
@@ -282,6 +284,20 @@ class Builder:
             note += f" The paper adds: “{_short(entry['caveat_quote'], 160)}”."
         self.set("pet_toxicity", entry["value"], *ev, note=note)
 
+    def _poison_warning(self):
+        """Decision W37: a source calls the plant poisonous but does not
+        mention dogs -> 'Poisonous – dogs not confirmed'. Never replaces a
+        value that rests on evidence about dogs or cats."""
+        if self.fields["pet_toxicity"].value != U:
+            return
+        extra = _poison_table().get(self.name)
+        if extra and not self.poison:
+            self.poison.append(Evidence(extra["src"], "mapped", _short(extra["quote"])))
+            who = {"treesa": "Tree SA, "}.get(extra["src"], "")
+            self.notes.append(f"Toxicity mentioned ({who}not dog-specific): “{extra['quote']}”.")
+        if self.poison:
+            self.set("pet_toxicity", POISON_NO_DOGS, *self.poison)
+
     def _treesa(self):
         """Decision W26: Tree SA summary sentences fill thorns and roots
         (trees only). Read per sentence: "Stipules lack spines. It has
@@ -316,7 +332,7 @@ class Builder:
     def _witkoppen(self):
         """Decision R06: Witkoppen fills thorns, invasive roots and
         maintenance (spread is handled in _size); toxicity is quoted in
-        Notes only, never used for Pet toxicity."""
+        Notes, and a warning can give the W37 value of Pet toxicity."""
         f = self.wkf
         if not f and not self.wk:
             return
@@ -343,6 +359,8 @@ class Builder:
         tox = _first_sentence(f.get("Poisonous", ""))
         if tox:
             self.notes.append(f"Toxicity (Witkoppen, not dog-specific): “{_short(tox, 110)}”.")
+            if not re.search(r"\bnot\b[^.]*\b(?:poison|toxic)|\bnon-?(?:poison|toxic)|^no\b|unknown", tox, re.I):
+                self.poison.append(self.wk_ev("Poisonous: " + tox, "mapped"))
 
     def text_rule(self, key_pattern, value, basis="derived", skip=None):
         """First matching sentence in PZA then RH -> (value, evidence).
@@ -418,6 +436,7 @@ class Builder:
         b._witkoppen()
         b._treesa()
         b._pet_reference()
+        b._poison_warning()
         b._small_garden()
         b._nursery()
         b._conservation()
@@ -1758,15 +1777,19 @@ class Builder:
                       [x for x in allsent if not re.search(r"poisoning|antidote|treat", x, re.I)])
             if p:
                 self.notes.append(f"Toxicity mentioned (not dog-specific): “{_short_tail(p, "toxi|poison")}”.")
+                self.poison.append(Evidence(src_of(p), "mapped", _short(p)))
             elif "Poisonous" in self.pza.get("special_features", []):
                 self.notes.append("Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.")
+                self.poison.append(self.pza_ev("Special feature: Poisonous", "mapped"))
             else:
                 p = _find(r"\bpoisonous (?:properties|latex|sap|parts|leaves|seeds|fruits?|bulbs?|roots?)\b",
                           [x for x in self.pza_sent + self.rh_sent if not re.search(r"\bfamily\b|not poisonous", x, re.I)])
                 if p:
                     self.notes.append(f"Toxicity mentioned (not dog-specific): “{_short_tail(p, 'poison')}”.")
+                    self.poison.append(Evidence(src_of(p), "mapped", _short(p)))
                 elif "Poisonous Plant" in self.rh.get("tags", []):
                     self.notes.append("Toxicity mentioned (not dog-specific): Random Harvest tags it “Poisonous Plant”.")
+                    self.poison.append(self.rh_ev("Tag: Poisonous Plant"))
         # Thorns
         # plural/adjective forms only: "hook-thorn", "sweet thorn" are names
         s = _find(r"\bthorns\b|\bthorny\b|\bspines\b|\bspiny\b|\bprickles\b|\bprickly\b|\bbranchlets\b[^.]*\bspine-tipped\b",
@@ -1969,6 +1992,18 @@ def _small_garden_table() -> list:
         path = Path(__file__).resolve().parents[1] / "data" / "reference" / "small_garden_trees.yaml"
         _SMALL_GARDEN = (yaml.safe_load(path.read_text()) or {}).get("articles", []) if path.exists() else []
     return _SMALL_GARDEN
+
+
+_POISON_TABLE = None
+
+
+def _poison_table() -> dict:
+    global _POISON_TABLE
+    if _POISON_TABLE is None:
+        import yaml
+        path = Path(__file__).resolve().parents[1] / "data" / "reference" / "poison_warnings.yaml"
+        _POISON_TABLE = yaml.safe_load(path.read_text())["plants"] if path.exists() else {}
+    return _POISON_TABLE
 
 
 _PET_TABLE = None

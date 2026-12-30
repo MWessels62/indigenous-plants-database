@@ -1,7 +1,7 @@
 id: P0215
 botanical_name: Stapelia gigantea
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1594/Plant/Stapelia-gigantea
 - https://pza.sanbi.org/stapelia-gigantea
@@ -25,6 +25,8 @@ notes:
   which attracts…”.'
 - Red List assessment date 2005/02/23.
 - 'Flowering: PZA text says Dec–Apr; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): “Plants are apparently also traditionally used as poison that
+  may lead to death.”.'
 derived_fields:
 - biomes
 - birds
@@ -65,7 +67,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -224,6 +226,10 @@ evidence:
     basis: derived
     quote: The flowers have a strong smell of decaying flesh (hence carrion flowers), which attracts insects
       for pollination (mainly flies – myophily).
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Plants are apparently also traditionally used as poison that may lead to death.
   nursery:
   - src: rh
     basis: stated

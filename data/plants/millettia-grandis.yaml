@@ -54,7 +54,7 @@ values:
   butterfly_host: Y
   butterfly_species: Orange Barred Playboy
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Low
   maintenance: Unknown
@@ -187,6 +187,11 @@ evidence:
     quote: 'Butterflies: Host plant to the Orange Barred Playboy butterfly'
   butterfly_species:
   - *id006
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The ground seed soaked in milk is used as a remedy for roundworm, but with caution as consuming
+      too many seeds is poisonous.
   invasive_roots:
   - src: pza
     basis: stated

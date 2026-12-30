@@ -59,7 +59,7 @@ values:
   butterfly_host: Y
   butterfly_species: Apricot Playboy; Brown Playboy
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -204,6 +204,10 @@ evidence:
     basis: stated
     quote: Birds such as bulbuls, starlings, mousebirds and barbets relish the fruit while the fallen
       fruit is eaten by guinea fowl and francolin.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: However, the bark can be toxic, and deaths from its use have been recorded.
   nursery:
   - src: rh
     basis: stated

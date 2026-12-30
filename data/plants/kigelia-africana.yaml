@@ -54,7 +54,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Nectar, Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: High
   maintenance: Unknown
@@ -198,6 +198,10 @@ evidence:
   - src: rh
     basis: derived
     quote: The copious nectar attracts hordes of insects, birds and Charaxes butterflies.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Green fruits are said to be poisonous.
   invasive_roots:
   - src: pza
     basis: stated

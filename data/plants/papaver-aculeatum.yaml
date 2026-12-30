@@ -54,7 +54,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
@@ -183,6 +183,11 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Papaver aculeatum has no magical or medicinal uses, but the Sotho people use the leaves of
+      young plants as a herb, in cooking, however, mature plants are toxic…
   thorns:
   - src: pza
     basis: stated

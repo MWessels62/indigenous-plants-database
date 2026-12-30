@@ -1,7 +1,7 @@
 id: P0221
 botanical_name: Acokanthera rotundata
 confidence: Low
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/907/Plant/Acokanthera-rotundata
 - https://redlist.sanbi.org/species.php?species=980-3
@@ -48,7 +48,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -109,6 +109,11 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Nov, Dec'
+  pet_toxicity:
+  - src: rh
+    basis: mapped
+    quote: The fruit is apparantly edible but bitter and best avoided because of this species poisonous
+      properties.
   nursery:
   - src: rh
     basis: stated

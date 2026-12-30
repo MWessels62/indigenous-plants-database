@@ -15,6 +15,8 @@ notes:
   insects, inc…”.'
 - 'Conservation: Red List status is for Hypericum revolutum Vahl subsp. revolutum. Red List assessment
   date 2005/06/30.'
+- 'Toxicity mentioned (not dog-specific): “Species of Hypericum contain the active principle hypericin
+  which renders the plants poisonous to stock.”.'
 derived_fields:
 - biomes
 - birds
@@ -53,7 +55,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -218,6 +220,11 @@ evidence:
     basis: derived
     quote: 'Wildlife Garden addition: Open, pollen-rich flowers attract many pollinating insects, including
       bees.Dense growth of thin branches attracts shy birds where the…'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Species of Hypericum contain the active principle hypericin which renders the plants poisonous
+      to stock.
   nursery:
   - src: rh
     basis: stated

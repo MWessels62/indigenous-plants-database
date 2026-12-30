@@ -50,7 +50,8 @@ LOOKUPS: dict[str, list[str]] = {
                       UNKNOWN],
     "month": MONTHS + [UNKNOWN],
     "birds": ["Nectar", "Fruit", "Seed", "Insects", "Nesting", "None", UNKNOWN],
-    "pet_toxicity": ["Toxic", "Mildly toxic", "Non-toxic", UNKNOWN],
+    "pet_toxicity": ["Toxic", "Mildly toxic", "Poisonous – dogs not confirmed",
+                     "Non-toxic", UNKNOWN],
     "nursery": ["Common", "Specialist", "Rare", UNKNOWN],
     "conservation": ["Least Concern", "Near Threatened", "Vulnerable",
                      "Endangered", "Critically Endangered",
@@ -270,8 +271,11 @@ COLUMNS: list[Column] = [
            rule="Explicit dog/pet statements only, except (decision Q03) a genus "
                 "named in Botha & Penrith (2009), once its passage is reviewed: "
                 "Toxic if it describes deaths or severe poisoning in dogs or "
-                "cats (Q04), else Mildly toxic; derived and noted. Otherwise "
-                "Unknown.",
+                "cats (Q04), else Mildly toxic; derived and noted. 'Poisonous – "
+                "dogs not confirmed' (W37) = a source gives a poison warning "
+                "(people, livestock or in general) but does not mention dogs; "
+                "the warning is quoted in Notes. Otherwise Unknown, which does "
+                "not mean safe.",
            required=True, width=130),
     Column("thorns", "Thorns / spines", "Practical & safety", "single",
            "Has thorns, spines or prickles.", lookup="yes_no",

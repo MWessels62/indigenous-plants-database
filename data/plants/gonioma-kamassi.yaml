@@ -55,7 +55,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -196,6 +196,10 @@ evidence:
   - src: pza
     basis: derived
     quote: Insects are attracted to the fragrance of this plant.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
   nursery:
   - src: rh
     basis: stated

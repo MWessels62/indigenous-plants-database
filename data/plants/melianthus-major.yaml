@@ -60,7 +60,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Nectar, Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Medium
@@ -215,6 +215,11 @@ evidence:
     basis: derived
     quote: From July to October the maroon flower spikes are carried above the foliage, and their dripping
       nectar attracts Sunbirds and insects to the garden.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: On a sunny day the birds feast on the nectar dripping from the flowers, but any one touching
+      those attractive leaves is in for a surprise; their strong unpleas…
   maintenance:
   - src: pza
     basis: derived

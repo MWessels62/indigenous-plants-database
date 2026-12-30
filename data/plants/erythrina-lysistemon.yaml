@@ -59,7 +59,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Nectar, Insects, Nesting
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
@@ -211,6 +211,11 @@ evidence:
     basis: derived
     quote: The flowers produce abundant nectar that attracts many nectar-feeding birds and insects, which
       attract the insect-feeding birds as well.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Erythrina lysistemon does contain a large number of alkaloids that are known to be highly toxic,
+      but its use in traditional medicine suggests that they have an…
   thorns:
   - src: pza
     basis: stated

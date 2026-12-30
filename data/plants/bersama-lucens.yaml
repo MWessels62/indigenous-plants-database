@@ -1,7 +1,7 @@
 id: P0292
 botanical_name: Bersama lucens
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/19/Plant/Bersama-lucens
 - https://pza.sanbi.org/bersama-lucens
@@ -52,7 +52,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -182,6 +182,10 @@ evidence:
   - src: pza
     basis: stated
     quote: The fruits ripen from late summer and are eaten by Vervet monkeys and birds.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
   nursery:
   - src: rh
     basis: stated

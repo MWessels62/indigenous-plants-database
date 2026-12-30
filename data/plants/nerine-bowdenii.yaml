@@ -1,7 +1,7 @@
 id: P0107
 botanical_name: Nerine bowdenii
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/861/Plant/Nerine-bowdenii
 - https://pza.sanbi.org/nerine-bowdenii
@@ -53,7 +53,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -169,6 +169,11 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Feb, Mar, Apr'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Members of the family Amaryllidaceae contain toxic alkaloid compounds and all parts of this
+      plant should be regarded as at least mildly toxic if ingested.
   nursery:
   - src: rh
     basis: stated

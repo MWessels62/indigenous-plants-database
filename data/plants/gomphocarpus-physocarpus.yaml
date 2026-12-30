@@ -57,7 +57,7 @@ values:
   butterfly_host: Y
   butterfly_species: African Monarch Butterfly (Danaus chrysippus orientis)
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -207,6 +207,11 @@ evidence:
   butterfly_species:
   - *id006
   - *id007
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Gomphocarpus physocarpus has striking yellowish, ball-like fruits and is an excellent butterfly
+      plant, but it is poisonous if ingested; so keep it away from sm…
   nursery:
   - src: rh
     basis: stated

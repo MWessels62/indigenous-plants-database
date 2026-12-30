@@ -15,6 +15,7 @@ notes:
 - 'Thorns: “A. densiflorus has only very small, hardly noticeable spines and is an excellent garden plant.”.'
 - 'Maintenance derived: “To rejuvenate the plants, they can be cut back after flowering.”.'
 - Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “The berries cause only low toxicity if eaten.”.'
 derived_fields:
 - maintenance
 - shape
@@ -52,7 +53,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Medium
@@ -209,6 +210,10 @@ evidence:
   - src: pza
     basis: stated
     quote: The berries are attractive to birds and may be spread by them.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The berries cause only low toxicity if eaten.
   thorns:
   - src: pza
     basis: stated

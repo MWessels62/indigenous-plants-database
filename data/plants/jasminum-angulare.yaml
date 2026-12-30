@@ -1,7 +1,7 @@
 id: P0199
 botanical_name: Jasminum angulare
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/593/Plant/Jasminum-angulare
 - https://pza.sanbi.org/jasminum-angulare
@@ -59,7 +59,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Fruit, Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Medium
@@ -218,6 +218,11 @@ evidence:
     basis: derived
     quote: These wonderful flowers are borne from October to January and attract a whole host of tiny
       insects.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Fresh leaves are reported to be toxic to sheep and cattle, and may cause death to the animal
+      within 8 hours of ingestion.
   maintenance:
   - src: rh
     basis: derived

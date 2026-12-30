@@ -1,7 +1,7 @@
 id: P0163
 botanical_name: Rhoicissus tomentosa
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/600/Plant/Rhoicissus-tomentosa
 - https://pza.sanbi.org/rhoicissus-tomentosa
@@ -62,7 +62,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Medium
@@ -214,6 +214,11 @@ evidence:
   - src: pza
     basis: stated
     quote: The fruits are eaten by birds and mammals and the leaves are browsed by game.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The tuberous rootstock is poisonous and is used in traditional medicine The roots boiled in
+      milk are given to calves to expel intestinal worms.
   maintenance:
   - src: rh
     basis: derived

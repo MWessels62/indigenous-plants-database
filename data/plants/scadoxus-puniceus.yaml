@@ -1,7 +1,7 @@
 id: P0063
 botanical_name: Scadoxus puniceus
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/482/Plant/Scadoxus-puniceus
 - https://pza.sanbi.org/scadoxus-puniceus
@@ -51,7 +51,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Nectar, Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -181,6 +181,11 @@ evidence:
   - src: pza
     basis: stated
     quote: Ripe berries eaten by birds / monkeys.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: As within many of the closely related amaryllids, this bulb is poisonous and deaths have been
+      reported following the ingestion of the bulb.
   nursery:
   - src: rh
     basis: stated

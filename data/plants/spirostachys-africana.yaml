@@ -52,7 +52,7 @@ values:
   butterfly_host: Y
   butterfly_species: Unknown
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -181,6 +181,11 @@ evidence:
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
   - *id006
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: It is not suitable as firewood because the smoke is toxic and will cause diarrhoea if meat
+      roasted on the coals is eaten.
   nursery:
   - src: rh
     basis: stated

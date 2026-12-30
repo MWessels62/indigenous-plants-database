@@ -51,7 +51,7 @@ values:
   butterfly_host: Y
   butterfly_species: African Monarch butterfly
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -195,6 +195,10 @@ evidence:
   butterfly_species:
   - *id004
   - *id005
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The plant as a whole is poisonous to livestock.
   nursery:
   - src: rh
     basis: stated

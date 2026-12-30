@@ -1,7 +1,7 @@
 id: P0175
 botanical_name: Ammocharis coranica
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/938/Plant/Ammocharis-coranica
 - https://pza.sanbi.org/ammocharis-coranica
@@ -48,7 +48,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -153,6 +153,10 @@ evidence:
   - src: pza
     basis: stated
     quote: This sweet aroma attracts night-flying moths, which serve as pollinators.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
   nursery:
   - src: rh
     basis: stated

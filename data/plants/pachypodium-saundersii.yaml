@@ -55,7 +55,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
@@ -185,6 +185,11 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Apr, May, Jun'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Like all species in the genus Pachypodium , Kudu Lily is highly poisonous and caution should
+      be exercised when handling this succulent because of its poisonous…
   thorns:
   - src: pza
     basis: stated

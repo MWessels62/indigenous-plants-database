@@ -57,7 +57,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Nectar, Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
@@ -194,6 +194,11 @@ evidence:
     basis: derived
     quote: The flowers attract pollinating insects such as bees and butterflies, and nectar-feeding birds
       such as sunbirds.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The plant sap is known to be poisonous so be cautious when using the plant for medicine as
+      it could result in death.
   thorns:
   - src: rh
     basis: stated

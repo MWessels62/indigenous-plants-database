@@ -63,7 +63,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: N
   invasive_roots: Unknown
   maintenance: Unknown
@@ -200,6 +200,10 @@ evidence:
   - src: pza
     basis: derived
     quote: Nectar attracts the bees and other insects, which pollinate the flowers.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Seeds and pods are poisonous to livestock and the young pods are the most toxic.
   thorns:
   - src: treesa
     basis: stated

@@ -1,7 +1,7 @@
 id: P0006
 botanical_name: Combretum erythrophyllum
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/28/Plant/Combretum-erythrophyllum
 - https://pza.sanbi.org/combretum-erythrophyllum
@@ -54,7 +54,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Low
   maintenance: Low
@@ -181,6 +181,13 @@ evidence:
   - src: rh
     basis: derived
     quote: The flowers attract both birds and insects to the garden.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: They remain on the tree for a long time and are reputed to be poisonous, causing hiccups.
+  - src: wk
+    basis: mapped
+    quote: 'Poisonous: Seeds, reported by some people as poisonous, causing hiccoughs.'
   invasive_roots:
   - src: wk
     basis: mapped

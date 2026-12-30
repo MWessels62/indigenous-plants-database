@@ -6,6 +6,7 @@ source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/81/Plant/Philenoptera-violacea
 - https://pza.sanbi.org/philenoptera-violacea
 - https://redlist.sanbi.org/species.php?species=4329-1
+- https://treesa.org/philenoptera-violacea/
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
@@ -25,6 +26,7 @@ notes:
 - 'Birds ''Insects'' derived: “The nectar attracts many birds and insects to the early spring bounty offered
   by this bea…”.'
 - Red List assessment date 2018/11/08.
+- 'Toxicity mentioned (Tree SA, not dog-specific): “Bark and roots are toxic.”.'
 derived_fields:
 - birds
 - shape
@@ -62,7 +64,7 @@ values:
   butterfly_host: Y
   butterfly_species: Large Blue Charaxes (Charaxes bohemani)
   birds: Nectar, Insects
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Low
   maintenance: Unknown
@@ -221,6 +223,10 @@ evidence:
     basis: derived
     quote: The nectar attracts many birds and insects to the early spring bounty offered by this beautiful
       tree.
+  pet_toxicity:
+  - src: treesa
+    basis: mapped
+    quote: Bark and roots are toxic.
   invasive_roots:
   - src: rh
     basis: stated

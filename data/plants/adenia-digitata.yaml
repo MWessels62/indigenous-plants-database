@@ -52,7 +52,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -165,6 +165,10 @@ evidence:
   - src: rh
     basis: stated
     quote: 'Flowering calendar: Oct, Nov'
+  pet_toxicity:
+  - src: rh
+    basis: mapped
+    quote: PLEASE NOTE THAT ALL PARTS OF THIS PLANT ARE HIGHLY POISONOUS.
   nursery:
   - src: rh
     basis: stated

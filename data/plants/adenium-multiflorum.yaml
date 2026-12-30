@@ -55,7 +55,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Unknown
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: N
   invasive_roots: Unknown
   maintenance: Unknown
@@ -162,6 +162,11 @@ evidence:
   - src: pza
     basis: stated
     quote: Flowering occurs in winter to spring (from May to September).
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Leaves and flowers are poisonous to goats and cattle, but the plants are sometimes heavily
+      browsed and are not considered to be of much toxicological significa…
   thorns:
   - src: treesa
     basis: stated

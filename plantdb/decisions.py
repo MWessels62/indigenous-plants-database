@@ -780,6 +780,20 @@ DECISIONS: list[Decision] = [
              "provinces only another source gives are named in the Notes.",
              "Native provinces; Biomes; Highveld native; Conservation status",
              "Owner – review", "Agreed", "2026-12-30"),
+    Decision("W37", "Field rules",
+             "New Pet toxicity value 'Poisonous – dogs not confirmed': a source gives "
+             "a poison warning (for people, livestock or in general) but does not "
+             "mention dogs. It never replaces Toxic or Mildly toxic. The warning is "
+             "quoted in Notes, so strong and weak warnings can be told apart.",
+             "These plants showed Unknown, so a filter for dog-safe plants could miss "
+             "a very poisonous plant. The owner saw the full list and approved it.",
+             "57 plants marked (e.g. Boophone disticha, Gloriosa superba). Six of them "
+             "had no warning in Notes before: Asparagus densiflorus, Chironia laxa, "
+             "Hypericum revolutum, Philenoptera violacea, Phyllanthus reticulatus and "
+             "Stapelia gigantea. Unknown still does not mean safe. Replaces the part of "
+             "W25 and R06 that kept such warnings in Notes only.",
+             "Pet toxicity (dogs); Notes",
+             "Owner – review", "Agreed", "2026-12-30"),
 
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",

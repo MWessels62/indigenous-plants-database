@@ -22,6 +22,8 @@ notes:
   value is used.'
 - 'Conservation: Red List status is for Phyllanthus reticulatus Poir. var. reticulatus. Red List assessment
   date 2005/07/29.'
+- 'Toxicity mentioned (not dog-specific): “There are reports from Tanzania that the fruits and the leaves
+  may cause poisoning when browsed in large quantities.”.'
 derived_fields:
 - shape
 values:
@@ -58,7 +60,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Fruit
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -200,6 +202,11 @@ evidence:
   - src: pza
     basis: stated
     quote: The purplish-black fruits are eaten by vervet monkeys, birds and small browsers.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: There are reports from Tanzania that the fruits and the leaves may cause poisoning when browsed
+      in large quantities.
   nursery:
   - src: rh
     basis: stated

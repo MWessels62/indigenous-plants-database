@@ -58,7 +58,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Nesting
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Unknown
   invasive_roots: Unknown
   maintenance: Unknown
@@ -175,6 +175,10 @@ evidence:
     basis: stated
     quote: Whether as a tree, shrub or climber, Strophanthus speciosus provides good nesting sites for
       birds.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: However, the seeds, foliage and latex of this plant are said to be poisonous.
   nursery:
   - src: rh
     basis: stated

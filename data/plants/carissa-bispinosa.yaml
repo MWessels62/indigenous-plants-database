@@ -1,7 +1,7 @@
 id: P0080
 botanical_name: Carissa bispinosa
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/131/Plant/Carissa-bispinosa
 - https://pza.sanbi.org/carissa-bispinosa
@@ -60,7 +60,7 @@ values:
   butterfly_host: Unknown
   butterfly_species: ''
   birds: Fruit, Insects, Nesting
-  pet_toxicity: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
   thorns: Y
   invasive_roots: Unknown
   maintenance: Unknown
@@ -273,6 +273,10 @@ evidence:
     basis: derived
     quote: Plants produce attractive flowers that may attract birds, insects (especially butterflies)
       and even monkeys to your garden.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
   thorns:
   - src: pza
     basis: stated
