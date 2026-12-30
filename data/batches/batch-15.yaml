@@ -1,23 +1,26 @@
-# Batch 15: 45 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 15: 44 species. Approved by the owner; fetched 2026-12-30, added 2026-12-30.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
 # time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+# Left out: Sclerochiton kirkii (not on the Red List, so native status is not confirmed).
+# Entered under the Red List's name, which gives the nursery name as a synonym: Canthium armatum
+# (Plectroniella armata), Ruspolia australis (Ruspolia hypocrateriformis), Vepris trichocarpa
+# (Teclea gerrardii), Vepris natalensis (Teclea natalensis).
 batch: batch-15
 species:
   - {name: Phyllanthus reticulatus, synonyms: [], redlist: null}
-  - {name: Plectroniella armata, synonyms: [], redlist: null}
+  - {name: Canthium armatum, synonyms: [Plectroniella armata], redlist: null}
   - {name: Psychotria capensis, synonyms: [], redlist: null}
   - {name: Psydrax obovata, synonyms: [], redlist: null}
   - {name: Pterocarpus rotundifolius, synonyms: [], redlist: null}
   - {name: Rauvolfia caffra, synonyms: [], redlist: null}
   - {name: Rothmannia globosa, synonyms: [], redlist: null}
-  - {name: Ruspolia hypocrateriformis, synonyms: [], redlist: null}
+  - {name: Ruspolia australis, synonyms: [Ruspolia hypocrateriformis], redlist: null}
   - {name: Sansevieria hyacinthoides, synonyms: [Dracaena hyacinthoides], redlist: null}
   - {name: Sansevieria pearsonii, synonyms: [Dracaena pearsonii], redlist: null}
   - {name: Schrebera alata, synonyms: [], redlist: null}
   - {name: Sclerochiton apiculatus, synonyms: [], redlist: null}
-  - {name: Sclerochiton kirkii, synonyms: [], redlist: null}
   - {name: Sclerochiton odoratissimus, synonyms: [], redlist: null}
   - {name: Senegalia brevispica, synonyms: [Acacia brevispica], redlist: null}
   - {name: Senegalia schweinfurthii, synonyms: [Acacia schweinfurthii], redlist: null}
@@ -35,8 +38,8 @@ species:
   - {name: Syzygium guineense, synonyms: [], redlist: null}
   - {name: Syzygium pondoense, synonyms: [], redlist: null}
   - {name: Tabernaemontana elegans, synonyms: [], redlist: null}
-  - {name: Teclea gerrardii, synonyms: [], redlist: null}
-  - {name: Teclea natalensis, synonyms: [Vepris natalensis], redlist: null}
+  - {name: Vepris trichocarpa, synonyms: [Teclea gerrardii], redlist: null}
+  - {name: Vepris natalensis, synonyms: [Teclea natalensis], redlist: null}
   - {name: Terminalia phanerophlebia, synonyms: [], redlist: null}
   - {name: Terminalia sericea, synonyms: [], redlist: null}
   - {name: Thespesia acutiloba, synonyms: [], redlist: null}
