@@ -17,7 +17,7 @@ import re
 import string
 from pathlib import Path
 
-from .http import fetch
+from .http import FetchError, fetch
 
 BASE = "https://www.randomharvest.co.za"
 LIST_URL = BASE + "/South-African-Indigenous-Plants/FilterBy/Alphabet/Showing/{letter}/ps/100"
@@ -161,6 +161,12 @@ def get(name: str, synonyms: list[str] | None = None) -> dict | None:
     hit = lookup(name, synonyms)
     if not hit:
         return None
-    facts = parse_detail(fetch(hit["url"]), hit["url"])
+    try:
+        page = fetch(hit["url"])
+    except FetchError as exc:
+        if not exc.missing:
+            raise
+        return None                 # listed, but the site says the page no longer exists
+    facts = parse_detail(page, hit["url"])
     facts["matched_name"] = hit["name"]
     return facts

@@ -1,0 +1,260 @@
+id: P0621
+botanical_name: Dovyalis longispina
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/727/Plant/Dovyalis-longispina
+- https://pza.sanbi.org/dovyalis-longispina
+- https://redlist.sanbi.org/species.php?species=3670-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone 1 (not Zone 4,
+  Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Birds ''Insects'' derived: “Birds are attracted by the fruit, as well as the many insects that visit
+  the tree for the…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Dovyalis longispina
+  synonyms: ''
+  family: Salicaceae
+  common_en: Coast Kei-apple; Natal Apricot
+  common_af: Kuskei-appel; Natalappelkoos
+  common_other: umNyusa (Zulu); imQokolo (Isixhoza); imQokolo (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Screen, Feature, Container, Rockery
+  flower_colour: Cream, Yellow, Green
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: African Leopard
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dovyalis longispina
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SALICACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Coast Kei-apple (Eng), Kuskei-appel, Natalappelkoos (Afr.), umNyusa (isiZulu),
+      imQokolo (isiXhoza)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Natal Apricot; Natalappelkoos; umNyusa; imQokolo'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It also has a wide distribution inland, where it occurs in mixed scrub and scrub forest, on
+      sandy soil.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The Coast Kei-apple can tolerant some frost, although young plants should be protected from
+      frost for the first two growing seasons.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 5 to 8m'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id009
+    src: rh
+    basis: stated
+    quote: The long, thin spines make this an ideal plant for a security hedge, but it is also an attractive
+      garden plant.
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id010
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The African Leopard Butterfly uses the Dovyalis genus as host plants
+      to its larvae.'
+  - &id011
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id010
+  - *id011
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits will surely attract birds to the garden.
+  - src: pza
+    basis: stated
+    quote: It is perfect for nesting in, because its long, vigorous spines offer protection for the birds,
+      from their predators, making it a typical wildlife home with hi…
+  - src: rh
+    basis: derived
+    quote: Birds are attracted by the fruit, as well as the many insects that visit the tree for the nectar
+      and pollen when it is in flower.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: ‘The Dovyalis with the long spines’, that is how one can make sense of its botanical name .
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/727/Plant/Dovyalis-longispina'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

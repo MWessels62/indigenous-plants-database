@@ -1,0 +1,153 @@
+id: P0658
+botanical_name: Oxyanthus pyriformis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/860/Plant/Oxyanthus-pyriformis
+- https://redlist.sanbi.org/species.php?species=1403-4
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal (Gauteng not included); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Birds ''Insects'' derived: “Insects: The scented white flowers attract moths which pollinate them.”.'
+- 'Conservation: Red List status is for Oxyanthus pyriformis (Hochst.) Skeels subsp. pyriformis. Red List
+  assessment date 2005/02/25.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Oxyanthus pyriformis
+  synonyms: ''
+  family: Rubiaceae
+  common_en: Hatpins Loquat
+  common_af: Hoedespeldlukwart
+  common_other: Isibinda esingakhali-amasi (Zulu)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Oxyanthus pyriformis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Hatpins Loquat; Hoedespeldlukwart; Isibinda esingakhali-amasi'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Deep'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 3 - 6 m'
+  height_max:
+  - *id003
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They are pure white and scented and attract moths which pollinate them.
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Insects: The scented white flowers attract moths which pollinate them.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/860/Plant/Oxyanthus-pyriformis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

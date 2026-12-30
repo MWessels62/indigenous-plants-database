@@ -1,0 +1,248 @@
+id: P0664
+botanical_name: Phoenix reclinata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/82/Plant/Phoenix-reclinata
+- https://pza.sanbi.org/phoenix-reclinata
+- https://redlist.sanbi.org/species.php?species=3424-1
+- https://treesa.org/phoenix-reclinata/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- Water needs derived from RH 'Water Plants' category.
+- 'Shape derived: “This is a clump-forming palm that requires a lot of space and tolerates wet conditions.”.'
+- Red List assessment date 2017/08/28.
+derived_fields:
+- frost
+- shape
+- water
+values:
+  botanical_name: Phoenix reclinata
+  synonyms: ''
+  family: Arecaceae
+  common_en: wild date palm
+  common_af: wilde-dadelboom
+  common_other: isundu (Zulu); mopalamo (Northern Sotho); moséfa (Tswana); Mosêfa (Tswana); Mutshevho
+    (Venda); isundu (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Medium
+  water: High
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: White, Cream, Yellow
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Palm-tree Night Fighter
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Phoenix reclinata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ARECACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild date palm (Eng.); wilde-dadelboom (Afr.); mopalamo (Northern Sotho); moséfa
+      (Tswana); isundu (Xhosa, Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Date Palm; Wildedadelboom; Mutshevho; Mosêfa; iSundu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Hamburg Dune Thicket, Maputaland Coastal Belt, KwaZulu-Natal Coastal Belt
+      Grassland, Muzi Palm Veld and Wooded Grassland, Swamp Forest, Pondoland-Ugu Sandstone Coastal Sourveld,
+      Subtropical Seashore Vegetation, Lowveld Riverine Forest, Northern Coastal Forest, Scarp Forest,
+      South Eastern Coastal Thornveld, Sand Forest, Southern Lebombo Bushveld, Maputaland Wooded Grassland,
+      Mangrove Forest, Transkei Coastal Belt, Zululand Lowveld, Ironwood Dry Forest, Zululand Coastal
+      Thornveld, Maputaland Pallid Sandy Bushveld, Subtropical Alluvial Vegetation, Legogote Sour Bushveld,
+      Kasouga Dune Thicket, KwaZulu-Natal Hinterland Thornveld, Eastern Valley Bushveld, Subtropical Dune
+      Thicket, Cape Seashore Vegetation, Umtiza Forest Thicket, KwaZulu-Natal Coastal Belt Thornveld,
+      Grahamstown Grassland Thicket, Albany Valley Thicket, Makatini Clay Thicket, Bhisho Thornveld, KwaZulu-Natal
+      Sandstone Sourveld, Phalaborwa-Timbavati Mopaneveld, Gabbro Grassy Bushveld, Tshokwane-Hlane Basalt
+      Lowveld, Delagoa Lowveld, Dry Coast Hinterland Grassland, Northern Zululand Sourveld, Albany Mesic
+      Thicket, Western Maputaland Clay Bushveld, Western Maputaland Sandy Bushveld, Tembe Sandy Bushveld,
+      Makuleke Sandy Bushveld, Soutpansberg Mountain Bushveld, Moist Coast Hinterland Grassland, Granite
+      Lowveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: pza
+    basis: mapped
+    quote: It will also take light frost but this will most likely affect the ultimate shape, making the
+      palm dense and bushy rather than tall and elegant.
+  - src: pza
+    basis: mapped
+    quote: As mentioned before, the wild date will tolerate light frost and waterlogged conditions.
+  - src: pza
+    basis: derived
+    quote: In colder areas the young plants will need protection from frost for the first few seasons.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 6m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: This is a clump-forming palm that requires a lot of space and tolerates wet conditions.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: When young it could be used as a container plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id008
+    src: rh
+    basis: stated
+    quote: It attracts birds and is the host plant to the Palm-tree Night Fighter butterfly.
+  - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  - *id009
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds, monkeys and baboons eat the ripe fruit.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The spines apparently have traditional medicinal use.
+  - src: treesa
+    basis: stated
+    quote: Basal leaflets reduced to spines.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/82/Plant/Phoenix-reclinata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

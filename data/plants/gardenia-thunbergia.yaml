@@ -20,7 +20,6 @@ derived_fields:
 - biomes
 - birds
 - drought
-- frost
 - water
 values:
   botanical_name: Gardenia thunbergia
@@ -140,7 +139,7 @@ evidence:
     basis: mapped
     quote: 'Hardiness - Frost: Fairly Hardy'
   - src: pza
-    basis: derived
+    basis: mapped
     quote: Gardenia thunbergia is half hardy and should tolerate a winter minimum of -1°C (25-30°F) although
       young plants will require protection from frost.
   drought:

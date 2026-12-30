@@ -9,9 +9,10 @@ source_urls:
 - https://treesa.org/vachellia-sieberiana/
 notes:
 - Biomes derived from habitat wording.
-- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate; PZA → Moderate); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 5.0–18.0 m; PZA ?–12.0 m); widest range used.'
 - 'Shape derived: “The Acacia sieberiana woodii (=Vachellia sieberiana) is a hardy (protect from frost
   when …”.'
 - 'Birds ''Insects'' derived: “It has abundant, fragrant, creamy, puffball flowers from September to November
@@ -136,6 +137,10 @@ evidence:
   - src: pza
     basis: derived
     quote: Protect young plants from frost.
+  - src: pza
+    basis: mapped
+    quote: This tree is half-hardy and very fast-growing with fertile soil and sufficient water, and tolerates
+      temperatures ranging from about -2°C to 40°C.
   drought:
   - src: rh
     basis: mapped
@@ -161,16 +166,22 @@ evidence:
     src: rh
     basis: stated
     quote: Size 5 to 18m
-  height_max:
-  - *id004
-  spread_min:
   - &id005
     src: pza
     basis: stated
     quote: A magnificent, widely spreading, flat crown (12 m high, 16 m wide) of deep green, feathery
       foliage (deciduous) and attractive creamy-tan to yellow-brown corky …
-  spread_max:
+  height_max:
+  - *id004
   - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: A magnificent, widely spreading, flat crown (12 m high, 16 m wide) of deep green, feathery
+      foliage (deciduous) and attractive creamy-tan to yellow-brown corky …
+  spread_max:
+  - *id006
   shape:
   - src: rh
     basis: derived
@@ -200,18 +211,18 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id006
+  - &id007
     src: rh
     basis: stated
     quote: 'Butterflies: This tree is a host plant to the Common Scarlet butterfly (Axiocerses tjoane
       tjoane).'
-  - &id007
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id006
   - *id007
+  - *id008
   birds:
   - src: pza
     basis: stated

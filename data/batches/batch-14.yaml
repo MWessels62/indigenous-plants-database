@@ -1,8 +1,12 @@
-# Batch 14: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 14: 49 species. Approved by the owner; fetched 2026-12-29, added 2026-12-30.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
 # time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+# Left out: Nymphoides indica. SANBI has split it into N. thunbergiana and N. brevipedicellata, and the
+# nursery page does not show which one it sells.
+# Gonioma kamassi and Pachypodium saundersii use the Red List's spelling.
+# Cyperus prolifer: the nursery's own page no longer exists (404), so the other sources are used.
 batch: batch-14
 species:
   - {name: Cyperus papyrus, synonyms: [], redlist: null}
@@ -25,7 +29,7 @@ species:
   - {name: Garcinia gerrardii, synonyms: [], redlist: null}
   - {name: Gardenia cornuta, synonyms: [], redlist: null}
   - {name: Gardenia volkensii, synonyms: [], redlist: null}
-  - {name: Gonioma kamassii, synonyms: [], redlist: null}
+  - {name: Gonioma kamassi, synonyms: [Gonioma kamassii], redlist: null}
   - {name: Grewia lasiocarpa, synonyms: [], redlist: null}
   - {name: Gymnosporia bachmannii, synonyms: [], redlist: null}
   - {name: Hoslundia opposita, synonyms: [], redlist: null}
@@ -47,9 +51,8 @@ species:
   - {name: Mimusops caffra, synonyms: [], redlist: null}
   - {name: Mitriostigma axillare, synonyms: [], redlist: null}
   - {name: Nymphaea nouchali, synonyms: [], redlist: null}
-  - {name: Nymphoides indica, synonyms: [], redlist: null}
   - {name: Oxyanthus pyriformis, synonyms: [], redlist: null}
-  - {name: Pachypodium saundersiae, synonyms: [], redlist: null}
+  - {name: Pachypodium saundersii, synonyms: [Pachypodium saundersiae], redlist: null}
   - {name: Pavetta lanceolata, synonyms: [], redlist: null}
   - {name: Peddiea africana, synonyms: [], redlist: null}
   - {name: Petalidium oblongifolium, synonyms: [], redlist: null}

@@ -1,0 +1,256 @@
+id: P0637
+botanical_name: Grewia lasiocarpa
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/749/Plant/Grewia-lasiocarpa
+- https://pza.sanbi.org/grewia-lasiocarpa
+- https://redlist.sanbi.org/species.php?species=933-21
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–3.5 m; PZA 3.0–5.0 m); widest range used.'
+- 'Shape derived: “Grewia lasiocarpa is a fast-growing, large evergreen shrub or small tree, 3-5 m tall
+  and …”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Grewia lasiocarpa
+  synonyms: ''
+  family: Malvaceae
+  common_en: forest raisin
+  common_af: bosrosyntjie
+  common_other: ilalanyathi (Zulu); ilayanthi (Zulu); umhlolo (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 5.0
+  spread_min: 3.0
+  spread_max: 5.0
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Grewia lasiocarpa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest raisin (Eng.); bosrosyntjie (Afr.); umhlolo (Xhosa); ilalanyathi (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Raisin; Bosrosyntjie; umhlolo; ilayanthi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The forest raisin is widespread in KwaZulu-Natal and the Eastern Cape, naturally occurring
+      on the forest margins, at an altitude range of 5 to 1220 m.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is easy to grow and will tolerate most climates, but does best in areas of high rainfall,
+      and is also frost tolerant.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: It is not fussy about soil and is drought-hardy once established.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 3.5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Grewia lasiocarpa is a fast-growing, large evergreen shrub or small tree, 3-5 m tall and as
+      wide, which can scramble if given the opportunity.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Grewia lasiocarpa is a fast-growing, large evergreen shrub or small tree, 3-5 m tall and as
+      wide, which can scramble if given the opportunity.
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Grewia lasiocarpa is a fast-growing, large evergreen shrub or small tree, 3-5 m tall and as
+      wide, which can scramble if given the opportunity.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Grewia lasiocarpa is a wonderful fast-growing small tree, ideal for use as a screen, with lovely
+      large, star-shaped pink flowers and fruit that is attractive t…
+  hedge:
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id009
+    src: pza
+    basis: stated
+    quote: Use in a mixed background planting, as a dense screen, or as informal hedging.
+  hedge_type:
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id010
+  birds:
+  - src: pza
+    basis: stated
+    quote: Grewia lasiocarpa is a wonderful fast-growing small tree, ideal for use as a screen, with lovely
+      large, star-shaped pink flowers and fruit that is attractive t…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/749/Plant/Grewia-lasiocarpa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

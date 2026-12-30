@@ -1,0 +1,251 @@
+id: P0625
+botanical_name: Eugenia natalitia
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1673/Plant/Eugenia-natalitia
+- https://pza.sanbi.org/eugenia-natalitia
+- https://redlist.sanbi.org/species.php?species=2953-7
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA/RH).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is fairly thirsty, so water regularly.”.'
+- 'Height: sources differ (RH ?–4.0 m; PZA 5.0–10.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The flowers are sweetly scented and lure all kinds of pollinators, which
+  subsequently att…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Eugenia natalitia
+  synonyms: ''
+  family: Myrtaceae
+  common_en: forest myrtle
+  common_af: bosmirt
+  common_other: umthintane (Zulu); umbhovane (Zulu); imanzana (Zulu); umanzana (Zulu); inchitsamuthi (Siswati);
+    ijobe (Siswati); inchitsamuthi (Sotho); ijobe (Sotho); mukavha-mahunguvhu (Venda); murambo-thavha
+    (Venda); musiri (Venda); tshitawatawane (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: 4.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eugenia natalitia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MYRTACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest myrtle (Eng.); bosmirt (Afr.); mukavha-mahunguvhu, murambo-thavha, musiri,
+      tshitawatawane (Venda); umthintane, umbhovane, imanzana (Zulu);…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Myrtle; Bosmirt; inchitsamuthi, ijobe; umthintane, umbhovane, umanzana;
+      mukavha-mahunguvhu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found in sub-tropical regions, in evergreen montane forests, riverine or coastal forests,
+      forest margins and among rocks in grassland, and grows naturall…
+  - src: pza
+    basis: derived
+    quote: The forest myrtle is an indigenous plant, native to the eastern region of South Africa, where
+      it is found growing in Eastern Cape, KwaZulu-Natal, Limpopo and M…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Under deciduous trees'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: It is fairly thirsty, so water regularly.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: Eugenia natalitia tolerates a wide range of soil types, but does need regular and consistent
+      watering, considering its natural habitat along streams it can be …
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 4m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Eugenia natalitia is an evergreen shrub or small tree, growing 5–10 m tall and spanning up
+      to 4 m wide.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Eugenia natalitia is an evergreen shrub or small tree, growing 5–10 m tall and spanning up
+      to 4 m wide.
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id007
+    src: pza
+    basis: stated
+    quote: Trees often play host to a myriad of butterfly larvae.
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id007
+  - *id008
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits, which resemble small guavas, are eaten by birds and trees in fruit attract birds
+      to the garden.
+  - src: pza
+    basis: derived
+    quote: The flowers are sweetly scented and lure all kinds of pollinators, which subsequently attract
+      a number of other insects and animal life.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1673/Plant/Eugenia-natalitia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -737,6 +737,19 @@ DECISIONS: list[Decision] = [
              "gain a flower colour.",
              "Frost; Flower colour; Height; Growth rate; Thorns; Garden uses",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W34", "Field rules",
+             "Rules added from batch 14 on: 'semi-hardy' and 'half-hardy' in "
+             "PlantZAfrica's text mean Moderate frost tolerance, and 'not resistant "
+             "to frost' means Tender; a plant PlantZAfrica types as Aquatic has High "
+             "water needs; Random Harvest's tag 'Aggressive root system' counts as "
+             "High root risk. If the nursery still lists a plant but its page no "
+             "longer exists, the other sources are used.",
+             "These wordings were missed or misread in batch 14.",
+             "Three earlier rows corrected: Aloe globuligemma (Unknown to Moderate), "
+             "Crassula spathulata and Ornithogalum conicum (Hardy to Moderate). The note "
+             "for Vachellia sieberiana var. woodii now shows the second height source.",
+             "Frost; Water needs; Invasive roots; Height; Spread; Butterfly species",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
 
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",

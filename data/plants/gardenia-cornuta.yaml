@@ -1,0 +1,239 @@
+id: P0634
+botanical_name: Gardenia cornuta
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/469/Plant/Gardenia-cornuta
+- https://pza.sanbi.org/gardenia-cornuta
+- https://redlist.sanbi.org/species.php?species=1412-4
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- 'Frost: RH contradicts itself (RH → Moderate; RH → Tender), so no other source decides; its most conservative
+  value is used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–5.0 m; PZA 3.0–5.0 m); widest range used.'
+- 'Shape derived: “Gardenia cornuta is a shrub or multi-branched small tree, 3 to 5 m tall, with erect
+  and s…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: RH text says Dec–Mar; RH''s flowering calendar is used.'
+- 'Flowering: PZA text says Nov–Mar; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Gardenia cornuta
+  synonyms: ''
+  family: Rubiaceae
+  common_en: Tonga gardenia; Natal gardenia; horned gardenia
+  common_af: wilde-appel; Tongakatjiepiering; Natalkatjiepiering
+  common_other: umhlahle (Zulu); unomphumela (Zulu); umvalasangweni (Zulu)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: White, Cream, Yellow
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gardenia cornuta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Tonga gardenia, Natal gardenia, horned gardenia (Eng.); wilde-appel, Tongakatjiepiering,
+      Natalkatjiepiering (Afr.); umhlahle, unomphumela, umvala…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Tongakatjiepiering; Tonga Gardenia; umValasangweni'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Gardenia cornuta is found in the bushveld, woodland, grassy plains and thicket in Zululand,
+      Maputaland, the extreme southeastern Mpumalanga, Swaziland and sout…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size up to 5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Gardenia cornuta is a shrub or multi-branched small tree, 3 to 5 m tall, with erect and spreading
+      main branches, branchlets sometimes with thick thorns, a trun…
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Gardenia cornuta is a shrub or multi-branched small tree, 3 to 5 m tall, with erect and spreading
+      main branches, branchlets sometimes with thick thorns, a trun…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  hedge_type:
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May, Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The long, slender flower tube and the white, sweetly scented flowers suggest that insects like
+      moths and butterflies pollinate this plant.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Gardenia cornuta is a shrub or multi-branched small tree, 3 to 5 m tall, with erect and spreading
+      main branches, branchlets sometimes with thick thorns, a trun…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/469/Plant/Gardenia-cornuta'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

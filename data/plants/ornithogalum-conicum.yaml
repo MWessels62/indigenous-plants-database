@@ -13,6 +13,7 @@ notes:
   Red List distribution: Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
   3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
   nursery).'
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Water needs derived: “Water well during winter, but hold back on watering during summer.”.'
 - 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “There are a
@@ -38,7 +39,7 @@ values:
   biomes: Fynbos
   highveld_native: N
   sun: Full sun
-  frost: Hardy
+  frost: Moderate
   drought: Medium
   water: Medium
   soil: Well-drained, Sandy, Loamy
@@ -117,6 +118,14 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Ornithogalum conicum is a half-hardy, deciduous, winter-growing, bulbous plant, 350–600(–900)
+      mm tall.
+  - src: pza
+    basis: mapped
+    quote: These plants are half hardy, meaning they can take temperatures down to 0ºCelsius for short
+      periods of a few hours.
   drought:
   - src: rh
     basis: mapped

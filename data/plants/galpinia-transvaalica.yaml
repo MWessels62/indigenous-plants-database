@@ -1,0 +1,260 @@
+id: P0632
+botanical_name: Galpinia transvaalica
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/56/Plant/Galpinia-transvaalica
+- https://pza.sanbi.org/galpinia-transvaalica
+- https://redlist.sanbi.org/species.php?species=3691-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 3.0–10.0 m; PZA ?–6.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The bunches of white flowers attract many insect species.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Nov–May; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Galpinia transvaalica
+  synonyms: ''
+  family: Lythraceae
+  common_en: wild pride of India
+  common_af: knoppieblaar; Transvaalliguster
+  common_other: UmDlampangele (Zulu); uMhlope (Zulu)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Galpinia transvaalica
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LYTHRACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild pride of India (Eng.); knoppieblaar (Afr.); UmDlampangele ( Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Pride of India; Transvaalliguster; uMhlope'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Dry forest and Bushveld
+  - src: rh
+    basis: derived
+    quote: Dry forest and Bushveld
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Adult trees can withstand long periods of drought, but are sensitive to frost.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 10 m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Galpinia transvaalica grows up to 6 m in height and is a multi-stemmed shrub or small tree.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This is a fast-growing plant and can grow up to 1m per year.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: pza
+    basis: stated
+    quote: This tree has good horticultural potential and is quite attractive as a hedge plant.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id011
+    src: rh
+    basis: stated
+    quote: It is also a butterfly host tree.
+  - &id012
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id011
+  - *id012
+  birds:
+  - src: pza
+    basis: derived
+    quote: The bunches of white flowers attract many insect species.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It has a non-aggressive root system and can be planted close to walls and paved areas.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/56/Plant/Galpinia-transvaalica'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

@@ -1,0 +1,209 @@
+id: P0654
+botanical_name: Millettia grandis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/72/Plant/Millettia-grandis
+- https://pza.sanbi.org/millettia-grandis
+- https://redlist.sanbi.org/species.php?species=469-2
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “This tree likes ample water and can withstand several degrees of frost, particularly
+  when…”.'
+- 'Height: sources differ (RH 10.0–25.0 m; PZA ?–25.0 m); widest range used.'
+- 'Shape derived: “Milletia grandis is a hardy, decorative, medium sized, briefly deciduous tree that
+  has a …”.'
+- Red List assessment date 2018/11/08.
+- 'Toxicity mentioned (not dog-specific): “…but with caution as consuming too many seeds is poisonous.”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Millettia grandis
+  synonyms: ''
+  family: Fabaceae
+  common_en: umzimbeet
+  common_af: umsambeet
+  common_other: umSimbithwa (Zulu); Umsimbithi (Zulu); umKunye (Xhosa); Umsimbithi (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 10.0
+  height_max: 25.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Orange Barred Playboy
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Millettia grandis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: umzimbeet (Eng.); umsambeet (Afr.); umSimbithwa (Zulu) umKunye (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Umzimbeet; Umzimbeet; Umsimbithi; Umsimbithi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This tree likes ample water and can withstand several degrees of frost, particularly when older.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 10 to 25m
+  - &id005
+    src: pza
+    basis: stated
+    quote: A semi-deciduous tree up to 25 m tall with a spreading crown in good conditions, but much smaller
+      in shallow soils.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Milletia grandis is a hardy, decorative, medium sized, briefly deciduous tree that has a dense
+      spreading crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Young trees will transplant easily and they are fast growing (0.8 to 1 m per year) in favourable
+      conditions.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: stated
+    quote: 'Butterflies: Host plant to the Orange Barred Playboy butterfly'
+  butterfly_species:
+  - *id006
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: It also makes an attractive garden and street tree and it does not have an aggressive root
+      system.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/72/Plant/Millettia-grandis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

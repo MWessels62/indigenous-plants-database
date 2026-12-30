@@ -125,6 +125,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: This tree is half hardy to frost and does best in warm climates and can be used as a windbreaker.
   drought:
   - src: rh
     basis: mapped

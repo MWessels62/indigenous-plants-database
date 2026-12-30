@@ -1,0 +1,190 @@
+id: P0650
+botanical_name: Markhamia zanzibarica
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/783/Plant/Markhamia-zanzibarica
+- https://pza.sanbi.org/markhamia-zanzibarica
+- https://redlist.sanbi.org/species.php?species=720-3
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1, Zone
+  5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Markhamia zanzibarica is a small, upright tree with slender, crooked branches and a
+  soft …”.'
+- 'Birds ''Insects'' derived: “Flowers attracts pollinating insects to the garden.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Markhamia zanzibarica
+  synonyms: ''
+  family: Bignoniaceae
+  common_en: bell bean tree; Bellbean
+  common_af: klokkiesboontjieboom; Klokkiesboontjie
+  common_other: Mositsanateng (Tswana); mula-kholoma (Venda); Muļa-kholomo (Venda)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Yellow, Red
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Markhamia zanzibarica
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BIGNONIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bell bean tree ( Eng. ); klokkiesboontjieboom (Afr.); mula-kholoma ( Venda )'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bellbean; Klokkiesboontjie; Muļa-kholomo; Mositsanateng'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found in bushveld, in riverine fringes, and often on rocky ridges and on hill slopes.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Markhamia zanzibarica is sensitive to severe frost and cold and does best in bushveld (savanna)
+      gardens.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Up to 6m'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Markhamia zanzibarica is a small, upright tree with slender, crooked branches and a soft green
+      crown.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is relatively slow growing and its small size makes it suitable for small gardens and courtyards.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Flowers attracts pollinating insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: Flowers attracts pollinating insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/783/Plant/Markhamia-zanzibarica'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

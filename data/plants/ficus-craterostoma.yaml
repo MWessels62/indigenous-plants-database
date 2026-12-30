@@ -1,0 +1,227 @@
+id: P0630
+botanical_name: Ficus craterostoma
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/685/Plant/Ficus-craterostoma
+- https://pza.sanbi.org/ficus-craterostoma
+- https://redlist.sanbi.org/species.php?species=1906-15
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Water well and regularly for at least a year to establish.”.'
+- 'Height: sources differ (RH 5.0–10.0 m; PZA 5.0–20.0 m); widest range used.'
+- 'Shape derived: “Ficus craterostoma is a fairly hardy, semi-decidious, medium sized strangler fig with
+  a r…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “phytotoxicity,
+  with Euphorbia pulcherrima and Ficus spp. predominating.”.'
+- Red List assessment date 2005/07/12.
+derived_fields:
+- biomes
+- flowering_months
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Ficus craterostoma
+  synonyms: ''
+  family: Moraceae
+  common_en: forest fig; forest strangler-fig; blunt-leaved forest fig; bastard Natal fig
+  common_af: bosvy; wurgvy; stomblaarbosvy; bostouboom; basternatalvy; Stompblaarvy
+  common_other: umthombe (Zulu); umbombe (Zulu); isihlamfane (Zulu); moumo (Northern Sotho); xirhomberhombe
+    (Tsonga); muumo (Venda); muvumo (Venda); tshikululu (Venda); intozane (Xhosa); uluzi (Xhosa); umthombe
+    (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Green
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Mildly toxic
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ficus craterostoma
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MORACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest fig, forest strangler-fig, blunt-leaved forest fig, bastard Natal fig
+      (Eng.); bosvy, wurgvy, stomblaarbosvy, bostouboom, basternatalvy (Af…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Stompblaarvy, bosvy, wurgvy, stomblaarbosvy, bostouboom, basternatalvy;
+      Forest Fig, forest strangler-fig, blunt-leaved forest fig, bastard Natal fig; intozane, uluzi, umthombe;
+      umthombe, umbombe, isihlamfane; moumo; muumo, muvumo, tshikululu; xirhomberhombe'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Ficus craterostoma grows in moist, evergreen forest, riverine and swamp forest, coastal forest
+      and in deep, heavily wooded mountain ravines, always in high rai…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water well and regularly for at least a year to establish.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 5 to 10m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ficus craterostoma is a small to medium-sized, evergreen tree, 5–10 m tall, occasionally reaching
+      20 m, with a rounded, spreading crown.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Ficus craterostoma is a fairly hardy, semi-decidious, medium sized strangler fig with a rounded,
+      spreading crown and pale grey bark.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Young plants grow rapidly, pot them up into larger pots as and when their roots appear out
+      of the drainage holes.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Once the female wasps have left the fig, the seeds ripen and the fruit matures and attracts
+      fruit-eating birds and bats, and monkeys, which eat the figs and di…
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: phytotoxicity, with Euphorbia pulcherrima and Ficus spp. predominating.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: This fig is also seen growing as a rock-splitter; these are plants that originate as a seed
+      that landed on rocks, and the aerial roots have grown down or throu…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/685/Plant/Ficus-craterostoma'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

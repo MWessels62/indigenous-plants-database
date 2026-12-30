@@ -13,6 +13,7 @@ notes:
   zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
   catalogue (Gauteng indigenous nursery).'
 - 'Other types per sources: Perennial.'
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 0.1–0.15 m; PZA 0.2–0.4 m); widest range used.'
 - 'Shape derived: “Crassula spathulata is a very hardy, evergreen, succulent, creeping, fast-growing,
@@ -35,7 +36,7 @@ values:
   biomes: Forest
   highveld_native: N
   sun: Full sun, Partial shade, Shade
-  frost: Hardy
+  frost: Moderate
   drought: High
   water: Low
   soil: Well-drained, Sandy, Loamy, Adaptable
@@ -125,6 +126,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Crassula spathulata is a drought tolerant, semi-hardy evergreen groundcover, 200-400 mm tall.
   drought:
   - src: rh
     basis: mapped

@@ -1,0 +1,220 @@
+id: P0644
+botanical_name: Kigelia africana
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/67/Plant/Kigelia-africana
+- https://pza.sanbi.org/kigelia-africana
+- https://redlist.sanbi.org/species.php?species=710-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Frost: RH contradicts itself (RH → Moderate; RH → Tender), so RH is set aside for this field.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 6.0–9.0 m; PZA ?–18.0 m); widest range used.'
+- 'Shape derived: “The short, squat trunk has light brown, sometimes flaky bark and supports a dense rounded…”.'
+- 'Birds ''Insects'' derived: “The copious nectar attracts hordes of insects, birds and Charaxes butterflies.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Aug–Oct; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): “Green fruits are said to be poisonous.”.'
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Kigelia africana
+  synonyms: ''
+  family: Bignoniaceae
+  common_en: sausage tree
+  common_af: worsboom
+  common_other: umVunguta (Zulu); umFongothi (Zulu); Modukguhlu (Northern Sotho); Moporota (Tswana); Muvevha
+    (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 6.0
+  height_max: 18.0
+  spread_min: Unknown
+  spread_max: 20.0
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Red
+  flowering_months: Aug, Sep
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kigelia africana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BIGNONIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sausage tree (Eng.); worsboom (Afr.); umVunguta, umFongothi (Zulu); Modukguhlu
+      (North Sotho); Muvevha (Venda)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Sausage Tree; Worsboom; Muvevha; Moporota; Modukguhlu; umVunguta, umFongothi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Fast-growing and frost-tender, this tree has a rather invasive root system, so keep it clear
+      of buildings, paving, pools, etc.
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 6 to 9m
+  - &id005
+    src: pza
+    basis: stated
+    quote: The short, squat trunk has light brown, sometimes flaky bark and supports a dense rounded to
+      spreading crown (18 m high, 20 m wide) of leathery, slightly gloss…
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: The short, squat trunk has light brown, sometimes flaky bark and supports a dense rounded to
+      spreading crown (18 m high, 20 m wide) of leathery, slightly gloss…
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: The short, squat trunk has light brown, sometimes flaky bark and supports a dense rounded to
+      spreading crown (18 m high, 20 m wide) of leathery, slightly gloss…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Fast-growing and frost-tender, this tree has a rather invasive root system, so keep it clear
+      of buildings, paving, pools, etc.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: The copious nectar attracts hordes of insects, birds and Charaxes butterflies.
+  - src: rh
+    basis: derived
+    quote: The copious nectar attracts hordes of insects, birds and Charaxes butterflies.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Fast-growing and frost-tender, this tree has a rather invasive root system, so keep it clear
+      of buildings, paving, pools, etc.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/67/Plant/Kigelia-africana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

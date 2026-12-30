@@ -1,0 +1,204 @@
+id: P0659
+botanical_name: Pachypodium saundersii
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/776/Plant/Pachypodium-saundersiae
+- https://pza.sanbi.org/pachypodium-saundersii
+- https://redlist.sanbi.org/species.php?species=983-9
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–1.0 m; PZA 0.5–1.5 m); widest range used.'
+- Red List assessment date 2022/10/21.
+- 'Flowering: PZA text says Feb–May; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): “Like all species in the genus Pachypodium , Kudu Lily is highly
+  poisonous and caution should be exercised whe…”.'
+derived_fields: []
+values:
+  botanical_name: Pachypodium saundersii
+  synonyms: Pachypodium saundersiae
+  family: Apocynaceae
+  common_en: kudu lily; rathbonia
+  common_af: koedoelelie
+  common_other: isihlehle (Zulu); insema-yamatshe (Zulu); sikhubakhuba (Siswati); ligubaguba (Siswati);
+    Ligubugubu (Siswati); sikymbyambya (Siswati); sisila-semphala (Siswati)
+  plant_type: Shrub, Succulent
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: White, Pink, Purple
+  flowering_months: Apr, May, Jun
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pachypodium saundersii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Pachypodium saundersiae
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APOCYNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: kudu lily, rathbonia (Eng.); koedoelelie (Afr.); isihlehle, insema-yamatshe
+      (isiZulu); sikhubakhuba, ligubaguba (siSwati).'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Kudu Lily, Rathbonia; Koedoelelie; Isihlehle, insema-yamatshe; Ligubugubu,
+      sikymbyambya, sisila-semphala'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Mopane Gabbro Shrubland, Granite Lowveld, Crocodile Gorge Mountain Bushveld,
+      Zululand Lowveld, Makatini Clay Thicket, Southern Lebombo Bushveld, Ohrigstad Mountain Bushveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Up to 1m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Pachypodium saundersii is a succulent shrub growing 0.5 to 1.5 m high, with a large, tuberous
+      stem bearing 1 to several branches.
+  height_max:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Apr, May, Jun'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: A low succulent shrub with a large tuberous stem up to 1 m in diameter, mostly above ground
+      and often irregularly shaped, few spiny branches and showy white fl…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/776/Plant/Pachypodium-saundersiae'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

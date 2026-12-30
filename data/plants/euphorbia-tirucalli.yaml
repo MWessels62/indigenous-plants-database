@@ -1,0 +1,248 @@
+id: P0627
+botanical_name: Euphorbia tirucalli
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1706/Plant/Euphorbia-tirucalli
+- https://pza.sanbi.org/euphorbia-tirucalli
+- https://redlist.sanbi.org/species.php?species=574-352
+- https://treesa.org/euphorbia-tirucalli/
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Other types per sources: Tree.'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “The thin twigs are pendant (hanging down), pale green, and occur opposite each other,
+  alt…”.'
+- 'Birds ''Insects'' derived: “Euphorbia tirucalli produces yellowish flowers that attract butterflies,
+  bees and other i…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “The toxic principles
+  in the latex of euphorbias are diterpenoid esters that cause increased salivation, vomiting, and rarely
+  diarrhoea”.'
+- Red List assessment date 2005/07/29.
+- 'Toxicity mentioned (not dog-specific): “The latex, as in other euphorbias, is very toxic and may cause
+  blindness, blisters on the skin, and even prov…”.'
+derived_fields:
+- biomes
+- birds
+- pet_toxicity
+- shape
+values:
+  botanical_name: Euphorbia tirucalli
+  synonyms: ''
+  family: Euphorbiaceae
+  common_en: pencil plant; rubber-hedge euphorbia; Hedge Euphorbia; Rubber Euphorbia
+  common_af: kraalmelkbos; Kraalnaboom
+  common_other: umnduze (Zulu); umsululu (Zulu); umdvute (Sotho); umhlontlo (Xhosa)
+  plant_type: Shrub, Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects, Nesting
+  pet_toxicity: Mildly toxic
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euphorbia tirucalli
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family EUPHORBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pencil plant, rubber-hedge euphorbia (Eng.); kraalmelkbos (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Hedge Euphorbia, Rubber Euphorbia; Kraalnaboom; umnduze, umsululu; umhlontlo;
+      umdvute'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Euphorbia tirucalli occurs in various habitats ranging from grassy hills, rocky outcrops and
+      ridges, along river courses, bushveld and open savanna.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3 to 5m'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: The thin twigs are pendant (hanging down), pale green, and occur opposite each other, alternately,
+      or in groups on the branchlets, which gives a rather untidy …
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The plant itself has very bushy branches which are used for nesting and roosting, and the spineless
+      branches are an added advantage to the birds.
+  - src: pza
+    basis: derived
+    quote: Euphorbia tirucalli produces yellowish flowers that attract butterflies, bees and other insects.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: The toxic principles in the latex of euphorbias are diterpenoid esters that cause increased
+      salivation, vomiting, and rarely diarrhoea
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This spineless, succulent, straight stemmed Tree with its rough grey bark is up to 8+m high.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1706/Plant/Euphorbia-tirucalli'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

@@ -20,7 +20,6 @@ notes:
 - 'Flowering: PZA text says Nov–Apr; RH''s flowering calendar is used.'
 derived_fields:
 - birds
-- frost
 - shape
 values:
   botanical_name: Asystasia gangetica
@@ -134,7 +133,7 @@ evidence:
     basis: mapped
     quote: 'Hardiness - Frost: Fairly Hardy'
   - src: pza
-    basis: derived
+    basis: mapped
     quote: It is semi-hardy, and young plants require protection in areas of heavy frost.
   drought:
   - src: rh

@@ -1,0 +1,235 @@
+id: P0622
+botanical_name: Dracaena aletriformis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/144/Plant/Dracaena-aletriformis
+- https://pza.sanbi.org/dracaena-aletriformis
+- https://redlist.sanbi.org/species.php?species=1788-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 2 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 1.0–4.0 m; PZA 2.0–5.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Dracaena aletriformis
+  synonyms: ''
+  family: Ruscaceae
+  common_en: Large-leaved Dragon Tree
+  common_af: grootblaardrakeboom
+  common_other: igonsi-lehlathi (Zulu); tshila-mbila (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Screen, Feature, Container
+  flower_colour: White, Cream, Yellow, Green
+  flowering_months: Jan, Feb, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: bush night fighter butterfly
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dracaena aletriformis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUSCACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large-leaved dragon tree; grootblaardrakeboom (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Large-leaved Dragon Tree; Grootblaardrakeboom; tshila-mbila; igonsi-lehlathi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is an evergreen, usually single-stemmed small tree that grows between 2-5 m tall.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Inland, it occurs mostly in deep shade along streams in evergreen montane forests but also
+      in shady places in the dry bushveld, always in humus-rich soil.
+  - src: pza
+    basis: derived
+    quote: It has been found in a variety of habitats, most commonly in the shade of coastal dune forest
+      and densely wooded ravines near the coast.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 4m
+  - &id005
+    src: pza
+    basis: stated
+    quote: It is an evergreen, usually single-stemmed small tree that grows between 2-5 m tall.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: This relatively fast-growing, beautiful plant requires deep, rich soil and shade.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id007
+    src: pza
+    basis: stated
+    quote: Larvae of the bush night fighter butterfly, Artitropa erinnys , feed on the leaves.
+  butterfly_species:
+  - *id007
+  birds:
+  - src: pza
+    basis: stated
+    quote: The berries of the large-leaved dragon tree are very popular with many of the fruit-eating
+      birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/144/Plant/Dracaena-aletriformis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,168 @@
+id: P0638
+botanical_name: Gymnosporia bachmannii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/168/Plant/Gymnosporia-bachmannii
+- https://redlist.sanbi.org/species.php?species=1883-33
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); no PlantZAfrica page. Sold
+  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes partly derived from habitat wording (Grassland).
+- 'Birds ''Insects'' derived: “It bears abundant, small, white flowers that have pink stalks from January
+  to March and a…”.'
+- Red List assessment date 2007/11/27.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Gymnosporia bachmannii
+  synonyms: ''
+  family: Celastraceae
+  common_en: Willow Koko Tree
+  common_af: Wilgerkokoboom
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Formal, Informal
+  garden_uses: Screen
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gymnosporia bachmannii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CELASTRACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Willow Koko Tree; Wilgerkokoboom'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Coastal Forest, Scarp Forest, Pondoland-Ugu Sandstone Coastal Sourveld'
+  - src: rh
+    basis: derived
+    quote: Coastal Scrub, Grassland
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 1 to 3m
+  height_max:
+  - *id003
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Landscaping: Prune to make a stunning small clipped hedge or topiary.'
+  hedge_type:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It bears abundant, small, white flowers that have pink stalks from January to March and attract
+      insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: It bears abundant, small, white flowers that have pink stalks from January to March and attract
+      insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/168/Plant/Gymnosporia-bachmannii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

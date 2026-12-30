@@ -21,7 +21,6 @@ notes:
 derived_fields:
 - biomes
 - birds
-- frost
 - shape
 values:
   botanical_name: Schotia brachypetala
@@ -133,7 +132,7 @@ evidence:
     basis: mapped
     quote: 'Hardiness - Frost: Frost Hardy'
   - src: pza
-    basis: derived
+    basis: mapped
     quote: It is half-hardy to frost, and young plants require protection, but a well-established tree
       in a protected spot, should be able to withstand a winter minimum o…
   drought:

@@ -1,0 +1,227 @@
+id: P0656
+botanical_name: Mitriostigma axillare
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1667/Plant/Mitriostigma-axillare
+- https://pza.sanbi.org/mitriostigma-axillare
+- https://redlist.sanbi.org/species.php?species=1426-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: RH contradicts itself (RH → Tender; RH → Moderate), so RH is set aside for this field.'
+- 'Water needs derived: “Remember to water regularly.”.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
+- 'Birds ''Insects'' derived: “The strong, sweet scent of these large clusters of flowers attract pollinating
+  insects, i…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: RH text says Aug–Nov; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Mitriostigma axillare
+  synonyms: ''
+  family: Rubiaceae
+  common_en: dwarf-loquat; Small False Loquat
+  common_af: dwerglukwart; Basterlukwart
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: White
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Mitriostigma axillare
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dwarf-loquat (Eng.); dwerglukwart (Afr.) South African National Tree List no.
+      689.2'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Dwerglukwart, Basterlukwart; Dwarf Loquat, Small False Loquat'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Mitriostigma axillare is typically located in coastal, dune and mist-belt forests ranging from
+      the Eastern Cape to Kwazulu-Natal, or maybe as far as Mozambique.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: They grow slowly to extremely slowly in a garden, are highly sensitive to frost and open ground,
+      and therefore make a good understorey in a warm, shady corner.
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Delicate'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Remember to water regularly.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 0.5 to 4m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Evergreen shrub 0.5-4 m tall; bark brown, smooth, adhering.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: They grow slowly to extremely slowly in a garden, are highly sensitive to frost and open ground,
+      and therefore make a good understorey in a warm, shady corner.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Birds: Mitriostigma axillare produces fleshy red fruit that fruit-eating birds relish.'
+  - src: rh
+    basis: derived
+    quote: The strong, sweet scent of these large clusters of flowers attract pollinating insects, including
+      moths and butterflies to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1667/Plant/Mitriostigma-axillare'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

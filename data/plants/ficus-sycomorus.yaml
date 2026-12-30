@@ -1,0 +1,192 @@
+id: P0631
+botanical_name: Ficus sycomorus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/55/Plant/Ficus-sycomorus
+- https://redlist.sanbi.org/genus.php?genus=1906
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “Ficus sycomorus is a fairly hardy, medium to large spreading fig tree with a distinctive
+  …”.'
+- 'Birds ''Insects'' derived: “They attract birds to the garden - both fruit and insect eaters - and in
+  the wild monkeys…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “phytotoxicity,
+  with Euphorbia pulcherrima and Ficus spp. predominating.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- birds
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Ficus sycomorus
+  synonyms: ''
+  family: Moraceae
+  common_en: Sycomore Fig
+  common_af: Sycomorusvy
+  common_other: umNcongo (Zulu); Motšhaba (Tswana); Muhuyu-lukuse (Venda)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 25.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Unknown
+  flowering_months: Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Mildly toxic
+  thorns: Unknown
+  invasive_roots: High
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ficus sycomorus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family MORACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Sycomore Fig; Sycomorusvy; Motšhaba; Muhuyu-lukuse; umNcongo'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Biome:Thicket'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 5 to 25m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Ficus sycomorus is a fairly hardy, medium to large spreading fig tree with a distinctive yellow
+      stem that is often seen along riverbanks.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They attract birds to the garden - both fruit and insect eaters - and in the wild monkeys,
+      baboons, bush pigs and antelope relish the fruit.
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Wildlife garden plant: The fruit attract birds to the garden.'
+  - src: rh
+    basis: derived
+    quote: They attract birds to the garden - both fruit and insect eaters - and in the wild monkeys,
+      baboons, bush pigs and antelope relish the fruit.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: phytotoxicity, with Euphorbia pulcherrima and Ficus spp. predominating.
+  invasive_roots:
+  - src: rh
+    basis: mapped
+    quote: 'Tag: Aggressive root system'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/55/Plant/Ficus-sycomorus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Ficus sycomorus L. subsp. gnaphalocarpa (Miq.) C.C.Berg: Least Concern; Ficus
+      sycomorus L. subsp. sycomorus: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

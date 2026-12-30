@@ -1,7 +1,7 @@
 id: P0244
 botanical_name: Aloe globuligemma
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/925/Plant/Aloe-globuligemma
 - https://pza.sanbi.org/aloe-globuligemma
@@ -36,7 +36,7 @@ values:
   biomes: Savanna
   highveld_native: N
   sun: Full sun, Partial shade
-  frost: Unknown
+  frost: Moderate
   drought: High
   water: Low
   soil: Well-drained, Sandy, Loamy
@@ -124,6 +124,11 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is ideally suited to dry bushveld or grassland gardens, rockeries and water-wise gardens,
+      and is semi-hardy to frost.
   drought:
   - src: pza
     basis: mapped

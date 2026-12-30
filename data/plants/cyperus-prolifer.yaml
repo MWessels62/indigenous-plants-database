@@ -1,0 +1,137 @@
+id: P0617
+botanical_name: Cyperus prolifer
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/cyperus-prolifer
+- https://redlist.sanbi.org/species.php?species=2493-66
+notes:
+- 'Highveld suitability (PZA): “In the wild it grows in low-altitude (below about 450 m), frost-free areas,
+  but in cultivation on the Highveld, it seems able to withstand a few degrees of fro…”.'
+- Water needs derived from PZA plant type 'Aquatic'.
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2006/05/17.
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Cyperus prolifer
+  synonyms: ''
+  family: Cyperaceae
+  common_en: Dwarf Papyrus
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: High
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge
+  flower_colour: Cream, Brown
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cyperus prolifer
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CYPERACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: miniature papyrus'
+  - src: redlist
+    basis: stated
+    quote: Common Names Dwarf Papyrus (e)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: In the wild it grows in low-altitude (below about 450 m), frost-free areas, but in cultivation
+      on the Highveld, it seems able to withstand a few degrees of fro…
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Plant Type: Aquatic'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Under ideal conditions the culms may attain 1.2 m in height, but are usually shorter.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Recently it has become available in the nursery trade for use in water feature plantings.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: In the wild it grows in low-altitude (below about 450 m), frost-free areas, but in cultivation
+      on the Highveld, it seems able to withstand a few degrees of fro…
