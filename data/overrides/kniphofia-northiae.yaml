@@ -1,0 +1,18 @@
+# Batch 18: corrections made after reading each value against its source.
+garden_uses:
+  value: Feature, Rockery
+  src: pza
+  quote: Plant Kniphofia in the ground rather than containers
+water:
+  value: Medium
+  src: pza
+  quote: thorough watering is essential during the growing season
+  note: 'Water needs: PZA calls it drought resistant but also says thorough watering is essential while growing; the higher need is used.'
+flowering_months:
+  value: Jan, Feb, Sep, Oct, Dec
+  src: pza
+  quote: from December to February and September to October
+flowering_count:
+  value: 5
+  src: pza
+  quote: from December to February and September to October

@@ -1,0 +1,144 @@
+id: ''
+botanical_name: Delosperma purpureum
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/delosperma-purpureum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Bladder cells are semi-globose, either smooth or with a small central dome.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Delosperma purpureum
+  synonyms: ''
+  family: Aizoaceae
+  common_en: purple delosperma
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.09
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Rockery
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Delosperma purpureum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Aizoaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in Gold Reef Mountain Bushveld and Andesite Mountain Bushveld vegetation types, typically
+      growing in shallow soils among crystalline or conglomerate …
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It performs best in well-drained soils and full sun
+  shape:
+  - src: pza
+    basis: stated
+    quote: Its spreading growth habit
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is particularly suitable for rock gardens, borders, and as a ground cover in well-drained,
+      sunny areas.
+  - src: pza
+    basis: stated
+    quote: It is particularly suitable for rock gardens, borders, and as a ground cover in well-drained,
+      sunny areas.
+  - src: pza
+    basis: stated
+    quote: It is particularly suitable for rock gardens, borders, and as a ground cover in well-drained,
+      sunny areas.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: The stems attain heights of up to 90 mm
+  common_en:
+  - src: pza
+    basis: stated
+    quote: purple delosperma
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

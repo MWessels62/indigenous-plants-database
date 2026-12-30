@@ -1,0 +1,17 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 0.09
+  src: pza
+  quote: The stems attain heights of up to 90 mm
+common_en:
+  value: purple delosperma
+  src: pza
+  quote: purple delosperma
+shape:
+  value: Spreading
+  src: pza
+  quote: Its spreading growth habit
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: It performs best in well-drained soils and full sun

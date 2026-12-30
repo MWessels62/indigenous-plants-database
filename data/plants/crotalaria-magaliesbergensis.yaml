@@ -1,0 +1,172 @@
+id: ''
+botanical_name: Crotalaria magaliesbergensis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/crotalaria-magaliesbergensis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “A neat, rounded, perennial shrublet, 0.2–0.5 m tall and 0.24–0.47 m in diameter, re-sprou…”.'
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+- 'Poisoning (PZA) refers to the genus: “Pyrrolizidine alkaloids from Crotalaria have been indicated to
+  cause chronic poisoning of livestock”.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Crotalaria magaliesbergensis
+  synonyms: ''
+  family: Fabaceae
+  common_en: Magaliesberg rattlepod
+  common_af: magaliesberg jaagsiektebossie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.5
+  spread_min: 0.24
+  spread_max: 0.47
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crotalaria magaliesbergensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Magaliesberg rattlepod (Eng.); magaliesberg jaagsiektebossie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Plants are found growing in grassland and bushveld (savanna or open woodland), often in moist
+      places and along roadsides.
+  - src: pza
+    basis: derived
+    quote: Plants are found growing in grassland and bushveld (savanna or open woodland), often in moist
+      places and along roadsides.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It can be classified as a half-hardy plant that requires moderate watering and full sun growing
+      conditions.The magaliesberg jaagsiektebossie is indeed a plant …
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: requires moderate watering and full sun growing conditions
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A neat, rounded, perennial shrublet, 0.2–0.5 m tall and 0.24–0.47 m in diameter, re-sprouting
+      annually from a woody rootstock with numerous, erect (sometimes b…
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: A neat, rounded, perennial shrublet, 0.2–0.5 m tall and 0.24–0.47 m in diameter, re-sprouting
+      annually from a woody rootstock with numerous, erect (sometimes b…
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: A neat, rounded, perennial shrublet, 0.2–0.5 m tall and 0.24–0.47 m in diameter, re-sprouting
+      annually from a woody rootstock with numerous, erect (sometimes b…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: magaliesbergensis being a quite compact bush, it may also be well-suited as container plant
+      in small gardens or on patios.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time varies from October to March, depending on rainfall.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

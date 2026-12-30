@@ -1,0 +1,16 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 2.0
+  src: pza
+  quote: The main flower stalk may be up to 2 m tall
+  note: Height is that of the flower stalk.
+frost:
+  value: Hardy
+  src: pza
+  quote: this species will withstand severe cold
+water:
+  value: High
+  src: pza
+  quote: it would need more water, especially in winter
+notes:
+- 'Caution for Joburg (PZA): it “would probably cope well with the temperatures in Gauteng”, but “would need more water, especially in winter, than the climate there supplies”.'

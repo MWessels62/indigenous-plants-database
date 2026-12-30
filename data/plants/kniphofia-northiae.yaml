@@ -1,0 +1,173 @@
+id: ''
+botanical_name: Kniphofia northiae
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/kniphofia-northiae
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Water needs: PZA calls it drought resistant but also says thorough watering is essential while growing;
+  the higher need is used.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Kniphofia northiae
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: broad-leaved poker; Marianne North’s poker; giant red-hot poker; octopus torch
+  common_af: Unknown
+  common_other: icacane (Zulu); umathunga (Zulu); leloele (Sotho)
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.7
+  spread_min: 0.5
+  spread_max: 1.0
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: Yellow, Orange, Brown
+  flowering_months: Jan, Feb, Sep, Oct, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia northiae
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: broad-leaved poker, Marianne North’s poker, giant red-hot poker, octopus torch
+      (Eng.); icacane, umathunga (isiZulu.); leloele (Sesotho)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Leaves are evergreen, stiff in texture and curving backwards, giving the plant an aloe-like
+      form.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Kniphofia northiae is most commonly found in steep areas of the Eastern Cape, KwaZulu-Natal
+      and eastern Lesotho, predominantly in grassland vegetation, but the…
+  - src: pza
+    basis: derived
+    quote: Kniphofia northiae is most commonly found in steep areas of the Eastern Cape, KwaZulu-Natal
+      and eastern Lesotho, predominantly in grassland vegetation, but the…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This species is evergreen and won’t die back during winter, it is easy to cultivate and is
+      very frost hardy, surviving temperatures as low as -10°C.
+  - src: pza
+    basis: mapped
+    quote: This plant is frost and drought-tolerant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: thorough watering is essential during the growing season
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A robust, perennial, growing up to 1.7 m tall.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Plant Kniphofia in the ground rather than containers since mature plants develop into enormous
+      clusters that can be 0.5-1 m across.
+  spread_max:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Plant Kniphofia in the ground rather than containers
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: from December to February and September to October
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: In general, the floral characteristics of the genus Kniphofia are similar to those of the genus
+      Aloe , with a tubular perianth that serves as a great reservoir…
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: from December to February and September to October
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

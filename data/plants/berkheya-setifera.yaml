@@ -1,0 +1,151 @@
+id: ''
+botanical_name: Berkheya setifera
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/berkheya-setifera
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Berkheya setifera
+  synonyms: ''
+  family: Asteraceae
+  common_en: buffalo-tongue thistle
+  common_af: rasperdissel; rasperdisseldoring
+  common_other: ikhakhasi (Zulu); ulimi-lwenkomo (Zulu); ulimi-lwenyathi (Zulu); lelelemla-khomo (Sotho);
+    ntsoantsane (Sotho); indlebe-lenkomo (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Berkheya setifera
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: buffalo-tongue thistle (Eng.); rasperdissel, rasperdisseldoring (Afr); ikhakhasi,
+      ulimi-lwenkomo, ulimi-lwenyathi (isiZulu); indlebe-lenkomo (isi…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Berkheya setifera is found growing in colonies in grassland, on rocky outcrops, up to 2 000
+      m above sea level, in the summer rainfall region in the Eastern Cap…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Robust in nature, a perennial herb with a woody rootstock and milky sap that grows up to 1.2
+      m tall.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Berkheya setifera is used in rockeries and as a border plant and it creates a spectacle when
+      planted in a mass planting, as it displays profuse yellow flowers.
+  - src: pza
+    basis: stated
+    quote: Berkheya setifera is used in rockeries and as a border plant and it creates a spectacle when
+      planted in a mass planting, as it displays profuse yellow flowers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering in spring to late summer (September to February).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Leaves obovate or obovate-oblong, tapering more towards the base than in the opposite direction,
+      up to 450 mm long, margins entire to shallowly lobed, green on…
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

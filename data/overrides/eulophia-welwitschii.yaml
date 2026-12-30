@@ -1,0 +1,17 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 0.8
+  src: pza
+  quote: about 800 mm high
+plant_type:
+  value: Bulb
+  src: pza
+  quote: with underground corms
+water:
+  value: Medium
+  src: pza
+  quote: be careful to water the plants regularly
+maintenance:
+  value: Unknown
+  src: pza
+  quote: are not easy to maintain and require extra care

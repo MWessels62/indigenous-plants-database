@@ -1,0 +1,162 @@
+id: ''
+botanical_name: Triumfetta sonderi
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/triumfetta-sonderi
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Triumfetta sonderi is a small, erect, slender, branched shrub 0.5-1 m tall.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Triumfetta sonderi
+  synonyms: ''
+  family: Malvaceae
+  common_en: Sonder’s truimfetta
+  common_af: waaierbossie; maagbossie; rolbossie; spinnekopbossie; tolbossie
+  common_other: mokuku (Northern Sotho)
+  plant_type: Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Triumfetta sonderi
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Sonder’s truimfetta (Eng.); waaierbossie, maagbossie, rolbossie, spinnekopbossie,
+      tolbossie (Afr.); mokuku (Sepedi)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is deciduous, dying back in winter and sending out new growth every spring.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Plants grow in warm sunny open grassland, woodland, roadsides and rocky areas in sandy or loamy
+      soil.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is fast-growing, frost hardy and drought resistant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Triumfetta sonderi is a small, erect, slender, branched shrub 0.5-1 m tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Triumfetta sonderi is a small, erect, slender, branched shrub 0.5-1 m tall.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is fast-growing, frost hardy and drought resistant.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is also suitable for rockeries and containers.
+  - src: pza
+    basis: stated
+    quote: It is also suitable for rockeries and containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

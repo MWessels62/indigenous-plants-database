@@ -1,0 +1,9 @@
+# Batch 18: corrections made after reading each value against its source.
+growth_rate:
+  value: Unknown
+  src: pza
+  quote: it regrows fast, and gra
+shape:
+  value: Mat-forming
+  src: pza
+  quote: forms a sprawling mat

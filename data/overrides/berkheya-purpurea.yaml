@@ -1,0 +1,10 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: it can stand up to a metre tall
+  note: Height is that of the flower stem.
+water:
+  value: Medium
+  src: pza
+  quote: good watering once a week in summer

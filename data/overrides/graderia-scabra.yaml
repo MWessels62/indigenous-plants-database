@@ -1,0 +1,11 @@
+# Batch 18: corrections made after reading each value against its source.
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: The host plant would have to be grown first
+butterfly_species:
+  value: ''
+  src: pza
+  quote: The host plant would have to be grown first
+notes:
+- 'Part-parasitic (PZA): it needs a host plant, and “the hosts are unknown”, so it is hard to grow.'

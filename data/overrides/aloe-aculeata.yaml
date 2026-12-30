@@ -1,0 +1,5 @@
+# Batch 18: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: Aloe aculeata prefers light shade to full sun.

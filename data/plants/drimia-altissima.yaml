@@ -1,0 +1,159 @@
+id: ''
+botanical_name: Drimia altissima
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/drimia-altissima
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Toxicity mentioned (not dog-specific): “It is also known to be poisonous to wild grazers and livestock.”.'
+- 'Strong warning (PZA): “This is a very poisonous plant”; it was used in rat poison.'
+derived_fields:
+- biomes
+- flowering_months
+- water
+values:
+  botanical_name: Drimia altissima
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: tall white squill
+  common_af: jeukbol; maermanbol; maermanui
+  common_other: isiklenama (Zulu); umahlokolosi (Zulu); umgulube (Zulu); lukhovu (Siswati)
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.35
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Green
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Drimia altissima
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: tall white squill (Eng.); jeukbol, maermanbol, maermanui (Afr.); lukhovu (Siswati),
+      isiklenama, umahlokolosi, umgulube (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Drimia altissima is commonly found in grasslands, sometimes also in bushland and open woodlands.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Even though they are sensitive to frost, they are said to be hardy to -5°C (or even colder).
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It grows between 350 mm and 2 m tall.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In warm temperate climates, it does well in sunny courtyard gardens, in raised beds and rockeries.
+  - src: pza
+    basis: stated
+    quote: When growing Drimia altissima in pots, use pots with a diameter of at least 25 cm.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Most drimias are pollinated by insects.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: It is also known to be poisonous to wild grazers and livestock.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

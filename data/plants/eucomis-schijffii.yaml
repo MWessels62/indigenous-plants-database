@@ -1,0 +1,141 @@
+id: ''
+botanical_name: Eucomis schijffii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/eucomis-schijffii
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+derived_fields: []
+values:
+  botanical_name: Eucomis schijffii
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: miniature eucomis
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.1
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Brown
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eucomis schijffii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost-hardy and makes an interesting and long-lasting summer-flowering container subject
+      or rock garden plant.
+  - src: pza
+    basis: mapped
+    quote: Temperatures regularly fall below freezing in winter and it is a frost-hardy plant, suited
+      to cultivation in areas where winter temperatures do not fall below …
+  - src: pza
+    basis: mapped
+    quote: Its dormant bulbs are frost hardy down to -5 ºC, and in mild climates this species can be grown
+      outdoors in raised, well drained rock garden pockets, but in ar…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: This summer-growing, winter-dormant geophyte (a plant with subterranean buds produced on specialised
+      storage organs) is one of the smallest Eucomis species, us…
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is frost-hardy and makes an interesting and long-lasting summer-flowering container subject
+      or rock garden plant.
+  - src: pza
+    basis: stated
+    quote: It is frost-hardy and makes an interesting and long-lasting summer-flowering container subject
+      or rock garden plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Eucomis schijffii flowers in summer, from December to February, with a peak in January.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: miniature eucomis
+  water:
+  - src: pza
+    basis: stated
+    quote: drenching heavily once per week throughout summer
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

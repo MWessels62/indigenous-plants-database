@@ -1,0 +1,142 @@
+id: ''
+botanical_name: Pelargonium alchemilloides
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/pelargonium-alchemilloides
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Once established the plant needs little water and attention.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Pelargonium alchemilloides
+  synonyms: ''
+  family: Geraniaceae
+  common_en: lady’s mantle-leaved pelargonium; pink trailing pelargonium
+  common_af: wildemalva; rankmalva
+  common_other: amanzemnyama (Zulu); ishwaga (Zulu); umangqengqe (Zulu); bolila-ba-lit-soene (Sotho);
+    inkubele (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: White, Yellow, Pink
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium alchemilloides
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Geraniaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: lady’s mantle-leaved pelargonium, pink trailing pelargonium (Eng.); wildemalva,
+      rankmalva (Afr.); inkubele (Xhosa); amanzemnyama, ishwaga, umangq…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: remaining evergreen when water is available, but can become deciduous
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Once established the plant needs little water and attention.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In an area where the rainfall is low and conditions are harsh, this pelargonium is ideal to
+      plant in a rockery as a water-wise plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Sporadic/All year'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Insects, possibly bee flies, are pollinators of the flowers.
+  shape:
+  - src: pza
+    basis: stated
+    quote: sprawling perennial herb
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,9 @@
+# Batch 18: corrections made after reading each value against its source.
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: The flowers appear throughout the year
+flowering_count:
+  value: 12
+  src: pza
+  quote: The flowers appear throughout the year

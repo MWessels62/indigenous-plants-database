@@ -1,0 +1,161 @@
+id: ''
+botanical_name: Pavonia columella
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/pavonia-columella
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “The mericarps, are small, 3 x 2 mm, rounded on top, with a net-like surface.”.'
+- 'Frost (PZA): it “occurs in higher rainfall and generally frost-free areas”; tolerance is not stated,
+  so Frost stays Unknown.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Pavonia columella
+  synonyms: ''
+  family: Malvaceae
+  common_en: pink pavonia
+  common_af: Unknown
+  common_other: indole ebomvu (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Albany Thicket
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 2.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow, Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pavonia columella
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pink pavonia (Eng.); indole ebomvu (isiZulu).'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This evergreen subshrub grows between 0.2 and 2.5 m high.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Western
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found growing in the Savanna and Grassland Biomes but also extends into the Indian Coastal
+      Belt as well as the Albany Thicket and Fynbos Biomes and occur…
+  - src: pza
+    basis: derived
+    quote: It is found growing in the Savanna and Grassland Biomes but also extends into the Indian Coastal
+      Belt as well as the Albany Thicket and Fynbos Biomes and occur…
+  - src: pza
+    basis: derived
+    quote: Pavonia columella , which ranges from the eastern parts of South Africa into Eswatini, and
+      extending along the coast to the Western Cape, is usually found in m…
+  - src: pza
+    basis: derived
+    quote: It is found growing in the Savanna and Grassland Biomes but also extends into the Indian Coastal
+      Belt as well as the Albany Thicket and Fynbos Biomes and occur…
+  - src: pza
+    basis: derived
+    quote: It is found growing in the Savanna and Grassland Biomes but also extends into the Indian Coastal
+      Belt as well as the Albany Thicket and Fynbos Biomes and occur…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This evergreen subshrub grows between 0.2 and 2.5 m high.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: rounded on top, with a net-like surface
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Yellow'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Pavonia columella flowers throughout the year.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Pavonia columella flowers throughout the year.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

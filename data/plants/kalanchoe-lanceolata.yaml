@@ -1,0 +1,137 @@
+id: ''
+botanical_name: Kalanchoe lanceolata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/kalanchoe-lanceolata
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
+  Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
+  with small amounts of plants ingested being able to induce severe illness.”.'
+- 'Toxicity mentioned (not dog-specific): “The leaves and flowers of the plant contain a group of toxic
+  glycosides known as bufadienolides, that cause a…”.'
+- 'Sun: PZA lists Shade, but also says to place it in a sunny location; both are entered.'
+- 'Life cycle (PZA): a succulent annual herb, so it needs re-sowing.'
+derived_fields:
+- biomes
+- pet_toxicity
+values:
+  botanical_name: Kalanchoe lanceolata
+  synonyms: ''
+  family: Crassulaceae
+  common_en: narrow-leaved kalanchoe
+  common_af: Unknown
+  common_other: intelezi (Ndebele); moithimodiso (Tswana)
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Shade
+  frost: Unknown
+  drought: Unknown
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Orange
+  flowering_months: Apr, May, Jun, Jul
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kalanchoe lanceolata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: narrow-leaved kalanchoe (Eng.); moithimodiso (Setswana); intelezi (Ndebele)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The plant grows well in Mixed Lowveld Bushveld, and well-drained savannas, in the shade of
+      trees.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: Plants should be placed in a sunny location
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Kalanchoe lanceolata is a succulent, annual herb, growing up to 1.5 m high.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: This eye-catching plant flowers from April to July, attracting goats, sheep and cows during
+      drought periods, when grazing is scarce.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  - src: botha2009
+    basis: derived
+    quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
+      illness.
+  water:
+  - src: pza
+    basis: stated
+    quote: water once the soil is completely dry
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

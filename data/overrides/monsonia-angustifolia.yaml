@@ -1,0 +1,11 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 0.5
+  src: pza
+  quote: grows up to 0.5 m
+common_en:
+  value: crane's bill
+  src: pza
+  quote: Crane's bill
+notes:
+- 'Life cycle (PZA): an annual herb; the Plant type list has no “annual” option, so Plant type stays Unknown.'

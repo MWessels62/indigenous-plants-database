@@ -1,0 +1,155 @@
+id: ''
+botanical_name: Ceropegia crassifolia
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/ceropegia-crassifolia-var-crassifolia
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “A : in habitat, just re-sprouting after it died back the previous winter – note the
+  wavy …”.'
+- 'Birds ''Insects'' derived: “In most species of Ceropegia the possible pollinators (insects) are attracted
+  from a dist…”.'
+- Climbing stems can become up to 2 m long (PZA).
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Ceropegia crassifolia
+  synonyms: ''
+  family: Apocynaceae
+  common_en: leathery-leaved ceropegia
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Climber, Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Cream, Purple, Brown
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ceropegia crassifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apocynaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In South Africa it is found in scrub and bushveld in the Eastern Cape, Gauteng, KwaZulu-Natal,
+      Limpopo, Mpumalanga and North West Provinces, but it is not ende…
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: 'A : in habitat, just re-sprouting after it died back the previous winter – note the wavy leaf
+      margins, the climbing/twining growth-tip and leaves reduced towar…'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Ceropegia crassifolia var. crassifolia is one of the larger-flowered southern African ceropegias
+      and because of its variable morphology, coloration of flowers,…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Purple, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in summer, from December to February, but flowers are also recorded in spring (August)
+      and autumn (April).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Members of the genus Ceropegia in the strict sense, are characterized by tubular flowers specially
+      adapted for the temporary capture of insects for pollination…
+  birds:
+  - src: pza
+    basis: derived
+    quote: In most species of Ceropegia the possible pollinators (insects) are attracted from a distance
+      by the scent of the nectar.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: leathery-leaved ceropegia
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

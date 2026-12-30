@@ -1,0 +1,5 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 0.15
+  src: pza
+  quote: which grows up to 150 mm

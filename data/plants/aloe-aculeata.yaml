@@ -1,0 +1,179 @@
+id: ''
+botanical_name: Aloe aculeata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/aloe-aculeata
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld). Not found
+  in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Frost: PZA contradicts itself (PZA → Tender; PZA → Moderate), so no other source decides; its most
+  conservative value is used.'
+- 'Water needs derived: “It needs regular watering in summer, but is dormant in winter and needs very
+  little water.”.'
+- 'Shape derived: “The upper parts are curved inwards, which gives the rosette a rounded appearance.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “The nectar and pollen rich flowers of aloes attract a wide variety of animals,
+  ranging fr…”.'
+- 'Maintenance derived: “You will do well to give this attractive aloe with its yellow to reddish orange
+  flowers, …”.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Aloe aculeata
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: prickly aloe
+  common_af: Unknown
+  common_other: ngopane (Northern Sotho); sekope (Northern Sotho)
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: High
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe aculeata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: prickly aloe (Eng.); ngopane, sekope (Sepedi)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Usually found in open bushveld or, more often, in grassland.
+  - src: pza
+    basis: derived
+    quote: Usually found in open bushveld or, more often, in grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: Aloe aculeata prefers light shade to full sun.
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost sensitive, but drought-tolerant and is suitable for xeriscaping.
+  - src: pza
+    basis: mapped
+    quote: It is semi-frost resistant, but drought-tolerant, and is suitable for xeriscaping.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It needs regular watering in summer, but is dormant in winter and needs very little water.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This succulent, stemless aloe forms a single rosette of up to 1 m high and wide.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: This succulent, stemless aloe forms a single rosette of up to 1 m high and wide.
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: The upper parts are curved inwards, which gives the rosette a rounded appearance.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can also be planted in pots and placed on bright windowsills.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Autumn, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The nectar and pollen rich flowers of aloes attract a wide variety of animals, ranging from
+      insects to birds, and even small lizards.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The upper and lower surfaces of the leaves are covered in distinctive thorns.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: You will do well to give this attractive aloe with its yellow to reddish orange flowers, which
+      used to have place of pride on our old 10 cent nickel coin, a pl…
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

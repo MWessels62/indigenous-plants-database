@@ -1,0 +1,180 @@
+id: ''
+botanical_name: Kalanchoe luciae
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/kalanchoe-luciae
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Plants reach about 0.8-1.3 m, and the erect, upward-facing, tightly arranged leaves
+  are w…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
+  Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
+  with small amounts of plants ingested being able to induce severe illness.”.'
+- 'Toxicity mentioned (not dog-specific): “Please note that this plant is toxic to sheep and can have
+  harmful effects on people, and should be used with…”.'
+derived_fields:
+- biomes
+- flowering_months
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Kalanchoe luciae
+  synonyms: ''
+  family: Crassulaceae
+  common_en: northern white lady; flapjack plant; flipping pancakes
+  common_af: geelplakkie; meelplakkie; plakkie; voëlbrandewyn
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.8
+  height_max: 1.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: White, Green
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kalanchoe luciae
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: northern white lady, flapjack plant, flipping pancakes (Eng.); geelplakkie,
+      meelplakkie, plakkie, voëlbrandewyn (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Kalanchoe luciae is found from the north-central escarpment of Limpopo and Mpumalanga and north-eastern
+      KwaZulu-Natal provinces of South Africa and Swaziland; …
+  - src: pza
+    basis: derived
+    quote: Kalanchoe luciae is found from the north-central escarpment of Limpopo and Mpumalanga and north-eastern
+      KwaZulu-Natal provinces of South Africa and Swaziland; …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The plants can tolerate light to medium frost but severe frost will burn the leaves or leaf
+      tips.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Plants reach about 0.8-1.3 m, and the erect, upward-facing, tightly arranged leaves are without
+      petioles.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: Horticulturally the plants are very popular in rock gardens, on rocky embankments, and as container
+      plants.
+  - src: pza
+    basis: stated
+    quote: Horticulturally the plants are very popular in rock gardens, on rocky embankments, and as container
+      plants.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer, Autumn, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  - src: botha2009
+    basis: derived
+    quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
+      illness.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Plants reach about 0.8-1.3 m
+  height_max:
+  - src: pza
+    basis: stated
+    quote: Plants reach about 0.8-1.3 m
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

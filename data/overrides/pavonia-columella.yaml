@@ -1,0 +1,15 @@
+# Batch 18: corrections made after reading each value against its source.
+shape:
+  value: Unknown
+  src: pza
+  quote: rounded on top, with a net-like surface
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Pavonia columella flowers throughout the year.
+flowering_count:
+  value: 12
+  src: pza
+  quote: Pavonia columella flowers throughout the year.
+notes:
+- 'Frost (PZA): it “occurs in higher rainfall and generally frost-free areas”; tolerance is not stated, so Frost stays Unknown.'

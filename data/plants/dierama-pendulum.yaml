@@ -1,0 +1,147 @@
+id: ''
+botanical_name: Dierama pendulum
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/dierama-pendulum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “The green leaves of all dieramas should never be cut back as this severely retards
+  growth…”.'
+derived_fields:
+- flowering_months
+- maintenance
+values:
+  botanical_name: Dierama pendulum
+  synonyms: ''
+  family: Iridaceae
+  common_en: fairy bell; hair-bell; wedding bell
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: High
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery, Pond edge
+  flower_colour: White, Pink
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dierama pendulum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: fairy bell, hair-bell, wedding bell (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Admired for its graceful, wand-like stems, eye-catching pink flowers and erect, long, linear
+      leaves, this easily cultivated plant is one of the most rewarding …
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Most of the species, including D. pendulum, are at least able to withstand light frost, and
+      all the species are perfectly hardy in mild parts of the northern h…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Dierama pendulum is an evergreen geophyte (a plant that grows from subterranean buds attached
+      to specialized storage organs) reaching up to 2 m high.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: D. pendulum is most effectively displayed on raised banks overhanging garden ponds, but can
+      also be used in many other parts of the garden such as in rockeries…
+  - src: pza
+    basis: stated
+    quote: D. pendulum is most effectively displayed on raised banks overhanging garden ponds, but can
+      also be used in many other parts of the garden such as in rockeries…
+  - src: pza
+    basis: stated
+    quote: D. pendulum is most effectively displayed on raised banks overhanging garden ponds, but can
+      also be used in many other parts of the garden such as in rockeries…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: The green leaves of all dieramas should never be cut back as this severely retards growth and
+      flowering; only the outer, brown, old leaves should be removed by…
+  water:
+  - src: pza
+    basis: stated
+    quote: they require regular heavy watering
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

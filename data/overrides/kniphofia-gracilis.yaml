@@ -1,0 +1,17 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: stands about 1 m tall
+invasive_roots:
+  value: Unknown
+  src: pza
+  quote: When either the roots or the rhizome is damaged
+common_en:
+  value: graceful red-hot poker; slender red-hot poker
+  src: pza
+  quote: graceful/slender red-hot poker
+frost:
+  value: Moderate
+  src: pza
+  quote: it can withstand temperatures down to just below freezing

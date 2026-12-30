@@ -1,0 +1,5 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 2.0
+  src: pza
+  quote: usually grows less than 2 m tall

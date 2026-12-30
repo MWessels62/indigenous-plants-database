@@ -1,0 +1,147 @@
+id: ''
+botanical_name: Kniphofia rooperi
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/kniphofia-rooperi
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “The nectar-rich flowers attract insects such as bees and butterflies.”.'
+- 'Cold (PZA): it “can withstand light to moderately cold weather”; frost itself is not mentioned, so
+  Frost stays Unknown.'
+derived_fields:
+- birds
+- flowering_months
+values:
+  botanical_name: Kniphofia rooperi
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: winter poker; Rooper's red-hot poker
+  common_af: lentevuurpyl
+  common_other: icacane (Zulu)
+  plant_type: Perennial, Groundcover
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Clay, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Orange, Red, Green
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia rooperi
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: winter poker, Rooper''s red-hot poker (Eng.); lentevuurpyl (Afr.); icacane (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This evergreen perennial produces beautiful flowers with buds ranging from bright red to orange-yellow
+      and the actual flowers ranging from orange-red to yellow…
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: These plants can be found in the marshy coastal areas of the summer-moist, Eastern Cape of
+      South Africa.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Kniphofia rooperi is a robust, evergreen perennial, which grows in groups up to 1.4 m tall.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This evergreen, fast-growing perennial does best in sandy soil which is moist, but drains well.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Red, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The nectar-rich flowers attract insects such as bees and butterflies.
+  water:
+  - src: pza
+    basis: stated
+    quote: They need a moderate amount of water
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

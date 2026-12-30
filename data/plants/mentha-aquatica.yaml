@@ -1,0 +1,160 @@
+id: ''
+botanical_name: Mentha aquatica
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/mentha-aquatica
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld);
+  Gauteng is listed in its distribution by PZA (not confirmed by the Red List). Not found in the Gauteng
+  nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- Water needs derived from PZA plant type 'Aquatic'.
+- 'Spreads (PZA): “suspected to be invasive due to its spreading nature”; plant it “where you will not
+  mind it spreading further”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Mentha aquatica
+  synonyms: ''
+  family: Lamiaceae
+  common_en: water mint; wild mint; wild thyme; marsh mint; aromatic thyme
+  common_af: waterment; kruisement; kruistement
+  common_other: amabunu (Zulu); imbozisa (Zulu); umaliwane (Zulu); umayime (Zulu); umnuka (Zulu); koena-e-nyenyane
+    (Sotho); koane-ya-lidiba (Sotho); ityaleba (Xhosa); icholachola (Xhosa); inxima (Xhosa); inxina (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Sandy, Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Mentha aquatica
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: water mint, wild mint, wild thyme, marsh mint, aromatic thyme (Eng); waterment,
+      kruisement, kruistement (Afr), amabunu, imbozisa, umaliwane, umay…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Mentha aquatica is a perennial evergreen aromatic herb, with rhizomatous roots and a strong
+      scent of mint.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in boggy grassland, swamps, marshes and forest streamlines.
+  - src: pza
+    basis: derived
+    quote: It grows in boggy grassland, swamps, marshes and forest streamlines.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Plant Type: Aquatic'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: A splendorous plant with purple flowers clustered in balls on the internodes of the stems,
+      to entice anyone passing by the marshy field.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This plant thrives in warm climatic regions and is a fast grower, reaching maturity at a height
+      of 1 m or beyond within a month.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Remember this is a plant that lives in or near the water, thus to grow perfectly it needs water
+      regularly or make sure that the water always enters the contain…
+  - src: pza
+    basis: stated
+    quote: Do not plant it where there will be no access to water, it is best to plant it on the edges
+      of a pond, pool, ditch, wet place or waterway.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is during summer, from October-April.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: is a fast grower
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

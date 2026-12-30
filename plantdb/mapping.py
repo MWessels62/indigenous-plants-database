@@ -1791,7 +1791,7 @@ class Builder:
             self.set("pet_toxicity", U)
             p = _find(r"\b(?:is|are|be|considered|reputedly|may be|can be)\s+(?:\w+\s+)?(?:poisonous|toxic)\b|"
                       r"\bcontains?\b[^.]{0,40}\btoxi",
-                      [x for x in allsent if not re.search(r"poisoning|antidote|treat|\bnot (?:poisonous|toxic)\b", x, re.I)])
+                      [x for x in allsent if not re.search(r"poisoning|antidote|treat|\bnot (?:known to be )?(?:poisonous|toxic)\b", x, re.I)])
             if p:
                 self.notes.append(f"Toxicity mentioned (not dog-specific): “{_short_tail(p, "toxi|poison")}”.")
                 self.poison.append(Evidence(src_of(p), "mapped", _short(p)))

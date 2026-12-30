@@ -4,6 +4,8 @@
 # Native status, names and all values are checked at fetch time (S08, W23). Names may still
 # change to the Red List's accepted name.
 # pza_page: the name PlantZAfrica files the plant under, where it differs.
+# Dropped after download (W23): Dyschoriste thunbergiiflora; PlantZAfrica says it is
+# "actually native to tropical Africa" (Kenya and eastern Uganda).
 batch: batch-18
 species:
   # Trees and shrubs
@@ -52,7 +54,6 @@ species:
   - {name: Monsonia angustifolia, synonyms: [], redlist: null}
   - {name: Mentha aquatica, synonyms: [], redlist: null}
   - {name: Cephalaria pungens, synonyms: [], redlist: null}
-  - {name: Dyschoriste thunbergiiflora, synonyms: [], redlist: null}
   - {name: Dicliptera magaliesbergensis, synonyms: [], redlist: null}
   - {name: Graderia scabra, synonyms: [], redlist: null}
   - {name: Pelargonium alchemilloides, synonyms: [], redlist: null}

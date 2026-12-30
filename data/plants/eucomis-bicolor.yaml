@@ -1,0 +1,137 @@
+id: ''
+botanical_name: Eucomis bicolor
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/eucomis-bicolor
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+derived_fields:
+- biomes
+values:
+  botanical_name: Eucomis bicolor
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: forest pineapple flower; variegated pineapple flower
+  common_af: bontpynappelblom; bospynappellelie
+  common_other: imbola (Zulu); umbola (Zulu); khampumpu-ya-thaba (Sotho)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Free State, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: White, Purple, Green
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eucomis bicolor
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest pineapple flower, variegated pineapple flower (Eng.); bontpynappelblom,
+      bospynappellelie (Afr.); imbola, umbola (isiZulu); khampumpu-ya-th…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: E. bicolor is a summer-growing, deciduous bulbous plant, growing in clumps of up to 1 m high.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in damp, grassy gullies, montane forest and in masses below basalt cliffs, at high
+      altitudes of up to 2 800 m.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: E. bicolor is a summer-growing, deciduous bulbous plant, growing in clumps of up to 1 m high.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can also be used as a border plant or planted en masse adding a different look to the garden.
+  - src: pza
+    basis: stated
+    quote: E. bicolor can be planted as pocket plants in rockeries in semi-shade or full sun areas.
+  - src: pza
+    basis: stated
+    quote: For container cultivations, bulbs grow well in deep, 250 mm diameter pots.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from January to March.
+  water:
+  - src: pza
+    basis: stated
+    quote: they just need adequate moisture
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

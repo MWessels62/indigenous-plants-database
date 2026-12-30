@@ -1,0 +1,13 @@
+# Batch 18: corrections made after reading each value against its source.
+height_min:
+  value: 0.03
+  src: pza
+  quote: 3-15 cm high
+height_max:
+  value: 0.15
+  src: pza
+  quote: 3-15 cm high
+frost:
+  value: Moderate
+  src: pza
+  quote: If their situation in the garden is dry enough they can survive frost.

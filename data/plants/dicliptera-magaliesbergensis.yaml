@@ -1,0 +1,127 @@
+id: ''
+botanical_name: Dicliptera magaliesbergensis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/dicliptera-magaliesbergensis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Dicliptera magaliesbergensis is a bushy herb that grows up to 0.5 m tall, with opposite,
+  …”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Dicliptera magaliesbergensis
+  synonyms: ''
+  family: Acanthaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Purple
+  flowering_months: Feb, Mar, Apr, May
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dicliptera magaliesbergensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Acanthaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The major habitats in which it occurs in includes Carletonville Dolomite Grassland, Gold Reef
+      Mountain Bushveld, Gauteng Shale Mountain Bushveld, Marikana Thor…
+  - src: pza
+    basis: derived
+    quote: The major habitats in which it occurs in includes Carletonville Dolomite Grassland, Gold Reef
+      Mountain Bushveld, Gauteng Shale Mountain Bushveld, Marikana Thor…
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Dicliptera magaliesbergensis is a bushy herb that grows up to 0.5 m tall, with opposite, ovate
+      (egg-shaped) slightly elongated leaves.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Dicliptera magaliesbergensis is a bushy herb that grows up to 0.5 m tall, with opposite, ovate
+      (egg-shaped) slightly elongated leaves.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer, Autumn'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,161 @@
+id: ''
+botanical_name: Indigofera rostrata
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/indigofera-rostrata-subsp-rostrata
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is drought-tolerant once established and suitable for water-wise gardens.”.'
+- 'Shape derived: “rostrata is an erect, herbaceous, shrublet 0.5-1.5 m tall, with an unbranched stem
+  that p…”.'
+- 'Birds ''Insects'' derived: “Indigofera species attract butterflies and other insects with proboscises
+  to the plant wh…”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Indigofera rostrata
+  synonyms: ''
+  family: Fabaceae
+  common_en: beaked-pod indigo
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Red, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Indigofera rostrata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in open grassland and bushveld, on rocky slopes, often in well-drained sandy or loamy
+      soils.
+  - src: pza
+    basis: derived
+    quote: It grows in open grassland and bushveld, on rocky slopes, often in well-drained sandy or loamy
+      soils.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Indigofera rostrata prefers full sun, tolerates light frost, and grows best in summer-rainfall
+      areas.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is drought-tolerant once established and suitable for water-wise gardens.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: rostrata is an erect, herbaceous, shrublet 0.5-1.5 m tall, with an unbranched stem that produces
+      numerous leaves that are closely arranged along the stem.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: rostrata is an erect, herbaceous, shrublet 0.5-1.5 m tall, with an unbranched stem that produces
+      numerous leaves that are closely arranged along the stem.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs in summer (November to March).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Indigofera species attract butterflies and other insects with proboscises to the plant when
+      in flower.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: beaked-pod indigo
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

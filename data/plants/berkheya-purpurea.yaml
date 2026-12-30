@@ -1,0 +1,137 @@
+id: ''
+botanical_name: Berkheya purpurea
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/berkheya-purpurea
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Height is that of the flower stem.
+derived_fields: []
+values:
+  botanical_name: Berkheya purpurea
+  synonyms: ''
+  family: Asteraceae
+  common_en: purple berkheya
+  common_af: bloudisseldoring
+  common_other: Sehlohlo (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Berkheya purpurea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: purple berkheya (Eng.); bloudisseldoring (Afr.); Sehlohlo (SS)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: A fast-growing, long-lived perennial, Berkheya purpurea has a long, single taproot and forms
+      a dense clump of very prickly foliage tight on the ground.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The strong flower stem is produced in summer (December to April) in the centre of the plant,
+      and it can stand up to a metre tall.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: A prickly thistle, Berkheya purpurea turns into a surprisingly beautiful perennial when flowering
+      in midsummer.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: it can stand up to a metre tall
+  water:
+  - src: pza
+    basis: stated
+    quote: good watering once a week in summer
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

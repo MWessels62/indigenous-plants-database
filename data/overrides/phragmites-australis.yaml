@@ -1,0 +1,20 @@
+# Batch 18: corrections made after reading each value against its source.
+water:
+  value: High
+  src: pza
+  quote: It grows in all soil types, as long as there is adequate moisture.
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Dec
+  src: pza
+  quote: December to June
+flowering_count:
+  value: 7
+  src: pza
+  quote: December to June
+common_en:
+  value: common reed
+  src: pza
+  quote: commom reed
+  note: PZA prints “commom reed”; spelling corrected.
+notes:
+- 'Spreads (PZA): “It can be very invasive”, spreading “5 metres or more per year by horizontal runners”.'

@@ -1,0 +1,157 @@
+id: ''
+botanical_name: Orbea lutea
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/orbea-lutea
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Orbea lutea
+  synonyms: ''
+  family: Apocynaceae
+  common_en: yellow carrion flower
+  common_af: geelaasblom; ghaap; gwaap; aasblom; kopseerblom; slang-gwaap
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.03
+  height_max: 0.15
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Orbea lutea
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apocynaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: yellow carrion flower (Eng.); geelaasblom, ghaap, gwaap, aasblom, kopseerblom,
+      slang-gwaap (Afr.).'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The plants grow in scrub, savanna ( Acacia and mopane veld) and grassland at altitudes of 500-1500
+      m in full sun or semi-shade.
+  - src: pza
+    basis: derived
+    quote: The plants grow in scrub, savanna ( Acacia and mopane veld) and grassland at altitudes of 500-1500
+      m in full sun or semi-shade.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: stated
+    quote: If their situation in the garden is dry enough they can survive frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Generally plants grow fast and most will flower within two to three years when grown from seed.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: The yellow carrion flower is mainly used as an ornamental plant, specifically suited for a
+      rock garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Plants flower from December to April.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 3-15 cm high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 3-15 cm high
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

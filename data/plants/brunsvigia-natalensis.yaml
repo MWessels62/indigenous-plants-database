@@ -1,0 +1,133 @@
+id: ''
+botanical_name: Brunsvigia natalensis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/brunsvigia-natalensis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+derived_fields:
+- biomes
+values:
+  botanical_name: Brunsvigia natalensis
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: Natal candelabra flower
+  common_af: kandelaarblom
+  common_other: umbhola (Zulu)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Red, Pink
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Brunsvigia natalensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Natal candelabra flower (Eng.); kandelaarblom (Afr.); umbhola (Zul.)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: A deciduous, summer-growing bulb up to 400 mm tall when in flower.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species occurs in grasslands, usually on rocky outcrops.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: Brunsvigia natalensis is suitable to be grown in larger containers of 30–35 cm diam., in a
+      well-drained medium comprising a mix of coarse river sand and compos…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: from October to December
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 400 mm tall when in flower
+  water:
+  - src: pza
+    basis: stated
+    quote: Watering should be done once a week, or every 10 days in summer
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: from October to December
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

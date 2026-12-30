@@ -1,0 +1,12 @@
+# Batch 18: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Shade
+  src: pza
+  quote: Plants should be placed in a sunny location
+  note: 'Sun: PZA lists Shade, but also says to place it in a sunny location; both are entered.'
+water:
+  value: Low
+  src: pza
+  quote: water once the soil is completely dry
+notes:
+- 'Life cycle (PZA): a succulent annual herb, so it needs re-sowing.'

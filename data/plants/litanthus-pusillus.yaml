@@ -1,0 +1,126 @@
+id: ''
+botanical_name: Litanthus pusillus
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/litanthus-pusillus
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Keep them in a dappled shady position and water regularly but less so during
+  winter.”.'
+derived_fields:
+- water
+values:
+  botanical_name: Litanthus pusillus
+  synonyms: Drimia uniflora
+  family: Hyacinthaceae
+  common_en: Tom Thumb hyacinth
+  common_af: Kleinduimpie-hiasint
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: 0.017
+  height_max: 0.025
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Litanthus pusillus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Drimia uniflora
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: TomThumb hyacinth, Kleinduimpie-hiasint (Afr.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Western Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  water:
+  - src: pza
+    basis: derived
+    quote: Keep them in a dappled shady position and water regularly but less so during winter.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: 'Propagation: Plants are very small and easily overlooked and therefore best grown in small
+      containers.'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 17-25 mm high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 17-25 mm high
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: summer & midsummer
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: summer & midsummer
+  common_en:
+  - src: pza
+    basis: stated
+    quote: TomThumb hyacinth
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,18 @@
+# Batch 18: corrections made after reading each value against its source.
+common_en:
+  value: Morgenzon pineapple lily
+  src: pza
+  quote: Morgenzon pineapple lily
+shape:
+  value: Unknown
+  src: pza
+  quote: that are either flat or semi-erect
+water:
+  value: Medium
+  src: pza
+  quote: the importance of regular watering
+frost:
+  value: Moderate
+  src: pza
+  quote: The area where they occur receives about 25 frost days per year.
+  note: 'Frost: derived; PZA says it grows where there are about 25 frost days a year and goes dormant in winter.'

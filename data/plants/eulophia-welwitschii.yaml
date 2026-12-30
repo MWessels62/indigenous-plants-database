@@ -1,0 +1,130 @@
+id: ''
+botanical_name: Eulophia welwitschii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/eulophia-welwitschii
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Maintenance derived: “This is because germination and seedling survival is dependent on symbiotic fungi
+  and the…”.'
+derived_fields:
+- biomes
+- maintenance
+values:
+  botanical_name: Eulophia welwitschii
+  synonyms: ''
+  family: Orchidaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: umlunge (Zulu)
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Cream, Yellow, Brown
+  flowering_months: Jan, Nov, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eulophia welwitschii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Orchidaceae'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: 'Common names: umlunge (Zulu)'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Eulophia welwitschii grows well dispersed in dry or seasonally flooded grassland and marshes,
+      often in large populations.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Eulophia welwitschii is relatively frost tolerant, since they occur naturally in areas with
+      moderate to strong frost.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Plants can also be grown in pots, but they are more difficult to grow in cultivation than in
+      a garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Cream, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from November to January, coinciding with the summer rains.
+  maintenance:
+  - src: pza
+    basis: stated
+    quote: are not easy to maintain and require extra care
+  height_max:
+  - src: pza
+    basis: stated
+    quote: about 800 mm high
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: with underground corms
+  water:
+  - src: pza
+    basis: stated
+    quote: be careful to water the plants regularly
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

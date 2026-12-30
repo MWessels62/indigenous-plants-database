@@ -1,0 +1,12 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 1.5
+  src: pza
+  quote: up to 1.5 m tall
+  note: Height is that of the flower stalk.
+water:
+  value: Medium
+  src: pza
+  quote: require an average amount of water
+notes:
+- 'Strong warning (PZA): “this species is extremely poisonous and has caused severe cattle losses”.'

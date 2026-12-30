@@ -1,0 +1,164 @@
+id: ''
+botanical_name: Phragmites australis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/phragmites-australis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- PZA prints “commom reed”; spelling corrected.
+- 'Spreads (PZA): “It can be very invasive”, spreading “5 metres or more per year by horizontal runners”.'
+derived_fields: []
+values:
+  botanical_name: Phragmites australis
+  synonyms: ''
+  family: Poaceae
+  common_en: common reed
+  common_af: fluitjiesriet
+  common_other: umHlanga (Zulu); lehlaka (Sotho); lutanga (Venda)
+  plant_type: Grass
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Sandy, Loamy, Clay, Moist, Wet / marshy, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Purple, Brown
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Phragmites australis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Poaceae'
+  common_af:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: commom reed; fluitjiesriet (Afr.); lehlaka (SeSotho.); umHlanga (isiZulu.);
+      lutanga (Tshivenda.)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It grows in all soil types, as long as there is adequate moisture.
+  - src: pza
+    basis: stated
+    quote: It also tolerates brackish water and can grow near the sea in estuaries or salt marshes.
+  - src: pza
+    basis: stated
+    quote: It should be easy to grow in damp soil or wetlands and will grow fast if conditions suit it.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Phragmites australis is a robust, perennial reed up to 4 m high, with long rhizomes.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It should be easy to grow in damp soil or wetlands and will grow fast if conditions suit it.
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Purple'
+  water:
+  - src: pza
+    basis: stated
+    quote: It grows in all soil types, as long as there is adequate moisture.
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: December to June
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: December to June
+  common_en:
+  - src: pza
+    basis: stated
+    quote: commom reed
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

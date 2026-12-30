@@ -1,0 +1,9 @@
+# Batch 18: corrections made after reading each value against its source.
+height_min:
+  value: 0.8
+  src: pza
+  quote: Plants reach about 0.8-1.3 m
+height_max:
+  value: 1.3
+  src: pza
+  quote: Plants reach about 0.8-1.3 m

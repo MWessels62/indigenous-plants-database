@@ -1,0 +1,138 @@
+id: ''
+botanical_name: Aloe linearifolia
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/aloe-linearifolia
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica page lists no horticultural zones. Not found in the Gauteng
+  nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+derived_fields:
+- biomes
+values:
+  botanical_name: Aloe linearifolia
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: dwarf yellow grass aloe
+  common_af: Unknown
+  common_other: inkhuphuyana (Zulu)
+  plant_type: Shrub, Succulent
+  leaf_habit: Unknown
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Low
+  water: Unknown
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe linearifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dwarf yellow grass aloe (Eng.); inkhuphuyana (isiZulu)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Aloe linearifolia is found in the grassland of southern and central KwaZulu-Natal.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost-tolerant, but cannot withstand drought.
+  - src: pza
+    basis: mapped
+    quote: It is frost-hardy.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: It is frost-tolerant, but cannot withstand drought.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Aloe linearifolia is slow-growing, about 70 mm per year, and flowering begins in the third
+      year.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is pretty enough to be used as a specimen or mixes well in an informal border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flower colour varies from greenish-yellow to yellow or lemon-yellow and it flowers in late
+      summmer, from January to April.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe linearifolia is pollinated by sunbirds; which can reach the nectar in the flowers because
+      they have long beaks.
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

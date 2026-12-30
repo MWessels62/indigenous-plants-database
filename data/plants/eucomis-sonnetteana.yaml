@@ -1,0 +1,142 @@
+id: ''
+botanical_name: Eucomis sonnetteana
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/eucomis-sonnetteana
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Each plant produces about 7–9 pale green leaves, arranged in a rosette, that are either
+  f…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Frost: derived; PZA says it grows where there are about 25 frost days a year and goes dormant in winter.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Eucomis sonnetteana
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: Morgenzon pineapple lily
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Mpumalanga
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 0.05
+  height_max: 0.065
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: White, Green
+  flowering_months: Dec
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eucomis sonnetteana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: They usually occur in montane grasslands, on flat areas at altitudes of up to 2 000 m.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: This bulbus gem, is a dwarf species of Eucomis , growing 50–65 mm tall.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: stated
+    quote: that are either flat or semi-erect
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be used in horticulture and shows great potential as a container plant or planted in
+      clumps in a mixed border or massed to add a different look to the g…
+  - src: pza
+    basis: stated
+    quote: It can be used in horticulture and shows great potential as a container plant or planted in
+      clumps in a mixed border or massed to add a different look to the g…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The unpleasant smell of the flowers attracts Blowflies, which are probably the main pollinators.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Morgenzon pineapple lily
+  water:
+  - src: pza
+    basis: stated
+    quote: the importance of regular watering
+  frost:
+  - src: pza
+    basis: stated
+    quote: The area where they occur receives about 25 frost days per year.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,6 @@
+# Batch 18: corrections made after reading each value against its source.
+common_other:
+  value: umlalampunzi (Zulu); isiphane (Zulu); umdliwampunzi (Zulu); umsiphane (Siswati); nsihana (Tsonga); mogwana (Tswana)
+  src: pza
+  quote: mogwana (Tswana)
+  note: PZA prints one Tswana name with a damaged letter (“mogwanakg & ocirc;mo”); it is left out.

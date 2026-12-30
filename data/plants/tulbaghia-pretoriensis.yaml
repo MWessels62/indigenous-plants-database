@@ -1,0 +1,173 @@
+id: ''
+botanical_name: Tulbaghia pretoriensis
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/tulbaghia-pretoriensis
+notes:
+- 'Highveld suitability (PZA): “It is frost tolerant, ideal for grassland and Highveld gardens with a
+  dry winter rest period.”.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Even though it is drought tolerant, it requires minimal watering during summer
+  once estab…”.'
+- 'Shape derived: “Tulbaghia pretoriensis is a slender, erect, solitary, deciduous perennial with a pear-sha…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Tulbaghia pretoriensis flowers are likely to attract moths, or other night-flying
+  insects…”.'
+- 'Maintenance derived: “A little-known and recently described species of wild garlic endemic to Pretoria
+  with swe…”.'
+- Height is that of the flower stalk.
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Tulbaghia pretoriensis
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: Pretoria wild garlic
+  common_af: Pretoria-wildeknoffel
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Orange, Green, Brown
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tulbaghia pretoriensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Pretoria wild garlic (Eng.); Pretoria-wildeknoffel (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Tulbaghia pretoriensis is a slender, erect, solitary, deciduous perennial with a pear-shaped,
+      bulb-like rootstock that grows between 20-30 mm in diameter.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In one published article by Canio Giuseppe Vosa and Gillian Condy, they mention that this species
+      is seen growing together with T. acutiloba , which naturally …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost tolerant, ideal for grassland and Highveld gardens with a dry winter rest period.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Even though it is drought tolerant, it requires minimal watering during summer once established.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia pretoriensis is a slender, erect, solitary, deciduous perennial with a pear-shaped,
+      bulb-like rootstock that grows between 20-30 mm in diameter.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Best planted in a sunny position among low-growing grasses or in a rockery.
+  - src: pza
+    basis: stated
+    quote: A little-known and recently described species of wild garlic endemic to Pretoria with sweetly
+      fragrant coconut-scented flowers that is low maintenance and a su…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Green, Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Tulbaghia pretoriensis flowers are likely to attract moths, or other night-flying insects,
+      becausethey emit their sweet scented in the evening and at night.
+  birds:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia pretoriensis flowers are likely to attract moths, or other night-flying insects,
+      becausethey emit their sweet scented in the evening and at night.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: A little-known and recently described species of wild garlic endemic to Pretoria with sweetly
+      fragrant coconut-scented flowers that is low maintenance and a su…
+  height_max:
+  - src: pza
+    basis: stated
+    quote: growing up to 150–200 mm long
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It is frost tolerant, ideal for grassland and Highveld gardens with a dry winter rest period.

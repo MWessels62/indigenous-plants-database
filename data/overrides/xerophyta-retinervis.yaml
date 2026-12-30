@@ -1,0 +1,14 @@
+# Batch 18: corrections made after reading each value against its source.
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: host plant for the rare epiphytic orchid
+butterfly_species:
+  value: ''
+  src: pza
+  quote: host plant for the rare epiphytic orchid
+frost:
+  value: Hardy
+  src: pza
+  quote: well adapted to survive extreme conditions such as drought, fires, and very cold temperatures
+  note: 'Frost: derived; PZA says it survives “very cold temperatures” but does not name frost.'

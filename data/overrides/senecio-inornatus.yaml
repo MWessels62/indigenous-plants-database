@@ -1,0 +1,7 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 2.0
+  src: pza
+  quote: reaching up to 2m high
+notes:
+- 'Strong warning (PZA): “it contains highly toxic alkaloids that may cause liver damage”.'

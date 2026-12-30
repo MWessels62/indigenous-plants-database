@@ -1,0 +1,160 @@
+id: ''
+botanical_name: Grewia monticola
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/grewia-monticola
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils,
+  from c…”.'
+- PZA prints one Tswana name with a damaged letter (“mogwanakg & ocirc;mo”); it is left out.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Grewia monticola
+  synonyms: ''
+  family: Malvaceae
+  common_en: grey raisin; silver raisin
+  common_af: vaalrosyntjie
+  common_other: umlalampunzi (Zulu); isiphane (Zulu); umdliwampunzi (Zulu); umsiphane (Siswati); nsihana
+    (Tsonga); mogwana (Tswana)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Shade
+  frost: Hardy
+  drought: Unknown
+  water: Low
+  soil: Sandy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Grewia monticola
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grey raisin, silver raisin (Eng.); vaalrosyntjie (Afr.); umsiphane (Swazi);
+      nsihana (Tsonga); mogwanakg & ocirc;mo, mogwana (Tswana); umlalampunz…'
+  common_af:
+  - *id001
+  common_other:
+  - src: pza
+    basis: stated
+    quote: mogwana (Tswana)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Grewia monticola occurs over a range of altitudes, in riverine vegetation, bushveld and in
+      open woodland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  water:
+  - src: pza
+    basis: derived
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Grewia monticola is a shrub or small tree, up to 10 m high.
+  height_max:
+  - *id003
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are small, bright yellow, borne in axillary clusters at the end of branches, often
+      in profusion, with sepals up to 10 mm long and petals shorter; f…
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

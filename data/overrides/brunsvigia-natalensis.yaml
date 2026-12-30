@@ -1,0 +1,17 @@
+# Batch 18: corrections made after reading each value against its source.
+height_max:
+  value: 0.4
+  src: pza
+  quote: up to 400 mm tall when in flower
+water:
+  value: Medium
+  src: pza
+  quote: Watering should be done once a week, or every 10 days in summer
+flowering_months:
+  value: Oct, Nov, Dec
+  src: pza
+  quote: from October to December
+flowering_count:
+  value: 3
+  src: pza
+  quote: from October to December

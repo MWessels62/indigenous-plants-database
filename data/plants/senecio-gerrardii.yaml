@@ -1,0 +1,136 @@
+id: ''
+botanical_name: Senecio gerrardii
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/senecio-gerrardii
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Tufted perennial herb, with single or multiple stems from the base, up to 2 m tall.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “The mass of flower heads attract a variety of insects gathering nectar
+  and pollen.”.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- shape
+values:
+  botanical_name: Senecio gerrardii
+  synonyms: ''
+  family: Asteraceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: foma (Sotho); leshwabe (Sotho); moroborobo o monyenyane (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge
+  flower_colour: Purple
+  flowering_months: Feb
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio gerrardii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: foma, leshwabe, moroborobo o monyenyane (Sesotho)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Plants are quite prolific in wetlands and marshy areas, but are also found on mountain slopes
+      and along forest margins.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tufted perennial herb, with single or multiple stems from the base, up to 2 m tall.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: However, it has attractive foliage and can be very effectively used in moist areas and around
+      ponds in a garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The mass of flower heads attract a variety of insects gathering nectar and pollen.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 2 m tall
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

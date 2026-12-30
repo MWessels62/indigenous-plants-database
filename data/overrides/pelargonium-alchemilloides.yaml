@@ -1,0 +1,9 @@
+# Batch 18: corrections made after reading each value against its source.
+leaf_habit:
+  value: Semi-deciduous
+  src: pza
+  quote: remaining evergreen when water is available, but can become deciduous
+shape:
+  value: Spreading
+  src: pza
+  quote: sprawling perennial herb

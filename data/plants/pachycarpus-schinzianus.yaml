@@ -1,0 +1,143 @@
+id: ''
+botanical_name: Pachycarpus schinzianus
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/pachycarpus-schinzianus
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Pachycarpus schinzianus is a rough-textured, erect perennial herb, 0.3 to 0.6 m tall,
+  tha…”.'
+- 'Toxicity mentioned (not dog-specific): “However, experiments have shown the plants to be poisonous
+  to sheep and guinea-pigs, which died within one to…”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Pachycarpus schinzianus
+  synonyms: ''
+  family: Apocynaceae
+  common_en: cream cups
+  common_af: bitterwortel
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream, Pink
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pachycarpus schinzianus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apocynaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: cream cups (Eng.); bitterwortel (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This endemic species is widespread in the grassland and savanna of South Africa in Free State,
+      Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga and the North-West P…
+  - src: pza
+    basis: derived
+    quote: This endemic species is widespread in the grassland and savanna of South Africa in Free State,
+      Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga and the North-West P…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Pachycarpus schinzianus is a rough-textured, erect perennial herb, 0.3 to 0.6 m tall, that
+      resprouts from an underground rootstock.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Pachycarpus schinzianus is a rough-textured, erect perennial herb, 0.3 to 0.6 m tall, that
+      resprouts from an underground rootstock.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The bitterwortel flowers from September to February and is common throughout the grasslands
+      of the highveld.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: This attracts a host of possible pollinators and scavenging ants.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: However, experiments have shown the plants to be poisonous to sheep and guinea-pigs, which
+      died within one to two days after consuming the plants.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

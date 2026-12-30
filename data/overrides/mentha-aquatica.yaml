@@ -1,0 +1,7 @@
+# Batch 18: corrections made after reading each value against its source.
+growth_rate:
+  value: Fast
+  src: pza
+  quote: is a fast grower
+notes:
+- 'Spreads (PZA): “suspected to be invasive due to its spreading nature”; plant it “where you will not mind it spreading further”.'

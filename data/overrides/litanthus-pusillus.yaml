@@ -1,0 +1,21 @@
+# Batch 18: corrections made after reading each value against its source.
+height_min:
+  value: 0.017
+  src: pza
+  quote: 17-25 mm high
+height_max:
+  value: 0.025
+  src: pza
+  quote: 17-25 mm high
+flowering_months:
+  value: Jan, Feb, Dec
+  src: pza
+  quote: summer & midsummer
+flowering_count:
+  value: 3
+  src: pza
+  quote: summer & midsummer
+common_en:
+  value: Tom Thumb hyacinth
+  src: pza
+  quote: TomThumb hyacinth

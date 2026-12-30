@@ -1,0 +1,125 @@
+id: ''
+botanical_name: Monsonia glauca
+confidence: Low
+last_updated: '2026-12-30'
+source_urls:
+- https://pza.sanbi.org/monsonia-glauca
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 5 (not Zone 4, Highveld). Not found in the
+  Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Monsonia glauca is an erect, decumbent or prostrate, perennial herb up to 400 mm tall,
+  wi…”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Monsonia glauca
+  synonyms: ''
+  family: Geraniaceae
+  common_en: dysentery herb
+  common_af: naaldebossie; keitabossie
+  common_other: Unknown
+  plant_type: Perennial, Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, North West, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream, Green
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Monsonia glauca
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Geraniaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dysentery herb (Eng.); naaldebossie, keitabossie, keitabossie (Afr.).'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Limpopo, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The habitat is grassland and bushveld in the summer rainfall interior of South Africa.
+  - src: pza
+    basis: derived
+    quote: The habitat is grassland and bushveld in the summer rainfall interior of South Africa.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Monsonia glauca is an erect, decumbent or prostrate, perennial herb up to 400 mm tall, with
+      a woody base.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: erect, decumbent or prostrate
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,9 @@
+# Batch 18: corrections made after reading each value against its source.
+common_en:
+  value: miniature eucomis
+  src: pza
+  quote: miniature eucomis
+water:
+  value: Medium
+  src: pza
+  quote: drenching heavily once per week throughout summer
