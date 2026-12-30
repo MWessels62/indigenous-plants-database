@@ -1,0 +1,159 @@
+id: P0547
+botanical_name: Syncolostemon densiflorus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/691/Plant/Syncolostemon-densiflorus
+- https://redlist.sanbi.org/species.php?species=1704-4
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); no PlantZAfrica page. Sold
+  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “They also attract pollinating insects to the garden.”.'
+- 'Maintenance derived: “Prune lightly after flowering.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- maintenance
+values:
+  botanical_name: Syncolostemon densiflorus
+  synonyms: ''
+  family: Lamiaceae
+  common_en: Pink Plume
+  common_af: Unknown
+  common_other: isidlekesenqomfi (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Syncolostemon densiflorus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Pink Plume; isidlekesenqomfi'
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 1.5m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They also attract pollinating insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: They also attract pollinating insects to the garden.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune lightly after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/691/Plant/Syncolostemon-densiflorus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

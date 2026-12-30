@@ -1,0 +1,181 @@
+id: P0539
+botanical_name: Senegalia polyacantha
+confidence: High
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/638/Plant/Acacia-polyacantha
+- https://pza.sanbi.org/acacia-polyacantha
+- https://redlist.sanbi.org/species.php?species=15469-13
+- https://treesa.org/senegalia-polyacantha/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo (Gauteng not included); PlantZAfrica page lists no horticultural zones.
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Conservation: Red List status is for Senegalia polyacantha (Willd.) Seigler & Ebinger subsp. campylacantha
+  (Hochst. ex A.Rich.) Kyal. & Boatwr. Red List assessment date 2005/06/30.'
+derived_fields: []
+values:
+  botanical_name: Senegalia polyacantha
+  synonyms: Acacia polyacantha
+  family: Fabaceae
+  common_en: White-stemmed Thorn
+  common_af: Witstamdoring
+  common_other: mooka (Northern Sotho); mpho-kamagwa (Northern Sotho); xigatlu (Tswana); nkowankowa (Tswana);
+    tshikwalo (Venda); umnga (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Cream
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia polyacantha
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia polyacantha
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: View other plants in this family'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: White-stemmed Thorn; Witstamdoring; tshikwalo; mooka, mpho-kamagwa; xigatlu,
+      nkowankowa; umnga'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 15m'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  thorns:
+  - src: rh
+    basis: stated
+    quote: Paired hooked thorns vary in colour from brown to black and young branches are covered in hairs.
+  - src: treesa
+    basis: stated
+    quote: This impressive Tree is up to 20m high has light, pealing bark and single cushioned down pointing
+      thorns.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/638/Plant/Acacia-polyacantha'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

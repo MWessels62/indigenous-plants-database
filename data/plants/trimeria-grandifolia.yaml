@@ -1,0 +1,162 @@
+id: P0555
+botanical_name: Trimeria grandifolia
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/724/Plant/Trimeria-grandifolia
+- https://redlist.sanbi.org/species.php?species=3658-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng
+  not included); no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Conservation: Red List status is for Trimeria grandifolia (Hochst.) Warb. subsp. grandifolia. Red List
+  assessment date 2005/06/30.'
+derived_fields:
+- water
+values:
+  botanical_name: Trimeria grandifolia
+  synonyms: ''
+  family: Salicaceae
+  common_en: Wild Mulberry
+  common_af: Grootblaarwildemoerbei
+  common_other: idlebendlovu (Zulu); igqabela (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White
+  flowering_months: Jan, Feb, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: African Leopard; Common Orange Tip
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Trimeria grandifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SALICACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wild Mulberry; Grootblaarwildemoerbei; idlebendlovu; igqabela'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 4 to 10m'
+  height_max:
+  - *id003
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Aug, Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Butterflies: Host plant to the larvae of the African Leopard butterfly and Common Orange Tip
+      butterfly'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/724/Plant/Trimeria-grandifolia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,226 @@
+id: P0559
+botanical_name: Vachellia erioloba
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/799/Plant/Acacia-erioloba
+- https://pza.sanbi.org/vachellia-erioloba
+- https://redlist.sanbi.org/species.php?species=15470-5
+- https://treesa.org/vachellia-erioloba/
+notes:
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH ?–10.0 m; PZA 2.0–16.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “Acacia erioloba grows in desert and semi-desert areas and offers a host
+  of opportunities …”.'
+- Red List assessment date 2015/07/31.
+derived_fields:
+- birds
+values:
+  botanical_name: Vachellia erioloba
+  synonyms: Acacia erioloba
+  family: Fabaceae
+  common_en: camel thorn; False Lightening Bush
+  common_af: kameeldoring; Valsbliksembos
+  common_other: umbheza (Zulu); umgqata (Xhosa)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Northern Cape
+  biomes: Grassland, Savanna, Desert
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 16.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Cream, Yellow
+  flowering_months: Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia erioloba
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia erioloba
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: camel thorn (Eng.); kameeldoring (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: False Lightening Bush, Camel Thorn; Valsbliksembos, Kameeldoring; umbheza;
+      umgqata'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Bushmanland Arid Grassland, Lower Gariep Alluvial Vegetation, Limpopo Sweet
+      Bushveld, Roodeberg Bushveld, Waterberg Mountain Bushveld, Western Sandy Bushveld, Springbokvlakte
+      Thornveld, Loskop Thornveld, Loskop Mountain Bushveld, Central Sandy Bushveld, Dwaalboom Thornveld,
+      Lekkersing Succulent Shrubland, Northern Upper Karoo, Polokwane Plateau Bushveld, Bushmanland Sandy
+      Grassland, Mamabolo Mountain Bushveld, Blouputs Karroid Thornveld, Lower Gariep Broken Veld, Western
+      Highveld Sandy Grassland, Klerksdorp Thornveld, Vaal-Vet Sandy Grassland, Eastern Gariep Plains
+      Desert, Richtersveld Sheet Wash Desert, Southern Kalahari Mekgacha, Namaqualand Riviere, Subtropical
+      Alluvial Vegetation, Highveld Alluvial Vegetation, Upper Gariep Alluvial Vegetation, Kalahari Karroid
+      Shrubland, Koranna-Langeberg Mountain Bushveld, Musina Mopane Bushveld, Nossob Bushveld, Auob Duneveld,
+      Gordonia Kameeldoring Bushveld, Gordonia Duneveld, Kuruman Thornveld, Kuruman Vaalbosveld, Ghaap
+      Plateau Vaalbosveld, Schmidtsdrif Thornveld, Vaalbos Rocky Shrubland, Kimberley Thornveld, Schweizer-Reneke
+      Bushveld, Makhado Sweet Bushveld, Gordonia Plains Shrubland, Limpopo Ridge Bushveld, Postmasburg
+      Thornveld, Olifantshoek Plains Thornveld, Kathu Bushveld, Molopo Bushveld, Kuruman Mountain Bushveld,
+      Mafikeng Bushveld, Gold Reef Mountain Bushveld, Moot Plains Bushveld, Marikana Thornveld, Dwarsberg-Swartruggens
+      Mountain Bushveld, Zeerust Thornveld, Sekhukhune Plains Bushveld, Stella Bushveld'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: Up to 10m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: The camel thorn ranges from a 2 m spiny shrub to a 16 m robust tree.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: The beautiful, slow-growing camel thorn grows well in poor soils and in harsh environmental
+      conditions.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Acacia erioloba grows in desert and semi-desert areas and offers a host of opportunities for
+      nesting and feeding for the many birds and insects that they attra…
+  - src: rh
+    basis: derived
+    quote: Acacia erioloba grows in desert and semi-desert areas and offers a host of opportunities for
+      nesting and feeding for the many birds and insects that they attra…
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The camel thorn ranges from a 2 m spiny shrub to a 16 m robust tree.
+  - src: treesa
+    basis: stated
+    quote: The relatively small bipinnate Leaves have impressive paired spinescent stipules and well-spaced
+      paired leaflets.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/799/Plant/Acacia-erioloba'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North West'

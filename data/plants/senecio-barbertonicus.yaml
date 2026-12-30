@@ -1,0 +1,221 @@
+id: P0531
+botanical_name: Senecio barbertonicus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/427/Plant/Senecio-barbetonicus
+- https://pza.sanbi.org/senecio-barbertonicus
+- https://redlist.sanbi.org/species.php?species=3152-41
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
+- 'Water needs derived: “Because it is resistant to drought, Senecio barbertonicus is very suitable for
+  water wise…”.'
+- 'Height: sources differ (RH ?–2.0 m; PZA 0.5–1.8 m); widest range used.'
+- 'Shape derived: “Senecio barbertonicus is a dense bushy perennial shrub reaching heights of 0.5-1.8
+  m.”.'
+- 'Birds ''Insects'' derived: “The flowers attract insects to the garden.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Senecio barbertonicus
+  synonyms: ''
+  family: Asteraceae
+  common_en: Succulent Bush Senecio
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub, Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Yellow
+  flowering_months: Aug, Sep
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio barbertonicus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: succulent bush senecio, Barberton senecio, Barberton groundsel, Barberton coltsfoot,
+      lemon bean bush, finger-leaved senecio'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Succulent Bush Senecio'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Senecio barbertonicus grows in rather dry, sandy areas among rock outcrops or clambering over
+      trees and bushes in sand forest, usually in semi-shade.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The plant is drought resistant and mildly frost tolerant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Because it is resistant to drought, Senecio barbertonicus is very suitable for water wise gardens.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size 2m
+  - &id003
+    src: pza
+    basis: stated
+    quote: Senecio barbertonicus is a dense bushy perennial shrub reaching heights of 0.5-1.8 m.
+  height_max:
+  - *id002
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Senecio barbertonicus is a dense bushy perennial shrub reaching heights of 0.5-1.8 m.
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/427/Plant/Senecio-barbetonicus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

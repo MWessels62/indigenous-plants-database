@@ -5,10 +5,10 @@ last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/502/Plant/Kalanchoe-sexangularis
 - https://pza.sanbi.org/kalanchoe-sexangularis
-- https://redlist.sanbi.org/genus.php?genus=3823
+- https://redlist.sanbi.org/species.php?species=3823-32
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - Biomes derived from habitat wording.
@@ -22,7 +22,8 @@ notes:
   Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
   with small amounts of plants ingested being able to induce severe illness.”.'
 - 'Maintenance derived: “An easy plant for sun or semi-shade that requires little care.”.'
-- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+- 'Conservation: Red List status is for Kalanchoe sexangularis N.E.Br. var. sexangularis. Red List assessment
+  date 2005/03/08.'
 derived_fields:
 - biomes
 - birds
@@ -75,9 +76,9 @@ evidence:
     basis: stated
     quote: Kalanchoe sexangularis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -105,13 +106,9 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal'
-  - &id004
-    src: pza
-    basis: stated
-    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
@@ -122,7 +119,6 @@ evidence:
     quote: Rocky slopes or the semi-shade of trees or larger shrubs in grassland and Bushveld.
   highveld_native:
   - *id003
-  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -165,18 +161,18 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id005
+  - &id004
     src: rh
     basis: stated
     quote: 'Size: up to 1m'
-  - &id006
+  - &id005
     src: pza
     basis: stated
     quote: It does not exceed heights of 1.5 m and has an unlimited spread, as that is the nature of its
       growth habit.
   height_max:
+  - *id004
   - *id005
-  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -216,12 +212,12 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id007
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id007
+  - *id006
   birds:
   - src: pza
     basis: derived
@@ -245,7 +241,7 @@ evidence:
   conservation:
   - src: redlist
     basis: stated
-    quote: 'Genus listing: Kalanchoe sexangularis N.E.Br. var. sexangularis: Least Concern'
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: zone4

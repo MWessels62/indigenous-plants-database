@@ -1,0 +1,239 @@
+id: P0522
+botanical_name: Sclerochiton harveyanus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/193/Plant/Sclerochiton-harveyanus
+- https://pza.sanbi.org/sclerochiton-harveyanus
+- https://redlist.sanbi.org/species.php?species=3897-3
+- https://witkoppenwildflower.co.za/sclerochiton-harveyanus/
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “The numerous flowers produced in summer are attractive to pollinating insects
+  which encou…”.'
+- 'Maintenance derived: “It makes an attractive container or indoor plant but requires regular pruning
+  to keep in …”. Maintenance: sources differ (RH → Medium; WK → Low); more cautious value Medium used.'
+- Red List assessment date 2006/01/19.
+- 'Toxicity (Witkoppen, not dog-specific): “Not poisonous.”.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+values:
+  botanical_name: Sclerochiton harveyanus
+  synonyms: ''
+  family: Acanthaceae
+  common_en: blue lips
+  common_af: blou-lippe
+  common_other: mazabuka (Siswati); isiThibothi (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.5
+  spread_min: 1.5
+  spread_max: 2.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Purple, Blue
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Low
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sclerochiton harveyanus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: blue lips (Eng.); blou-lippe (Afr.); mazabuka (Swati); isiThibothi (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Blue Lips; Mazabuka'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Occurs on margins of evergreen forest or as part of the forest understorey from Eastern Cape
+      to Zimbabwe.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 1 to 2.5m
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: wk
+    basis: stated
+    quote: 'Size: 1.5 – 2 m ( by 1.5 – 2 m.'
+  spread_max:
+  - *id005
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Due to its fast-growing nature, suitability to shady conditions and unusual floral display
+      this species has great horticultural value.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  - &id008
+    src: pza
+    basis: stated
+    quote: Due to the density of its foliage it has great potential to be trained into a small formal
+      hedge or even to be used for topiary.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Purple, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The numerous flowers produced in summer are attractive to pollinating insects which encourage
+      insect-feeding birds into the garden.
+  thorns:
+  - src: wk
+    basis: stated
+    quote: 'Thorns: No thorns.'
+  invasive_roots:
+  - src: wk
+    basis: mapped
+    quote: 'Roots: The roots are not aggressive.'
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: It makes an attractive container or indoor plant but requires regular pruning to keep in shape.
+  - src: wk
+    basis: mapped
+    quote: 'Care: A low maintenance plant.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/193/Plant/Sclerochiton-harveyanus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

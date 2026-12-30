@@ -5,19 +5,21 @@ last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/765/Plant/Gymnosporia-harveyana
 - https://pza.sanbi.org/gymnosporia-harveyana
-- https://redlist.sanbi.org/genus.php?genus=1883
+- https://redlist.sanbi.org/species.php?species=1883-11
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 5 (not
-  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Birds ''Insects'' derived: “From October to May it bears clusters of small, white flowers that attract
   insects.”.'
-- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+- 'Conservation: Red List status is for Gymnosporia harveyana Loes. subsp. harveyana. Red List assessment
+  date 2005/10/08.'
 derived_fields:
 - biomes
 - birds
@@ -68,9 +70,9 @@ evidence:
     basis: stated
     quote: Gymnosporia harveyana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Celastraceae'
+    quote: Family CELASTRACEAE
   common_en:
   - &id001
     src: pza
@@ -96,13 +98,9 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape, KwaZulu Natal, Limpopo, Mpumalanga'
-  - &id004
-    src: pza
-    basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
@@ -110,7 +108,6 @@ evidence:
       in forest margins or as an understorey shrub or small tree in i…
   highveld_native:
   - *id003
-  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -146,40 +143,40 @@ evidence:
     basis: mapped
     quote: 'Soil type: Sandy'
   height_min:
-  - &id005
+  - &id004
     src: rh
     basis: stated
     quote: 'Size: 1 to 4m'
   height_max:
-  - *id005
+  - *id004
   growth_rate:
   - src: pza
     basis: stated
     quote: Like other indigenous trees, G. harveyana grows slowly to moderately fast, but should last
       for many years once it is established.
   hedge:
-  - &id006
+  - &id005
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge - clipped'
-  - &id007
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id008
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Security barrier'
-  - &id009
+  - &id008
     src: rh
     basis: stated
     quote: It has many uses – it can be pruned to form a small tree, trimmed into a formal hedge, left
       as an informal hedge or planted in a security barrier.
   hedge_type:
+  - *id005
   - *id006
   - *id007
   - *id008
-  - *id009
   garden_uses:
   - src: rh
     basis: mapped
@@ -225,7 +222,7 @@ evidence:
   conservation:
   - src: redlist
     basis: stated
-    quote: 'Genus listing: Gymnosporia harveyana Loes. subsp. harveyana: Least Concern'
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: unproven

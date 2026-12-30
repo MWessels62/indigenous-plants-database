@@ -1,0 +1,209 @@
+id: P0526
+botanical_name: Searsia gerrardii
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/94/Plant/Searsia-gerrardii
+- https://pza.sanbi.org/searsia-gerrardii
+- https://redlist.sanbi.org/species.php?species=5522-42
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Searsia gerrardii is used as an ornamental plant, it makes a beautiful addition
+  to the ga…”.'
+- 'Height: sources differ (RH 2.0–5.0 m; PZA 2.5–5.0 m); widest range used.'
+- 'Shape derived: “Rhus gerrardii is a very hardy, drought resistant, small, deciduous tree with a graceful
+  …”.'
+- 'Birds ''Insects'' derived: “It is friendly to wildlife, providing shelter and nesting sites for birds,
+  the flowers wi…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Searsia gerrardii
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: river karee; river currant; Drakensberg Karee
+  common_af: riviertaaibos
+  common_other: inhlokoshiyane (Zulu); umhlakaza (Zulu)
+  plant_type: Tree, Shrub
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Cream, Yellow
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia gerrardii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ANACARDIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: river karee, river currant (Eng.), riviertaaibos (Afr.), inhlokoshiyane, umhlakaza
+      (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Drakensberg Karee'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is frost hardy, drought hardy, bird friendly and in autumn provides beautifully coloured
+      foliage when the leaves turn burnt red.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Searsia gerrardii is used as an ornamental plant, it makes a beautiful addition to the garden
+      with its drooping nature, and it is suitable to be grown in water…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Searsia gerrardii is a small, deciduous, multi stemmed shrub or shrub-like tree that grows
+      2.5 to 5 m in height, older specimens often with drooping branches.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Rhus gerrardii is a very hardy, drought resistant, small, deciduous tree with a graceful drooping
+      habit.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: It is friendly to wildlife, providing shelter and nesting sites for birds, the flowers will
+      attract pollinators and beneficial insects to the garden and the fr…
+  birds:
+  - src: pza
+    basis: stated
+    quote: The large bunches of fruits are a source of food for the birds.
+  - src: pza
+    basis: stated
+    quote: Due to its shrubby growth form, S. gerrardii provides shelter and nesting sites for birds,
+      insects, and small mammals.
+  - src: pza
+    basis: derived
+    quote: It is friendly to wildlife, providing shelter and nesting sites for birds, the flowers will
+      attract pollinators and beneficial insects to the garden and the fr…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/94/Plant/Searsia-gerrardii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

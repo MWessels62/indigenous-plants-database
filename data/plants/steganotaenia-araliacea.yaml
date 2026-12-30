@@ -1,0 +1,162 @@
+id: P0544
+botanical_name: Steganotaenia araliacea
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/730/Plant/Steganotaenia-araliacea
+- https://redlist.sanbi.org/species.php?species=2122-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “The flowers attract pollinating insects to the garden.”.'
+- 'Conservation: Red List status is for Steganotaenia araliacea Hochst. var. araliacea. Red List assessment
+  date 2005/09/11.'
+derived_fields:
+- birds
+values:
+  botanical_name: Steganotaenia araliacea
+  synonyms: ''
+  family: Apiaceae
+  common_en: Carrot Tree
+  common_af: Geelwortelboom
+  common_other: Muthatha-vhanna (Venda); Tshisenzhane (Venda)
+  plant_type: Tree
+  leaf_habit: Semi-deciduous
+  provinces: Limpopo, Mpumalanga
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Green
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Steganotaenia araliacea
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Carrot Tree; Geelwortelboom'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Carrot-tree (e), Muthatha-vhanna (v), Tshisenzhane (v)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Variably deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 2m to 6m'
+  height_max:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The flowers attract pollinating insects to the garden.
+  birds:
+  - src: rh
+    basis: stated
+    quote: 'Insect food plant: Flowers attract many insects with their pollen and nectar, and these in
+      turn attract insect-eating birds.'
+  - src: rh
+    basis: derived
+    quote: The flowers attract pollinating insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/730/Plant/Steganotaenia-araliacea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

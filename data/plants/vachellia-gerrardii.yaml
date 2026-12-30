@@ -1,0 +1,201 @@
+id: P0560
+botanical_name: Vachellia gerrardii
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/634/Plant/Acacia-gerrardii
+- https://redlist.sanbi.org/species.php?species=15470-8
+notes:
+- 'Frost: RH contradicts itself (RH → Hardy; RH → Moderate), so no other source decides; its most conservative
+  value is used.'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Birds ''Insects'' derived: “From October to February the tree is literally covered in masses of large,
+  creamy-white, …”.'
+- 'Conservation: Red List status is for Vachellia gerrardii (Benth.) P.J.H.Hurter subsp. gerrardii. Red
+  List assessment date 2015/04/23.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Vachellia gerrardii
+  synonyms: Acacia gerrardii
+  family: Fabaceae
+  common_en: Red Thorn
+  common_af: Rooidoring; rooibas; rooihaakdoring; swarthaakdoring; engelsedoring
+  common_other: umphuzwe (Zulu); Umsama (Zulu); muunga (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Black-striped Hairtail butterfly
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia gerrardii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia gerrardii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Rooidoring, rooibas, rooihaakdoring, swarthaakdoring, engelsedoring; Red
+      Thorn; umphuzwe, Umsama; muunga'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Indian Ocean Coastal Belt, Savanna'
+  - src: redlist
+    basis: stated
+    quote: Woodland and wooded grassland, dry river valleys, and thornveld, 0-1500 m.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: It tolerates a wide variety of soil types.
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 5 to 7m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: From October to February the tree is literally covered in masses of large, creamy-white, scented
+      puffball flowers that attract many pollinating insects.
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: It is the host plant of the Black-striped Hairtail butterfly.
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  birds:
+  - src: rh
+    basis: derived
+    quote: From October to February the tree is literally covered in masses of large, creamy-white, scented
+      puffball flowers that attract many pollinating insects.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/634/Plant/Acacia-gerrardii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

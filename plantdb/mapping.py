@@ -461,6 +461,7 @@ class Builder:
             self.set("family", fam, self.pza_ev("Family: " + fam))
         elif self.rh.get("family"):
             f = self.rh["family"].capitalize()
+            f = {"Leguminosae": "Fabaceae"}.get(f, f)      # older name of the same family
             self.set("family", f, self.rh_ev("Family " + self.rh["family"], "stated"))
         else:
             self.set("family", U)
@@ -752,7 +753,12 @@ class Builder:
             if re.fullmatch(r"\s*Protect from frost\.?\s*", s) or re.search(r"\bneeds? protection from frost\b(?![^.]{0,20}\b(?:when|while|until|in the first))", s, re.I):
                 cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
                 continue
-            if re.search(r"\bwithstand a few degrees below freezing|\bsomewhat frost[- ](?:resistant|hardy|tolerant)|"
+            # "very sensitive to frost and grows best in frost-free areas"
+            if re.search(r"\b(?:very|extremely|highly) (?:sensitive to frost|frost[- ]sensitive)\b", s, re.I) \
+                    and not re.search(r"seedling|cutting", s, re.I):
+                cands.append(("Tender", self.pza_ev(s_orig, "mapped")))
+                continue
+            if re.search(r"\b(?:mildly|relatively) frost[- ](?:resistant|hardy|tolerant)|\bwithstand a few degrees below freezing|\bsomewhat frost[- ](?:resistant|hardy|tolerant)|"
                          r"\bfrost\b[^.]{0,60}\b(?:will resprout|dying back and then recover)", s, re.I):
                 cands.append(("Moderate", self.pza_ev(s_orig, "mapped")))
                 continue
@@ -1047,6 +1053,12 @@ class Builder:
                 spreads.append((to_m(lo, "m") if hi else None, to_m(hi or lo, "m"), self.pza_ev(quoted)))
                 widen(s)
                 continue
+            # "ranges from a 2 m spiny shrub to a 16 m robust tree"
+            rg = re.search(r"\branges from an? " + num + unit + r" (?:\w+ )?(?:shrub|tree) to an? " + num + unit
+                           + r" (?:\w+ )?tree\b", s, re.I)
+            if rg:
+                heights.append((to_m(rg.group(1), rg.group(2)), to_m(rg.group(3), rg.group(4)), self.pza_ev(quoted)))
+                continue
             # "climb up to 3 m ..., best used as a shrub of up to 1.5 m high"
             cm = re.search(r"\bclimb\w*\s+(?:up\s+)?(?:to\s+)?(?:about\s+)?" + num + unit, s, re.I)
             if cm:
@@ -1089,7 +1101,8 @@ class Builder:
                 continue
             # "They are large, 12-40 cm in diameter, star-shaped" is the flowers;
             # "main branches up to 50 mm in diameter" is thickness
-            if re.match(r"(?:They|These) are\b[^.]*\bstar-shaped", s) or \
+            if re.match(r"(?:They|These) are\b[^.]*\b(?:star-shaped|covered (?:by|with|in)\b[^.]*\bhairs)\b", s) or \
+                    re.match(r"Dividing\b", s) or \
                     re.search(r"\bbranches (?:up to )?" + num + unit + r" in diameter", s, re.I):
                 continue
             sm = re.search(r"spread(?:ing|s)? (?:of\s*|to\s*|is\s*)?(?:up to\s*|about\s*|approximately\s*)?" + rng, s, re.I) or \
@@ -1165,7 +1178,7 @@ class Builder:
 
     def _shape(self):
         rules = [(r"\bweeping\b|\bdrooping\b|\bpendulous\b", "Weeping"),
-                 (r"mat[- ]forming|forms? (?:a )?(?:dense )?mats?|carpet", "Mat-forming"),
+                 (r"mat[- ]forming|forms? (?:a )?(?:dense )?mats?|\bforming (?:dense |loose )?mats\b|carpet", "Mat-forming"),
                  (r"\bclimb|scrambl|rambling|twining|creeper", "Climbing"),
                  (r"\bclump|tufted|tuft[- ]forming|tussock|forms? (?:dense )?tufts?", "Clumping"),
                  (r"flat[- ]topped|flat top|umbrella|spreading crown|wide[- ]spreading|spreading", "Spreading"),
@@ -1197,7 +1210,7 @@ class Builder:
                     continue
                 # "The bulb is typically large, brown and rounded", "Aloe chabaudii
                 # inflorescences are ... rounded to spreading": a part, not the plant
-                if re.match(r"(?:The |Its )?(?:(?:individual|mature|young|basal|\w+ly) )?(?:leaves|leaflets|flowers?|fruits?|"
+                if re.match(r"(?:The |Its )?(?:(?:individual|mature|young|basal|\w+ly) )?(?:leaves|leaf blades?|leaflets|flowers?|fruits?|"
                             r"bulbs?|corms?|inflorescences?|racemes?|branches|branchlets|stems?|roots?|bark|pods?|petals|(?:[\w-]+ ){0,4}blooms)\b(?! (?:tree|shrub|plant))", sent, re.I) or \
                         re.match(r"[A-Z](?:[a-z]+|\.) [a-z-]+ (?:inflorescences?|flowers|leaves|racemes?) (?:is|are)\b", sent):
                     continue
@@ -1229,6 +1242,10 @@ class Builder:
                         continue
                     if re.search(r"\b(?:sedge|grass) that forms $", sent[:m.start()]):
                         return sent      # "sedge that forms clumps of bare, green stems"
+                    # "This plant forms a bushy clump of tough, cylindrical leaves"
+                    if re.search(r"\bplant forms an? (?:\w+ )?$", sent[:m.start()], re.I) \
+                            and re.match(r"clump of\b", sent[m.start():], re.I):
+                        return sent
                     # "grows in thick, bushy, slightly untidy clumps"
                     if re.search(r"\bgrows? in\b(?:[\s\w-]*,)?[^.,]{0,30}(?:,[^.,]{0,30})?$", sent[:m.start()], re.I) \
                             and re.match(r"clumps\b(?! of)", sent[m.start():], re.I) \
@@ -1550,7 +1567,7 @@ class Builder:
         # insect-eating birds. Derived, so noted and capped at Medium.
         note = ""
         s = _find(r"attract\w*[^.]{0,60}\binsects?\b|\binsects?\b[^.]{0,30}attract\w*|"
-                  r"insect[- ]eating birds? visit",
+                  r"insect[- ]eating birds? visit|insectivorous birds that visit",
                   [x for x in allsent if not CITATION.search(x) and not re.search(r"\bscale insects\b", x, re.I)])
         if s:
             vals.append("Insects")
@@ -1571,6 +1588,20 @@ class Builder:
         g = re.search(r"\bhost plant of the butterfly ([A-Z][a-z]+(?: [a-z]+){1,2}) \(([^)]+)\)", s)
         if g:
             return f"{g.group(2)} ({g.group(1)})"
+        # "The larvae of Deudorix antalis (the Brown Playboy butterfly) feed on"
+        g = re.search(r"\blarvae of ([A-Z][a-z]+ [a-z]+) \(the ([^)]+?) butterfly\)", s)
+        if g:
+            return f"{g.group(2)} ({g.group(1)})"
+        # "larval host plant of 3 species of butterfly - Silver-barred Charaxes, Morant's Orange and the Apricot playboy"
+        g = re.search(r"\bspecies of butterfly\s*[-–:]\s*([A-Z][^.()]*)", s)
+        if g:
+            names = [re.sub(r"^the ", "", x.strip()) for x in re.split(r",|\band\b", g.group(1)) if x.strip()]
+            if all(re.fullmatch(r"[A-Z][\w’'-]+(?: [\w’'-]+){1,3}", x) for x in names):
+                return "; ".join(names)
+        # "larvae of the African Leopard butterfly and Common Orange Tip butterfly"
+        g = re.search(r"\blarvae of the ((?:[A-Z][\w’'-]+ ){1,3})butterfly and (?:the )?((?:[A-Z][\w’'-]+ ){1,3})butterfly", s)
+        if g:
+            return f"{g.group(1).strip()}; {g.group(2).strip()}"
         # a list: "the following butterflies feed on ...: the citrus swallowtail (Papilio demodocus), ..."
         after = re.search(r"\bfollowing butterflies\b[^:]*:(.*)", s)
         if after:
@@ -1645,13 +1676,13 @@ class Builder:
                     self.notes.append("Toxicity mentioned (not dog-specific): Random Harvest tags it “Poisonous Plant”.")
         # Thorns
         # plural/adjective forms only: "hook-thorn", "sweet thorn" are names
-        s = _find(r"\bthorns\b|\bthorny\b|\bspines\b|\bspiny\b|\bprickles\b|\bprickly\b",
+        s = _find(r"\bthorns\b|\bthorny\b|\bspines\b|\bspiny\b|\bprickles\b|\bprickly\b|\bbranchlets\b[^.]*\bspine-tipped\b",
                   [x for x in allsent if not re.search(
-                      r"\b(?:no|not|without|never)\b[^.]{0,20}(?:thorn|spin|prickl)|thornless|spineless|unarmed|"
+                      r"\b(?:no|not|without|never)\b[^.]{0,20}(?:thorn|spin|prickl)|\bwithout\b[^.]{0,40}\bspines\b|thornless|spineless|unarmed|"
                       r"(?:thorns|spines|prickles)[^.]{0,20}\b(?:absent|lacking)\b|"
                       r"\black(?:s|ing)? (?:the |any )?(?:thorns|spines|prickles)\b|"
                       r"\b(?:most of them|(?:most|many|other) species)\b|\binflorescence its prickly\b|"
-                      r"\b(?:fruits?|follicles)\b[^.]*\bcovered (?:with|in) (?:soft )?(?:spines|prickles)\b|"
+                      r"\b(?:fruits?|follicles)\b[^.]*\bcovered (?:with|in) (?:soft )?(?:spines|prickles|spiny bristles)\b|"
                       r"\bthorny (?:\w+ )?(?:bushveld|bush|woodlands?|thickets?|scrub|vegetation|savannas?)\b", x, re.I)])
         self.set("thorns", "Y" if s else U,
                  *( [Evidence(src_of(s), "stated", _short(s))] if s else []),
@@ -1688,8 +1719,8 @@ class Builder:
                      note=f"Maintenance derived: “{_short(s, 90)}”.")
             return
         allsent = [x for x in allsent if not re.search(r"\bconsulted\b|\bbraced\b|\bto facilitate transplanting\b", x, re.I)]  # one historic tree
-        often = re.compile(r"regular|after flowering|annual|every|severe|hard", re.I)
-        s = _find(r"(?:prune|cut back|trim|deadhead)\w*", allsent)
+        often = re.compile(r"regular|after flowering|annual|every|severe|hard\b", re.I)
+        s = _find(r"(?:prune|cut back|deadhead)\w*|\btrim(?:s|med|ming)?\b", allsent)
         if not (s and often.search(s)):
             s = _find(r"\bregular pruning\b", allsent)
         if s:
@@ -1719,7 +1750,7 @@ class Builder:
                 note = ("Conservation: assessed only below species level; all listed taxa "
                         f"share this status ({len(self.rl['infraspecific'])} taxa).")
             elif re.search(r"\b(?:subsp|var)\.", self.rl.get("taxon", "")):
-                note = f"Conservation: Red List status is for {self.rl['taxon']}."
+                note = f"Conservation: Red List status is for {self.rl['taxon'].rstrip('.')}."
             elif "genus listing" in self.rl.get("status_basis", ""):
                 note = "Conservation: status read from the Red List genus listing."
             if "genus listing" in self.rl.get("status_basis", ""):

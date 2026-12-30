@@ -1,0 +1,196 @@
+id: P0521
+botanical_name: Sclerocarya birrea
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/102/Plant/Sclerocarya-birrea
+- https://pza.sanbi.org/sclerocarya-birrea
+- https://redlist.sanbi.org/species.php?species=857-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Frost: sources differ (RH → Moderate; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “Sclerocarya birrea is a fairly hardy, medium to large, deciduous tree with a rounded
+  crow…”.'
+- 'Conservation: Red List status is for Sclerocarya birrea (A.Rich.) Hochst. subsp. caffra (Sond.) Kokwaro.
+  Red List assessment date 2008/01/15.'
+derived_fields:
+- shape
+values:
+  botanical_name: Sclerocarya birrea
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: marula
+  common_af: Maroela
+  common_other: Umganu (Zulu); morula (Northern Sotho); ukanyi (Tsonga); Morula (Tswana); mufula (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 13.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Yellow, Red, Pink
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sclerocarya birrea
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ANACARDIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: marula (Eng.); morula (Northern Sotho); mufula (Tshivenda); ukanyi (Tsonga)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Marula; Maroela; Morula; Morula; Mufula; Umganu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: This tree is very sensitive to frost and grows best in frost-free areas under warm conditions.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 4 to 13m
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Sclerocarya birrea is a fairly hardy, medium to large, deciduous tree with a rounded crown
+      and beautiful mottled bark.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is fast-growing, with a growth rate of up to 1.5 m per year.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The Marula tree is the host plant to a number of butterfly species as
+      well as the beautiful moth (Argema mimosae) Wildlife plant: Every part of this tree is utilized
+      by elephants to butterflies.'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id005
+  - *id006
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/102/Plant/Sclerocarya-birrea'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

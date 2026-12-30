@@ -1,0 +1,255 @@
+id: P0525
+botanical_name: Searsia burchellii
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/762/Plant/Searsia-burchellii
+- https://pza.sanbi.org/searsia-burchellii
+- https://redlist.sanbi.org/species.php?species=5522-22
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–3.0 m; PZA ?–5.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The autumn flowers of Searsia burchellii attract insects into the garden.”.'
+- Red List assessment date 2018/11/06.
+- 'Flowering: PZA text says Apr–May; RH''s flowering calendar is used.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Searsia burchellii
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: Karoo kunibush; Karroo Kuni-bush
+  common_af: karookoeniebos
+  common_other: mokhoamphiri (Sotho); tshilabele (Sotho); motshôtlhô (Tswana)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Free State, Western Cape, Northern Cape
+  biomes: Grassland, Savanna, Succulent Karoo, Nama-Karoo
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Yellow, Green, Brown
+  flowering_months: Feb, Mar, Apr
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia burchellii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ANACARDIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Karoo kunibush (Eng.); karookoeniebos (Afr.); mokhoamphiri, tshilabele (Sesotho);
+      motshôtlhô (Tswana)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Karroo Kuni-bush; Karookoeniebos; motshôtlhô'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Nama Karoo, Savanna, Succulent Karoo'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: A much-branched, evergreen shrub or small tree with small, glossy, waxy leaves, common in the
+      dry karroid regions of southern Africa, that is frost hardy and d…
+  - src: pza
+    basis: mapped
+    quote: It is a really tough, drought- and frost-resistant, evergreen shrub, suitable for full sun
+      or semi-shade areas in any garden and does not really need any furth…
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 3m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Searsia burchellii is a much-branched, evergreen shrub or small tree that grows up to 5 m high.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: pza
+    basis: stated
+    quote: For horticultural uses and display purposes, this plant can be used as an informal hedge, protection
+      screen or as an element of a bush clump.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Green, Yellow'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The autumn flowers of Searsia burchellii attract insects into the garden.
+  butterfly_host:
+  - &id011
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id011
+  birds:
+  - src: pza
+    basis: stated
+    quote: Female plants bear fruits which are eaten by birds.
+  - src: pza
+    basis: derived
+    quote: The autumn flowers of Searsia burchellii attract insects into the garden.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Branchlets are sometimes spine-tipped.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/762/Plant/Searsia-burchellii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

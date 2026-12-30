@@ -1,12 +1,14 @@
-# Batch 12: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 12: 49 species. Approved by the owner; fetched 2026-12-29, added 2026-12-30.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
 # time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+# Left out: Senecio vitalis (not on the SANBI Red List under that name, so native status not
+# confirmed). Silene bellidioides is entered under its Red List name, Silene undulata.
 batch: batch-12
 species:
   - {name: Scabiosa africana, synonyms: [], redlist: null}
-  - {name: Schizocarpus nervosus, synonyms: [], redlist: null}
+  - {name: Schizocarphus nervosus, synonyms: [Schizocarpus nervosus, Scilla nervosa], redlist: null}
   - {name: Schoenoplectus corymbosus, synonyms: [], redlist: null}
   - {name: Schotia afra, synonyms: [], redlist: null}
   - {name: Sclerocarya birrea, synonyms: [], redlist: null}
@@ -16,20 +18,19 @@ species:
   - {name: Searsia burchellii, synonyms: [], redlist: null}
   - {name: Searsia gerrardii, synonyms: [], redlist: null}
   - {name: Searsia nebulosa, synonyms: [], redlist: null}
-  - {name: Searsia pentherii, synonyms: [], redlist: null}
-  - {name: Seemanaralia gerrardii, synonyms: [], redlist: null}
-  - {name: Selago glomerata, synonyms: [], redlist: null}
+  - {name: Searsia pentheri, synonyms: [Searsia pentherii], redlist: null}
+  - {name: Seemannaralia gerrardii, synonyms: [Seemanaralia gerrardii, Cussonia gerrardii], redlist: null}
+  - {name: Selago glomerata, synonyms: [Selago glomerata Purple Turtle], redlist: null}
   - {name: Senecio barbertonicus, synonyms: [Senecio barbetonicus], redlist: null}
   - {name: Senecio rhomboideus, synonyms: [], redlist: null}
   - {name: Senecio serpens, synonyms: [Curio repens], redlist: null}
   - {name: Senecio speciosus, synonyms: [], redlist: null}
-  - {name: Senecio vitalis, synonyms: [], redlist: null}
   - {name: Senegalia ataxacantha, synonyms: [Acacia ataxacantha], redlist: null}
   - {name: Senegalia hereroensis, synonyms: [Acacia hereroensis], redlist: null}
   - {name: Senegalia mellifera, synonyms: [Acacia mellifera], redlist: null}
   - {name: Senegalia nigrescens, synonyms: [Acacia nigrescens], redlist: null}
   - {name: Senegalia polyacantha, synonyms: [Acacia polyacantha], redlist: null}
-  - {name: Silene bellidioides, synonyms: [], redlist: null}
+  - {name: Silene undulata, synonyms: [Silene bellidioides, Silene capensis], redlist: 'https://redlist.sanbi.org/species.php?species=3952-59'}
   - {name: Sparrmannia africana, synonyms: [Sparmannia africana], redlist: null}
   - {name: Sporobolus stapfianus, synonyms: [], redlist: null}
   - {name: Stapelia leendertziae, synonyms: [], redlist: null}

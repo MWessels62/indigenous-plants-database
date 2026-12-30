@@ -1,0 +1,180 @@
+id: P0557
+botanical_name: Typha capensis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/709/Plant/Typha-capensis
+- https://pza.sanbi.org/typha-capensis
+- https://redlist.sanbi.org/species.php?species=4016-2
+notes:
+- Water needs derived from RH 'Water Plants' category.
+- Red List assessment date 2005/06/30.
+derived_fields:
+- water
+values:
+  botanical_name: Typha capensis
+  synonyms: ''
+  family: Typhaceae
+  common_en: bulrush
+  common_af: papkuil; matjiesriet
+  common_other: ibhuma (Zulu); ibhuma (Siswati); motsitla (Sotho); ingcongolo (Xhosa)
+  plant_type: Bulb, Grass
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Low
+  water: High
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Pond edge
+  flower_colour: Yellow, Brown
+  flowering_months: Jan, Dec
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Typha capensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family TYPHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bulrush ( Eng.); papkuil, matjiesriet (Afr.); ibhuma (Zulu, Swazi); ingcongolo
+      (Xhosa); motsitla (Sesotho)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bulrush; Papkuil; iBhuma; ingcongolo'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 2.5m'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The fast-growing rhizomes spread quickly and soon form large clumps of leaves.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Dec'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The dense stems provide ideal shelter and nesting opportunities for birds such as the Moorhen
+      ( Gallinula chloropus ), African Black Duck ( Anus sparsa ), the …
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/709/Plant/Typha-capensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

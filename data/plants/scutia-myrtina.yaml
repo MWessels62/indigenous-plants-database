@@ -1,0 +1,217 @@
+id: P0524
+botanical_name: Scutia myrtina
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/196/Plant/Scutia-myrtina
+- https://redlist.sanbi.org/species.php?species=4062-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng not included);
+  no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “It makes a lovely scandent shrub, which can be trained to climb or pruned into an attract…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Scutia myrtina
+  synonyms: ''
+  family: Rhamnaceae
+  common_en: Cat-Thorn
+  common_af: Katdoring
+  common_other: isiphingo (Zulu); uqapula (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: White
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Seed
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Scutia myrtina
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RHAMNACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cat-Thorn; Katdoring; isiphingo; uqapula'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Evergreen Forest, Forest margin
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 2m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: It makes a lovely scandent shrub, which can be trained to climb or pruned into an attractive
+      hedge.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id008
+    src: rh
+    basis: stated
+    quote: Makes a good addition to a security hedge.
+  hedge_type:
+  - *id004
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  butterfly_host:
+  - &id009
+    src: rh
+    basis: stated
+    quote: It is an important butterfly host plant.
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id009
+  - *id010
+  birds:
+  - src: rh
+    basis: stated
+    quote: It has fragrant, small, white flowers from October to January and edible fruits that attract
+      birds to the garden (I have to get up early to beat the birds to t…
+  - src: rh
+    basis: stated
+    quote: It has fragrant, small, white flowers from October to January and edible fruits that attract
+      birds to the garden (I have to get up early to beat the birds to t…
+  thorns:
+  - src: rh
+    basis: stated
+    quote: Scutia myrtina is a hardy, evergreen, drought resistant, thorny shrub with beautiful glossy,
+      tiny leaves.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/196/Plant/Scutia-myrtina'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

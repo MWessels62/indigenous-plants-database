@@ -1,0 +1,175 @@
+id: P0561
+botanical_name: Vachellia grandicornuta
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/903/Plant/Acacia-grandicornuta
+- https://redlist.sanbi.org/species.php?species=15470-9
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); no PlantZAfrica page.
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Acacia grandicornuta ( Vachellia grandicornuta ) is a hardy, deciduous, small to medium
+  s…”.'
+- 'Birds ''Insects'' derived: “The white puff-ball flowers are borne from February to August and attract
+  insects and bir…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Vachellia grandicornuta
+  synonyms: Acacia grandicornuta
+  family: Fabaceae
+  common_en: Horned Thorn
+  common_af: Horingdoring
+  common_other: Umdongolo (Zulu); Umngampondo (Zulu); Masaoka (Tswana)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia grandicornuta
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia grandicornuta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Horingdoring; Horned Thorn'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Horingdoring (a), Horned Thorn (e), Masaoka (tw), Mashouka (a), Umdongolo (z),
+      Umngampondo (z)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 10m'
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Acacia grandicornuta ( Vachellia grandicornuta ) is a hardy, deciduous, small to medium sized
+      tree with a sparse rounded crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May, Jun, Jul, Aug'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The white puff-ball flowers are borne from February to August and attract insects and birds
+      to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The white puff-ball flowers are borne from February to August and attract insects and birds
+      to the garden.
+  thorns:
+  - src: rh
+    basis: stated
+    quote: The leaves are borne on "cushions" just above the paired, straight spines which are joined
+      and swollen at the base, resembling horns, hence the common name.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/903/Plant/Acacia-grandicornuta'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,233 @@
+id: P0518
+botanical_name: Schizocarphus nervosus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1553/Plant/Schizocarpus-nervosus
+- https://pza.sanbi.org/schizocarphus-nervosus
+- https://redlist.sanbi.org/species.php?species=3809-2
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 0.3–0.4 m; PZA ?–0.4 m); widest range used.'
+- 'Shape derived: “This geophyte forms rounded clumps in the grasslands where it is found naturally.”.'
+- 'Maintenance derived: “It is very hardy and requires virtually no maintenance.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: RH text says Sep–Feb; RH''s flowering calendar is used.'
+- 'Flowering: PZA text says Sep–Feb; RH''s flowering calendar is used.'
+- 'Toxicity mentioned (not dog-specific): “…it is actually poisonous.”.'
+derived_fields:
+- biomes
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Schizocarphus nervosus
+  synonyms: Schizocarpus nervosus; Scilla nervosa; Scilla nervosus
+  family: Hyacinthaceae
+  common_en: white scilla; white wild squill
+  common_af: sandlelie
+  common_other: ingcino (Zulu); ingcolo (Zulu); umgcinywana (Zulu); imbizankulu ingema (Zulu); imbita-yebantwana
+    (Siswati); ndvwendvweni (Siswati); seboka (Sotho); sabantwana (Xhosa); umagaqana (Xhosa); inkwitelu
+    (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Schizocarphus nervosus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Schizocarpus nervosus
+  - src: batch
+    basis: stated
+    quote: Scilla nervosa
+  - src: batch
+    basis: stated
+    quote: Scilla nervosus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: white scilla, white wild squill (Eng.); sandlelie (Afr.); seboka (Sesotho);
+      imbita-yebantwana, ndvwendvweni (siSwati); sabantwana, umagaqana, ink…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: white scilla, white wild squill; sandlelie; seboka; imbita-yebantwana,
+      ndvwendvweni; sabantwana, umagaqana, inkwitelu; ingcino, ingcolo, umgcinywana, imbizankulu ingema'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Schizocarphus nervosus occurs naturally in grassland and bushveld, often found on mountain
+      slopes.
+  - src: pza
+    basis: derived
+    quote: Schizocarphus nervosus occurs naturally in grassland and bushveld, often found on mountain
+      slopes.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 30 to 40cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: Schizocarphus nervosus is a small geophyte, growing up to 400 mm high and forming rounded clumps.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: This geophyte forms rounded clumps in the grasslands where it is found naturally.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: Schizocarphus nervosus can be easily cultivated by planting bulbs and is ideally suited to
+      a rockery, but may also do well in pots.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: It is very hardy and requires virtually no maintenance.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1553/Plant/Schizocarpus-nervosus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

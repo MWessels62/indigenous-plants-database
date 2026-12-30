@@ -167,6 +167,14 @@ def get(name: str, candidate_url: str | None,
         # subspecies/variety has the same status.
         for n in names:
             taxa = genus_taxa(gpage, n)
+            # Only one subspecies/variety listed: its page stands for the species
+            # in South Africa (gives family, provinces and range).
+            if len(taxa) == 1 and taxa[0]["url"]:
+                page = fetch(taxa[0]["url"])
+                if matches(page, n):
+                    facts = parse(page, taxa[0]["url"])
+                    facts["matched_name"] = n
+                    return facts
             if taxa:
                 statuses = sorted({t["status"] for t in taxa})
                 return {"source": "redlist", "url": genus_url, "taxon": n,

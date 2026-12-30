@@ -702,6 +702,25 @@ DECISIONS: list[Decision] = [
              "Synonyms; Garden uses; Butterflies; Pollinators; Water needs; "
              "Frost; Height",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W32", "Field rules",
+             "Rules added from batch 12 on: 'relatively' or 'mildly' frost "
+             "resistant means Moderate, and 'very sensitive to frost' means "
+             "Tender; bristles on the fruit are not thorns; the size of a pod or "
+             "of a divided clump is not the plant's spread; butterfly names are "
+             "read from lists of two or more. When the Red List lists only one "
+             "subspecies or variety of a plant, that page is used for the plant's "
+             "family, provinces and Highveld native status (batches 6 on). When "
+             "the Red List treats a nursery "
+             "name as a synonym, the row uses the Red List name and keeps the "
+             "nursery name under Synonyms.",
+             "These wordings were missed or misread in batch 12, and the "
+             "subspecies page gives facts the genus list does not.",
+             "Ten earlier rows corrected; Bauhinia petersiana and Clematopsis "
+             "scabiosifolia are now confirmed as Gauteng natives. Example of a "
+             "synonym: Silene bellidioides is entered as Silene undulata.",
+             "Frost; Thorns; Spread; Butterfly species; Botanical name; Family; "
+             "Native provinces; Highveld native",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

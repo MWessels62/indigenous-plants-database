@@ -1,0 +1,228 @@
+id: P0538
+botanical_name: Senegalia nigrescens
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/636/Plant/Acacia-nigrescens
+- https://pza.sanbi.org/senegalia-nigrescens
+- https://redlist.sanbi.org/species.php?species=15469-11
+- https://treesa.org/senegalia-nigrescens/
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “The knob thorn is a deciduous tree that grows 5-18 m in height, with a long cylindrical
+  s…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+values:
+  botanical_name: Senegalia nigrescens
+  synonyms: Acacia nigrescens
+  family: Fabaceae
+  common_en: knob thorn
+  common_af: knoppiesdoring
+  common_other: umKhaya (Zulu); mooka (Northern Sotho); moritidi (Northern Sotho); mokoba (Tswana); muunga
+    (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 18.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Cream, Yellow
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: dusky charaxes butterfly
+  birds: Nectar, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia nigrescens
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia nigrescens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: knob thorn (Eng.); knoppiesdoring (Afr.); muunga (Tshivenda); mooka (Sepedi);
+      umKhaya (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Knob Thorn; Knoppiesdoring; moritidi; mokoba; muunga; umkhaya'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: The wood is hard and drought- and termite-resistant but frost-tender; it has been used to make
+      fence posts and mine props.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: It makes a good bonsai and container subject.It grows in a wide variety of soil types in full
+      sun.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 5 to 18 m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: The knob thorn is a deciduous tree that grows 5-18 m in height, with a long cylindrical shape
+      and rounded crown.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: The knob thorn is a deciduous tree that grows 5-18 m in height, with a long cylindrical shape
+      and rounded crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Knob thorn trees are the host of hole-nesting bird species and the larvae of the dusky charaxes
+      butterfly.
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  - *id007
+  birds:
+  - src: rh
+    basis: stated
+    quote: When in flower this tree is alive and humming with the multitude of insects and birds that
+      feast on the pollen and nectar offered up.
+  - src: pza
+    basis: stated
+    quote: Knob thorn trees are the host of hole-nesting bird species and the larvae of the dusky charaxes
+      butterfly.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: It has knobs on the trunks and on branches with persistent thorns arising on the knobs.
+  - src: treesa
+    basis: stated
+    quote: Trunk bark is rough with single downward pointing spines each on a base.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/636/Plant/Acacia-nigrescens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

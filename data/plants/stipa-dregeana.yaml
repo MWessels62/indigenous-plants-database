@@ -1,0 +1,188 @@
+id: P0545
+botanical_name: Stipa dregeana
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/831/Plant/Stipa-dregeana
+- https://redlist.sanbi.org/genus.php?genus=1260
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
+  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- 'Drought: RH contradicts itself (RH → High; RH → Low), so no other source decides; its most conservative
+  value is used.'
+- 'Shape derived: “Stipa dregeana is a hardy, evergreen, attractive, fast-growing tufted grass with bright-g…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- shape
+values:
+  botanical_name: Stipa dregeana
+  synonyms: ''
+  family: Poaceae
+  common_en: Stipa Grass
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Low
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Unknown
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Seed, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Stipa dregeana
+  family:
+  - src: rh
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Stipa Grass'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Eastern
+      Cape, Western Cape Habitat:Bushveld, Evergreen Forest, Grassland, Ro…'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id001
+    src: rh
+    basis: stated
+    quote: Size 0,5 to 1,2m
+  height_max:
+  - *id001
+  shape:
+  - src: rh
+    basis: derived
+    quote: Stipa dregeana is a hardy, evergreen, attractive, fast-growing tufted grass with bright-green
+      leaves that stay green throughout the winter.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  butterfly_host:
+  - &id002
+    src: rh
+    basis: stated
+    quote: It is the host plant to various butterfly species.
+  - &id003
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id002
+  - *id003
+  birds:
+  - src: rh
+    basis: stated
+    quote: Attracts seed-eating birds to the garden.
+  - src: rh
+    basis: stated
+    quote: 'Birds nesting material: Both leaves and flowering stems make good nesting material for nest-weaving
+      birds such as weavers.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/831/Plant/Stipa-dregeana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Stipa dregeana Steud. var. dregeana: Least Concern; Stipa dregeana Steud. var.
+      elongata (Nees) Stapf: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

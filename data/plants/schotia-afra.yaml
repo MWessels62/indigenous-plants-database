@@ -1,0 +1,175 @@
+id: P0520
+botanical_name: Schotia afra
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/100/Plant/Schotia-afra
+- https://redlist.sanbi.org/genus.php?genus=306
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “The very showy, mainly red but sometimes pink flowers are borne from August
+  to October an…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- birds
+values:
+  botanical_name: Schotia afra
+  synonyms: ''
+  family: Fabaceae
+  common_en: Karroo Boerbean
+  common_af: Karooboerboon
+  common_other: Umqongci (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Red
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Brown Playboy (Deudorix antalis)
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Schotia afra
+  family:
+  - src: rh
+    basis: stated
+    quote: Family LEGUMINOSAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Karroo Boerbean; Karooboerboon; Umqongci'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Eastern Cape, Northern Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 3 to 5m
+  height_max:
+  - *id003
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The very showy, mainly red but sometimes pink flowers are borne from August to October and
+      are full of nectar which attract both birds and insects to the garde…
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Butterfly Host Plant: The larvae of Deudorix antalis (the Brown Playboy butterfly) feed on
+      Schotia afra Wildlife garden plant: The flowers attract both birds and insects to the garden.'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  - *id005
+  birds:
+  - src: rh
+    basis: stated
+    quote: The very showy, mainly red but sometimes pink flowers are borne from August to October and
+      are full of nectar which attract both birds and insects to the garde…
+  - src: rh
+    basis: derived
+    quote: The very showy, mainly red but sometimes pink flowers are borne from August to October and
+      are full of nectar which attract both birds and insects to the garde…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/100/Plant/Schotia-afra'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Schotia afra (L.) Thunb. var. afra: Least Concern; Schotia afra (L.) Thunb.
+      var. angustifolia (E.Mey.) Harv.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

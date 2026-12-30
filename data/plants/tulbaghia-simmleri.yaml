@@ -1,0 +1,229 @@
+id: P0556
+botanical_name: Tulbaghia simmleri
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/657/Plant/Tulbaghia-simmleri
+- https://pza.sanbi.org/tulbaghia-simmleri
+- https://redlist.sanbi.org/species.php?species=483-27
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1, Zone
+  2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Shape derived: “Tulbaghia simmleri is a slender, erect, clump-forming, evergreen perennial to 250 mm,
+  wit…”.'
+- 'Birds ''Insects'' derived: “They attract tiny insects to the garden.”.'
+- Red List assessment date 2005/10/18.
+- 'Flowering: PZA text says Sep–May; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Tulbaghia simmleri
+  synonyms: ''
+  family: Alliaceae
+  common_en: sweet wild garlic; sweet garlic; fragrant tulbaghia
+  common_af: soetwildeknoffel; aandblommetjie
+  common_other: Umwelela (Zulu)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery
+  flower_colour: Pink, Purple
+  flowering_months: May, Jun, Jul, Aug, Sep
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tulbaghia simmleri
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ALLIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sweet wild garlic, sweet garlic, fragrant tulbaghia (Eng.); soetwildeknoffel,
+      aandblommetjie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Sweet Wild Garlic, Fragrant tulbaghia; Soetwildeknoffel, aandblommetjie'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: Common Names Umwelela (z)
+  common_af:
+  - *id001
+  - *id002
+  - *id003
+  common_other:
+  - *id001
+  - *id002
+  - *id003
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia simmleri is endemic to a relatively small area in the northern Drakensberg of Mpumalanga
+      and Limpopo, where it occurs as isolated plants on rocky led…
+  highveld_native:
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: T. simmleri is moderately frost-hardy but will be damaged by frost, and is not hardy to prolonged
+      freezing temperatures.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: T. simmleri is drought tolerant and will grow in almost any soil, but will perform better with
+      regular watering and composting.
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size 30cm
+  height_max:
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia simmleri is a slender, erect, clump-forming, evergreen perennial to 250 mm, with
+      a bulb-like rootstock.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: They look good in rockeries, herbaceous borders, or massed to form a groundcover, and are suitable
+      for containers.
+  - src: pza
+    basis: stated
+    quote: They look good in rockeries, herbaceous borders, or massed to form a groundcover, and are suitable
+      for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug, Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They attract tiny insects to the garden.
+  birds:
+  - src: rh
+    basis: derived
+    quote: They attract tiny insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/657/Plant/Tulbaghia-simmleri'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,260 @@
+id: P0535
+botanical_name: Senegalia ataxacantha
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/769/Plant/Acacia-ataxacantha
+- https://pza.sanbi.org/senegalia-ataxacantha
+- https://redlist.sanbi.org/species.php?species=15469-2
+- https://treesa.org/acacia-ataxacantha/
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 5.0–10.0 m; PZA 3.0–5.0 m); widest range used.'
+- 'Shape derived: “Acacia ataxacantha (= Senegalia ataxacantha ) is a hardy, deciduous Acacia that can
+  grow …”.'
+- 'Birds ''Insects'' derived: “Pollinators: Flowers attract a myriad of pollinating insects with their
+  abundant pollen a…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Senegalia ataxacantha
+  synonyms: Acacia ataxacantha
+  family: Fabaceae
+  common_en: Flamethorn; Flamepod Thorn
+  common_af: Vlamdoring / Rank wag-'n-bietjie; Vlamdoring
+  common_other: umThathawe (Zulu); Mologa (Northern Sotho); Mogôkatau (Tswana); mogokare (Tswana); Muluwa
+    (Venda); umNga (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: Cream
+  flowering_months: Jan, Feb, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Satyr Charaxes butterfly
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senegalia ataxacantha
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia ataxacantha
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Flamethorn (E), Vlamdoring / Rank wag-''n-bietjie (Afr), umThathawe (Z), Mologa
+      (N.Sotho), Mogôkatau (Setsw), Muluwa (V), umNga (X).'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Flamepod Thorn; Vlamdoring; umthathawe; umnga; mogokare; muluwa; mologa'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In drier areas it is usually confined to water courses and ravines, but in higher rainfall
+      areas it may be encountered as a normal bush constituent or even for…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 5 to 10m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: It is a fairly untidy, many-stemmed shrub up to 3-5m in height, often scrambling.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Acacia ataxacantha (= Senegalia ataxacantha ) is a hardy, deciduous Acacia that can grow as
+      a scrambling shrub or medium sized tree with many hooked prickles.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id009
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id010
+    src: pza
+    basis: stated
+    quote: As a hedging plant, it can form an impenetrable and attractive screen.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  - *id010
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id011
+    src: rh
+    basis: stated
+    quote: 'Butterfly host plant: Host plant to the larvae of the Satyr Charaxes butterfly.'
+  - &id012
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id011
+  - *id012
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Pollinators: Flowers attract a myriad of pollinating insects with their abundant pollen and
+      nectar'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Young stems are fairly smooth with longitudinal striations on which numerous unpaired, hooked
+      prickles up to 8mm are borne.
+  - src: treesa
+    basis: stated
+    quote: Single hooked thorns occur on young stems.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/769/Plant/Acacia-ataxacantha'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

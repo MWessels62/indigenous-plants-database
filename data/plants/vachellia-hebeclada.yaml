@@ -1,0 +1,218 @@
+id: P0562
+botanical_name: Vachellia hebeclada
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/635/Plant/Acacia-hebeclada
+- https://pza.sanbi.org/acacia-hebeclada
+- https://redlist.sanbi.org/species.php?species=15470-12
+- https://treesa.org/vachellia-hebeclada/
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Acacia hebeclada ( Vachellia hebeclada )is a hardy, small to medium-sized, spreading,
+  dec…”.'
+- 'Birds ''Insects'' derived: “They adorn the tree from July to September and offer up a bounty of pollen
+  and nectar to …”.'
+- 'Conservation: Red List status is for Vachellia hebeclada (DC.) Kyal. & Boatwr. subsp. hebeclada. Red
+  List assessment date 2005/06/30.'
+derived_fields:
+- birds
+- shape
+values:
+  botanical_name: Vachellia hebeclada
+  synonyms: Acacia hebeclada
+  family: Fabaceae
+  common_en: Candle Thorn; Candle Pod Acacia
+  common_af: Trassiedoring; Trassiebos
+  common_other: Mohae (Sotho); setshi (Tswana)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: White, Cream, Yellow
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vachellia hebeclada
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Acacia hebeclada
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: View other plants in this family'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Candle Thorn, Candle Pod Acacia; Trassiedoring, Trassiebos; setshi; Mohae'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North West'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 4 to 7m'
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Acacia hebeclada ( Vachellia hebeclada )is a hardy, small to medium-sized, spreading, deciduous
+      tree or large shrub with paired, sharp spines.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id007
+    src: rh
+    basis: stated
+    quote: An ideal addition to a security hedge because of its height and ferocious thorns.
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: They adorn the tree from July to September and offer up a bounty of pollen and nectar to the
+      numerous small pollinating insects and insectivorous birds that vi…
+  birds:
+  - src: rh
+    basis: derived
+    quote: They adorn the tree from July to September and offer up a bounty of pollen and nectar to the
+      numerous small pollinating insects and insectivorous birds that vi…
+  thorns:
+  - src: rh
+    basis: stated
+    quote: Acacia hebeclada ( Vachellia hebeclada )is a hardy, small to medium-sized, spreading, deciduous
+      tree or large shrub with paired, sharp spines.
+  - src: treesa
+    basis: stated
+    quote: Small, bipinnate Leaves have small leaflets & paired spinescent stipules.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/635/Plant/Acacia-hebeclada'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North West'

@@ -1,0 +1,200 @@
+id: P0554
+botanical_name: Tricholaena monachne
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/991/Plant/Tricholaena-monachne
+- https://pza.sanbi.org/tricholaena-monachne
+- https://redlist.sanbi.org/species.php?species=1378-5
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH ?–0.5 m; PZA 0.2–1.0 m); widest range used.'
+- 'Shape derived: “Tricholaena monachne is a hardy, sparsely tufted, evergreen to semi-deciduous, small
+  pere…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Nov–Mar; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Tricholaena monachne
+  synonyms: ''
+  family: Poaceae
+  common_en: blue seed grass
+  common_af: blousaadgras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Pink, Purple, Blue
+  flowering_months: Jan, Feb, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed, Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tricholaena monachne
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: blue seed grass (Eng.); blousaadgras (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Blue Seed Grass; Blousaadgras'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It usually grows in sweet bushveld, sometimes in open grassland or in mixed bushveld.
+  - src: pza
+    basis: derived
+    quote: It usually grows in sweet bushveld, sometimes in open grassland or in mixed bushveld.
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: rh
+    basis: stated
+    quote: Plant in sun or semi-shade in moist soil or in a normally irrigated garden.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 50cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Perennial or rarely an annual grass, 0.2-1 m high; culms (stem) glabrous (hairless).
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Tricholaena monachne is a hardy, sparsely tufted, evergreen to semi-deciduous, small perennial
+      grass.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: An attractive garden subject that will encourage seed-eating birds to visit the garden.
+  - src: pza
+    basis: stated
+    quote: 'Birds depend on it for food and nest-making: this leads to seed dispersal.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/991/Plant/Tricholaena-monachne'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

@@ -1,0 +1,161 @@
+id: P0534
+botanical_name: Senecio speciosus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/716/Plant/Senecio-speciosus
+- https://redlist.sanbi.org/species.php?species=3152-441
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng
+  not included); no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “Senecio speciosus is a very hardy, evergreen, clump forming perennial with finely toothed…”.'
+- 'Birds ''Insects'' derived: “Insect food plant: Pollen and nectar attracts bees and other small pollinating
+  insects.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- plant_type
+- shape
+- water
+values:
+  botanical_name: Senecio speciosus
+  synonyms: ''
+  family: Asteraceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Ibohlololo (Zulu); Idambiso (Zulu); Inzwabuhlungu (Zulu); Sebea-mollo-se-senye-nyane (Sotho);
+    Idambiso (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Purple
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio speciosus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_other:
+  - src: redlist
+    basis: stated
+    quote: Common Names Ibohlololo (z), Idambiso (z), Idambiso (x), Inzwabuhlungu (z), Sebea-mollo-se-senye-nyane
+      (ss)
+  plant_type:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size to 30cm
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Senecio speciosus is a very hardy, evergreen, clump forming perennial with finely toothed leaves
+      arranged in a rosette at the base of the plant.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Flowers provide nectar and pollen to many pollinating insects, including bees.
+  birds:
+  - src: rh
+    basis: derived
+    quote: 'Insect food plant: Pollen and nectar attracts bees and other small pollinating insects.'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/716/Plant/Senecio-speciosus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []
