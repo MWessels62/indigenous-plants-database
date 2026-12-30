@@ -54,8 +54,8 @@ values:
   hedge_type: Informal
   garden_uses: Border, Screen, Feature, Container, Rockery
   flower_colour: Yellow
-  flowering_months: Sep, Oct, Nov
-  flowering_count: 3
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
   pollinators: Y
   butterfly_host: Unknown
   butterfly_species: ''

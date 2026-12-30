@@ -1,0 +1,210 @@
+id: P0271
+botanical_name: Aristea ecklonii
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/240/Plant/Aristea-ecklonii
+- https://pza.sanbi.org/aristea-ecklonii
+- https://redlist.sanbi.org/species.php?species=1515-17
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- Water needs derived from RH 'Water Plants' category.
+- 'Height: sources differ (RH 0.3–0.4 m; PZA ?–0.5 m); widest range used.'
+- Red List assessment date 2021/06/14.
+derived_fields:
+- water
+values:
+  botanical_name: Aristea ecklonii
+  synonyms: ''
+  family: Iridaceae
+  common_en: blue stars
+  common_af: blousterre
+  common_other: umhushuza (Zulu)
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: High
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Pond edge
+  flower_colour: Purple, Blue
+  flowering_months: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aristea ecklonii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Iridaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: blue stars (Eng.); blousterre (Afr.); umhushuza (IsiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Blue Stars; Blousterre; umhushuza'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Mistbelt Forest, Scarp Forest, KwaZulu-Natal Sandstone Sourveld,
+      Barberton Montane Grassland, Southern Mistbelt Forest, Moist Coast Hinterland Grassland, Northern
+      Coastal Forest, Pondoland-Ugu Sandstone Coastal Sourveld, KwaZulu-Natal Coastal Belt Grassland,
+      Transkei Coastal Belt, KwaZulu-Natal Coastal Belt Thornveld, Northern Zululand Mistbelt Grassland,
+      Dry Coast Hinterland Grassland, Midlands Mistbelt Grassland, Northern Escarpment Quartzite Sourveld,
+      Suurberg Quartzite Fynbos, Sundays Mesic Thicket, Hamburg Dune Thicket, Northern Afrotemperate Forest,
+      Southern Afrotemperate Forest, St Francis Dune Thicket, Kouga Grassy Sandstone Fynbos, South Outeniqua
+      Sandstone Fynbos, Maputaland Wooded Grassland, Knysna Sand Fynbos, Albany Alluvial Vegetation, Maputaland
+      Coastal Belt, Tsitsikamma Sandstone Fynbos, Woodbush Granite Grassland, KwaZulu-Natal Hinterland
+      Thornveld, Tzaneen Sour Bushveld, Soutpansberg Mountain Bushveld, KwaZulu-Natal Highland Thornveld,
+      Ithala Quartzite Sourveld, Long Tom Pass Montane Grassland, Southern Coastal Forest, Wolkberg Dolomite
+      Grassland, Grahamstown Grassland Thicket, Northern Escarpment Afromontane Fynbos, Northern Escarpment
+      Dolomite Grassland, KaNgwane Montane Grassland, Paulpietersburg Moist Grassland, Amathole Mistbelt
+      Grassland, Amathole Montane Grassland, Ironwood Dry Forest, Soutpansberg Summit Sourveld'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: Aristea ecklonii is a frost-hardy perennial, growing in clumps up to 50 cm high.
+  - src: pza
+    basis: mapped
+    quote: It is frost-hardy and grows best in well-drained soils.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 30 to 40cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: Aristea ecklonii is a frost-hardy perennial, growing in clumps up to 50 cm high.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It grows fast and attracts butterflies.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: Aristea ecklonii can be used as a potted plant or outdoors as a mixed perennial border or bed.
+  - src: pza
+    basis: stated
+    quote: It can be used for courtyard gardens, informal gardens as well as a ground cover.
+  - src: rh
+    basis: stated
+    quote: It grows best in moist conditions near ponds or well-watered areas.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: It grows fast and attracts butterflies.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/240/Plant/Aristea-ecklonii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

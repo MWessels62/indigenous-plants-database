@@ -457,7 +457,7 @@ class Builder:
 
     LANG = {"english": "english", "eng": "english", "engl": "english",
             "nsotho": "northern sotho", "ssotho": "sotho", "e": "english",
-            "afrikaans": "afrikaans", "afr": "afrikaans", "a": "afrikaans",
+            "afrikaans": "afrikaans", "afr": "afrikaans", "a": "afrikaans", "af": "afrikaans",
             "zulu": "zulu", "isizulu": "zulu", "z": "zulu",
             "xhosa": "xhosa", "isixhosa": "xhosa", "xho": "xhosa", "x": "xhosa",
             "n sotho": "northern sotho", "north sotho": "northern sotho",
@@ -504,7 +504,7 @@ class Builder:
                 seg = seg.rsplit(";", 1)[1] if ";" in seg else seg.rsplit(",", 1)[-1]
             pairs += [(x.strip(), lab) for x in re.split(r"[,;]", seg) if x.strip()]
         for part in pairs:
-            names = re.sub(r"^and\s+", "", part[0])
+            names = re.sub(r"^(?:and\s+|[:.\s]+)", "", part[0])
             langs = self._langs(part[1])
             parts = re.split(r"\s+or\s+", names)
             # "White or common arum lily": a one-word alternative shares the
@@ -740,6 +740,12 @@ class Builder:
                          r"\bfrost\b[^.]{0,60}\b(?:will resprout|dying back and then recover)", s, re.I):
                 cands.append(("Moderate", self.pza_ev(s_orig, "mapped")))
                 continue
+            if re.search(r"\bsemi[- ]frost[- ](?:resistant|hardy|tolerant)", s, re.I):
+                cands.append(("Moderate", self.pza_ev(s_orig, "mapped")))
+                continue
+            # "it occurs in gardens in the Gauteng area, where mild frost occurs": the area's frost
+            if re.search(r"\bwhere (?:mild|light|some) frosts? occurs?\b", s, re.I):
+                continue
             if re.search(r"\bclimate\b|\bwinters are\b|\brainfall\b", s, re.I) and not re.search(
                     r"\bplants?\b|garden|cultivat|tolera|withstand|surviv|hardy|resist|sensitive|tender", s, re.I):
                 continue
@@ -801,6 +807,7 @@ class Builder:
         plant_types = self.rh_attr.get("Plant Type", [])
         rh_dry = "Drought Resistant" in self.rh_attr.get("Hardiness - Drought", [])
         wise = r"(?<!the )water[- ]?wise"
+        book = r"\bWaterwise [Gg]ardening\b[^.]{0,30}(?:guide|in South Africa)|Wonderful Waterwise Gardening"
         # Decision A05: a self-contradicting source is set aside only if another source decides
         if "Water Plants" in plant_types and rh_dry and _find(
                 wise, [x for x in self.pza_sent if not PROPAGATION.search(x)]):
@@ -830,7 +837,7 @@ class Builder:
         if not v:
             v, e = self.text_rule(r"(?<!the )water[- ]?wise|little water|(?:very )?little watering|"
                                   r"low water|minimal water|once (?:they are |it is )?established[^.]{0,30}not need much",
-                                  "Low", skip=re.compile(PROPAGATION.pattern + r"|\bsugar\b", re.I))
+                                  "Low", skip=re.compile(PROPAGATION.pattern + r"|\bsugar\b|" + book, re.I))
         dry = _find(r"dry out completely between water", self.rh_sent + self.pza_sent)
         if dry and v in ("Medium", U, None, ""):          # "Water well but let the soil dry out completely"
             v, e = "Low", Evidence("rh" if dry in self.rh_sent else "pza", "derived", _short(dry))
@@ -1151,7 +1158,7 @@ class Builder:
                 # "The bulb is typically large, brown and rounded", "Aloe chabaudii
                 # inflorescences are ... rounded to spreading": a part, not the plant
                 if re.match(r"(?:The |Its )?(?:(?:individual|mature|young|basal|\w+ly) )?(?:leaves|leaflets|flowers?|fruits?|"
-                            r"bulbs?|corms?|inflorescences?|racemes?|branches|branchlets|stems?|roots?|bark|pods?|petals)\b(?! (?:tree|shrub|plant))", sent, re.I) or \
+                            r"bulbs?|corms?|inflorescences?|racemes?|branches|branchlets|stems?|roots?|bark|pods?|petals|(?:[\w-]+ ){0,4}blooms)\b(?! (?:tree|shrub|plant))", sent, re.I) or \
                         re.match(r"[A-Z][a-z]+ [a-z-]+ (?:inflorescences?|flowers|leaves|racemes?) (?:is|are)\b", sent):
                     continue
                 # a garden form, a weed warning, or cliff growth, not the habit
@@ -1166,6 +1173,9 @@ class Builder:
                     continue
                 for m in re.finditer(pat, sent, re.I):
                     if re.search(r"(?:ribs|spokes) of an $", sent[:m.start()]):
+                        continue
+                    # "bright-green, upright, fern-like foliage"
+                    if re.match(r"(?:upright|erect),? [\w-]+ foliage", sent[m.start():], re.I):
                         continue
                     if re.search(r"\b(?:sedge|grass) that forms $", sent[:m.start()]):
                         return sent      # "sedge that forms clumps of bare, green stems"
@@ -1195,6 +1205,12 @@ class Builder:
                     return sent
             return None
 
+        # "rambling shrub that has a rounded shape": a named shape is the clearest wording
+        s = form_find(r"\brounded shape\b", rh_desc)
+        if s:
+            self.set("shape", "Rounded", self.rh_ev(s, "derived"),
+                     note=f"Shape derived: “{_short(s, 90)}”.")
+            return
         for pat, val in rules:
             s = form_find(pat, rh_desc)
             if s:
@@ -1334,6 +1350,10 @@ class Builder:
         ms = []
         for s in seasons:
             ms += SEASON_MONTHS.get(s.lower(), [])
+        # PZA splits summer in two; January counts when both halves are listed
+        half = {x.lower() for x in seasons} & {"early summer", "late summer"}
+        ms += [m for m, on in (("Dec", "early summer" in half), ("Jan", len(half) == 2),
+                               ("Feb", "late summer" in half)) if on]
         if ms:
             self.set("flowering_months", _join(_months_sorted(ms)),
                      self.pza_ev("Flowering season: " + ", ".join(seasons), "derived"),
@@ -1444,7 +1464,7 @@ class Builder:
         # not about this plant (its mistletoe), or a denial ("Birds do not find
         # the nectar-filled flowers inviting")
         birdsent = [x for x in allsent if not PARASITE.search(x) and not re.search(
-            r"\bin other [a-z]+s?\b,? such as|\bbirds? (?:do|does|are|will) not\b|\bnot\b[^.]{0,20}\b(?:eaten|visited) by birds", x, re.I)]
+            r"\bin other [a-z]+s?\b,? such as|\bseem to mimic\b|\bbirds? (?:do|does|are|will) not\b|\bnot\b[^.]{0,20}\b(?:eaten|visited) by birds", x, re.I)]
         for val, pat in rules:
             pool = birdsent if val != "Nectar" else [
                 # nectar for insects that feed insect-eating birds is not bird nectar
@@ -1506,7 +1526,9 @@ class Builder:
         for m in re.finditer(r"(?=\b(?:of|for) the ((?:[\w-]+ ){0,5}?[\w-]+) (butterfl(?:y|ies))\b)", s):
             if not re.search(r"\bcommon orange and black\b|\b(?:many|several|various|some|other|following|larvae|caterpillars?|of|for)\b",
                              m.group(1), re.I):
-                return f"{m.group(1)} {m.group(2)}"
+                # "the Yellow Pansy and Gaika Blue butterflies": two full names
+                two = re.fullmatch(r"([A-Z][\w-]+(?: [A-Z][\w-]+)+) and ([A-Z][\w-]+(?: [A-Z][\w-]+)+)", m.group(1))
+                return f"{two.group(1)}; {two.group(2)}" if two else f"{m.group(1)} {m.group(2)}"
         return U
 
     def _safety(self):
@@ -1570,7 +1592,8 @@ class Builder:
                 self.set("invasive_roots", U)
         # Maintenance
         s = _find(r"low[- ]maintenance|little (?:care|maintenance)|no maintenance|thrives? on neglect|"
-                  r"tolerates? (?:drought and )?neglect|easy to maintain|easy[- ]care", allsent)
+                  r"tolerates? (?:drought and )?neglect|easy to maintain|easy[- ]care",
+                  [x for x in allsent if not re.search(r"\bcompanions?\b", x, re.I)])
         if s:
             self.set("maintenance", "Low", Evidence(src_of(s), "derived", _short(s)),
                      note=f"Maintenance derived: “{_short(s, 90)}”.")
@@ -1638,7 +1661,7 @@ GROWS_WELL = re.compile(r"\b(?:grows? well|does well|thrives?|performs? well|wel
                         r"suitable for|successfully grown|grown successfully|"
                         r"hardy (?:in|on)|ideal for|grows? best|proven to be|"
                         r"in cultivation|commonly found|gardens they flower|mainly grows|"
-                        r"seen on)\b", re.I)
+                        r"seen on|occurs in gardens)\b", re.I)
 NOT_WELL = re.compile(r"\b(?:not|never|cannot|can't|struggles?|poorly|unsuitable)\b", re.I)
 
 
@@ -1746,7 +1769,7 @@ def _pet_table() -> dict:
 
 
 # The nursery's spelling of these names; used to find its page, not a synonym.
-RH_SPELLING = {'Arctotis arctoides',
+RH_SPELLING = {'Babiana hypogea', 'Arctotis arctoides',
                'Jamesbritteania aurantiaca',
                'Impatiens hochstetterii',
                'Malephora purpureo crocea',
@@ -1764,6 +1787,7 @@ KEY_FIELDS = ["frost", "sun", "water", "drought", "height_max", "plant_type"]
 # Owner decision (review question 3): every frost-tender plant is flagged,
 # first in Notes, so it stands out when planning a Joburg garden.
 NOT_GARDEN_USE = {
+    "Groundcover": re.compile(r"\blegumes\b|\bstoloniferous ground cover\b", re.I),
     "Container": re.compile(r"\b(?:seeds?|seedlings?|cuttings?|germinat\w*|transplant\w*|sown?|sowing|rooted|root[- ]?bound\w*|pot[- ]?bound|(?:larger|bigger) containers|pot(?:ted)? (?:them )?up)\b", re.I),
     "Border": re.compile(r"\bborders? (?:with|between|of(?! (?:the )?(?:\w+ )?(?:gardens?|beds?|lawns?|paths?))|into|to the)\b|\bborders? (?:on|of) (?:Lesotho|Swaziland|Mozambique|the)\b|"
                          r"\b(?:Lesotho|Swaziland|eSwatini|Mozambi\w+|Zimbabwe\w*|Botswana|Namibia\w*|Cape|Natal|Africa\w*|"

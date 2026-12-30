@@ -1,0 +1,230 @@
+id: P0295
+botanical_name: Bowkeria cymosa
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/696/Plant/Bowkeria-cymosa
+- https://pza.sanbi.org/bowkeria-cymosa
+- https://redlist.sanbi.org/species.php?species=1059-3
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (RH).'
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Hardy); conservative value Moderate used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–3.0 m; PZA 6.0–10.0 m); widest range used.'
+- 'Shape derived: “A scrambling, bushy shrub or small tree that grows about 3 m tall, but can reach 6–10
+  m h…”.'
+- 'Birds ''Insects'' derived: “The flowers of Bowkeria cymosa produce oil which attracts many insects,
+  particularly Redi…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Bowkeria cymosa
+  synonyms: ''
+  family: Stilbaceae
+  common_en: northern shellflower; escarpment shellflower
+  common_af: noordelike skulpblombos; platorand-skulpblombos
+  common_other: luchwimi (Siswati)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen, Container
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bowkeria cymosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Stilbaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: northern shellflower, escarpment shellflower (Eng.); noordelike skulpblombos,
+      platorand-skulpblombos (Afr.); luchwimi (Siswati)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Northern shellflower, Escarpment shellflower; Noordelike skulpblombos,
+      Platorand-skulpblombos; luchwimi'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found in the Limpopo and Mpumalanga Provinces of South Africa, and in Swaziland, and
+      occurs infrequently in moist places on hill slopes, in mountain gras…
+  - src: pza
+    basis: derived
+    quote: It is found in the Limpopo and Mpumalanga Provinces of South Africa, and in Swaziland, and
+      occurs infrequently in moist places on hill slopes, in mountain gras…
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: It is frost hardy and grows well in moist areas.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 3m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A scrambling, bushy shrub or small tree that grows about 3 m tall, but can reach 6–10 m high.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: A scrambling, bushy shrub or small tree that grows about 3 m tall, but can reach 6–10 m high.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id006
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: A bushy shrub or small tree for sun or semi-shade, with dark green foliage and sprays of unusual,
+      shell-like, white flowers in summer; a good backdrop for the …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: They are 2-lipped, strongly pouched with a slit-like mouth, white with reddish to yellowish
+      streaks in the throat, in few-flowered, branching, axillary sprays,…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The flowers of Bowkeria cymosa produce oil which attracts many insects, particularly Rediviva
+      bees, that use oil as food for their larvae.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/696/Plant/Bowkeria-cymosa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

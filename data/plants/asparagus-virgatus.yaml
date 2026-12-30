@@ -1,0 +1,207 @@
+id: P0278
+botanical_name: Asparagus virgatus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/243/Plant/Asparagus-virgatus
+- https://pza.sanbi.org/asparagus-virgatus
+- https://redlist.sanbi.org/species.php?species=728-108
+notes:
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 0.5–1.0 m; PZA 0.2–1.0 m); widest range used.'
+- 'Shape derived: “This drought-resistant, attractive plant forms quite large and attractive clumps.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- drought
+- shape
+values:
+  botanical_name: Asparagus virgatus
+  synonyms: ''
+  family: Asparagaceae
+  common_en: broom asparagus; slender asparagus; ‘Tiki’ fern; African broom fern
+  common_af: makkatdoring; katstertjie
+  common_other: ibutha (Zulu); ihabiya (Zulu); iphinganhloya (Zulu); unwele (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Feb, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Asparagus virgatus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asparagaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: broom asparagus, slender asparagus, ‘Tiki’ fern, African broom fern (Eng.);
+      makkatdoring, katstertjie (Afr.); ibutha, ihabiya, iphinganhloya, unw…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Broom Asparagus, slender asparagus, ‘Tiki’ fern, African broom fern; makkatdoring,
+      katstertjie; ibutha, ihabiya, iphinganhloya, unwele'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species grows in low-lying scrub and forest at altitudes from about 10 to 1 680 m above
+      sea level.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: derived
+    quote: Asparagus virgatus is considerably drought tolerant once established, but, looks best watered
+      regularly.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 0.5 to 1m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Asparagus virgatu s is an erect, stiff shrub, 0.2–1 m high.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: This drought-resistant, attractive plant forms quite large and attractive clumps.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: It can be cultivated as an ornamental and is an excellent ground cover for shady spots in the
+      garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Birds love these berries.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/243/Plant/Asparagus-virgatus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

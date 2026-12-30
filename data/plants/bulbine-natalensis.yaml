@@ -1,0 +1,217 @@
+id: P0299
+botanical_name: Bulbine natalensis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/533/Plant/Bulbine-natalensis
+- https://pza.sanbi.org/bulbine-latifolia
+- https://redlist.sanbi.org/genus.php?genus=2212
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2 (not
+  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Fleshy leaves store water and making it drought tolerant and an ideal water wise
+  garden p…”.'
+- 'Height: sources differ (RH ?–0.6 m; PZA ?–0.2 m); widest range used.'
+- 'Birds ''Insects'' derived: “Star-shaped, yellow flowers are held in densely-packed spikes at the ends
+  of long, gracef…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Bulbine natalensis
+  synonyms: Bulbine latifolia
+  family: Asphodelaceae
+  common_en: broad-leaved bulbine
+  common_af: rooiwortel; geelkopieva; Wildekopieva
+  common_other: ibhucu (Zulu); khomo-ea-balisa (Sotho); incelwane (Xhosa)
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bulbine natalensis
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Bulbine latifolia
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: broad-leaved bulbine (Eng.); rooiwortel, geelkopieva (Afr.); incelwane (isiXhosa),
+      ibhucu (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wildekopieva; Broad-leaved Bulbine; khomo-ea-balisa'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Western Cape Habitat:Rocky grassland, Widespread
+      in hot areas'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Western Cape'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Fleshy leaves store water and making it drought tolerant and an ideal water wise garden plant.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: up to 60cm'
+  - &id006
+    src: pza
+    basis: stated
+    quote: This is a rapid growing succulent plant, aloe-like in appearance, forming solitary rosettes
+      up to 20 cm high.
+  height_max:
+  - *id005
+  - *id006
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: The seedlings grow rapidly and can be planted out in small containers when they are large enough
+      to handle.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Bulbine latifolia is pollinated by insects.
+  birds:
+  - src: rh
+    basis: derived
+    quote: Star-shaped, yellow flowers are held in densely-packed spikes at the ends of long, gracefully-arching,
+      flowering stems throughout the year.The pollen- and nect…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/533/Plant/Bulbine-natalensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Bulbine latifolia (L.f.) Schult. & J.H.Schult. var. curvata Van Jaarsv.: Least
+      Concern; Bulbine latifolia (L.f.) Schult. & J.H.Schult. var. latifolia: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

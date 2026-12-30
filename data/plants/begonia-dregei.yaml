@@ -1,0 +1,193 @@
+id: P0289
+botanical_name: Begonia dregei
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/248/Plant/Begonia-dregei
+- https://pza.sanbi.org/begonia-dregei
+- https://redlist.sanbi.org/species.php?species=2102-3
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Height: sources differ (RH 0.15–0.25 m; PZA ?–0.3 m); widest range used.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Fast); slower value Medium used.'
+- Red List assessment date 2022/07/20.
+derived_fields:
+- water
+values:
+  botanical_name: Begonia dregei
+  synonyms: ''
+  family: Begoniaceae
+  common_en: dwarf wild begonia; maple-leaved begonia; wild begonia
+  common_af: wildebegonia
+  common_other: iDlula (Zulu)
+  plant_type: Bulb, Perennial
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Begonia dregei
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Begoniaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dwarf wild begonia, maple-leaved begonia, wild begonia (Eng.); wildebegonia
+      (Afr.); iDlula (IsiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Dwarf wild begonia, maple-leaved begonia, wild begonia; Wildebegonia;
+      iDlula'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Moist Coast Hinterland Grassland, Northern Coastal Forest, Scarp Forest, Southern
+      Mistbelt Forest, Transkei Coastal Belt'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: Plant in semi shade or shade in those difficult spots where little else grows and it thrives
+      in marshy areas as well.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 15 to 25cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: Begonia dregei is a tuberous, fleshy perennial that grows to about 300 mm tall, with a swollen
+      stem base (caudex).
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: Begonia dregei is quick-growing and does not like much water in winter as it occurs in a summer-rainfall
+      area.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/248/Plant/Begonia-dregei'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

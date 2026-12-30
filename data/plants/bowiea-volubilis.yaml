@@ -1,0 +1,179 @@
+id: P0294
+botanical_name: Bowiea volubilis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/337/Plant/Bowiea-volubilis
+- https://pza.sanbi.org/bowiea-volubilis
+- https://redlist.sanbi.org/genus.php?genus=3811
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “It climbs by means of its large much-branched inflorescence, the branchlets of which
+  grow…”.'
+- 'Toxicity mentioned (not dog-specific): “However, it is also known to be very toxic, and both human
+  and animal deaths have been attributed to cardiac …”.'
+- 'Conservation: Red List subspecies differ – Bowiea volubilis Harv. ex Hook.f. subsp. gariepensis (Van
+  Jaarsv.) Bruyns: Least Concern; Bowiea volubilis Harv. ex Hook.f. subsp. volubilis: Vulnerable.'
+derived_fields:
+- shape
+values:
+  botanical_name: Bowiea volubilis
+  synonyms: ''
+  family: Asparagaceae
+  common_en: climbing onion; climbing green lily; bowiea
+  common_af: knolklimop
+  common_other: ugibisisila (Zulu); iguleni (Zulu); gibizisila (Siswati); umgaqana (Xhosa)
+  plant_type: Bulb, Climber
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Yellow, Green
+  flowering_months: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bowiea volubilis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asparagaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: climbing onion, climbing green lily, bowiea (Eng.); knolklimop (Af.); ugibisisila;
+      iguleni (isiZulu); umgaqana (isiXhosa); gibizisila (siSwati)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bowiea; Knolklimop; iguleni; umgaqana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Eastern Cape Habitat:Along
+      rivers and streams, Bushveld, Forested Ravines, Rocky Outcrop…'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: Size up to 3m
+  height_max:
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: It climbs by means of its large much-branched inflorescence, the branchlets of which grow downwards.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/337/Plant/Bowiea-volubilis'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

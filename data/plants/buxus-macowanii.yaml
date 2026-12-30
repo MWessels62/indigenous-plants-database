@@ -1,0 +1,234 @@
+id: P0300
+botanical_name: Buxus macowanii
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/876/Plant/Buxus-macowanii
+- https://pza.sanbi.org/buxus-macowanii
+- https://redlist.sanbi.org/species.php?species=3773-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: North West (PZA).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Buxus macowanii is a hardy, evergreen, slow growing, large shrub or very small tree
+  that …”.'
+- Red List assessment date 2018/11/08.
+derived_fields:
+- shape
+values:
+  botanical_name: Buxus macowanii
+  synonyms: ''
+  family: Buxaceae
+  common_en: African box; Cape box; small-leaved box
+  common_af: buig-my-nie; Afrikaansebuksboom; Kaapsebuksboom; kleinblaarbuksboom
+  common_other: umgalagala (Zulu); umphicamaguma (Zulu); igalagala (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Formal, Informal, Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Green
+  flowering_months: Jul, Aug, Sep, Oct
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Buxus macowanii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Buxaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: African box, Cape box, small-leaved box (Eng.), buig-my-nie, Afrikaansebuksboom,
+      Kaapsebuksboom, kleinblaarbuksboom (Afr.), igalagala (isiXhosa),…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cape Box; Kaapse buksboom'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Deep'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: Buxus macowanii grows in forest, on hill slopes, in valleys, on a variety of soils, occurring
+      in the coastal belt from the Eastern Cape to southern KwaZulu-Nat…
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Buxus macowanii is a small, very slow-growing tree up to about 7 m tall.
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Buxus macowanii is a hardy, evergreen, slow growing, large shrub or very small tree that has
+      a slender upright stem and a dense, rounded crown of stiff, leathe…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Slow Growing'
+  - src: pza
+    basis: stated
+    quote: A small, very slow-growing tree with a clean slender stem and a dense crown of shiny green
+      leaves; it is a good pot plant, can be clipped and trained into a lo…
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge - clipped'
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - small'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: A small, very slow-growing tree with a clean slender stem and a dense crown of shiny green
+      leaves; it is a good pot plant, can be clipped and trained into a lo…
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep, Oct'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/876/Plant/Buxus-macowanii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

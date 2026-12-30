@@ -1,0 +1,188 @@
+id: P0306
+botanical_name: Chaetacanthus setiger
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/252/Plant/Chaetacanthus-setiger
+- https://pza.sanbi.org/chaetacanthus-setiger
+- https://redlist.sanbi.org/species.php?species=3920-29
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “Plant trailing over the edge of containers, in hanging baskets or planted in
+  retaining wa…”.'
+- Red List assessment date 2006/01/19.
+derived_fields:
+- biomes
+- plant_type
+- water
+values:
+  botanical_name: Chaetacanthus setiger
+  synonyms: Dyschoriste setigera
+  family: Acanthaceae
+  common_en: Fairy stars
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.25
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Yellow Pansy; Gaika Blue
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chaetacanthus setiger
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Dyschoriste setigera
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: View other plants in this family'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Fairy stars'
+  plant_type:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: In grassland, forest and Renosterveld.
+  - src: rh
+    basis: derived
+    quote: In grassland, forest and Renosterveld.
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: Plant trailing over the edge of containers, in hanging baskets or planted in retaining walls
+      where its bright little leaves look good all year round, and altho…
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size 15 to 25 cm
+  height_max:
+  - *id002
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: stated
+    quote: Chaetacanthus setiger is a hardy, evergreen, flat growing, groundcover with attractive, glossy,
+      round leaves.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: Butterflies find it irresistible, making it an attractive addition to a butterfly garden.
+  butterfly_host:
+  - &id003
+    src: rh
+    basis: stated
+    quote: It is the host plant of the Yellow Pansy and Gaika Blue butterflies.
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id003
+  - *id004
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/252/Plant/Chaetacanthus-setiger'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

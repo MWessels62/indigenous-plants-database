@@ -1,0 +1,173 @@
+id: P0276
+botanical_name: Asparagus plumosus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/584/Plant/Asparagus-plumosus
+- https://redlist.sanbi.org/species.php?species=728-83
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Asparagus plumosus (= Asparagus setaceus ) is a very hardy, evergreen, drought-resistant
+  …”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Asparagus plumosus
+  synonyms: Asparagus setaceus
+  family: Asparagaceae
+  common_en: Asparagus Fern; asparagus grass; lace fern; climbing asparagus; ferny asparagus
+  common_af: Katstert; Katstertjie; Platkatdoring
+  common_other: iphinganhloya (Zulu)
+  plant_type: Climber
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: White
+  flowering_months: Feb, Mar, Apr, May
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Asparagus plumosus
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Asparagus setaceus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPARAGACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Asparagus Fern, asparagus grass, lace fern, climbing asparagus, or ferny
+      asparagus; iphinganhloya'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Feathery Asparagus (e), Katstert (a), Katstertjie (a), Platkatdoring (a), Satisfaction
+      (e)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Climbers'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, North
+      West, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 3m'
+  height_max:
+  - *id004
+  shape:
+  - src: rh
+    basis: derived
+    quote: Asparagus plumosus (= Asparagus setaceus ) is a very hardy, evergreen, drought-resistant climber
+      with twining branches.The branchlets spread on one plane and h…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr, May'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Red berries, that attract birds, follow the starry, white flowers that are borne from February
+      to May.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/584/Plant/Asparagus-plumosus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, North
+      West, Western Cape'

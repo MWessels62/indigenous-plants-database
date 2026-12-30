@@ -1,0 +1,166 @@
+id: P0287
+botanical_name: Bauhinia petersiana
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/17/Plant/Bauhinia-petersiana
+- https://redlist.sanbi.org/genus.php?genus=318
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
+  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
+  catalogue (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Bauhinia petersiana is a hardy, deciduous, spreading bush with beautiful grey-green
+  bi-lo…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (1 taxa).'
+derived_fields:
+- shape
+values:
+  botanical_name: Bauhinia petersiana
+  synonyms: ''
+  family: Fabaceae
+  common_en: Kalahari Bauhinia
+  common_af: Kalaharibauhinia
+  common_other: Motsantsa (Tswana); Mushakule (Venda)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, North West
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Tender
+  drought: Medium
+  water: Unknown
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Dec
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bauhinia petersiana
+  family:
+  - src: rh
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Kalahari Bauhinia; Kalaharibauhinia; Motsantsa; Mushakule'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, North West Province, Gauteng Habitat:Grassland, Woodland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Susceptible to Frost'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 2 to 4m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Bauhinia petersiana is a hardy, deciduous, spreading bush with beautiful grey-green bi-lobed
+      leaves that look like butterfly wings.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/17/Plant/Bauhinia-petersiana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Bauhinia petersiana Bolle subsp. macrantha (Oliv.) Brummitt & J.H.Ross: Least
+      Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,222 @@
+id: P0288
+botanical_name: Bauhinia tomentosa
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/125/Plant/Bauhinia-tomentosa
+- https://pza.sanbi.org/bauhinia-tomentosa
+- https://redlist.sanbi.org/species.php?species=318-23
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 2.0–4.0 m; PZA ?–4.0 m); widest range used.'
+- 'Birds ''Insects'' derived: “The flowers are rich in pollen and nectar, attract various insects such
+  as butterflies an…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Dec–Mar; RH''s flowering calendar is used.'
+derived_fields:
+- birds
+values:
+  botanical_name: Bauhinia tomentosa
+  synonyms: ''
+  family: Fabaceae
+  common_en: Yellow Bauhinia
+  common_af: Geelbeesklou; Geelbauhinia
+  common_other: IsiThibathibana (Zulu); isithibathibana (Northern Sotho)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container, Rockery, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Orange Barred Playboy
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bauhinia tomentosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Yellow Bauhinia (Eng) Geelbeesklou (Afr): IsiThibathibana (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Yellow Bauhinia; Geelbauhinia; isithibathibana; isithibathibana'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 4m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Medium to large shrub to a small tree, up to 4m in height.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id009
+    src: rh
+    basis: stated
+    quote: Plant in a mixed shrubbery or as an informal hedge, it also looks good in a container.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: stated
+    quote: It is suitable for rockeries, shrubberies, and large containers, on patios or next to swimming
+      pools.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id010
+    src: rh
+    basis: stated
+    quote: It is the host plant to the Orange Barred Playboy butterfly the larvae of which feed on the
+      seeds.
+  butterfly_species:
+  - *id010
+  birds:
+  - src: pza
+    basis: derived
+    quote: The flowers are rich in pollen and nectar, attract various insects such as butterflies and
+      bees.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/125/Plant/Bauhinia-tomentosa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

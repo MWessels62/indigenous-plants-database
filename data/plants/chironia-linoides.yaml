@@ -1,0 +1,204 @@
+id: P0310
+botanical_name: Chironia linoides
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/664/Plant/Chironia-linoides
+- https://pza.sanbi.org/chironia-linoides
+- https://redlist.sanbi.org/genus.php?genus=1891
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 2, Zone 3 (not
+  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “It needs regular watering in summer and will grow in seeps and on pond edges.”.'
+- 'Shape derived: “Chironia linoides is a hardy, evergreen, many-branched, semi-succulent, low-growing,
+  roun…”.'
+- 'Maintenance derived: “Prune regularly to keep in shape.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (4 taxa).'
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Chironia linoides
+  synonyms: ''
+  family: Gentianaceae
+  common_en: Cape Centaury
+  common_af: bitterwortel
+  common_other: Unknown
+  plant_type: Groundcover, Perennial
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: 0.3
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery, Pond edge
+  flower_colour: White, Yellow, Pink
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chironia linoides
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Gentianaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape centaury, bitterwortel (Afrikaans)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cape Centaury; Bitterwortel'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Distribution: Western Cape Habitat:Vlei or vlei margin'
+  - &id004
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Western Cape'
+  highveld_native:
+  - *id003
+  - *id004
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: It needs regular watering in summer and will grow in seeps and on pond edges.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 30cm'
+  height_max:
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Chironia linoides is a low, shrubby perennial that grows about 30 cm high and wide.
+  spread_max:
+  - *id006
+  shape:
+  - src: rh
+    basis: derived
+    quote: Chironia linoides is a hardy, evergreen, many-branched, semi-succulent, low-growing, rounded,
+      although lax, shrublet with slender, linear, little, blue-green l…
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: pza
+    basis: stated
+    quote: Chironia linoides is not strong enough to make a grand display by itself, but is excellent
+      for creating small pockets of colour in the rockery, and as a filler…
+  - src: rh
+    basis: stated
+    quote: It needs regular watering in summer and will grow in seeps and on pond edges.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Dec'
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune regularly to keep in shape.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/664/Plant/Chironia-linoides'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Chironia linoides L. subsp. emarginata (Jaroscz) I.Verd.: Least Concern; Chironia
+      linoides L. subsp. linoides: Least Concern; Chironia linoides L. subsp. macrocalyx (Prain) I.Verd.:
+      Least Concern; Chironia linoides L. subsp. nana I.Verd.: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

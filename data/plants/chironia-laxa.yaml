@@ -1,0 +1,196 @@
+id: P0309
+botanical_name: Chironia laxa
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/496/Plant/Chironia-laxa
+- https://pza.sanbi.org/chironia-laxa
+- https://redlist.sanbi.org/species.php?species=1891-12
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Water needs derived: “It needs regular watering in summer and will grow in seeps and on pond edges.”.'
+- 'Height: sources differ (RH ?–0.4 m; PZA 0.2–0.5 m); widest range used.'
+- 'Shape derived: “Chironia laxa is a hardy, evergreen, many-branched, low-growing, rounded shrublet with
+  sl…”.'
+- 'Maintenance derived: “Prune regularly to keep in shape.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Chironia laxa
+  synonyms: ''
+  family: Gentianaceae
+  common_en: Cape centaury; wild centaury
+  common_af: bitterwortel
+  common_other: Unknown
+  plant_type: Shrub, Perennial
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Pond edge
+  flower_colour: Yellow, Pink
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chironia laxa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Gentianaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape centaury, wild centaury (Eng.); bitterwortel (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bitterwortel; Cape Centaury'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: It needs regular watering in summer and will grow in seeps and on pond edges.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 40 cm'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A diffuse, much-branched, low-growing, herbaceous perennial, slightly woody at the base, about
+      200–500 mm tall, with very slender, wiry stems and branches.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Chironia laxa is a hardy, evergreen, many-branched, low-growing, rounded shrublet with slender,
+      linear little leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: pza
+    basis: stated
+    quote: This is a delightful plant, with shiny, bright pink, star-shaped flowers that are produced
+      in abundance throughout the summer months, ideal for a sunny border.
+  - src: rh
+    basis: stated
+    quote: It needs regular watering in summer and will grow in seeps and on pond edges.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Prune regularly to keep in shape.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/496/Plant/Chironia-laxa'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

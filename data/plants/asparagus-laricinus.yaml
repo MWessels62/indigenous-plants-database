@@ -1,0 +1,235 @@
+id: P0275
+botanical_name: Asparagus laricinus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/120/Plant/Asparagus-laricinus
+- https://redlist.sanbi.org/species.php?species=728-59
+notes:
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “It has a myriad of tiny, white, nectar-rich flowers in spring and summer
+  that are fragran…”.'
+- Red List assessment date 2018/09/30.
+derived_fields:
+- birds
+values:
+  botanical_name: Asparagus laricinus
+  synonyms: ''
+  family: Asparagaceae
+  common_en: Bushveld Asparagus
+  common_af: Katdoring
+  common_other: imvane (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container, Rockery
+  flower_colour: White
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Asparagus laricinus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPARAGACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bushveld Asparagus; Katdoring; imvane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: stated
+    quote: Asparagus laricinus is a very hardy, evergreen, shrubby Asparagus with fine, feathery foliage
+      and silvery, zigzag branchlets.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Central Sandy Bushveld, Molopo Bushveld, Xhariep Karroid Grassland, Besemkaree
+      Koppies Shrubland, Moot Plains Bushveld, Sekhukhune Mountain Bushveld, Central Free State Grassland,
+      Winburg Grassy Shrubland, Kathu Bushveld, Paulpietersburg Moist Grassland, Marikana Thornveld, Andesite
+      Mountain Bushveld, Gauteng Shale Mountain Bushveld, Midlands Mistbelt Grassland, Mooi River Highland
+      Grassland, Eastern Free State Clay Grassland, Low Escarpment Moist Grassland, Steenkampsberg Montane
+      Grassland, Frankfort Highveld Grassland, Rand Highveld Grassland, Highveld Alluvial Vegetation,
+      Carletonville Dolomite Grassland, Kuruman Thornveld, Karoo Escarpment Grassland, Gordonia Plains
+      Shrubland, Klerksdorp Thornveld, Upper Gariep Alluvial Vegetation, Schweizer-Reneke Bushveld, Kimberley
+      Thornveld, Ghaap Plateau Vaalbosveld, Olifantshoek Plains Thornveld, Pondoland-Ugu Sandstone Coastal
+      Sourveld, Vaal-Vet Sandy Grassland, Amathole Montane Grassland, Barberton Montane Grassland, Sekhukhune
+      Montane Grassland, Stormberg Plateau Grassland, Eastern Free State Sandy Grassland, Basotho Montane
+      Shrubland, Northern Free State Shrubland, Soweto Highveld Grassland, Southern Kalahari Mekgacha,
+      Southern Drakensberg Highland Grassland, Bloemfontein Dry Grassland, Wakkerstroom Montane Grassland,
+      Amersfoort Highveld Clay Grassland, Zastron Moist Grassland, Western Free State Clay Grassland,
+      Bloemfontein Karroid Shrubland, Vredefort Dome Granite Grassland, Drakensberg Foothill Moist Grassland,
+      Queenstown Thornveld, Western Highveld Sandy Grassland, Aliwal North Dry Grassland, KaNgwane Montane
+      Grassland, Northern KwaZulu-Natal Moist Grassland, Waterberg Mountain Bushveld, Western Sandy Bushveld,
+      Springbokvlakte Thornveld, Mafikeng Bushveld, Limpopo Sweet Bushveld, Schmidtsdrif Thornveld, Vaalbos
+      Rocky Shrubland, Swaziland Sour Bushveld, Kuruman Vaalbosveld, Legogote Sour Bushveld, KwaZulu-Natal
+      Highland Thornveld, Thukela Thornveld, Koranna-Langeberg Mountain Bushveld, Postmasburg Thornveld,
+      Sekhukhune Plains Bushveld, Tarkastad Montane Shrubland, Kuruman Mountain Bushveld, Tsomo Grassland,
+      Gold Reef Mountain Bushveld, Stella Bushveld, Lesotho Highland Basalt Grassland, Mamabolo Mountain
+      Bushveld, Gordonia Duneveld, Amathole Mistbelt Grassland, KwaZulu-Natal Coastal Belt Grassland,
+      Southern Karoo Riviere, KwaZulu-Natal Hinterland Thornveld, KwaZulu-Natal Sandstone Sourveld, Eastern
+      Valley Bushveld, Western Lesotho Basalt Shrubland, Senqu Montane Shrubland, Tsakane Clay Grassland,
+      Bhisho Thornveld, Dry Coast Hinterland Grassland, Ithala Quartzite Sourveld, Long Tom Pass Montane
+      Grassland, Moist Coast Hinterland Grassland, Strydpoort Summit Sourveld, Ohrigstad Mountain Bushveld,
+      Lydenburg Thornveld, Dwarsberg-Swartruggens Mountain Bushveld, Income Sandy Grassland, Loskop Mountain
+      Bushveld, Eastern Highveld Grassland, Egoli Granite Grassland, Polokwane Plateau Bushveld, Lower
+      Gariep Alluvial Vegetation, Poung Dolomite Mountain Bushveld, East Griqualand Grassland, Northern
+      Escarpment Dolomite Grassland'
+  - src: redlist
+    basis: stated
+    quote: It occurs in damp places near forest margins, in dry bushveld and rocky slopes.
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: It grows in sun, semi-shade or shade, and in all types of soil except water logged soils.
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 1m to 1.5m'
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id005
+    src: rh
+    basis: stated
+    quote: It is a very useful plant for a security hedge as it is extremely spiny.
+  hedge_type:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It has a myriad of tiny, white, nectar-rich flowers in spring and summer that are fragrant
+      and attract insects and birds.
+  birds:
+  - src: rh
+    basis: stated
+    quote: It then bears attractive red and black berries that also attract birds to the garden.
+  - src: rh
+    basis: derived
+    quote: It has a myriad of tiny, white, nectar-rich flowers in spring and summer that are fragrant
+      and attract insects and birds.
+  thorns:
+  - src: rh
+    basis: stated
+    quote: It is a very useful plant for a security hedge as it is extremely spiny.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/120/Plant/Asparagus-laricinus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

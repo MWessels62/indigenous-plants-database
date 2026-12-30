@@ -1,0 +1,191 @@
+id: P0303
+botanical_name: Carpobrotus muirii
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/536/Plant/Carpobrotus-muirii
+- https://pza.sanbi.org/carpobrotus-muirii
+- https://redlist.sanbi.org/species.php?species=113-10
+notes:
+- 'Highveld suitability (RH): “Although this is a Western Cape plant it grows well in Gauteng.”.'
+- 'Water needs derived: “This plant is also ornamental, water-wise and a useful sand binder, ideal for
+  sandy coast…”.'
+- 'Shape derived: “Procumbent, mat-forming, hairless (glabrous), densely branched succulents with stems
+  1-1.…”.'
+- Red List assessment date 2005/07/07.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Carpobrotus muirii
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Albertinia sour fig; dwarf sour fig
+  common_af: Albertinia-suurvy; kleinsuurvy; Dwergsuurvy
+  common_other: Unknown
+  plant_type: Succulent, Groundcover
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.15
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Carpobrotus muirii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Aizoaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Albertinia sour fig, dwarf sour fig (Eng.), Albertinia-suurvy, kleinsuurvy (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Dwergsuurvy; Dwarf Sour Fig'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Canca Limestone Fynbos, De Hoop Limestone Fynbos, Albertinia Sand Fynbos,
+      Hartenbos Dune Thicket'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This plant is also ornamental, water-wise and a useful sand binder, ideal for sandy coastal
+      gardens.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 15cm'
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Procumbent, mat-forming, hairless (glabrous), densely branched succulents with stems 1-1.5
+      m long and with branches 5-7 mm diameter and biconvex.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Plants are fairly fast-growing and should flower during their first season.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/536/Plant/Carpobrotus-muirii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: rh
+    basis: stated
+    quote: Although this is a Western Cape plant it grows well in Gauteng.

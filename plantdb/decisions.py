@@ -638,6 +638,17 @@ DECISIONS: list[Decision] = [
              "Filled families and names in batch 6 and in several earlier rows.",
              "Botanical name; Family; Common names",
              "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+    Decision("W27", "Field rules",
+             "Reading rules added from batch 7 on: PlantZAfrica's 'Early "
+             "Summer' means December and 'Late Summer' February (all of "
+             "Dec-Feb when both are listed), used only where no calendar or "
+             "months are given; book titles are not watering advice; blooms, "
+             "foliage and the frost of a region do not describe the plant; a "
+             "named shape ('has a rounded shape') wins over other wording.",
+             "Found by reading every new value against its source sentence.",
+             "Three earlier rows gain December as a flowering month.",
+             "Flowering months; Water needs; Shape; Frost tolerance",
+             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

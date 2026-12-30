@@ -1,0 +1,173 @@
+id: P0277
+botanical_name: Asparagus transvaalensis
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/121/Plant/Asparagus-transvaalensis
+- https://redlist.sanbi.org/species.php?species=728-106
+notes:
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Birds ''Insects'' derived: “It has a myriad of tiny white, nectar rich flowers in spring and summer
+  that are exceptio…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Asparagus transvaalensis
+  synonyms: ''
+  family: Asparagaceae
+  common_en: Bushveld Asparagus
+  common_af: Katdoring
+  common_other: imvane (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Container
+  flower_colour: White
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Asparagus transvaalensis
+  family:
+  - src: rh
+    basis: stated
+    quote: Family ASPARAGACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Bushveld Asparagus; Katdoring; imvane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  leaf_habit:
+  - src: rh
+    basis: stated
+    quote: Asparagus transvaalensis is a very hardy, evergreen, stiff shrubby Asparagus with short fine,
+      feathery foliage and silvery branchlets.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: rh
+    basis: stated
+    quote: It grows in sun or shade and in all types of soil except water logged soils.
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size Up to 1m
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: stated
+    quote: It is a very useful plant for a security hedge as it is very spiny.
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It has a myriad of tiny white, nectar rich flowers in spring and summer that are exceptionally
+      fragrant and attract insects and birds.
+  birds:
+  - src: rh
+    basis: stated
+    quote: It then bears attractive black berries that also attract birds to the garden.
+  - src: rh
+    basis: derived
+    quote: It has a myriad of tiny white, nectar rich flowers in spring and summer that are exceptionally
+      fragrant and attract insects and birds.
+  thorns:
+  - src: rh
+    basis: stated
+    quote: It is a very useful plant for a security hedge as it is very spiny.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/121/Plant/Asparagus-transvaalensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

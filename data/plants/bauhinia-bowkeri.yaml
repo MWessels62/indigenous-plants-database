@@ -1,0 +1,216 @@
+id: P0286
+botanical_name: Bauhinia bowkeri
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/16/Plant/Bauhinia-bowkeri
+- https://pza.sanbi.org/bauhinia-bowkeri
+- https://redlist.sanbi.org/species.php?species=318-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Height: sources differ (RH 3.0–6.0 m; PZA 5.0–6.0 m); widest range used.'
+- 'Shape derived: “Bauhinia bowkeri is a hardy, semi-deciduous, scrambling shrub or small tree with bright
+  g…”.'
+- Red List assessment date 2022/02/28.
+derived_fields:
+- drought
+- shape
+values:
+  botanical_name: Bauhinia bowkeri
+  synonyms: ''
+  family: Fabaceae
+  common_en: Kei Bauhinia; Kei White Bauhinia
+  common_af: Keibeesklou
+  common_other: umDlandlovu (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Semi-deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 3.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: White
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bauhinia bowkeri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Kei Bauhinia, Kei White Bauhinia (Eng.), Keibeesklou (Afr.), umDlandlovu (Xhosa)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Kei bauhinia, Kei White Bauhinia; Keibeesklou; Umdlandlovu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: derived
+    quote: It is a drought tolerant shrub that also grows well in the winter rainfall Western Cape, where
+      it should be watered occasionally during the dry summer months.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It is tolerant of a wide range of soils and is suitable for most gardens where frost is not
+      too severe.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 3 to 6m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Bauhinia bowkeri is a much-branched, scrambling, woody shrub with a graceful arching habit
+      that can reach a height of 5-6 m.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: Bauhinia bowkeri is a hardy, semi-deciduous, scrambling shrub or small tree with bright green,
+      glossy bi-lobed leaves that look like butterfly wings.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id008
+    src: rh
+    basis: stated
+    quote: They look wonderful in an informal hedge, as a backdrop or low screen or climbing up trees
+      giving a real forested feel.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  birds:
+  - src: rh
+    basis: stated
+    quote: It is favoured by small birds for nesting.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/16/Plant/Bauhinia-bowkeri'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

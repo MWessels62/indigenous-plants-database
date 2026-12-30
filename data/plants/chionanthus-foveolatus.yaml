@@ -1,0 +1,149 @@
+id: P0308
+botanical_name: Chionanthus foveolatus
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/27/Plant/Chionanthus-foveolatus
+- https://redlist.sanbi.org/genus.php?genus=1949
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
+  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “It has beautiful glossy, dark green leaves and a rounded crown.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Chionanthus foveolatus
+  synonyms: ''
+  family: Oleaceae
+  common_en: Forest Pock-ironwood
+  common_af: Bospokysterhout
+  common_other: Idlebedudu (Zulu); Musiri (Venda); Umdlebe (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 5.0
+  height_max: 30.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Unknown
+  flowering_months: Jan, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chionanthus foveolatus
+  family:
+  - src: rh
+    basis: stated
+    quote: Family OLEACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Forest Pock-ironwood; Bospokysterhout; Musiri; Idlebedudu; Umdlebe'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape Biome:Forest Habitat:Evergreen
+      Forest'
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 5 to 30m
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: It has beautiful glossy, dark green leaves and a rounded crown.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Sep, Oct, Nov, Dec'
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/27/Plant/Chionanthus-foveolatus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Chionanthus foveolatus (E.Mey.) Stearn subsp. foveolatus: Least Concern; Chionanthus
+      foveolatus (E.Mey.) Stearn subsp. major (I.Verd.) Stearn: Least Concern; Chionanthus foveolatus
+      (E.Mey.) Stearn subsp. tomentellus (I.Verd.) Stearn: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

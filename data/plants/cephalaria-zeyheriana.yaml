@@ -1,0 +1,187 @@
+id: P0305
+botanical_name: Cephalaria zeyheriana
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/997/Plant/Cephalaria-zeyheriana
+- https://pza.sanbi.org/cephalaria-zeyheriana
+- https://redlist.sanbi.org/species.php?species=2744-18
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Birds ''Insects'' derived: “Butterflies and insects are irresistibly attracted to its nectar, and it
+  is seldom that y…”.'
+- 'Maintenance derived: “Deadhead regularly to extend the flowering season.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- maintenance
+values:
+  botanical_name: Cephalaria zeyheriana
+  synonyms: ''
+  family: Dipsacaceae
+  common_en: False Scabiosa
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cephalaria zeyheriana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Dipsacaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: mock scabious'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: False Scabiosa'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species grows in the Lowveld savanna and sub-escarpment grasslands from Limpopo, North
+      West, Gauteng, Mpumalanga, Free State and extends to KwaZulu-Natal,…
+  - src: pza
+    basis: derived
+    quote: This species grows in the Lowveld savanna and sub-escarpment grasslands from Limpopo, North
+      West, Gauteng, Mpumalanga, Free State and extends to KwaZulu-Natal,…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: This species grows in the Lowveld savanna and sub-escarpment grasslands from Limpopo, North
+      West, Gauteng, Mpumalanga, Free State and extends to KwaZulu-Natal,…
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: 15 to 30cm'
+  height_max:
+  - *id002
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: Butterflies and insects are irresistibly attracted to its nectar, and it is seldom that you
+      see a plant in flower without some form of life on or nearby.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Deadhead regularly to extend the flowering season.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/997/Plant/Cephalaria-zeyheriana'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

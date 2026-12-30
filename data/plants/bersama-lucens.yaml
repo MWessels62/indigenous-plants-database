@@ -1,0 +1,196 @@
+id: P0292
+botanical_name: Bersama lucens
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/19/Plant/Bersama-lucens
+- https://pza.sanbi.org/bersama-lucens
+- https://redlist.sanbi.org/species.php?species=813-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 2.0–5.0 m; PZA 3.0–10.0 m); widest range used.'
+- 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
+- Red List assessment date 2018/11/09.
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+derived_fields: []
+values:
+  botanical_name: Bersama lucens
+  synonyms: ''
+  family: Melianthaceae
+  common_en: glossy white ash
+  common_af: blinkblaarwitessenhout
+  common_other: undiyaza (Zulu); iSindiyandiya (Zulu); isindiyandiya (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Cream, Green
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec
+  flowering_count: 10
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bersama lucens
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Melianthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: glossy white ash (Eng.); blinkblaarwitessenhout (Afr.); isindiyandiya (Xhosa);
+      undiyaza (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Glossy White-ash; Blinkblaarwitessenhout; iSindiyandiya; iSindiyandiya'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Bersama lucens is a handsome evergreen tree suitable for small gardens.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Southern Coastal Forest, Hamburg Dune Thicket, Subtropical Dune Thicket, KwaZulu-Natal
+      Coastal Belt Thornveld, Lowveld Riverine Forest, Swamp Forest, Northern Afrotemperate Forest, Southern
+      Mistbelt Forest, Buffels Mesic Thicket, Scarp Forest, Eastern Valley Bushveld, Northern Coastal
+      Forest, Sand Forest, Kaalrug Mountain Bushveld, Swaziland Sour Bushveld, Crocodile Gorge Mountain
+      Bushveld, Legogote Sour Bushveld, Thukela Valley Bushveld, Northern Mistbelt Forest'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Protect when young'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size 2 to 5m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Bersama lucens is a small to medium-sized tree, of 3 to 10 m high.
+  height_max:
+  - *id004
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  - src: pza
+    basis: stated
+    quote: It is a relatively slow grower.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: rh
+    basis: stated
+    quote: 'Landscaping: Decorative container plant or subject for shady gardens Medicinal: The bark is
+      used in traditional medicinal remedies'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Sep, Oct, Nov, Dec'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits ripen from late summer and are eaten by Vervet monkeys and birds.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/19/Plant/Bersama-lucens'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

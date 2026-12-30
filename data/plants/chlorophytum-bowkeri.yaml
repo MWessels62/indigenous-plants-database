@@ -1,0 +1,232 @@
+id: P0313
+botanical_name: Chlorophytum bowkeri
+confidence: Medium
+last_updated: '2026-12-29'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/253/Plant/Chlorophytum-bowkeri
+- https://pza.sanbi.org/chlorophytum-bowkeri
+- https://redlist.sanbi.org/species.php?species=4117-5
+notes:
+- 'Frost: PZA contradicts itself (PZA → Hardy; PZA → Tender), so PZA is set aside for this field.'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Giant chlorophytum is a water-wise and frost-hardy species.”.'
+- 'Shape derived: “It forms large, dense clumps of many, strappy, bright green leaves.”.'
+- 'Birds ''Insects'' derived: “Its pure white, unscented flowers attract butterflies, bees and other small
+  insects.”.'
+- 'Maintenance derived: “It is an easy grower and requires very little maintenance.”.'
+- Red List assessment date 2016/12/01.
+- 'Flowering: PZA text says Nov–Feb; RH''s flowering calendar is used.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Chlorophytum bowkeri
+  synonyms: ''
+  family: Agavaceae
+  common_en: giant chlorophytum; Bowker's chlorophytum
+  common_af: groot boskuikens
+  common_other: Unknown
+  plant_type: Bulb, Groundcover
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Feature, Container, Rockery, Pond edge
+  flower_colour: White, Yellow
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chlorophytum bowkeri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Agavaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: giant chlorophytum, Bowker''s chlorophytum (Eng.); groot boskuikens (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: giant chlorophytum, Bowker''s chlorophytum; groot boskuikens'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Indian Ocean Coastal Belt, Savanna'
+  - src: redlist
+    basis: stated
+    quote: Damp places in grassland an in forest margins, 1200-2000 m.
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: Giant chlorophytum is a water-wise and frost-hardy species.
+  - src: pza
+    basis: mapped
+    quote: If it gets damaged by frost, it will send out new leaves in spring.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Giant chlorophytum is a water-wise and frost-hardy species.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 1m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Chlorophytum bowkeri is a hardy, evergreen, rhizomatous, perennial groundcover, that grows
+      up to 1 m tall.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: It forms large, dense clumps of many, strappy, bright green leaves.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: It can also be used in a formal garden, like a courtyard, and is suitable for containers.
+  - src: pza
+    basis: stated
+    quote: A robust perennial herb that makes an impeccable landscape plant, when planted in a mass as
+      a ground cover.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Its pure white, unscented flowers attract butterflies, bees and other small insects.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It is an easy grower and requires very little maintenance.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/253/Plant/Chlorophytum-bowkeri'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

@@ -1,4 +1,4 @@
-# Batch 7: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 7: 50 species. Approved by the owner and fetched 2026-12-29.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
@@ -15,11 +15,11 @@ species:
   - {name: Asparagus transvaalensis, synonyms: [], redlist: null}
   - {name: Asparagus virgatus, synonyms: [], redlist: null}
   - {name: Aspilia mossambicensis, synonyms: [], redlist: null}
-  - {name: Babiana hypogea, synonyms: [], redlist: null}
+  - {name: Babiana hypogaea, synonyms: [Babiana hypogea], redlist: null}
   - {name: Barleria elegans, synonyms: [], redlist: null}
   - {name: Barleria greenii, synonyms: [], redlist: null}
   - {name: Barleria pretoriensis, synonyms: [], redlist: null}
-  - {name: Barleria repens, synonyms: [], redlist: null}
+  - {name: Barleria repens, synonyms: [Barleria repens Pink], redlist: null}
   - {name: Barleria rotundifolia, synonyms: [], redlist: null}
   - {name: Bauhinia bowkeri, synonyms: [], redlist: null}
   - {name: Bauhinia petersiana, synonyms: [], redlist: null}
@@ -34,7 +34,7 @@ species:
   - {name: Buddleja glomerata, synonyms: [], redlist: null}
   - {name: Bulbine abyssinica, synonyms: [], redlist: null}
   - {name: Bulbine inflata, synonyms: [], redlist: null}
-  - {name: Bulbine natalensis, synonyms: [], redlist: null}
+  - {name: Bulbine natalensis, synonyms: [Bulbine latifolia], redlist: null}
   - {name: Buxus macowanii, synonyms: [], redlist: null}
   - {name: Canthium ciliatum, synonyms: [], redlist: null}
   - {name: Carissa edulis, synonyms: [Carissa spinarum], redlist: null}
