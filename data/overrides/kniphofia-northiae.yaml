@@ -1,4 +1,6 @@
 # Batch 18: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
 garden_uses:
   value: Feature, Rockery
   src: pza

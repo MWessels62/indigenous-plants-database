@@ -1,17 +1,18 @@
-id: ''
+id: P0824
 botanical_name: Aloe linearifolia
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/aloe-linearifolia
+- https://redlist.sanbi.org/species.php?species=2206-145
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica page lists no horticultural zones. Not found in the Gauteng
-  nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
-derived_fields:
-- biomes
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica page lists no
+  horticultural zones. Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (PZA).'
+- Red List assessment date 2019/05/30.
+derived_fields: []
 values:
   botanical_name: Aloe linearifolia
   synonyms: ''
@@ -21,7 +22,7 @@ values:
   common_other: inkhuphuyana (Zulu)
   plant_type: Shrub, Succulent
   leaf_habit: Unknown
-  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  provinces: KwaZulu-Natal, Eastern Cape
   biomes: Grassland
   highveld_native: N
   sun: Full sun
@@ -51,16 +52,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Aloe linearifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -77,13 +78,16 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
   biomes:
-  - src: pza
-    basis: derived
-    quote: Aloe linearifolia is found in the grassland of southern and central KwaZulu-Natal.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: KwaZulu-Natal Sandstone Sourveld, KwaZulu-Natal Hinterland Thornveld, Midlands
+      Mistbelt Grassland, Mooi River Highland Grassland, Northern KwaZulu-Natal Moist Grassland, Moist
+      Coast Hinterland Grassland, Dry Coast Hinterland Grassland, Southern KwaZulu-Natal Moist Grassland,
+      Pondoland-Ugu Sandstone Coastal Sourveld, KwaZulu-Natal Coastal Belt Grassland'
   highveld_native:
   - *id002
   sun:
@@ -132,6 +136,10 @@ evidence:
     basis: stated
     quote: Aloe linearifolia is pollinated by sunbirds; which can reach the nectar in the flowers because
       they have long beaks.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: unproven

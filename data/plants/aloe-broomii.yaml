@@ -1,17 +1,23 @@
-id: ''
+id: P0823
 botanical_name: Aloe broomii
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/aloe-broomii
+- https://redlist.sanbi.org/genus.php?genus=2206
+- https://redlist.sanbi.org/species.php?species=2206-33
+- https://redlist.sanbi.org/species.php?species=2206-34
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica page lists no horticultural zones. Not found in the Gauteng
-  nursery catalogue checked (Random Harvest).'
+  Red List distribution: Eastern Cape, Free State, Northern Cape, Western Cape (Gauteng not included);
+  PlantZAfrica page lists no horticultural zones. Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “Aloe broomii is an ideal water-wise plant, especially in arid and semi-arid regions,
   and …”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
 - flowering_months
 - water
@@ -25,7 +31,7 @@ values:
   plant_type: Shrub, Succulent
   leaf_habit: Unknown
   provinces: Free State, Eastern Cape, Western Cape, Northern Cape
-  biomes: Unknown
+  biomes: Grassland, Nama-Karoo
   highveld_native: N
   sun: Full sun
   frost: Hardy
@@ -54,16 +60,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Aloe broomii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -80,11 +86,20 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Northern Cape, Western Cape'
+    quote: 'var. broomii: Eastern Cape, Free State, Northern Cape, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. tarkaensis: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Nama Karoo'
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -111,12 +126,12 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: pza
     basis: stated
     quote: Aloe broomii is a short-stemmed, robust aloe reaching a height of 1.5 m, including the inflorescence.
   height_max:
-  - *id003
+  - *id004
   garden_uses:
   - src: pza
     basis: mapped
@@ -141,6 +156,11 @@ evidence:
   - src: pza
     basis: stated
     quote: Aloes produce a lot of nectar that attracts bees, sunbirds and ants.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Aloe broomii Schönland var. broomii: Least Concern; Aloe broomii Schönland
+      var. tarkaensis Reynolds: Least Concern'
 inclusion:
   qualifies: true
   basis: unproven

@@ -1,15 +1,16 @@
-id: ''
+id: P0854
 botanical_name: Kalanchoe luciae
 confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/kalanchoe-luciae
+- https://redlist.sanbi.org/genus.php?genus=3823
+- https://redlist.sanbi.org/species.php?species=3823-17
+- https://redlist.sanbi.org/species.php?species=3823-18
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. luciae.'
+- Biomes partly derived from habitat wording (Savanna).
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Shape derived: “Plants reach about 0.8-1.3 m, and the erect, upward-facing, tightly arranged leaves
   are w…”.'
@@ -17,6 +18,7 @@ notes:
 - 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
   Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
   with small amounts of plants ingested being able to induce severe illness.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 - 'Toxicity mentioned (not dog-specific): “Please note that this plant is toxic to sheep and can have
   harmful effects on people, and should be used with…”.'
 derived_fields:
@@ -34,9 +36,9 @@ values:
   common_other: Unknown
   plant_type: Succulent
   leaf_habit: Unknown
-  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
   biomes: Grassland, Savanna
-  highveld_native: N
+  highveld_native: Y
   sun: Full sun
   frost: Moderate
   drought: High
@@ -64,16 +66,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Kalanchoe luciae
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -88,20 +90,25 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'subsp. luciae: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. montana: Mpumalanga'
   biomes:
-  - src: pza
-    basis: derived
-    quote: Kalanchoe luciae is found from the north-central escarpment of Limpopo and Mpumalanga and north-eastern
-      KwaZulu-Natal provinces of South Africa and Swaziland; …
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Escarpment Quartzite Sourveld, Northern Escarpment Dolomite Grassland,
+      Barberton Montane Grassland, KaNgwane Montane Grassland'
   - src: pza
     basis: derived
     quote: Kalanchoe luciae is found from the north-central escarpment of Limpopo and Mpumalanga and north-eastern
       KwaZulu-Natal provinces of South Africa and Swaziland; …
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -163,6 +170,11 @@ evidence:
     basis: derived
     quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
       illness.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Kalanchoe luciae Raym.-Hamet subsp. luciae: Least Concern; Kalanchoe luciae
+      Raym.-Hamet subsp. montana (Compton) Toelken: Least Concern'
   height_min:
   - src: pza
     basis: stated
@@ -173,8 +185,8 @@ evidence:
     quote: Plants reach about 0.8-1.3 m
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

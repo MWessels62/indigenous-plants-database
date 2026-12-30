@@ -43,6 +43,12 @@ def _apply_overrides(rec: dict, slug: str) -> None:
         if key == "notes":
             rec["notes"] += list(ov)
             continue
+        if key == "drop_notes":      # notes that explained a value since corrected
+            for start in ov:
+                if not any(n.startswith(start) for n in rec["notes"]):
+                    raise ValueError(f"{path}: no note starts with {start!r}")
+            rec["notes"] = [n for n in rec["notes"] if not n.startswith(tuple(ov))]
+            continue
         if key == "extra_sources":
             rec["source_urls"] += [u for u in ov if u not in rec["source_urls"]]
             continue

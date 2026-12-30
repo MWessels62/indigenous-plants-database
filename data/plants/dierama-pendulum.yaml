@@ -1,16 +1,18 @@
-id: ''
+id: P0839
 botanical_name: Dierama pendulum
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/dierama-pendulum
+- https://redlist.sanbi.org/species.php?species=1544-34
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Maintenance derived: “The green leaves of all dieramas should never be cut back as this severely retards
   growth…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - flowering_months
 - maintenance
@@ -19,8 +21,8 @@ values:
   synonyms: ''
   family: Iridaceae
   common_en: fairy bell; hair-bell; wedding bell
-  common_af: Unknown
-  common_other: Unknown
+  common_af: Grasblom; Grasklokkie
+  common_other: Isidwa (Zulu); Undwendweni (Zulu)
   plant_type: Bulb
   leaf_habit: Evergreen
   provinces: Eastern Cape
@@ -53,20 +55,32 @@ values:
   invasive_roots: Unknown
   maintenance: Medium
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Dierama pendulum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Iridaceae'
+    quote: Family IRIDACEAE
   common_en:
-  - src: pza
+  - &id001
+    src: pza
     basis: stated
     quote: 'Common names: fairy bell, hair-bell, wedding bell (Eng.)'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Common Harebell (e), Grasblom (a), Grasklokkie (a), Grassy-bell (e), Hairbell
+      (e), Isidwa (z), Undwendweni (z)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: pza
     basis: stated
@@ -77,12 +91,12 @@ evidence:
     quote: Admired for its graceful, wand-like stems, eye-catching pink flowers and erect, long, linear
       leaves, this easily cultivated plant is one of the most rewarding …
   provinces:
-  - &id001
-    src: pza
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape'
+    quote: 'Provincial distribution: Eastern Cape'
   highveld_native:
-  - *id001
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -97,13 +111,13 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id002
+  - &id004
     src: pza
     basis: stated
     quote: Dierama pendulum is an evergreen geophyte (a plant that grows from subterranean buds attached
       to specialized storage organs) reaching up to 2 m high.
   height_max:
-  - *id002
+  - *id004
   garden_uses:
   - src: pza
     basis: stated
@@ -134,6 +148,10 @@ evidence:
     basis: derived
     quote: The green leaves of all dieramas should never be cut back as this severely retards growth and
       flowering; only the outer, brown, old leaves should be removed by…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated

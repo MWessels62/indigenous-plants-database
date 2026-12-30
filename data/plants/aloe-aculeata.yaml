@@ -1,16 +1,16 @@
-id: ''
+id: P0822
 botanical_name: Aloe aculeata
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/aloe-aculeata
+- https://redlist.sanbi.org/species.php?species=2206-1
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld). Not found
-  in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1, Zone
+  5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - 'Frost: PZA contradicts itself (PZA → Tender; PZA → Moderate), so no other source decides; its most
   conservative value is used.'
 - 'Water needs derived: “It needs regular watering in summer, but is dormant in winter and needs very
@@ -21,8 +21,8 @@ notes:
   ranging fr…”.'
 - 'Maintenance derived: “You will do well to give this attractive aloe with its yellow to reddish orange
   flowers, …”.'
+- Red List assessment date 2018/11/29.
 derived_fields:
-- biomes
 - birds
 - flowering_months
 - maintenance
@@ -67,16 +67,16 @@ values:
   invasive_roots: Unknown
   maintenance: Low
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Aloe aculeata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -90,16 +90,16 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
   biomes:
-  - src: pza
-    basis: derived
-    quote: Usually found in open bushveld or, more often, in grassland.
-  - src: pza
-    basis: derived
-    quote: Usually found in open bushveld or, more often, in grassland.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
+  - src: redlist
+    basis: stated
+    quote: Stony slopes in hot semi-arid areas, in grassland or open bushveld.
   highveld_native:
   - *id002
   sun:
@@ -173,6 +173,10 @@ evidence:
     basis: derived
     quote: You will do well to give this attractive aloe with its yellow to reddish orange flowers, which
       used to have place of pride on our old 10 cent nickel coin, a pl…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: unproven

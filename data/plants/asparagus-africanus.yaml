@@ -1,19 +1,22 @@
-id: ''
+id: P0825
 botanical_name: Asparagus africanus
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/asparagus-africanus
+- https://redlist.sanbi.org/species.php?species=728-4
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA); Gauteng (PZA).'
+- Biomes partly derived from habitat wording.
 - 'Shape derived: “A scrambling shrub up to 1 m tall, or a climber with stems to about 3 m long, with
   rhizom…”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “The white colour and fragrance of the flowers attracts insects, such as
   bees, and they se…”.'
+- Red List assessment date 2012/02/22.
 - 'Toxicity mentioned (not dog-specific): “The berries of some Asparagus , including A. officinalis and
   A. densiflorus are poisonous.”.'
 - Height is as a shrub; as a climber its stems reach about 3 m (PZA).
@@ -33,9 +36,9 @@ values:
     (Xhosa); ubulawu ubumhlope (Xhosa); umthunzi (Xhosa)
   plant_type: Climber, Shrub
   leaf_habit: Unknown
-  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
-  biomes: Grassland, Forest, Fynbos
-  highveld_native: Y
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
   sun: Full sun, Partial shade, Shade
   frost: Unknown
   drought: Unknown
@@ -63,16 +66,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Asparagus africanus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asparagaceae'
+    quote: Family ASPARAGACEAE
   common_en:
   - &id001
     src: pza
@@ -94,19 +97,13 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
-      Cape'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It is often found in moist places, and occurs in a variety of habitats, including rainforest,
-      temperate forest, grassland, thicket, coastal scrub, forest margi…
-  - src: pza
-    basis: derived
-    quote: It is often found in moist places, and occurs in a variety of habitats, including rainforest,
-      temperate forest, grassland, thicket, coastal scrub, forest margi…
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Grassland, Indian Ocean Coastal Belt, Savanna'
   - src: pza
     basis: derived
     quote: It is often found in moist places, and occurs in a variety of habitats, including rainforest,
@@ -177,6 +174,10 @@ evidence:
     basis: stated
     quote: A perennial climber or sub-shrub with woody, prickly, scrambling stems, fern-like foliage,
       clusters of beautiful small, white, sweetly scented flowers and red …
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: zone4

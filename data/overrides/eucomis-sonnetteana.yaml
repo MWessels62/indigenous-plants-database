@@ -1,4 +1,6 @@
 # Batch 18: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
 common_en:
   value: Morgenzon pineapple lily
   src: pza
@@ -11,6 +13,8 @@ water:
   value: Medium
   src: pza
   quote: the importance of regular watering
+notes:
+- 'Conservation (PZA): not yet assessed for the Red List; the proposed status is Vulnerable (D1+2). Known only from Mpumalanga.'
 frost:
   value: Moderate
   src: pza

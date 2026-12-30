@@ -1,4 +1,4 @@
-id: ''
+id: P0844
 botanical_name: Eucomis sonnetteana
 confidence: Low
 last_updated: '2026-12-30'
@@ -9,9 +9,9 @@ notes:
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
-- 'Shape derived: “Each plant produces about 7–9 pale green leaves, arranged in a rosette, that are either
-  f…”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation (PZA): not yet assessed for the Red List; the proposed status is Vulnerable (D1+2). Known
+  only from Mpumalanga.'
 - 'Frost: derived; PZA says it grows where there are about 25 frost days a year and goes dormant in winter.'
 derived_fields:
 - biomes

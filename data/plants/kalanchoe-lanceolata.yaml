@@ -1,18 +1,17 @@
-id: ''
+id: P0853
 botanical_name: Kalanchoe lanceolata
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/kalanchoe-lanceolata
+- https://redlist.sanbi.org/species.php?species=3823-15
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
   Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
   with small amounts of plants ingested being able to induce severe illness.”.'
+- Red List assessment date 2005/06/30.
 - 'Toxicity mentioned (not dog-specific): “The leaves and flowers of the plant contain a group of toxic
   glycosides known as bufadienolides, that cause a…”.'
 - 'Sun: PZA lists Shade, but also says to place it in a sunny location; both are entered.'
@@ -59,16 +58,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Kalanchoe lanceolata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -82,9 +81,9 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, Limpopo, Mpumalanga, North West'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
   biomes:
   - src: pza
     basis: derived
@@ -124,14 +123,18 @@ evidence:
     basis: derived
     quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
       illness.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated
     quote: water once the soil is completely dry
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

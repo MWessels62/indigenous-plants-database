@@ -1,17 +1,17 @@
-id: ''
+id: P0875
 botanical_name: Triumfetta sonderi
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/triumfetta-sonderi
+- https://redlist.sanbi.org/species.php?species=934-16
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Shape derived: “Triumfetta sonderi is a small, erect, slender, branched shrub 0.5-1 m tall.”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- PZA prints “truimfetta”; spelling corrected.
 derived_fields:
 - biomes
 - flowering_months
@@ -21,7 +21,7 @@ values:
   botanical_name: Triumfetta sonderi
   synonyms: ''
   family: Malvaceae
-  common_en: Sonder’s truimfetta
+  common_en: Sonder’s triumfetta
   common_af: waaierbossie; maagbossie; rolbossie; spinnekopbossie; tolbossie
   common_other: mokuku (Northern Sotho)
   plant_type: Shrub
@@ -56,24 +56,26 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Triumfetta sonderi
   family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
   - src: pza
     basis: stated
-    quote: 'Family: Malvaceae'
-  common_en:
+    quote: Sonder’s truimfetta
+  common_af:
   - &id001
     src: pza
     basis: stated
     quote: 'Common names: Sonder’s truimfetta (Eng.); waaierbossie, maagbossie, rolbossie, spinnekopbossie,
       tolbossie (Afr.); mokuku (Sepedi)'
-  common_af:
-  - *id001
   common_other:
   - *id001
   plant_type:
@@ -86,9 +88,9 @@ evidence:
     quote: It is deciduous, dying back in winter and sending out new growth every spring.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, Limpopo, Mpumalanga, North West'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
   biomes:
   - src: pza
     basis: derived
@@ -153,10 +155,14 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

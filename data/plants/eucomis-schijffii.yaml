@@ -1,13 +1,15 @@
-id: ''
+id: P0843
 botanical_name: Eucomis schijffii
-confidence: Low
+confidence: High
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/eucomis-schijffii
+- https://redlist.sanbi.org/species.php?species=3790-16
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2005/02/23.
 derived_fields: []
 values:
   botanical_name: Eucomis schijffii
@@ -48,25 +50,29 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Eucomis schijffii
   family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
   - src: pza
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: miniature eucomis
   plant_type:
   - src: pza
     basis: stated
     quote: 'Plant Type: Bulb'
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
   highveld_native:
   - *id001
   sun:
@@ -124,10 +130,10 @@ evidence:
   - src: pza
     basis: stated
     quote: Eucomis schijffii flowers in summer, from December to February, with a peak in January.
-  common_en:
-  - src: pza
+  conservation:
+  - src: redlist
     basis: stated
-    quote: miniature eucomis
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated

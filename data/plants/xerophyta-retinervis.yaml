@@ -1,18 +1,16 @@
-id: ''
+id: P0879
 botanical_name: Xerophyta retinervis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/xerophyta-retinervis
+- https://redlist.sanbi.org/species.php?species=4051-4011
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List used; also listed by other sources: KwaZulu-Natal (PZA).'
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2014/05/14.
 - 'Frost: derived; PZA says it survives “very cold temperatures” but does not name frost.'
 derived_fields:
-- biomes
 - water
 values:
   botanical_name: Xerophyta retinervis
@@ -23,8 +21,8 @@ values:
   common_other: isigqumana (Zulu); isiphmba (Zulu); sifunti (Siswati)
   plant_type: Perennial
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
-  biomes: Grassland
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
   frost: Hardy
@@ -53,16 +51,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Xerophyta retinervis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Velloziaceae'
+    quote: Family VELLOZIACEAE
   common_en:
   - &id001
     src: pza
@@ -84,14 +82,13 @@ evidence:
       densely covered with closely packed, fibrous, persistent leaf bases,…
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
   biomes:
-  - src: pza
-    basis: derived
-    quote: Widespread but never abundant, Xerophyta retinervis occupies a very specialised ecological
-      niche in seasonally high rainfall regions, growing in grasslands on …
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna'
   highveld_native:
   - *id002
   sun:
@@ -144,14 +141,18 @@ evidence:
   - src: pza
     basis: stated
     quote: host plant for the rare epiphytic orchid
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   frost:
   - src: pza
     basis: stated
     quote: well adapted to survive extreme conditions such as drought, fires, and very cold temperatures
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

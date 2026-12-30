@@ -1,4 +1,4 @@
-id: ''
+id: P0864
 botanical_name: Nymphoides indica
 confidence: Low
 last_updated: '2026-12-30'
@@ -12,6 +12,11 @@ notes:
   its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
   catalogue (Gauteng indigenous nursery).'
 - Water needs derived from RH 'Water Plants' category.
+- 'Name: the Red List says “Nymphoides indica” was misapplied in South Africa to two species, Nymphoides
+  thunbergiana and Nymphoides brevipedicellata, both Least Concern and both recorded in Gauteng. The nursery
+  (Random Harvest) sells it as Nymphoides indica, and its common names match those the Red List gives
+  for N. thunbergiana, but no source confirms which one it is, so the name is unchanged and Red List fields
+  stay Unknown.'
 derived_fields:
 - water
 values:

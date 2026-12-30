@@ -1,17 +1,17 @@
-id: ''
+id: P0863
 botanical_name: Monsonia glauca
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/monsonia-glauca
+- https://redlist.sanbi.org/species.php?species=1979-15
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 5 (not Zone 4, Highveld). Not found in the
-  Gauteng nursery catalogue checked (Random Harvest).'
+  Red List distribution: Eastern Cape, Limpopo, North West (Gauteng not included); PlantZAfrica zones:
+  Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
-- 'Shape derived: “Monsonia glauca is an erect, decumbent or prostrate, perennial herb up to 400 mm tall,
-  wi…”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - shape
@@ -54,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Monsonia glauca
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Geraniaceae'
+    quote: Family GERANIACEAE
   common_en:
   - &id001
     src: pza
@@ -80,9 +80,9 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Limpopo, North West'
+    quote: 'Provincial distribution: Eastern Cape, Limpopo, North West'
   biomes:
   - src: pza
     basis: derived
@@ -119,6 +119,10 @@ evidence:
   - src: pza
     basis: stated
     quote: 'Flower colour: Green, White, Cream'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: unproven

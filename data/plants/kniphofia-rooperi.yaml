@@ -1,15 +1,17 @@
-id: ''
+id: P0857
 botanical_name: Kniphofia rooperi
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/kniphofia-rooperi
+- https://redlist.sanbi.org/species.php?species=2207-46
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “The nectar-rich flowers attract insects such as bees and butterflies.”.'
+- Red List assessment date 2005/02/25.
 - 'Cold (PZA): it “can withstand light to moderately cold weather”; frost itself is not mentioned, so
   Frost stays Unknown.'
 derived_fields:
@@ -24,7 +26,7 @@ values:
   common_other: icacane (Zulu)
   plant_type: Perennial, Groundcover
   leaf_habit: Evergreen
-  provinces: Eastern Cape
+  provinces: KwaZulu-Natal, Eastern Cape
   biomes: Unknown
   highveld_native: N
   sun: Full sun
@@ -54,16 +56,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Kniphofia rooperi
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -87,9 +89,9 @@ evidence:
       and the actual flowers ranging from orange-red to yellow…
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
   highveld_native:
   - *id002
   sun:
@@ -134,6 +136,10 @@ evidence:
   - src: pza
     basis: derived
     quote: The nectar-rich flowers attract insects such as bees and butterflies.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated

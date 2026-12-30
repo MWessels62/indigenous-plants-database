@@ -1,17 +1,16 @@
-id: ''
+id: P0830
 botanical_name: Bulbine narcissifolia
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/bulbine-narcissifolia
+- https://redlist.sanbi.org/species.php?species=2212-38
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “This plant is hardy and water-wise and will offer a brilliant yellow flower display
   witho…”.'
 - 'Shape derived: “Plants grow singly or in small clumps.”.'
+- Red List assessment date 2005/06/30.
 - Height includes the flower stalks.
 derived_fields:
 - biomes
@@ -56,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Bulbine narcissifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -86,9 +85,9 @@ evidence:
     quote: Remember that some populations tend to be deciduous.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng'
   biomes:
   - src: pza
     basis: derived
@@ -137,6 +136,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_max:
   - src: pza
     basis: stated
@@ -147,8 +150,8 @@ evidence:
     quote: February to April and September to November
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng'

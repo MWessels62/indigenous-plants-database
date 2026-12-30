@@ -19,3 +19,8 @@ common_en:
   value: Tom Thumb hyacinth
   src: pza
   quote: TomThumb hyacinth
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: Keep them in a dappled shady position
+  note: 'Sun: PZA lists full sun, but also says to keep it in dappled shade; both are entered.'

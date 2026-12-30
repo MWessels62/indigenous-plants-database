@@ -1,14 +1,11 @@
-id: ''
+id: P0835
 botanical_name: Delosperma gautengense
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/delosperma-gautengense
+- https://redlist.sanbi.org/species.php?species=137-213
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Shape derived: “Delosperma gautengense is a herbaceous perennial succulent that forms loose cushions
   with…”.'
@@ -16,8 +13,8 @@ notes:
 - 'Birds ''Insects'' derived: “The bright flowers attract various pollinators, including bees and other
   insects.”.'
 - 'Maintenance derived: “As it is a low-maintenance plant, it is a good choice for gardeners.”.'
+- Red List assessment date 2005/10/04.
 derived_fields:
-- biomes
 - birds
 - flowering_months
 - maintenance
@@ -62,16 +59,16 @@ values:
   invasive_roots: Unknown
   maintenance: Low
   nursery: Unknown
-  conservation: Unknown
+  conservation: Vulnerable
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Delosperma gautengense
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Aizoaceae'
+    quote: Family AIZOACEAE
   common_en:
   - src: pza
     basis: stated
@@ -82,14 +79,13 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng'
+    quote: 'Provincial distribution: Gauteng'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It can be found growing in Gold Reef Mountain Bushveld and Gauteng Shale Mountain Bushveld
-      amongst rocks on south-facing slopes in the Magaliesberg.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Gold Reef Mountain Bushveld, Gauteng Shale Mountain Bushveld'
   highveld_native:
   - *id001
   sun:
@@ -172,10 +168,14 @@ evidence:
   - src: pza
     basis: derived
     quote: As it is a low-maintenance plant, it is a good choice for gardeners.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng'

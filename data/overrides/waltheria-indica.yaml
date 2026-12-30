@@ -7,3 +7,7 @@ flowering_count:
   value: 12
   src: pza
   quote: The flowers appear throughout the year
+soil:
+  value: Sandy, Adaptable
+  src: pza
+  quote: the seedlings can thrive in a variety of soils

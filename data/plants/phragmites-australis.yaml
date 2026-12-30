@@ -1,13 +1,12 @@
-id: ''
+id: P0870
 botanical_name: Phragmites australis
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/phragmites-australis
+- https://redlist.sanbi.org/species.php?species=1145-1
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2017/09/20.
 - PZA prints “commom reed”; spelling corrected.
 - 'Spreads (PZA): “It can be very invasive”, spreading “5 metres or more per year by horizontal runners”.'
 derived_fields: []
@@ -22,7 +21,8 @@ values:
   leaf_habit: Unknown
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
     Cape, Northern Cape
-  biomes: Unknown
+  biomes: Grassland, Savanna, Forest, Fynbos, Succulent Karoo, Nama-Karoo, Albany Thicket, Indian Ocean
+    Coastal Belt
   highveld_native: Y
   sun: Full sun, Partial shade, Shade
   frost: Unknown
@@ -51,36 +51,51 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Phragmites australis
   family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
   - src: pza
     basis: stated
-    quote: 'Family: Poaceae'
+    quote: commom reed
   common_af:
   - &id001
     src: pza
     basis: stated
     quote: 'Common names: commom reed; fluitjiesriet (Afr.); lehlaka (SeSotho.); umHlanga (isiZulu.);
       lutanga (Tshivenda.)'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Carrizo (e), Common Reed (e), Fluitjiesriet (a), Sonquasriet (a), Vaderlandsriet
+      (a), Vinkriet (a), Vlakkiesriet (a), Vleitjiesriet (a)
   common_other:
   - *id001
+  - *id002
   plant_type:
   - src: pza
     basis: stated
     quote: 'Plant Type: Grass'
   provinces:
-  - &id002
-    src: pza
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Forest, Fynbos, Grassland, Indian Ocean Coastal Belt, Nama
+      Karoo, Savanna, Succulent Karoo'
   highveld_native:
-  - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -114,23 +129,23 @@ evidence:
     basis: stated
     quote: It should be easy to grow in damp soil or wetlands and will grow fast if conditions suit it.
   height_min:
-  - &id003
+  - &id004
     src: pza
     basis: stated
     quote: Phragmites australis is a robust, perennial reed up to 4 m high, with long rhizomes.
   height_max:
-  - *id003
+  - *id004
   growth_rate:
   - src: pza
     basis: stated
     quote: It should be easy to grow in damp soil or wetlands and will grow fast if conditions suit it.
   hedge:
-  - &id004
+  - &id005
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id004
+  - *id005
   garden_uses:
   - src: pza
     basis: mapped
@@ -139,6 +154,10 @@ evidence:
   - src: pza
     basis: stated
     quote: 'Flower colour: Brown, Purple'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated
@@ -151,14 +170,11 @@ evidence:
   - src: pza
     basis: stated
     quote: December to June
-  common_en:
-  - src: pza
-    basis: stated
-    quote: commom reed
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

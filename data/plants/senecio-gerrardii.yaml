@@ -1,18 +1,21 @@
-id: ''
+id: P0873
 botanical_name: Senecio gerrardii
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/senecio-gerrardii
+- https://redlist.sanbi.org/species.php?species=3152-163
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Gauteng (PZA).'
 - Biomes derived from habitat wording.
 - 'Shape derived: “Tufted perennial herb, with single or multiple stems from the base, up to 2 m tall.”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Birds ''Insects'' derived: “The mass of flower heads attract a variety of insects gathering nectar
   and pollen.”.'
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - birds
@@ -27,9 +30,9 @@ values:
   common_other: foma (Sotho); leshwabe (Sotho); moroborobo o monyenyane (Sotho)
   plant_type: Perennial
   leaf_habit: Unknown
-  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  provinces: Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
   biomes: Forest
-  highveld_native: Y
+  highveld_native: N
   sun: Full sun
   frost: Unknown
   drought: Unknown
@@ -57,16 +60,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Senecio gerrardii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_other:
   - src: pza
     basis: stated
@@ -77,9 +80,10 @@ evidence:
     quote: 'Plant Type: Perennial'
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
   biomes:
   - src: pza
     basis: derived
@@ -123,6 +127,10 @@ evidence:
   - src: pza
     basis: derived
     quote: The mass of flower heads attract a variety of insects gathering nectar and pollen.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_max:
   - src: pza
     basis: stated

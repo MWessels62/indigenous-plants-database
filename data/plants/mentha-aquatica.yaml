@@ -1,17 +1,14 @@
-id: ''
+id: P0861
 botanical_name: Mentha aquatica
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/mentha-aquatica
+- https://redlist.sanbi.org/species.php?species=1676-1
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld);
-  Gauteng is listed in its distribution by PZA (not confirmed by the Red List). Not found in the Gauteng
-  nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- Biomes partly derived from habitat wording.
 - Water needs derived from PZA plant type 'Aquatic'.
+- Red List assessment date 2017/08/29.
 - 'Spreads (PZA): “suspected to be invasive due to its spreading nature”; plant it “where you will not
   mind it spreading further”.'
 derived_fields:
@@ -29,7 +26,7 @@ values:
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
     Cape, Northern Cape
-  biomes: Grassland, Forest
+  biomes: Grassland, Savanna, Forest, Fynbos, Succulent Karoo, Indian Ocean Coastal Belt
   highveld_native: Y
   sun: Full sun
   frost: Unknown
@@ -58,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Mentha aquatica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lamiaceae'
+    quote: Family LAMIACEAE
   common_en:
   - &id001
     src: pza
@@ -89,14 +86,14 @@ evidence:
       scent of mint.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It grows in boggy grassland, swamps, marshes and forest streamlines.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos, Grassland, Indian Ocean Coastal Belt, Savanna, Succulent Karoo'
   - src: pza
     basis: derived
     quote: It grows in boggy grassland, swamps, marshes and forest streamlines.
@@ -150,11 +147,19 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   growth_rate:
   - src: pza
     basis: stated
     quote: is a fast grower
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

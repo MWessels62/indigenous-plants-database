@@ -1,13 +1,11 @@
-id: ''
+id: P0876
 botanical_name: Tulbaghia pretoriensis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/tulbaghia-pretoriensis
+- https://redlist.sanbi.org/species.php?species=483-43
 notes:
-- 'Highveld suitability (PZA): “It is frost tolerant, ideal for grassland and Highveld gardens with a
-  dry winter rest period.”.'
-- Biomes derived from habitat wording.
 - 'Water needs derived: “Even though it is drought tolerant, it requires minimal watering during summer
   once estab…”.'
 - 'Shape derived: “Tulbaghia pretoriensis is a slender, erect, solitary, deciduous perennial with a pear-sha…”.'
@@ -16,9 +14,9 @@ notes:
   insects…”.'
 - 'Maintenance derived: “A little-known and recently described species of wild garlic endemic to Pretoria
   with swe…”.'
+- Red List assessment date 2007/10/19.
 - Height is that of the flower stalk.
 derived_fields:
-- biomes
 - birds
 - flowering_months
 - maintenance
@@ -27,14 +25,14 @@ derived_fields:
 values:
   botanical_name: Tulbaghia pretoriensis
   synonyms: ''
-  family: Amaryllidaceae
+  family: Alliaceae
   common_en: Pretoria wild garlic
   common_af: Pretoria-wildeknoffel
   common_other: Unknown
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Gauteng
-  biomes: Grassland
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
   frost: Hardy
@@ -63,16 +61,16 @@ values:
   invasive_roots: Unknown
   maintenance: Low
   nursery: Unknown
-  conservation: Unknown
+  conservation: Data Deficient (DDT)
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Tulbaghia pretoriensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Amaryllidaceae'
+    quote: Family ALLIACEAE
   common_en:
   - &id001
     src: pza
@@ -91,14 +89,13 @@ evidence:
       bulb-like rootstock that grows between 20-30 mm in diameter.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng'
+    quote: 'Provincial distribution: Gauteng'
   biomes:
-  - src: pza
-    basis: derived
-    quote: In one published article by Canio Giuseppe Vosa and Gillian Condy, they mention that this species
-      is seen growing together with T. acutiloba , which naturally …
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna'
   highveld_native:
   - *id002
   sun:
@@ -160,14 +157,18 @@ evidence:
     basis: derived
     quote: A little-known and recently described species of wild garlic endemic to Pretoria with sweetly
       fragrant coconut-scented flowers that is low maintenance and a su…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Data Deficient (DDT)'
   height_max:
   - src: pza
     basis: stated
     quote: growing up to 150–200 mm long
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: It is frost tolerant, ideal for grassland and Highveld gardens with a dry winter rest period.
+    quote: 'Provincial distribution: Gauteng'

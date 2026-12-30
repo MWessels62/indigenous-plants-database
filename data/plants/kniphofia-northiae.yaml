@@ -1,15 +1,16 @@
-id: ''
+id: P0856
 botanical_name: Kniphofia northiae
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/kniphofia-northiae
+- https://redlist.sanbi.org/species.php?species=2207-36
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
-- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2005/06/30.
 - 'Water needs: PZA calls it drought resistant but also says thorough watering is essential while growing;
   the higher need is used.'
 derived_fields:
@@ -54,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Kniphofia northiae
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -83,9 +84,9 @@ evidence:
       form.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
   biomes:
   - src: pza
     basis: derived
@@ -160,6 +161,10 @@ evidence:
     basis: stated
     quote: In general, the floral characteristics of the genus Kniphofia are similar to those of the genus
       Aloe , with a tubular perianth that serves as a great reservoir…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   flowering_count:
   - src: pza
     basis: stated

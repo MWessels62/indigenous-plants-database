@@ -61,14 +61,14 @@ species:
   - {name: Xerophyta retinervis, synonyms: [], redlist: null}
   - {name: Nymphoides indica, synonyms: [], redlist: null}  # page not seen
   # Succulents
-  - {name: Adromischus umbraticola, synonyms: [], redlist: null}
+  - {name: Adromischus umbraticola, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Delosperma gautengense, synonyms: [], redlist: null}
   - {name: Delosperma purpureum, synonyms: [], redlist: null}
-  - {name: Orbea lutea, synonyms: [], redlist: null}
+  - {name: Orbea lutea, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Brachystelma foetidum, synonyms: [], redlist: null}
   - {name: Ceropegia crassifolia, synonyms: [], redlist: null, pza_page: Ceropegia crassifolia var. crassifolia}
-  - {name: Kalanchoe luciae, synonyms: [], redlist: null}
+  - {name: Kalanchoe luciae, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Kalanchoe lanceolata, synonyms: [], redlist: null}
-  - {name: Aloe broomii, synonyms: [], redlist: null}
+  - {name: Aloe broomii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Aloe aculeata, synonyms: [], redlist: null}
   - {name: Aloe linearifolia, synonyms: [], redlist: null}

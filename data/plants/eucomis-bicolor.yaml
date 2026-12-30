@@ -1,17 +1,18 @@
-id: ''
+id: P0842
 botanical_name: Eucomis bicolor
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/eucomis-bicolor
+- https://redlist.sanbi.org/species.php?species=3790-4
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
-derived_fields:
-- biomes
+  Red List distribution: Free State, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
+- Red List assessment date 2008/01/14.
+derived_fields: []
 values:
   botanical_name: Eucomis bicolor
   synonyms: ''
@@ -22,7 +23,7 @@ values:
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Free State, KwaZulu-Natal
-  biomes: Forest
+  biomes: Grassland, Forest
   highveld_native: N
   sun: Full sun
   frost: Unknown
@@ -51,16 +52,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Near Threatened
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Eucomis bicolor
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
   common_en:
   - &id001
     src: pza
@@ -81,14 +82,18 @@ evidence:
     quote: E. bicolor is a summer-growing, deciduous bulbous plant, growing in clumps of up to 1 m high.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Free State, KwaZulu-Natal'
+    quote: 'Provincial distribution: Free State, KwaZulu-Natal'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It grows in damp, grassy gullies, montane forest and in masses below basalt cliffs, at high
-      altitudes of up to 2 800 m.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Mooi River Highland Grassland, Drakensberg Foothill Moist Grassland, Wakkerstroom
+      Montane Grassland, uKhahlamba Basalt Grassland'
+  - src: redlist
+    basis: stated
+    quote: Well-drained, grassy mountain slopes, sometimes in forests, along watercourses and on rocky
+      cliffs, generally at higher altitudes up to 2800 m.
   highveld_native:
   - *id002
   sun:
@@ -127,6 +132,10 @@ evidence:
   - src: pza
     basis: stated
     quote: It flowers from January to March.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
   water:
   - src: pza
     basis: stated

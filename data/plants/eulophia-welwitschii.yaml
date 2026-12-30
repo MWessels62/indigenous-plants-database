@@ -1,4 +1,4 @@
-id: ''
+id: P0845
 botanical_name: Eulophia welwitschii
 confidence: Low
 last_updated: '2026-12-30'
@@ -9,8 +9,6 @@ notes:
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
-- 'Maintenance derived: “This is because germination and seedling survival is dependent on symbiotic fungi
-  and the…”.'
 derived_fields:
 - biomes
 - maintenance

@@ -1,16 +1,19 @@
-id: ''
+id: P0838
 botanical_name: Diclis reptans
 confidence: Low
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/diclis-reptans
+- https://redlist.sanbi.org/species.php?species=1029-2
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng
+  not included); PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng
+  nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
 derived_fields:
 - biomes
 - flowering_months
@@ -53,16 +56,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Diclis reptans
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Scrophulariaceae'
+    quote: Family SCROPHULARIACEAE
   common_en:
   - &id001
     src: pza
@@ -80,9 +83,10 @@ evidence:
     quote: 'Plant Type: Ground Cover'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+      Cape'
   biomes:
   - src: pza
     basis: derived
@@ -136,6 +140,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   shape:
   - src: pza
     basis: stated

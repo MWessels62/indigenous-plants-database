@@ -1,0 +1,6 @@
+# Batch 18: corrections made after reading each value against its source.
+common_en:
+  value: Sonder’s triumfetta
+  src: pza
+  quote: Sonder’s truimfetta
+  note: PZA prints “truimfetta”; spelling corrected.

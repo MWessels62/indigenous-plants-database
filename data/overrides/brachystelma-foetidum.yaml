@@ -3,3 +3,7 @@ height_max:
   value: 0.15
   src: pza
   quote: which grows up to 150 mm
+biomes:
+  value: Grassland, Forest
+  src: pza
+  quote: widespread in grassveld, meadows, hillside and forest

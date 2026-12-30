@@ -1,22 +1,18 @@
-id: ''
+id: P0851
 botanical_name: Indigofera circinnata
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/indigofera-circinnata
+- https://redlist.sanbi.org/species.php?species=357-85
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 5 (not Zone 4, Highveld); Gauteng
-  is listed in its distribution by PZA (not confirmed by the Red List). Not found in the Gauteng nursery
-  catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (PZA).'
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
 - 'Maintenance derived: “Although not generally cultivated as a garden ornamental, Indigofera circinnata
   shows pro…”.'
+- Red List assessment date 2020/02/28.
 derived_fields:
-- biomes
 - flowering_months
 - maintenance
 - water
@@ -29,7 +25,7 @@ values:
   common_other: mutahala (Venda)
   plant_type: Shrub
   leaf_habit: Unknown
-  provinces: Gauteng, Limpopo, Mpumalanga
+  provinces: Gauteng, Limpopo, North West
   biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
@@ -59,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Low
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Indigofera circinnata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Fabaceae'
+    quote: Family FABACEAE
   common_en:
   - &id001
     src: pza
@@ -84,18 +80,22 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Gauteng, Limpopo, North West'
   biomes:
-  - src: pza
-    basis: derived
-    quote: The species is commonly found in grassland, savanna, open woodland, and disturbed areas, such
-      as roadsides and fallow lands.
-  - src: pza
-    basis: derived
-    quote: The species is commonly found in grassland, savanna, open woodland, and disturbed areas, such
-      as roadsides and fallow lands.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Madikwe Dolomite Bushveld, Dwaalboom Thornveld, Central Sandy Bushveld, Loskop
+      Mountain Bushveld, Loskop Thornveld, Springbokvlakte Thornveld, Western Sandy Bushveld, Waterberg
+      Mountain Bushveld, Subtropical Alluvial Vegetation, Limpopo Sweet Bushveld, Limpopo Ridge Bushveld,
+      Makhado Sweet Bushveld, Soutpansberg Mountain Bushveld, Polokwane Plateau Bushveld, Mamabolo Mountain
+      Bushveld, Poung Dolomite Mountain Bushveld, Ohrigstad Mountain Bushveld, Sekhukhune Mountain Bushveld,
+      Musina Mopane Bushveld, Roodeberg Bushveld'
+  - src: redlist
+    basis: stated
+    quote: It occurs in mopane and mixed woodland, bushveld, wooded grassland and thorn scrub, often associated
+      with pans and alluvial plains or basalt outcrops, 300-1400…
   highveld_native:
   - *id002
   sun:
@@ -142,11 +142,18 @@ evidence:
     basis: derived
     quote: Although not generally cultivated as a garden ornamental, Indigofera circinnata shows promise
       as a low-maintenance, drought-tolerant plant well suited to bushv…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_max:
   - src: pza
     basis: stated
     quote: usually grows less than 2 m tall
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, North West'

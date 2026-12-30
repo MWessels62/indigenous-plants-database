@@ -1,15 +1,17 @@
-id: ''
+id: P0865
 botanical_name: Orbea lutea
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/orbea-lutea
+- https://redlist.sanbi.org/genus.php?genus=2671
+- https://redlist.sanbi.org/species.php?species=2671-29
+- https://redlist.sanbi.org/species.php?species=2671-30
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. lutea.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
 - biomes
 - water
@@ -52,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Orbea lutea
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apocynaceae'
+    quote: Family APOCYNACEAE
   common_en:
   - &id001
     src: pza
@@ -76,10 +78,14 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern
-      Cape'
+    quote: 'subsp. lutea: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape, North
+      West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. vaga: Northern Cape'
   biomes:
   - src: pza
     basis: derived
@@ -91,6 +97,7 @@ evidence:
       m in full sun or semi-shade.
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -140,6 +147,11 @@ evidence:
   - src: pza
     basis: stated
     quote: Plants flower from December to April.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Orbea lutea (N.E.Br.) Bruyns subsp. lutea: Least Concern; Orbea lutea (N.E.Br.)
+      Bruyns subsp. vaga (N.E.Br.) Bruyns: Least Concern'
   height_min:
   - src: pza
     basis: stated
@@ -150,8 +162,9 @@ evidence:
     quote: 3-15 cm high
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

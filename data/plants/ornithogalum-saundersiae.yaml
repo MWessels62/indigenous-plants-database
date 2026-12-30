@@ -1,16 +1,15 @@
-id: ''
+id: P0866
 botanical_name: Ornithogalum saundersiae
 confidence: Medium
 last_updated: '2026-12-30'
 source_urls:
 - https://pza.sanbi.org/ornithogalum-saundersiae
+- https://redlist.sanbi.org/species.php?species=3796-74
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- 'Water needs derived: “The bulbs require very little water in winter, as they are dormant during this
-  time.”.'
 - 'Shape derived: “It forms an erect rosette of dark green, shiny, sword-shaped leaves of up to 500 mm
   long …”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
@@ -18,6 +17,7 @@ notes:
   number of species that have been identified as toxic, with O. thyrsoides (Fig. 5) and O. saundersiae
   particularly incriminated”. Severity: “0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal
   to dogs within 4 days”.'
+- Red List assessment date 2005/08/03.
 - 'Toxicity mentioned (not dog-specific): “However, like many other members of the hyacinth family, this
   species is extremely poisonous and has caused s…”.'
 - Height is that of the flower stalk.
@@ -66,16 +66,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Ornithogalum saundersiae
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
   common_en:
   - &id001
     src: pza
@@ -93,9 +93,9 @@ evidence:
     quote: This bulbous plant is deciduous and dormant in winter.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: KwaZulu-Natal, Mpumalanga'
+    quote: 'Provincial distribution: KwaZulu-Natal, Mpumalanga'
   highveld_native:
   - *id002
   sun:
@@ -149,6 +149,10 @@ evidence:
   - src: botha2009
     basis: derived
     quote: 0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal to dogs within 4 days
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_max:
   - src: pza
     basis: stated
