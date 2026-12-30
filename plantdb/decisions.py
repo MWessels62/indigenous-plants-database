@@ -628,7 +628,7 @@ DECISIONS: list[Decision] = [
              "been missed.",
              "Common names; Garden uses; Height; Shape; Frost tolerance; Birds; "
              "Thorns / spines; Notes",
-             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+             "Owner – review", "Agreed", "2026-12-29"),
     Decision("W26", "Field rules",
              "The SANBI Red List fills the plant family, and common names in a "
              "language, only where Random Harvest and PlantZAfrica give none. "
@@ -637,7 +637,7 @@ DECISIONS: list[Decision] = [
              "It is an authoritative source already cited on almost every row.",
              "Filled families and names in batch 6 and in several earlier rows.",
              "Botanical name; Family; Common names",
-             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+             "Owner – review", "Agreed", "2026-12-29"),
     Decision("W27", "Field rules",
              "Reading rules added from batch 7 on: PlantZAfrica's 'Early "
              "Summer' means December and 'Late Summer' February (all of "
@@ -648,7 +648,7 @@ DECISIONS: list[Decision] = [
              "Found by reading every new value against its source sentence.",
              "Three earlier rows gain December as a flowering month.",
              "Flowering months; Water needs; Shape; Frost tolerance",
-             "Claude – proposed", "In use – not reviewed", "2026-12-29"),
+             "Owner – review", "Agreed", "2026-12-29"),
     Decision("W28", "Field rules",
              "Reading rules added from batch 8 on: denials ('never in "
              "grassland', 'bees do not visit') are not read as facts; "
@@ -661,7 +661,7 @@ DECISIONS: list[Decision] = [
              "Shape filled for 2 earlier rows; 1 spelling variant removed "
              "from Synonyms.",
              "Biomes; Water needs; Height; Shape; Pollinators; Synonyms",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W29", "Field rules",
              "Reading rules added from batch 9 on: 'adaptable' counts as a soil "
              "type only where the sentence is about soil; soft spines on a fruit "
@@ -673,7 +673,7 @@ DECISIONS: list[Decision] = [
              "Found by reading every new value against its source sentence.",
              "Nine earlier rows corrected (mostly the Adaptable soil label).",
              "Soil; Thorns; Height; Spread; Pollinators; Flower colour",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W30", "Field rules",
              "Rules added from batch 10 on: the plant family comes from the SANBI "
              "Red List first (then PlantZAfrica, then Random Harvest), so that the "
@@ -687,7 +687,7 @@ DECISIONS: list[Decision] = [
              "Twenty-two earlier rows corrected. Some Red List families are older "
              "than current usage (Celtis: Ulmaceae; Tulbaghia: Alliaceae).",
              "Family; Water needs; Soil",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W31", "Field rules",
              "Rules added from batch 11 on: when a source page is about a named "
              "garden selection, the row stays under the species and Notes name "
@@ -701,7 +701,7 @@ DECISIONS: list[Decision] = [
              "differ from the wild species (for example a smaller size).",
              "Synonyms; Garden uses; Butterflies; Pollinators; Water needs; "
              "Frost; Height",
-             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+             "Owner – review", "Agreed", "2026-12-30"),
     Decision("W32", "Field rules",
              "Rules added from batch 12 on: 'relatively' or 'mildly' frost "
              "resistant means Moderate, and 'very sensitive to frost' means "
