@@ -29,7 +29,7 @@ values:
   family: Colchicaceae
   common_en: flame lily; climbing lily; Turk’s cap; superb lily; glory lily; gloriosa lily
   common_af: vlamlelie; boslelie; geelboslelie; rooiboslelie
-  common_other: ihlamvu (Zulu); ihlamvu-labafana (Zulu); ihlamvu -lomfana nentombazana (Zulu); ihlamvu
+  common_other: ihlamvu (Zulu); ihlamvu-labafana (Zulu); ihlamvu-lomfana nentombazana (Zulu); ihlamvu
     lasolwandle (Zulu); isikwali sasolwandle (Zulu); isimiselo (Zulu)
   plant_type: Bulb, Climber
   leaf_habit: Deciduous
@@ -70,9 +70,9 @@ evidence:
     basis: stated
     quote: Gloriosa superba
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Colchicaceae'
+    quote: Family COLCHICACEAE
   common_en:
   - &id001
     src: pza

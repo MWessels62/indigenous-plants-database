@@ -1,0 +1,175 @@
+id: P0439
+botanical_name: Lampranthus spectabilis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/579/Plant/Lampranthus-spectabilis
+- https://redlist.sanbi.org/species.php?species=88-196
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); no PlantZAfrica page. Sold
+  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Shape derived: “Lampranthus spectabilis is a hardy, evergreen, fast-growing, drought-resistant, succulent…”.'
+- 'Birds ''Insects'' derived: “It bears glistening, pink to purple flowers that will light up a sunny
+  corner of the gard…”.'
+- Red List assessment date 2008/04/01.
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Lampranthus spectabilis
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Trailing Ice Plant
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Groundcover, Succulent
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Pink
+  flowering_months: Jul, Aug, Sep, Oct, Nov
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lampranthus spectabilis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AIZOACEAE
+  common_en:
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Trailing Ice Plant'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Succulents'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Sandy grassland near the coast.
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Size: up to 45cm'
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Lampranthus spectabilis is a hardy, evergreen, fast-growing, drought-resistant, succulent plant
+      that forms a dense, trailing carpet of finger-like, succulent, …
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jul, Aug, Sep, Oct, Nov'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: It bears glistening, pink to purple flowers that will light up a sunny corner of the garden.They
+      bloom in early spring and early summer and attract pollinating…
+  birds:
+  - src: rh
+    basis: derived
+    quote: It bears glistening, pink to purple flowers that will light up a sunny corner of the garden.They
+      bloom in early spring and early summer and attract pollinating…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/579/Plant/Lampranthus-spectabilis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

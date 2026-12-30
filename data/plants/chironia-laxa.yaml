@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Chironia laxa
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Gentianaceae'
+    quote: Family GENTIANACEAE
   common_en:
   - &id001
     src: pza

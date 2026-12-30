@@ -21,7 +21,7 @@ derived_fields:
 values:
   botanical_name: Delosperma echinatum
   synonyms: ''
-  family: Mesembryanthemaceae
+  family: Aizoaceae
   common_en: Pickle Plant
   common_af: Unknown
   common_other: Unknown
@@ -64,9 +64,9 @@ evidence:
     basis: stated
     quote: Delosperma echinatum
   family:
-  - src: rh
+  - src: redlist
     basis: stated
-    quote: Family MESEMBRYANTHEMACEAE
+    quote: Family AIZOACEAE
   common_en:
   - src: rh
     basis: stated

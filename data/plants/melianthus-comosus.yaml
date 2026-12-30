@@ -1,0 +1,218 @@
+id: P0452
+botanical_name: Melianthus comosus
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/169/Plant/Melianthus-comosus
+- https://pza.sanbi.org/melianthus-comosus
+- https://redlist.sanbi.org/species.php?species=816-1
+notes:
+- 'Water needs derived: “Melianthus comosus is an ideal plant for a low-maintenance, waterwise garden,
+  but it does…”.'
+- 'Birds ''Insects'' derived: “The sprays of scarlet flowers are sweet smelling and have abundant nectar
+  which attracts …”.'
+- 'Maintenance derived: “Melianthus comosus is an ideal plant for a low-maintenance, waterwise garden,
+  but it does…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- maintenance
+- water
+values:
+  botanical_name: Melianthus comosus
+  synonyms: ''
+  family: Melianthaceae
+  common_en: crown honeyflower; Feathery Touch-me-not; Honey flower
+  common_af: kruidjie-roer-my-nie
+  common_other: Ibonya (Zulu)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Mpumalanga, North West, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery, Pond edge
+  flower_colour: Red
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Melianthus comosus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MELIANTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: crown honeyflower (Eng); kruidjie-roer-my -nie (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Feathery Touch-me-not, Honey flower; Kruidjie-roer-my-nie; Ibonya'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Mpumalanga, Northern Cape, North
+      West, Western Cape'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Melianthus comosus is an ideal plant for a low-maintenance, waterwise garden, but it does need
+      to be pruned to keep it neat and to encourage new growth.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1.5 x 1m'
+  height_max:
+  - *id004
+  spread_min:
+  - &id005
+    src: rh
+    basis: stated
+    quote: 'Size: 1.5 x 1m'
+  spread_max:
+  - *id005
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: It can also be planted in the informal shrub border and makes a good accent at the side of
+      a pond.
+  - src: pza
+    basis: stated
+    quote: It can also be planted in the informal shrub border and makes a good accent at the side of
+      a pond.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  birds:
+  - src: pza
+    basis: stated
+    quote: The small, nectar-rich bird-pollinated flowers, borne in a short cluster, form four-winged
+      bladdery capsules, often as decorative as the flowers.
+  - src: rh
+    basis: derived
+    quote: The sprays of scarlet flowers are sweet smelling and have abundant nectar which attracts insects,
+      bees, butterflies, Sunbirds and Cape White eyes.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Melianthus comosus is an ideal plant for a low-maintenance, waterwise garden, but it does need
+      to be pruned to keep it neat and to encourage new growth.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/169/Plant/Melianthus-comosus'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Mpumalanga, Northern Cape, North
+      West, Western Cape'

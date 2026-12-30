@@ -1,0 +1,230 @@
+id: P0462
+botanical_name: Nuxia congesta
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/900/Plant/Nuxia-congesta
+- https://pza.sanbi.org/nuxia-congesta
+- https://redlist.sanbi.org/species.php?species=1975-1
+notes:
+- Biomes derived from habitat wording.
+- 'Frost: sources differ (RH → Moderate; PZA → Hardy); conservative value Moderate used.'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH 3.0–8.0 m; PZA 2.0–20.0 m); widest range used.'
+- 'Shape derived: “On the Magaliesburg it grows into a small dense rounded tree.”.'
+- 'Birds ''Insects'' derived: “The brittle wood''s lovely scented flowers attract a parade of bees and
+  butterflies to the…”.'
+- 'Maintenance derived: “Trim the branches after flowering.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Feb–Nov; RH''s flowering calendar is used.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+- shape
+values:
+  botanical_name: Nuxia congesta
+  synonyms: ''
+  family: Stilbaceae
+  common_en: common wild elder; brittle wood; Wild-elder
+  common_af: gewone wildevlier; Wildevlier
+  common_other: isiPhofane (Zulu); umkhobeza (Zulu); mokwêrêkwêrê (Tswana); muteteneka (Venda); umKhobesza
+    (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 20.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Cream
+  flowering_months: May, Jun, Jul, Aug
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nuxia congesta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family STILBACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common wild elder, brittle wood (Eng.); gewone wildevlier (Afr.); umKhobesza
+      (Xhosa); isiPhofane (Zulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Wildevlier; muteteneka; mokwêrêkwêrê; umkhobeza; Wild-elder, brittle-wood'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Nuxia congesta is a winter-flowering evergreen tree or shrub, with beautiful large heads of
+      small, scented, long-lasting white or cream flowers.
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Nuxia congesta naturally occurs in dry rocky grasslands, bushveld and on the margins of forests
+      in Limpopo, North West, Gauteng, Mpumalanga, KwaZulu-Natal and …
+  - src: pza
+    basis: derived
+    quote: Nuxia congesta naturally occurs in dry rocky grasslands, bushveld and on the margins of forests
+      in Limpopo, North West, Gauteng, Mpumalanga, KwaZulu-Natal and …
+  - src: pza
+    basis: derived
+    quote: Nuxia congesta naturally occurs in dry rocky grasslands, bushveld and on the margins of forests
+      in Limpopo, North West, Gauteng, Mpumalanga, KwaZulu-Natal and …
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: They do not require much water and are frost-hardy.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size:3 to 8m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Nuxia congesta is a quick-growing, evergreen tree or shrub, 2-20 m high.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: On the Magaliesburg it grows into a small dense rounded tree.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: Nuxia congesta is a quick-growing, evergreen tree or shrub, 2-20 m high.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The brittle wood's lovely scented flowers attract a parade of bees and butterflies to the garden,
+      and these in turn attract insect-eating birds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Trim the branches after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/900/Plant/Nuxia-congesta'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

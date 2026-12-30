@@ -67,9 +67,9 @@ evidence:
     basis: stated
     quote: Rothmannia capensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rubiaceae'
+    quote: Family RUBIACEAE
   common_en:
   - &id001
     src: pza

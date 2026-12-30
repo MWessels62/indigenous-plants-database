@@ -72,9 +72,9 @@ evidence:
     basis: stated
     quote: Dovyalis rhamnoides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Salicaceae'
+    quote: Family SALICACEAE
   common_en:
   - &id001
     src: pza

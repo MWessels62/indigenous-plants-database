@@ -74,9 +74,9 @@ evidence:
     basis: stated
     quote: Euphorbia mauritanica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Euphorbiaceae'
+    quote: Family EUPHORBIACEAE
   common_en:
   - &id001
     src: pza

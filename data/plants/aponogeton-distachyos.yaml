@@ -60,9 +60,9 @@ evidence:
     basis: stated
     quote: Aponogeton distachyos
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Aponogetonaceae'
+    quote: Family APONOGETONACEAE
   common_en:
   - &id001
     src: pza

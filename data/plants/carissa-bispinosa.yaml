@@ -72,9 +72,9 @@ evidence:
     basis: stated
     quote: Carissa bispinosa
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apocynaceae'
+    quote: Family APOCYNACEAE
   common_en:
   - &id001
     src: pza

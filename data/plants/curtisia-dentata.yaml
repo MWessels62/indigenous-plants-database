@@ -27,7 +27,7 @@ derived_fields:
 values:
   botanical_name: Curtisia dentata
   synonyms: ''
-  family: Cornaceae
+  family: Curtisiaceae
   common_en: assegai; Assagai Tree
   common_af: assegaai; Assegaaiboom
   common_other: umLahleni (Zulu); uMagunda (Zulu); uMaginda (Zulu); umBese (Zulu); umPhephelelangeni (Zulu);
@@ -72,9 +72,9 @@ evidence:
     basis: stated
     quote: Curtisia dentata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Cornaceae'
+    quote: Family CURTISIACEAE
   common_en:
   - &id001
     src: pza

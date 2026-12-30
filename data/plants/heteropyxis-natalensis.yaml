@@ -65,9 +65,9 @@ evidence:
     basis: stated
     quote: Heteropyxis natalensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Heteropyxidaceae'
+    quote: Family HETEROPYXIDACEAE
   common_en:
   - &id001
     src: pza

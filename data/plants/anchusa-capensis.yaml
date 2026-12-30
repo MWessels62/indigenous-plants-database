@@ -64,9 +64,9 @@ evidence:
     basis: stated
     quote: Anchusa capensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Boraginaceae'
+    quote: Family BORAGINACEAE
   common_en:
   - &id001
     src: pza

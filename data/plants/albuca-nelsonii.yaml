@@ -67,9 +67,9 @@ evidence:
     basis: stated
     quote: Albuca nelsonii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
   common_en:
   - &id001
     src: pza

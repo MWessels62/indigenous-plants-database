@@ -1,7 +1,7 @@
 id: P0113
 botanical_name: Portulacaria afra
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/87/Plant/Portulacaria-afra
 - https://pza.sanbi.org/portulacaria-afra
@@ -24,7 +24,7 @@ derived_fields:
 values:
   botanical_name: Portulacaria afra
   synonyms: ''
-  family: Portulacaceae
+  family: Didiereaceae
   common_en: Porkbush; Elephant's Food
   common_af: Spekboom; Olifantskos
   common_other: iNtelezi (Zulu); isiDondwane (Zulu); isAmbilane (Zulu); iNdibili (Zulu); isiCococo (Zulu);
@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Portulacaria afra
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Portulacaceae'
+    quote: Family DIDIEREACEAE
   common_en:
   - &id001
     src: pza

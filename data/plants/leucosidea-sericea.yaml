@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Leucosidea sericea
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rosaceae'
+    quote: Family ROSACEAE
   common_en:
   - &id001
     src: pza

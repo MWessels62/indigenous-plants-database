@@ -8,14 +8,12 @@ source_urls:
 - https://redlist.sanbi.org/species.php?species=2088-8
 notes:
 - Biomes derived from habitat wording.
-- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 0.1–0.3 m; PZA ?–0.3 m); widest range used.'
 - 'Birds ''Insects'' derived: “It attracts insects to the garden when in flower.”.'
 - Red List assessment date 2004/06/30.
 derived_fields:
 - biomes
 - birds
-- water
 values:
   botanical_name: Cyrtanthus breviflorus
   synonyms: ''
@@ -31,7 +29,7 @@ values:
   sun: Full sun, Partial shade
   frost: Hardy
   drought: High
-  water: Low
+  water: Unknown
   soil: Sandy, Loamy, Wet / marshy
   garden_height_max: Unknown
   height_min: 0.1
@@ -62,9 +60,9 @@ evidence:
     basis: stated
     quote: Cyrtanthus breviflorus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Amaryllidaceae'
+    quote: Family AMARYLLIDACEAE
   common_en:
   - &id001
     src: pza
@@ -137,10 +135,6 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Drought resistant'
-  water:
-  - src: rh
-    basis: derived
-    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
   soil:
   - src: rh
     basis: mapped

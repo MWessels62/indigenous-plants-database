@@ -73,9 +73,9 @@ evidence:
     basis: stated
     quote: Jasminum multipartitum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Oleaceae'
+    quote: Family OLEACEAE
   common_en:
   - &id001
     src: pza

@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Combretum erythrophyllum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Combretaceae'
+    quote: Family COMBRETACEAE
   common_en:
   - &id001
     src: pza

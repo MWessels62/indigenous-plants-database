@@ -1,7 +1,7 @@
 id: P0005
 botanical_name: Celtis africana
 confidence: Medium
-last_updated: '2026-12-25'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/26/Plant/Celtis-africana
 - https://pza.sanbi.org/celtis-africana
@@ -20,7 +20,7 @@ derived_fields:
 values:
   botanical_name: Celtis africana
   synonyms: ''
-  family: Cannabaceae
+  family: Ulmaceae
   common_en: White Stinkwood
   common_af: witstinkhout
   common_other: uSinga lwesalukazi (Zulu); umvumvu (Zulu); mothibadifate (Northern Sotho); Modutu (Sotho
@@ -65,9 +65,9 @@ evidence:
     basis: stated
     quote: Celtis africana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Cannabaceae'
+    quote: Family ULMACEAE
   common_en:
   - &id001
     src: pza

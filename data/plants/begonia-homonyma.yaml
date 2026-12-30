@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Begonia homonyma
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Begoniaceae'
+    quote: Family BEGONIACEAE
   common_en:
   - &id001
     src: pza

@@ -1,7 +1,7 @@
 id: P0033
 botanical_name: Delosperma cooperi
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/707/Plant/Delosperma-cooperi
 - https://redlist.sanbi.org/species.php?species=137-38
@@ -24,7 +24,7 @@ derived_fields:
 values:
   botanical_name: Delosperma cooperi
   synonyms: ''
-  family: Mesembryanthemaceae
+  family: Aizoaceae
   common_en: Hardy Ice Plant
   common_af: Klipvygie
   common_other: Unknown
@@ -67,9 +67,9 @@ evidence:
     basis: stated
     quote: Delosperma cooperi
   family:
-  - src: rh
+  - src: redlist
     basis: stated
-    quote: Family MESEMBRYANTHEMACEAE
+    quote: Family AIZOACEAE
   common_en:
   - &id001
     src: rh

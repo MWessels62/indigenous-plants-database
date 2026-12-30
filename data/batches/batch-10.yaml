@@ -1,8 +1,10 @@
-# Batch 10: 50 species. DRAFT for the owner's review, 2026-12-29. Not fetched yet.
+# Batch 10: 49 species. Approved by the owner; fetched 2026-12-29, added 2026-12-30.
 # Part of the full list of Random Harvest catalogue species not yet in the Sheet
 # (batches 6-15). Colour forms, cultivars and hybrids are left out. Subtropical and
 # Lowveld species come last. Suitability and native status are checked at fetch
 # time: unproven plants are kept and marked (S08), non-South African ones dropped (W23).
+# Left out at fetch time: Lantana mearnsii (only the nursery calls it South African; the Red List,
+# which covers all indigenous plants, does not list it).
 batch: batch-10
 species:
   - {name: Impatiens hochstetteri, synonyms: [Impatiens hochstetterii], redlist: null}
@@ -27,7 +29,6 @@ species:
   - {name: Lampranthus godmaniae, synonyms: [], redlist: null}
   - {name: Lampranthus multiradiatus, synonyms: [], redlist: null}
   - {name: Lampranthus spectabilis, synonyms: [], redlist: null}
-  - {name: Lantana mearnsii, synonyms: [], redlist: null}
   - {name: Lantana rugosa, synonyms: [], redlist: null}
   - {name: Lapeirousia sandersonii, synonyms: [Afrosolen sandersonii], redlist: null}
   - {name: Lasiosiphon triplinervis, synonyms: [Gnidia triplinervis], redlist: null}

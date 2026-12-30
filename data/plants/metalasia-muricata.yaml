@@ -1,0 +1,210 @@
+id: P0456
+botanical_name: Metalasia muricata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/700/Plant/Metalasia-muricata
+- https://pza.sanbi.org/metalasia-muricata
+- https://redlist.sanbi.org/species.php?species=2976-49
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Provinces: Red List used; also listed by other sources: KwaZulu-Natal (PZA/RH); Free State (RH).'
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “It''s a low maintenance and water-wise shrub that can do with an occasional pruning.”.'
+- 'Height: sources differ (RH ?–4.0 m; PZA 2.0–4.0 m); widest range used.'
+- 'Shape derived: “This rounded, robust, sturdy shrub has fine silvery grey-green, needle-like foliage.”.'
+- 'Birds ''Insects'' derived: “The flowers attract many pollinating insects, and the seeds are eaten by
+  birds.”.'
+- 'Maintenance derived: “It''s a low maintenance and water-wise shrub that can do with an occasional pruning.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Metalasia muricata
+  synonyms: ''
+  family: Asteraceae
+  common_en: coast metalasia; white bristle bush
+  common_af: blombos; witsteekbossie; steekbos; Witsteekbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Fynbos, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Medium
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: White, Cream, Pink
+  flowering_months: May, Jun, Jul, Aug
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Metalasia muricata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: coast metalasia, white bristle bush (Eng.); blombos, witsteekbossie, steekbos
+      (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: White Bristle Bush; Witsteekbos'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Medium'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Indian Ocean Coastal Belt'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It's a low maintenance and water-wise shrub that can do with an occasional pruning.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size to 4m
+  - &id005
+    src: pza
+    basis: stated
+    quote: Metalasia muricata bush is a greyish, rounded, sturdy shrub, 2-4 m tall, that is found in coastal
+      to mountainous regions of southern Africa.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: rh
+    basis: derived
+    quote: This rounded, robust, sturdy shrub has fine silvery grey-green, needle-like foliage.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Hedge'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Pink shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: May, Jun, Jul, Aug'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: stated
+    quote: The flowers attract many pollinating insects, and the seeds are eaten by birds.
+  - src: rh
+    basis: derived
+    quote: The flowers attract many pollinating insects, and the seeds are eaten by birds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It's a low maintenance and water-wise shrub that can do with an occasional pruning.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/700/Plant/Metalasia-muricata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

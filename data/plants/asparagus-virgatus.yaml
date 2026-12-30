@@ -64,9 +64,9 @@ evidence:
     basis: stated
     quote: Asparagus virgatus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asparagaceae'
+    quote: Family ASPARAGACEAE
   common_en:
   - &id001
     src: pza

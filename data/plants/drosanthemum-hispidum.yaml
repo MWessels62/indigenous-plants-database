@@ -75,9 +75,9 @@ evidence:
     basis: stated
     quote: Drosanthemum hispidum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Aizoaceae'
+    quote: Family AIZOACEAE
   common_en:
   - &id001
     src: pza

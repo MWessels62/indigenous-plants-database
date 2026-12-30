@@ -1,0 +1,197 @@
+id: P0458
+botanical_name: Monopsis unidentata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/296/Plant/Monopsis-unidentata
+- https://pza.sanbi.org/monopsis-unidentata
+- https://redlist.sanbi.org/genus.php?genus=1726
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2 (not
+  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Birds ''Insects'' derived: “The flowers attract insects to the garden.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Monopsis unidentata
+  synonyms: ''
+  family: Lobeliaceae
+  common_en: Wild violet
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Groundcover, Perennial
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.15
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Pond edge
+  flower_colour: Purple, Blue
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Monopsis unidentata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lobeliaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: wild violet'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Wild violet'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Distribution: Eastern Cape, Western Cape'
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Damp grassland
+  highveld_native:
+  - *id001
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 10 to 15cm
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: It is a fast growing perennial that loves sunny, wet spots.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: stated
+    quote: Monopsis unidentata flowers throughout the summer, creating a beautiful display when planted
+      in pots, along the front edge of borders or around ponds.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Purple, Mauve/Lilac'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract insects to the garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/296/Plant/Monopsis-unidentata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Monopsis unidentata (Dryand.) E.Wimm. subsp. intermedia Phillipson: Least Concern;
+      Monopsis unidentata (Dryand.) E.Wimm. subsp. laevicaulis (C.Presl) Phillipson: Least Concern; Monopsis
+      unidentata (Dryand.) E.Wimm. subsp. unidentata: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

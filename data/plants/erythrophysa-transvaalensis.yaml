@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Erythrophysa transvaalensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Sapindaceae'
+    quote: Family SAPINDACEAE
   common_en:
   - &id001
     src: pza

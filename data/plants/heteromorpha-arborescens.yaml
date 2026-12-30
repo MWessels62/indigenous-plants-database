@@ -81,9 +81,9 @@ evidence:
     basis: stated
     quote: Heteromorpha arborescens var. abyssinica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apiaceae'
+    quote: Family APIACEAE
   common_en:
   - &id001
     src: pza

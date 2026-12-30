@@ -70,9 +70,9 @@ evidence:
     basis: stated
     quote: Freylinia visseri
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Scrophulariaceae'
+    quote: Family SCROPHULARIACEAE
   common_en:
   - &id001
     src: pza

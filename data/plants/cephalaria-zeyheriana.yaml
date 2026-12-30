@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Cephalaria zeyheriana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Dipsacaceae'
+    quote: Family DIPSACACEAE
   common_en:
   - src: pza
     basis: stated

@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Rhigozum obovatum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Bignoniaceae'
+    quote: Family BIGNONIACEAE
   common_en:
   - &id001
     src: pza

@@ -64,9 +64,9 @@ evidence:
     basis: stated
     quote: Dioscorea dregeana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Dioscoreaceae'
+    quote: Family DIOSCOREACEAE
   common_en:
   - &id001
     src: pza

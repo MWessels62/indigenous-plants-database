@@ -62,9 +62,9 @@ evidence:
     basis: stated
     quote: Aloe vanbalenii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza

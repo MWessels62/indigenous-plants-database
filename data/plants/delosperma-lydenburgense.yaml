@@ -27,7 +27,7 @@ derived_fields:
 values:
   botanical_name: Delosperma lydenburgense
   synonyms: ''
-  family: Mesembryanthemaceae
+  family: Aizoaceae
   common_en: Lydenburg vygie
   common_af: klipvygie; rotsvygie
   common_other: Unknown
@@ -70,9 +70,9 @@ evidence:
     basis: stated
     quote: Delosperma lydenburgense
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Mesembryanthemaceae'
+    quote: Family AIZOACEAE
   common_en:
   - &id001
     src: pza

@@ -60,9 +60,9 @@ evidence:
     basis: stated
     quote: Ammocharis coranica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Amaryllidaceae'
+    quote: Family AMARYLLIDACEAE
   common_en:
   - &id001
     src: pza

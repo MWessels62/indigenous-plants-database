@@ -1,0 +1,242 @@
+id: P0466
+botanical_name: Ornithogalum juncifolium
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/768/Plant/Ornithogalum-juncifolium
+- https://redlist.sanbi.org/species.php?species=3796-4001
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Birds ''Insects'' derived: “The flowers make a delicate cut flower, and also attract insects to the
+  garden.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “There are a
+  number of species that have been identified as toxic, with O. thyrsoides (Fig. 5) and O. saundersiae
+  particularly incriminated”. Severity: “0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal
+  to dogs within 4 days”.'
+- 'Maintenance derived: “Cut back after flowering.”.'
+- Red List assessment date 2015/06/12.
+derived_fields:
+- birds
+- maintenance
+- pet_toxicity
+- water
+values:
+  botanical_name: Ornithogalum juncifolium
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: Grass-leaved Chincherichee
+  common_af: Unknown
+  common_other: Indolothi (Zulu); Lijo-tsanoko (Sotho)
+  plant_type: Bulb, Groundcover
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Succulent Karoo
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ornithogalum juncifolium
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Grass-leaved Chincherichee; Indolothi; Lijo-tsanoko'
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Drakensberg Foothill Moist Grassland, Amathole Montane Grassland, Karoo Escarpment
+      Grassland, Moist Coast Hinterland Grassland, Eastern Upper Karoo, Sundays Valley Thicket, Pondoland-Ugu
+      Sandstone Coastal Sourveld, Albany Alluvial Vegetation, Southern Karoo Riviere, KwaZulu-Natal Coastal
+      Belt Grassland, Eastern Valley Bushveld, Bhisho Thornveld, Amersfoort Highveld Clay Grassland, Sundays
+      Arid Thicket, Garden Route Granite Fynbos, Saltaire Karroid Thicket, Algoa Sandstone Fynbos, Egoli
+      Granite Grassland, Eastern Highveld Grassland, Barberton Montane Grassland, Eastern Free State Clay
+      Grassland, Swellendam Silcrete Fynbos, Lesotho Highland Basalt Grassland, uKhahlamba Basalt Grassland,
+      Sundays Mesic Thicket, Kouga Grassy Sandstone Fynbos, Southern Drakensberg Highland Grassland, Soweto
+      Highveld Grassland, Stormberg Plateau Grassland, Drakensberg Afroalpine Heathland, South Outeniqua
+      Sandstone Fynbos, Western Gwarrieveld, KwaZulu-Natal Coastal Belt Thornveld, Humansdorp Shale Renosterveld,
+      Cape Lowland Alluvial Vegetation, Highveld Alluvial Vegetation, Northern Drakensberg Highland Grassland,
+      Buffels Valley Thicket, Eastern Lower Karoo, Hartenbos Dune Thicket, Fish Arid Thicket, Eastern
+      Little Karoo, De Hoop Limestone Fynbos, Escarpment Arid Thicket, Grass Ridge Bontveld, Doubledrift
+      Karroid Thicket, Gamka Karoo, Waterberg Mountain Bushveld, Garden Route Shale Fynbos, Gold Reef
+      Mountain Bushveld, Baviaans Valley Thicket, KwaZulu-Natal Hinterland Thornveld, Suurberg Shale Fynbos,
+      KwaZulu-Natal Sandstone Sourveld, Eastern Gwarrieveld, Bedford Dry Grassland, Central Free State
+      Grassland, Grahamstown Grassland Thicket, Suurberg Quartzite Fynbos, East Griqualand Grassland,
+      Fish Valley Thicket, Tarkastad Montane Shrubland, Midlands Mistbelt Grassland, Dry Coast Hinterland
+      Grassland, Gamka Valley Thicket, KwaZulu-Natal Highland Thornveld, Queenstown Thornveld, Eastern
+      Coastal Shale Band Vegetation, Elim Ferricrete Fynbos, Central Coastal Shale Band Vegetation, Transkei
+      Coastal Belt, Agulhas Sand Fynbos, Central Inland Shale Band Vegetation, Southern Cape Dune Fynbos,
+      Albertinia Sand Fynbos, Motherwell Karroid Thicket, Albany Valley Thicket, Bethelsdorp Bontveld,
+      Escarpment Mesic Thicket, Escarpment Valley Thicket, Gamka Arid Thicket, Goukamma Dune Thicket,
+      Gouritz Valley Thicket, Nanaga Savanna Thicket, Mons Ruber Fynbos Thicket, Subtropical Dune Thicket,
+      Oudshoorn Karroid Thicket, Sardinia Forest Thicket, Umtiza Forest Thicket, Hamburg Dune Thicket,
+      St Francis Dune Thicket, Willowmore Gwarrieveld, Muscadel Riviere, Kasouga Dune Thicket, Mooi River
+      Highland Grassland, Kango Conglomerate Fynbos, Aliwal North Dry Grassland, Xhariep Karroid Grassland,
+      Besemkaree Koppies Shrubland, Rand Highveld Grassland, Waterberg-Magaliesberg Summit Sourveld, Eastern
+      Free State Sandy Grassland, Basotho Montane Shrubland, Tsakane Clay Grassland, Southern KwaZulu-Natal
+      Moist Grassland, Vaal Reefs Dolomite Sinkhole Woodland, Northern KwaZulu-Natal Moist Grassland,
+      Vaal-Vet Sandy Grassland, Albany Broken Veld, Upper Karoo Hardeveld, Prince Albert Succulent Karoo,
+      Koedoesberge-Moordenaars Karoo, Western Little Karoo, Gauteng Shale Mountain Bushveld, Andesite
+      Mountain Bushveld, Western Sandy Bushveld, Moot Plains Bushveld, Thukela Thornveld, Ngongoni Veld,
+      Mthatha Moist Grassland, Ruens Silcrete Renosterveld, Canca Limestone Fynbos, Matjiesfontein Quartzite
+      Fynbos, Overberg Sandstone Fynbos, North Sonderend Sandstone Fynbos, North Langeberg Sandstone Fynbos,
+      South Langeberg Sandstone Fynbos, North Outeniqua Sandstone Fynbos, Tsitsikamma Sandstone Fynbos,
+      North Swartberg Sandstone Fynbos, South Swartberg Sandstone Fynbos, Carletonville Dolomite Grassland,
+      Albany Bontveld, Agulhas Limestone Fynbos, South Eastern Coastal Thornveld, Kango Limestone Renosterveld,
+      Central Ruens Shale Renosterveld, Eastern Ruens Shale Renosterveld, Mossel Bay Shale Renosterveld,
+      Langkloof Shale Renosterveld, Matjiesfontein Shale Renosterveld, Montagu Shale Renosterveld, Overberg
+      Dune Strandveld, Amathole Mistbelt Grassland, Drakensberg-Amathole Afromontane Fynbos, North Kammanassie
+      Sandstone Fynbos'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: Size 20 - 30cm
+  height_max:
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: The flowers make a delicate cut flower, and also attract insects to the garden.
+  butterfly_host:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id004
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers make a delicate cut flower, and also attract insects to the garden.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: There are a number of species that have been identified as toxic, with O. thyrsoides (Fig.
+      5) and O. saundersiae particularly incriminated
+  - src: botha2009
+    basis: derived
+    quote: 0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal to dogs within 4 days
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Cut back after flowering.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/768/Plant/Ornithogalum-juncifolium'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

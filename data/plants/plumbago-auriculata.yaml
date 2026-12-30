@@ -71,9 +71,9 @@ evidence:
     basis: stated
     quote: Plumbago capensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Plumbaginaceae'
+    quote: Family PLUMBAGINACEAE
   common_en:
   - &id001
     src: pza

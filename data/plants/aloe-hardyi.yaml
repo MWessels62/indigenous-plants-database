@@ -62,9 +62,9 @@ evidence:
     basis: stated
     quote: Aloe hardyi
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   plant_type:
   - src: rh
     basis: mapped

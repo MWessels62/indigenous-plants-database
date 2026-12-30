@@ -67,9 +67,9 @@ evidence:
     basis: stated
     quote: Dymondia margaretae
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza

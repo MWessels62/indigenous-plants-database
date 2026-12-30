@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Crassula ovata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza

@@ -80,9 +80,9 @@ evidence:
     basis: stated
     quote: Asystasia bella
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Acanthaceae'
+    quote: Family ACANTHACEAE
   common_en:
   - &id001
     src: pza

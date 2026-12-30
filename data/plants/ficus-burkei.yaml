@@ -73,9 +73,9 @@ evidence:
     basis: stated
     quote: Ficus burkei
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Moraceae'
+    quote: Family MORACEAE
   common_en:
   - &id001
     src: pza

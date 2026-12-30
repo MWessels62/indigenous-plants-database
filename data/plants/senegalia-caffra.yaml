@@ -77,9 +77,9 @@ evidence:
     basis: stated
     quote: Senegalia afra
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Fabaceae'
+    quote: Family FABACEAE
   common_en:
   - &id001
     src: pza

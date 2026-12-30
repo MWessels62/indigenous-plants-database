@@ -82,9 +82,9 @@ evidence:
     basis: stated
     quote: Cotyledon velutina
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza

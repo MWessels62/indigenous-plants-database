@@ -79,9 +79,9 @@ evidence:
     basis: stated
     quote: Rhus chirindensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Anacardiaceae'
+    quote: Family ANACARDIACEAE
   common_en:
   - &id001
     src: pza

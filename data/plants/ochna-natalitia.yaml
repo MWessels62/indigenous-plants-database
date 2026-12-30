@@ -1,0 +1,253 @@
+id: P0463
+botanical_name: Ochna natalitia
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/76/Plant/Ochna-natalitia
+- https://pza.sanbi.org/ochna-natalitia
+- https://redlist.sanbi.org/species.php?species=2925-15
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Water well.”.'
+- 'Shape derived: “Large shrub to small tree, with a neat, erect habit, fairly fast growing.”.'
+- 'Birds ''Insects'' derived: “The pollen-rich flowers attract many insects, especially bees.”.'
+- 'Maintenance derived: “They require little care or additional fertilizing.”.'
+- Red List assessment date 2005/07/04.
+derived_fields:
+- biomes
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Ochna natalitia
+  synonyms: ''
+  family: Ochnaceae
+  common_en: showy plane; coastal-boxwood; coastal-redwood; Natal plane; Mickey-mouse plant; Wild Plane
+  common_af: pronkrooihout; Natalrooihout
+  common_other: mbovu (Zulu); isithundu (Zulu); tshipfure (Venda); isibomvu (Xhosa); umbovane-ncicim (Xhosa);
+    umtensema (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Semi-deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container
+  flower_colour: Cream, Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ochna natalitia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family OCHNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: showy plane, coastal- boxwood, coastal- redwood, Natal plane (Eng.); pronkrooihout,
+      Natalrooihout (Afr.); mbovu, isithundu (isiZulu); tshipfure (…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Showy Plane, Mickey-mouse plant, Wild Plane; Pronkrooihout; Mbovu; Isibomvu'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Large'
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Semi-Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in mist-belt forests, forested ravines, damp river valleys in remnant forest and
+      occasionally in drier, more open areas, as in bushveld amongst rocky…
+  - src: pza
+    basis: derived
+    quote: It occurs in mist-belt forests, forested ravines, damp river valleys in remnant forest and
+      occasionally in drier, more open areas, as in bushveld amongst rocky…
+  - src: rh
+    basis: derived
+    quote: Grassland, Rocky Outcrops, Woodland, Bushveld
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water well.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: stated
+    quote: Water wise once established and tolerates a wide range of soil types, but prefers humus rich
+      soils.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 4m
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Large shrub to small tree, with a neat, erect habit, fairly fast growing.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Large shrub to small tree, with a neat, erect habit, fairly fast growing.
+  hedge:
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id006
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id007
+    src: pza
+    basis: stated
+    quote: Ochna natalitia thrives in full sun to semi-shade and can be used as hedging or screening,
+      grown as a specimen tree or planted in groves for a lovely woodland …
+  hedge_type:
+  - *id005
+  - *id006
+  - *id007
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id008
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id008
+  birds:
+  - src: pza
+    basis: stated
+    quote: The ripe, shiny, black fruit are non-messy and attract birds which will eat the fruit and distribute
+      the seeds.
+  - src: pza
+    basis: derived
+    quote: The pollen-rich flowers attract many insects, especially bees.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Non-invasive root system.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: They require little care or additional fertilizing.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/76/Plant/Ochna-natalitia'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

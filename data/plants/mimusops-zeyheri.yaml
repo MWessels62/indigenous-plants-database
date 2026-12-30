@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Mimusops zeyheri
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Sapotaceae'
+    quote: Family SAPOTACEAE
   common_en:
   - &id001
     src: pza

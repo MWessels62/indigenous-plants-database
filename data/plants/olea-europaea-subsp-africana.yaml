@@ -76,9 +76,9 @@ evidence:
     basis: stated
     quote: Olea europaea subsp. cuspidata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Oleaceae'
+    quote: Family OLEACEAE
   common_en:
   - &id001
     src: pza

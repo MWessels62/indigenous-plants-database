@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Calodendrum capense
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rutaceae'
+    quote: Family RUTACEAE
   common_en:
   - &id001
     src: pza

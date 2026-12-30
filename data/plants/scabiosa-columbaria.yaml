@@ -1,7 +1,7 @@
 id: P0062
 botanical_name: Scabiosa columbaria
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/320/Plant/Scabiosa-columbaria-Blue
 - https://pza.sanbi.org/scabiosa-columbaria
@@ -25,7 +25,7 @@ values:
   family: Dipsacaceae
   common_en: wild scabious; Wild Scabiosa
   common_af: bitterbos
-  common_other: ibheka (Zulu); tlhako- ea- pitsi (Sotho); selomi (Sotho); mamokhale (Sotho); moholungoane
+  common_other: ibheka (Zulu); tlhako-ea-pitsi (Sotho); selomi (Sotho); mamokhale (Sotho); moholungoane
     (Sotho); Selomi (Tswana); isilawu (Xhosa); esikhulu (Xhosa); makgha (Xhosa); Isilawu Esikhulu (Xhosa)
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
@@ -67,9 +67,9 @@ evidence:
     basis: stated
     quote: Scabiosa columbaria
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Dipsacaceae'
+    quote: Family DIPSACACEAE
   common_en:
   - &id001
     src: pza

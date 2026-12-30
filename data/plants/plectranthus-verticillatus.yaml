@@ -1,7 +1,7 @@
 id: P0205
 botanical_name: Plectranthus verticillatus
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/318/Plant/Plectranthus-verticillatus
 - https://pza.sanbi.org/plectranthus-verticillatus
@@ -10,7 +10,6 @@ notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Moderate; PZA → Tender; PZA → Tender); conservative value Tender used.'
-- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 0.15–0.25 m; PZA 0.1–0.305 m); widest range used.'
 - 'Birds ''Insects'' derived: “The spikes of white-mauve flowers that are borne from January to May attract
   a whole host…”.'
@@ -18,7 +17,6 @@ notes:
 derived_fields:
 - biomes
 - birds
-- water
 values:
   botanical_name: Plectranthus verticillatus
   synonyms: Coleus verticillatus
@@ -34,7 +32,7 @@ values:
   sun: Partial shade, Shade
   frost: Tender
   drought: High
-  water: Low
+  water: Unknown
   soil: Well-drained, Sandy, Loamy, Clay, Wet / marshy
   garden_height_max: Unknown
   height_min: 0.1
@@ -69,9 +67,9 @@ evidence:
     basis: stated
     quote: Coleus verticillatus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lamiaceae'
+    quote: Family LAMIACEAE
   common_en:
   - &id001
     src: pza
@@ -147,10 +145,6 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Drought resistant'
-  water:
-  - src: rh
-    basis: derived
-    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
   soil:
   - src: rh
     basis: mapped

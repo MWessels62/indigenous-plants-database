@@ -70,9 +70,9 @@ evidence:
     basis: stated
     quote: Schizostylis coccinea
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Iridaceae'
+    quote: Family IRIDACEAE
   common_en:
   - &id001
     src: pza

@@ -20,7 +20,7 @@ derived_fields:
 values:
   botanical_name: Dovyalis lucida
   synonyms: ''
-  family: Flacourtiaceae
+  family: Salicaceae
   common_en: Glossy Kei Apple
   common_af: Blinkblaarsuurbessie
   common_other: umnyuswa (Zulu); umQokolo (Xhosa)
@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Dovyalis lucida
   family:
-  - src: rh
+  - src: redlist
     basis: stated
-    quote: Family FLACOURTIACEAE
+    quote: Family SALICACEAE
   common_en:
   - &id001
     src: rh

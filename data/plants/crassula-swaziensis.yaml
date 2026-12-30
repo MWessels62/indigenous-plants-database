@@ -70,9 +70,9 @@ evidence:
     basis: stated
     quote: Crassula swaziensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza

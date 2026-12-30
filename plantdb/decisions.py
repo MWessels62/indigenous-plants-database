@@ -674,6 +674,20 @@ DECISIONS: list[Decision] = [
              "Nine earlier rows corrected (mostly the Adaptable soil label).",
              "Soil; Thorns; Height; Spread; Pollinators; Flower colour",
              "Claude – proposed", "In use – not reviewed", "2026-12-30"),
+    Decision("W30", "Field rules",
+             "Rules added from batch 10 on: the plant family comes from the SANBI "
+             "Red List first (then PlantZAfrica, then Random Harvest), so that the "
+             "family filter follows one naming system (this replaces the family "
+             "part of W26); a nursery's 'Drought Resistant' tag alone no longer "
+             "gives Low water needs when the plant grows in wet or marshy soil "
+             "(Water needs is then Unknown); 'adaptable' must describe the soil "
+             "itself, not the plant.",
+             "The nursery sometimes files plants under old or wrong families, "
+             "and a drought tag contradicts a marsh habitat.",
+             "Twenty-two earlier rows corrected. Some Red List families are older "
+             "than current usage (Celtis: Ulmaceae; Tulbaghia: Alliaceae).",
+             "Family; Water needs; Soil",
+             "Claude – proposed", "In use – not reviewed", "2026-12-30"),
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
              "Claude's Google Sheets connector writes to the Sheet, instead "

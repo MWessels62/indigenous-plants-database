@@ -74,9 +74,9 @@ evidence:
     basis: stated
     quote: Rhoicissus tridentata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Vitaceae'
+    quote: Family VITACEAE
   common_en:
   - &id001
     src: pza

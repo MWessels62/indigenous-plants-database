@@ -1,0 +1,187 @@
+id: P0465
+botanical_name: Ornithogalum conicum
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1728/Plant/Ornithogalum-conicum
+- https://pza.sanbi.org/ornithogalum-conicum
+- https://redlist.sanbi.org/species.php?species=3796-192
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Western Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone
+  3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Water needs derived: “Water well during winter, but hold back on watering during summer.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “There are a
+  number of species that have been identified as toxic, with O. thyrsoides (Fig. 5) and O. saundersiae
+  particularly incriminated”. Severity: “0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal
+  to dogs within 4 days”.'
+- Red List assessment date 2012/02/09.
+- 'Toxicity mentioned (not dog-specific): “The bulb contains alkaloids and cardenolides which are very
+  toxic.”.'
+derived_fields:
+- pet_toxicity
+- water
+values:
+  botanical_name: Ornithogalum conicum
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: chincherinchee; pure white star-of-Bethlehem
+  common_af: tjienkerintjee; viooltjie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Yellow
+  flowering_months: Nov, Dec
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ornithogalum conicum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: chincherinchee, pure white star-of-Bethlehem (Eng.); tjienkerintjee, viooltjie
+      (Afr.)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Chincherinchee'
+  common_af:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  water:
+  - src: rh
+    basis: derived
+    quote: Water well during winter, but hold back on watering during summer.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: up to 60cm'
+  height_max:
+  - *id004
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: A stunning, early summer-flowering, bulbous plant, with bright white flowers, with prominent
+      yellow centres, in dense heads; a good pot plant, rockery plant an…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Nov, Dec'
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: There are a number of species that have been identified as toxic, with O. thyrsoides (Fig.
+      5) and O. saundersiae particularly incriminated
+  - src: botha2009
+    basis: derived
+    quote: 0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal to dogs within 4 days
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1728/Plant/Ornithogalum-conicum'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

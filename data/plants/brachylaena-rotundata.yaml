@@ -61,9 +61,9 @@ evidence:
     basis: stated
     quote: Brachylaena rotundata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza

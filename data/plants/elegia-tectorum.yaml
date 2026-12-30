@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Chondropetalum tectorum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Restionaceae'
+    quote: Family RESTIONACEAE
   common_en:
   - &id001
     src: pza

@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Chlorophytum bowkeri
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Agavaceae'
+    quote: Family AGAVACEAE
   common_en:
   - &id001
     src: pza

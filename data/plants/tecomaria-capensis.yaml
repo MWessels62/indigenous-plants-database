@@ -77,9 +77,9 @@ evidence:
     basis: stated
     quote: Tecoma capensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Bignoniaceae'
+    quote: Family BIGNONIACEAE
   common_en:
   - &id001
     src: pza

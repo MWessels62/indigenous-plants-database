@@ -70,9 +70,9 @@ evidence:
     basis: stated
     quote: Falkia repens
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Convolvulaceae'
+    quote: Family CONVOLVULACEAE
   common_en:
   - &id001
     src: pza

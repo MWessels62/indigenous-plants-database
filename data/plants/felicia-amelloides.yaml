@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Felicia amelloides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza

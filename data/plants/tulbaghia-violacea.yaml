@@ -1,7 +1,7 @@
 id: P0019
 botanical_name: Tulbaghia violacea
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/363/Plant/Tulbaghia-violacea
 - https://pza.sanbi.org/tulbaghia-violacea
@@ -26,7 +26,7 @@ derived_fields:
 values:
   botanical_name: Tulbaghia violacea
   synonyms: ''
-  family: Amaryllidaceae
+  family: Alliaceae
   common_en: wild garlic; society garlic
   common_af: wildeknoffel; wildeknoflok
   common_other: isihaqa (Zulu); incinsini (Zulu); utswelane (Xhosa)
@@ -69,9 +69,9 @@ evidence:
     basis: stated
     quote: Tulbaghia violacea
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Amaryllidaceae'
+    quote: Family ALLIACEAE
   common_en:
   - &id001
     src: pza

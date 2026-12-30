@@ -75,9 +75,9 @@ evidence:
     basis: stated
     quote: Myrsine melanophloeos
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Myrsinaceae'
+    quote: Family MYRSINACEAE
   common_en:
   - &id001
     src: pza

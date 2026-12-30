@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Afrocarpus latifolius
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Podocarpaceae'
+    quote: Family PODOCARPACEAE
   common_en:
   - &id001
     src: pza

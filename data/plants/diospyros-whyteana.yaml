@@ -65,9 +65,9 @@ evidence:
     basis: stated
     quote: Diospyros whyteana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Ebenaceae'
+    quote: Family EBENACEAE
   common_en:
   - &id001
     src: pza

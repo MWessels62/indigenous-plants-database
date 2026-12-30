@@ -1,7 +1,7 @@
 id: P0315
 botanical_name: Chlorophytum modestum
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/256/Plant/Chlorophytum-modestum
 - https://redlist.sanbi.org/species.php?species=4117-32
@@ -17,7 +17,7 @@ derived_fields:
 values:
   botanical_name: Chlorophytum modestum
   synonyms: ''
-  family: Anthericaceae
+  family: Agavaceae
   common_en: Small Chlorophytum
   common_af: Unknown
   common_other: umathunga wehlathi omncane (Zulu)
@@ -60,9 +60,9 @@ evidence:
     basis: stated
     quote: Chlorophytum modestum
   family:
-  - src: rh
+  - src: redlist
     basis: stated
-    quote: Family ANTHERICACEAE
+    quote: Family AGAVACEAE
   common_en:
   - &id001
     src: rh

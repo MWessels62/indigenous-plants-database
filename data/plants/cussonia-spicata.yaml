@@ -61,9 +61,9 @@ evidence:
     basis: stated
     quote: Cussonia spicata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Araliaceae'
+    quote: Family ARALIACEAE
   common_en:
   - &id001
     src: pza

@@ -58,9 +58,9 @@ evidence:
     basis: stated
     quote: Heteropogon contortus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Poaceae'
+    quote: Family POACEAE
   common_en:
   - &id001
     src: pza

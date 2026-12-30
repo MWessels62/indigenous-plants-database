@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Lippia javanica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Verbenaceae'
+    quote: Family VERBENACEAE
   common_en:
   - &id001
     src: pza

@@ -65,9 +65,9 @@ evidence:
     basis: stated
     quote: Acokanthera oppositifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apocynaceae'
+    quote: Family APOCYNACEAE
   common_en:
   - &id001
     src: pza

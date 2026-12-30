@@ -72,9 +72,9 @@ evidence:
     basis: stated
     quote: Stachys aethiopica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lamiaceae'
+    quote: Family LAMIACEAE
   common_en:
   - &id001
     src: pza

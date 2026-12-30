@@ -1,0 +1,171 @@
+id: P0455
+botanical_name: Merxmuellera macowanii
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1691/Plant/Merxmuellera-macowanii
+- https://pza.sanbi.org/merxmuellera-macowanii
+- https://redlist.sanbi.org/species.php?species=1194-11
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
+- 'Shape derived: “Merxmuellera macowanii is a very hardy, tufted perennial grass that makes quite a stateme…”.'
+- 'Maintenance derived: “As with all veld grasses, it will greatly benefit from a hard prune (about 10
+  to 15cm fro…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Merxmuellera macowanii
+  synonyms: ''
+  family: Poaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: moseha (Sotho); mohlaba-pere (Sotho); molalashlolo (Sotho)
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.7
+  height_max: 1.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Merxmuellera macowanii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_other:
+  - src: pza
+    basis: stated
+    quote: 'Common names: molalashlolo, moseha (South Sotho)'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: moseha, mohlaba-pere, molalashlolo'
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Afternoon'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Drought tolerance High: Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Merxmuellera macowanii is a tufted perennial grass, about 700-1300 mm tall.
+  height_max:
+  - *id002
+  shape:
+  - src: rh
+    basis: derived
+    quote: Merxmuellera macowanii is a very hardy, tufted perennial grass that makes quite a statement
+      in the garden.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Form Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: This grass flowers from July to January.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: As with all veld grasses, it will greatly benefit from a hard prune (about 10 to 15cm from
+      the soil surface) at the end of winter so that it can sprout attract…
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1691/Plant/Merxmuellera-macowanii'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

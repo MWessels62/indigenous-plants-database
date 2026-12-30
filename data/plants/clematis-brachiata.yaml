@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Clematis brachiata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Ranunculaceae'
+    quote: Family RANUNCULACEAE
   common_en:
   - &id001
     src: pza

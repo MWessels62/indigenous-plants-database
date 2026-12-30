@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Turraea obtusifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Meliaceae'
+    quote: Family MELIACEAE
   common_en:
   - &id001
     src: pza

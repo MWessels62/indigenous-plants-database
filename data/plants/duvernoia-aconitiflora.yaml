@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Justicia aconitiflora
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Acanthaceae'
+    quote: Family ACANTHACEAE
   common_en:
   - &id001
     src: pza

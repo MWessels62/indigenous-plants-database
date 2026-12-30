@@ -64,9 +64,9 @@ evidence:
     basis: stated
     quote: Bersama lucens
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Melianthaceae'
+    quote: Family MELIANTHACEAE
   common_en:
   - &id001
     src: pza

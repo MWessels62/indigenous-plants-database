@@ -71,9 +71,9 @@ evidence:
     basis: stated
     quote: Dais cotinifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Thymelaeaceae'
+    quote: Family THYMELAEACEAE
   common_en:
   - &id001
     src: pza

@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Aloe gariepensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - src: pza
     basis: stated

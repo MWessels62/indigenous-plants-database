@@ -1,0 +1,191 @@
+id: P0447
+botanical_name: Lobelia anceps
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/294/Plant/Lobelia-anceps
+- https://pza.sanbi.org/lobelia-anceps
+- https://redlist.sanbi.org/species.php?species=1720-4
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Western Cape (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Height: sources differ (RH 0.1–0.15 m; PZA ?–0.45 m); widest range used.'
+- 'Birds ''Insects'' derived: “The flowers attract tiny insects that provide food for frogs and lizards.”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: PZA text says Nov–Jun; RH''s flowering calendar is used.'
+derived_fields:
+- birds
+values:
+  botanical_name: Lobelia anceps
+  synonyms: ''
+  family: Lobeliaceae
+  common_en: Swamp Lobelia
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Groundcover
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: High
+  water: Unknown
+  soil: Sandy, Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Pond edge
+  flower_colour: Blue
+  flowering_months: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lobelia anceps
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LOBELIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: angled lobelia, swamp lobelia'
+  - src: rh
+    basis: stated
+    quote: 'Common Names block: Swamp Lobelia'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Resistant'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: If you are looking for an attractive groundcover for a wet or boggy area, the swamp lobelia
+      could be the perfect plant for you!
+  height_min:
+  - &id002
+    src: rh
+    basis: stated
+    quote: Size 10 to 15cm
+  - &id003
+    src: pza
+    basis: stated
+    quote: Some of the branches become erect and may reach a height of 450 mm or even taller if growing
+      up through other vegetation.
+  height_max:
+  - *id002
+  - *id003
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  - src: pza
+    basis: stated
+    quote: This is a fast growing species especially in warm, damp conditions.
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: stated
+    quote: If you are looking for an attractive groundcover for a wet or boggy area, the swamp lobelia
+      could be the perfect plant for you!
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Blue and shades of purple'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Aug, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Bees have been seen visiting the flowers and are presumably the pollinators of this species.
+  birds:
+  - src: rh
+    basis: derived
+    quote: The flowers attract tiny insects that provide food for frogs and lizards.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/294/Plant/Lobelia-anceps'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

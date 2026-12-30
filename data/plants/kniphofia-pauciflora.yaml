@@ -1,0 +1,224 @@
+id: P0432
+botanical_name: Kniphofia pauciflora
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/293/Plant/Kniphofia-pauciflora
+- https://pza.sanbi.org/kniphofia-pauciflora
+- https://redlist.sanbi.org/species.php?species=2207-39
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 5 (not
+  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- Water needs derived from RH 'Water Plants' category.
+- 'Height: sources differ (RH ?–0.35 m; PZA ?–0.5 m); widest range used.'
+- 'Shape derived: “An evergreen perennial bulbous plant that grows up to 500 mm tall, with tufts of erect,
+  p…”.'
+- 'Birds ''Insects'' derived: “The flowers of this species attract pollinating insects such as bees and
+  butterflies to t…”.'
+- Red List assessment date 2007/05/15.
+- 'Flowering: PZA text says Sep–Nov; RH''s flowering calendar is used.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Kniphofia pauciflora
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: dainty poker; few-flowered poker
+  common_af: Unknown
+  common_other: umathunga (Zulu)
+  plant_type: Groundcover, Bulb
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Low
+  water: High
+  soil: Sandy, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Critically Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia pauciflora
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dainty poker, few-flowered poker (Eng.); umathunga (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Dainty Poker'
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Groundcovers and Perennials'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: KwaZulu-Natal Coastal Belt Grassland'
+  highveld_native:
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  - src: pza
+    basis: mapped
+    quote: In its subtropical habitat Kniphofia pauciflora is evergreen, but it is considered to be frost
+      hardy in South Africa, surviving freezing temperatures by dying …
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Plant Type: Water Plants'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Clay Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: stated
+    quote: The plant, originally found in marshy grasslands, moist grassland, swamps or wetlands, thrives
+      in moist soil.
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 35cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: An evergreen perennial bulbous plant that grows up to 500 mm tall, with tufts of erect, pale
+      green, strap-shaped leaves, 200–350 mm long and 2–8 mm wide.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: An evergreen perennial bulbous plant that grows up to 500 mm tall, with tufts of erect, pale
+      green, strap-shaped leaves, 200–350 mm long and 2–8 mm wide.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Groundcover'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: pza
+    basis: stated
+    quote: Kniphofia pauciflora is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and bord…
+  - src: pza
+    basis: stated
+    quote: Kniphofia pauciflora is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and bord…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Yellow shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id006
+  birds:
+  - src: pza
+    basis: derived
+    quote: The flowers of this species attract pollinating insects such as bees and butterflies to the
+      garden.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/293/Plant/Kniphofia-pauciflora'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Critically Endangered'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

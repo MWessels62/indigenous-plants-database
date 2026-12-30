@@ -73,9 +73,9 @@ evidence:
     basis: stated
     quote: Salvia aurea
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lamiaceae'
+    quote: Family LAMIACEAE
   common_en:
   - &id001
     src: pza

@@ -1,0 +1,223 @@
+id: P0445
+botanical_name: Ledebouria petiolata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/349/Plant/Ledebouria-petiolata
+- https://pza.sanbi.org/ledebouria-petiolata
+- https://redlist.sanbi.org/species.php?species=3800-45
+notes:
+- Biomes derived from habitat wording.
+- RH 'Drought Hardy' read as Medium (RH does not define its scale).
+- 'Height: sources differ (RH ?–0.25 m; PZA 0.1–0.35 m); widest range used.'
+- 'Shape derived: “Ledebouria petiolata is a robust bulbous plant that reaches heights of 100–350 mm and
+  spr…”.'
+- Red List assessment date 2005/08/03.
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Ledebouria petiolata
+  synonyms: Drimiopsis maculata
+  family: Hyacinthaceae
+  common_en: leopard lily; little white soldiers; small snake lily; Spotted Leaved Drimiopsis; African
+    Hosta; Leopard plant
+  common_af: Unknown
+  common_other: injobo (Zulu); ucibicibane (Zulu)
+  plant_type: Bulb, Groundcover
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.35
+  spread_min: Unknown
+  spread_max: 0.3
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Green
+  flowering_months: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria petiolata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Drimiopsis maculata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: leopard lily, little white soldiers, small snake lily (Eng.), injobo, ucibicibane
+      (isiZulu)'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Spotted Leaved Drimiopsis, Little white soldiers, African Hosta, Leopard
+      plant; Injobo'
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Bulbs and Rhizomes'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Deciduous'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Forest floors and shaded stream banks
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Morning'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Fairly Hardy'
+  - src: pza
+    basis: mapped
+    quote: It will withstand light frost but not prolonged exposure to freezing temperatures.
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: Size Up to 25cm
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ledebouria petiolata is a robust bulbous plant that reaches heights of 100–350 mm and spreads
+      rapidly, with clumps reaching ± 300 mm in diameter.
+  height_max:
+  - *id004
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Ledebouria petiolata is a robust bulbous plant that reaches heights of 100–350 mm and spreads
+      rapidly, with clumps reaching ± 300 mm in diameter.
+  spread_max:
+  - *id006
+  shape:
+  - src: pza
+    basis: derived
+    quote: Ledebouria petiolata is a robust bulbous plant that reaches heights of 100–350 mm and spreads
+      rapidly, with clumps reaching ± 300 mm in diameter.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: pza
+    basis: stated
+    quote: Horticulturally it does well as a container plant, ground cover, filler, and in shady rock
+      gardens.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Green shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Not much is known about Ledebouria petiolata pollinators, however it is known to be visited
+      by generalist pollinators such as honey bees.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/349/Plant/Ledebouria-petiolata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Mpumalanga'

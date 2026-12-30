@@ -61,9 +61,9 @@ evidence:
     basis: stated
     quote: Hypoxis hemerocallidea
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hypoxidaceae'
+    quote: Family HYPOXIDACEAE
   common_en:
   - &id001
     src: pza

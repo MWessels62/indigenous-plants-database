@@ -1,0 +1,204 @@
+id: P0457
+botanical_name: Miscanthus capensis
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/679/Plant/Miscanthus-capensis
+- https://redlist.sanbi.org/species.php?species=1149-10
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Northern Cape, North West, Western Cape
+  (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “Miscanthus capensisis a very hardy, evergreen, clump-forming, large grass that has
+  beauti…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Miscanthus capensis
+  synonyms: Miscanthus ecklonii
+  family: Poaceae
+  common_en: Daba Grass
+  common_af: Ruigtegras
+  common_other: Unknown
+  plant_type: Grass
+  leaf_habit: Evergreen
+  provinces: North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen, Feature, Container, Rockery, Pond edge
+  flower_colour: Unknown
+  flowering_months: Feb, Mar, Apr
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Miscanthus capensis
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Miscanthus ecklonii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Daba Grass; Ruigtegras'
+  common_af:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Grasses'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Northern Cape, North West,
+      Western Cape'
+  biomes:
+  - src: rh
+    basis: derived
+    quote: Along rivers and streams, Bushveld, Forest margins, Fynbos mountainsides, Grassland
+  - src: rh
+    basis: derived
+    quote: Along rivers and streams, Bushveld, Forest margins, Fynbos mountainsides, Grassland
+  - src: rh
+    basis: derived
+    quote: Along rivers and streams, Bushveld, Forest margins, Fynbos mountainsides, Grassland
+  - src: rh
+    basis: derived
+    quote: Along rivers and streams, Bushveld, Forest margins, Fynbos mountainsides, Grassland
+  highveld_native:
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Shade - Light'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Sandy Soil'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: Flowering stem up to 2m'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Miscanthus capensisis a very hardy, evergreen, clump-forming, large grass that has beautiful
+      autumn colours.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Fast Growing'
+  hedge:
+  - &id004
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id005
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  hedge_type:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Rockeries and retaining walls'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Specimen'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Feb, Mar, Apr'
+  birds:
+  - src: rh
+    basis: stated
+    quote: Weavers choose this grass above other plants for nesting material.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/679/Plant/Miscanthus-capensis'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

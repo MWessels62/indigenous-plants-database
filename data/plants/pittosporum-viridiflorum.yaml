@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Pittosporum viridiflorum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Pittosporaceae'
+    quote: Family PITTOSPORACEAE
   common_en:
   - &id001
     src: pza

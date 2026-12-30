@@ -69,9 +69,9 @@ evidence:
     basis: stated
     quote: Eucomis zambesiaca
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
   common_en:
   - &id001
     src: pza

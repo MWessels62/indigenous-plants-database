@@ -1,0 +1,264 @@
+id: P0451
+botanical_name: Maytenus undata
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/698/Plant/Maytenus-undata
+- https://pza.sanbi.org/maytenus-undata
+- https://redlist.sanbi.org/species.php?species=1878-23
+- https://treesa.org/maytenus-undata/
+notes:
+- 'Provinces: Red List used; also listed by other sources: Western Cape (RH).'
+- Biomes derived from habitat wording.
+- 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
+  read as Medium (RH does not define its scale).'
+- 'Water needs derived: “Ideal for wildlife-friendly and water-wise gardens and a good informal hedge
+  or screening…”.'
+- 'Height: sources differ (RH 1.0–6.0 m; PZA 2.0–10.0 m); widest range used.'
+- 'Shape derived: “A multi-stemmed shrub 2–3 m tall or single-stemmed, well-branched tree, 6–10 m tall,
+  ever…”.'
+- Red List assessment date 2008/01/15.
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Maytenus undata
+  synonyms: ''
+  family: Celastraceae
+  common_en: koko tree
+  common_af: kokoboom
+  common_other: idohame (Zulu); inqayi-elibomvu (Zulu); igqwabali (Zulu); ikhukhuze (Zulu); mokokono (Northern
+    Sotho); morokgwa (Northern Sotho); Tshinembane (Venda); umkokane (Xhosa); umnqayimpofu (Xhosa); umgora
+    (Xhosa); inqayi-elibomvu (Xhosa)
+  plant_type: Tree, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Medium
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: White, Cream, Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit, Seed
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Maytenus undata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CELASTRACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: koko tree (Eng.); kokoboom (Afr.); umkokane, umnqayimpofu, umgora, inqayi-elibomvu
+      (isiXhosa); idohame, inqayi-elibomvu, igqwabali, ikhukhuze (is…'
+  - &id002
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Koko Tree; Kokoboom; Idohame; Umkokane; Tshinembane'
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Tree - Large'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Often in rocky terrain, in bushveld, forest, forest margin, ravine forest, open woodland, coastal
+      bush and karoo, from the coast to 1 500 m, in the Eastern Cap…
+  - src: pza
+    basis: derived
+    quote: Often in rocky terrain, in bushveld, forest, forest margin, ravine forest, open woodland, coastal
+      bush and karoo, from the coast to 1 500 m, in the Eastern Cap…
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Drought Hardy'
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Ideal for wildlife-friendly and water-wise gardens and a good informal hedge or screening plant.
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id004
+    src: rh
+    basis: stated
+    quote: 'Size: 1 to 6m'
+  - &id005
+    src: pza
+    basis: stated
+    quote: A multi-stemmed shrub 2–3 m tall or single-stemmed, well-branched tree, 6–10 m tall, evergreen,
+      with a rounded crown.
+  height_max:
+  - *id004
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: A multi-stemmed shrub 2–3 m tall or single-stemmed, well-branched tree, 6–10 m tall, evergreen,
+      with a rounded crown.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Slow growing, drought tolerant, a good garden subject.
+  hedge:
+  - &id006
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id007
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id008
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id009
+    src: pza
+    basis: stated
+    quote: Ideal for wildlife-friendly and water-wise gardens and a good informal hedge or screening plant.
+  hedge_type:
+  - *id006
+  - *id007
+  - *id008
+  - *id009
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: White - Cream'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Butterfly Host'
+  butterfly_species:
+  - *id010
+  birds:
+  - src: pza
+    basis: stated
+    quote: A bushy shrub or small tree with a rounded crown, glossy leaves, unarmed branches, sweet-smelling
+      flowers in summer and yellow to reddish-brown fruits that att…
+  - src: pza
+    basis: stated
+    quote: Seeds are eaten by birds, which are attracted by the fleshy aril and disperse the seeds in
+      their droppings.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This spineless and variable unarmed evergreen shrub or Tree becomes finely fissured and may
+      reach 12m high.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/698/Plant/Maytenus-undata'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

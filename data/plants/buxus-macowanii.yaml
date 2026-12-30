@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Buxus macowanii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Buxaceae'
+    quote: Family BUXACEAE
   common_en:
   - &id001
     src: pza

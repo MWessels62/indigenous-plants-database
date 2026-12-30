@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Gardenia thunbergia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rubiaceae'
+    quote: Family RUBIACEAE
   common_en:
   - &id001
     src: pza

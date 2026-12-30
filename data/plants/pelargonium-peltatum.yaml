@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Pelargonium peltatum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Geraniaceae'
+    quote: Family GERANIACEAE
   common_en:
   - &id001
     src: pza

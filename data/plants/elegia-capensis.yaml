@@ -64,9 +64,9 @@ evidence:
     basis: stated
     quote: Elegia capensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Restionaceae'
+    quote: Family RESTIONACEAE
   common_en:
   - &id001
     src: pza

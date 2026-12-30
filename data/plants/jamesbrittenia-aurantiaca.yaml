@@ -1,0 +1,190 @@
+id: P0419
+botanical_name: Jamesbrittenia aurantiaca
+confidence: Medium
+last_updated: '2026-12-30'
+source_urls:
+- https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1364/Plant/Jamesbritteania-aurantiaca
+- https://redlist.sanbi.org/species.php?species=1074-14
+notes:
+- 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
+- 'Shape derived: “Jamesbritteania aurantiaca is a hardy, fast-growing, bushy, evergreen perennial shrublet
+  …”.'
+- 'Maintenance derived: “Its drought-tolerant nature makes it a great choice for water-wise gardens and
+  low-mainte…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Jamesbrittenia aurantiaca
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: Cape Saffron
+  common_af: Saffraanbossie; Geelblommetjie
+  common_other: phiri-ea-hlaha-e-nyenyane (Sotho)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Low
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery, Pond edge
+  flower_colour: Orange, Red, Brown
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Specialist
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Jamesbrittenia aurantiaca
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SCROPHULARIACEAE
+  common_en:
+  - &id001
+    src: rh
+    basis: stated
+    quote: 'Common Names block: Cape Saffron; Saffraanbossie, Geelblommetjie; phiri-ea-hlaha-e-nyenyane'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: rh
+    basis: mapped
+    quote: 'Plant Type: Shrub - Small'
+  leaf_habit:
+  - src: rh
+    basis: mapped
+    quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern
+      Cape, North West'
+  highveld_native:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  sun:
+  - src: rh
+    basis: mapped
+    quote: 'Position: Semi-shade'
+  - src: rh
+    basis: mapped
+    quote: 'Position: Sun - Full'
+  frost:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Frost: Frost Hardy'
+  drought:
+  - src: rh
+    basis: mapped
+    quote: 'Hardiness - Drought: Needs Watering'
+  water:
+  - src: rh
+    basis: derived
+    quote: 'Hardiness - Drought: Needs Watering'
+  soil:
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Loamy - Compost rich Soil'
+  - src: rh
+    basis: mapped
+    quote: 'Soil: Well-drained'
+  height_min:
+  - &id003
+    src: rh
+    basis: stated
+    quote: 'Size: 20 to 30 cm'
+  height_max:
+  - *id003
+  shape:
+  - src: rh
+    basis: derived
+    quote: Jamesbritteania aurantiaca is a hardy, fast-growing, bushy, evergreen perennial shrublet that
+      adds a vibrant burst of colour to any garden.
+  growth_rate:
+  - src: rh
+    basis: mapped
+    quote: 'Growth Rate: Moderate'
+  garden_uses:
+  - src: rh
+    basis: mapped
+    quote: 'Garden Uses: Container Plant'
+  - src: rh
+    basis: mapped
+    quote: 'Garden type: Wetland and Marsh Gardens'
+  - src: rh
+    basis: stated
+    quote: Ideal for use as a groundcover, in rockeries, as edging, or cascading over retaining walls.
+  - src: rh
+    basis: stated
+    quote: Ideal for use as a groundcover, in rockeries, as edging, or cascading over retaining walls.
+  flower_colour:
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Brown shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Orange shades'
+  - src: rh
+    basis: mapped
+    quote: 'Flower colour: Red shades'
+  flowering_months:
+  - src: rh
+    basis: stated
+    quote: 'Flowering calendar: Jan, Feb, Mar, Oct, Nov, Dec'
+  pollinators:
+  - src: rh
+    basis: stated
+    quote: This versatile plant is highly attractive to pollinators, such as bees and butterflies, and
+      plays a role in supporting garden biodiversity.
+  maintenance:
+  - src: rh
+    basis: derived
+    quote: Its drought-tolerant nature makes it a great choice for water-wise gardens and low-maintenance
+      landscapes.
+  nursery:
+  - src: rh
+    basis: stated
+    quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1364/Plant/Jamesbritteania-aurantiaca'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern
+      Cape, North West'

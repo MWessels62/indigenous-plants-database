@@ -71,9 +71,9 @@ evidence:
     basis: stated
     quote: Ficus sur
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Moraceae'
+    quote: Family MORACEAE
   common_en:
   - &id001
     src: pza

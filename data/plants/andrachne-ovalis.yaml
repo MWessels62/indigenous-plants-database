@@ -1,7 +1,7 @@
 id: P0261
 botanical_name: Andrachne ovalis
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-30'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/509/Plant/Andrachne-ovalis
 - https://redlist.sanbi.org/species.php?species=577-1
@@ -17,7 +17,7 @@ derived_fields:
 values:
   botanical_name: Andrachne ovalis
   synonyms: ''
-  family: Euphorbiaceae
+  family: Phyllanthaceae
   common_en: False Lightening Bush
   common_af: Valsbliksembos
   common_other: umbheza (Zulu); umgqata (Xhosa)
@@ -60,9 +60,9 @@ evidence:
     basis: stated
     quote: Andrachne ovalis
   family:
-  - src: rh
+  - src: redlist
     basis: stated
-    quote: Family EUPHORBIACEAE
+    quote: Family PHYLLANTHACEAE
   common_en:
   - &id001
     src: rh

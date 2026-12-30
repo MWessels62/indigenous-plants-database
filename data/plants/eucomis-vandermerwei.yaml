@@ -60,9 +60,9 @@ evidence:
     basis: stated
     quote: Eucomis vandermerwei
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
   common_en:
   - src: pza
     basis: stated

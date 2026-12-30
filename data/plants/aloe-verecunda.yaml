@@ -61,9 +61,9 @@ evidence:
     basis: stated
     quote: Aloe verecunda
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza

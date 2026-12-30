@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Grewia flava
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Malvaceae'
+    quote: Family MALVACEAE
   common_en:
   - &id001
     src: pza

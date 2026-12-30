@@ -79,9 +79,9 @@ evidence:
     basis: stated
     quote: Maytenus heterophylla
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Celastraceae'
+    quote: Family CELASTRACEAE
   common_en:
   - &id001
     src: pza

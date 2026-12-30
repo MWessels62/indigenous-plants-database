@@ -64,9 +64,9 @@ evidence:
     basis: stated
     quote: Gunnera perpensa
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Gunneraceae'
+    quote: Family GUNNERACEAE
   common_en:
   - &id001
     src: pza

@@ -78,9 +78,9 @@ evidence:
     basis: stated
     quote: Nuxia floribunda
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Stilbaceae'
+    quote: Family STILBACEAE
   common_en:
   - &id001
     src: pza

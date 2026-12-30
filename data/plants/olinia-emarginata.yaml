@@ -62,9 +62,9 @@ evidence:
     basis: stated
     quote: Olinia emarginata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Oliniaceae'
+    quote: Family OLINIACEAE
   common_en:
   - &id001
     src: pza

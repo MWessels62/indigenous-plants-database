@@ -79,9 +79,9 @@ evidence:
     basis: stated
     quote: Euphorbia clavarioides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Euphorbiaceae'
+    quote: Family EUPHORBIACEAE
   common_en:
   - &id001
     src: pza

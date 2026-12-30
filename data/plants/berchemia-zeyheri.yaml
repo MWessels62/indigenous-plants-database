@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Berchemia zeyheri
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rhamnaceae'
+    quote: Family RHAMNACEAE
   common_en:
   - &id001
     src: pza

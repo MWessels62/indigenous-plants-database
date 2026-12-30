@@ -75,9 +75,9 @@ evidence:
     basis: stated
     quote: Combretum krausii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Combretaceae'
+    quote: Family COMBRETACEAE
   common_en:
   - &id001
     src: pza

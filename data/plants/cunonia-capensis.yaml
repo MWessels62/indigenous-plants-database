@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Cunonia capensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Cunoniaceae'
+    quote: Family CUNONIACEAE
   common_en:
   - &id001
     src: pza

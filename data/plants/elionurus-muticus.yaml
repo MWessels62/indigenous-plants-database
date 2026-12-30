@@ -66,9 +66,9 @@ evidence:
     basis: stated
     quote: Elionurus muticus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Poaceae'
+    quote: Family POACEAE
   common_en:
   - &id001
     src: pza
