@@ -1,7 +1,6 @@
 # Batch 22: corrections made after reading each value against its source.
 drop_notes:
-- Flowering months derived
-- Shape derived
+- Biomes partly derived
 height_max:
   value: 0.2
   src: pza
