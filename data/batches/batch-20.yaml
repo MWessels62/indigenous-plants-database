@@ -1,0 +1,73 @@
+# Batch 20. DRAFT for the owner to approve. Nothing has been fetched and nothing is in the Sheet.
+# Chosen because a web search (2026-12-31) showed a PlantZAfrica page for the plant.
+# Native status, names and all values are checked at fetch time (S08, W23). Names may still
+# change to the Red List's accepted name.
+# pza_page: the name PlantZAfrica files the plant under, where it differs.
+batch: batch-20
+species:
+  # Trees and shrubs
+  - {name: Ancylobotrys capensis, synonyms: [], redlist: null}
+  - {name: Vitex rehmannii, synonyms: [], redlist: null}
+  - {name: Parinari capensis, synonyms: [], redlist: null, pza_page: Parinari capensis subsp. capensis, subspecies_pages: true}
+  - {name: Solanum giganteum, synonyms: [], redlist: null}
+  - {name: Searsia lucida, synonyms: [], redlist: null}
+  - {name: Searsia pondoensis, synonyms: [], redlist: null}
+  - {name: Greyia flanaganii, synonyms: [], redlist: null}
+  - {name: Anisodontea scabrosa, synonyms: [], redlist: null}
+  - {name: Eriocephalus racemosus, synonyms: [], redlist: null}
+  - {name: Melolobium candicans, synonyms: [], redlist: null}
+  - {name: Pentzia incana, synonyms: [], redlist: null}
+  - {name: Euryops chrysanthemoides, synonyms: [], redlist: null}
+  - {name: Euryops annae, synonyms: [], redlist: null}
+  - {name: Osteospermum scariosum, synonyms: [], redlist: null}
+  # Bulbs
+  - {name: Crinum paludosum, synonyms: [], redlist: null}
+  - {name: Empodium elongatum, synonyms: [], redlist: null}
+  - {name: Ledebouria inquinata, synonyms: [], redlist: null}
+  - {name: Nerine gracilis, synonyms: [], redlist: null}
+  - {name: Eucomis humilis, synonyms: [], redlist: null}
+  - {name: Eucomis montana, synonyms: [], redlist: null}
+  - {name: Merwilla dracomontana, synonyms: [Scilla dracomontana], redlist: null}
+  - {name: Ornithogalum princeps, synonyms: [Galtonia princeps], redlist: null}
+  - {name: Tulbaghia coddii, synonyms: [], redlist: null}
+  - {name: Kniphofia coddiana, synonyms: [], redlist: null}
+  # Perennials and veld flowers
+  - {name: Trifolium africanum, synonyms: [], redlist: null}
+  - {name: Argyrolobium robustum, synonyms: [], redlist: null}
+  - {name: Callilepis leptophylla, synonyms: [], redlist: null}
+  - {name: Justicia campylostemon, synonyms: [], redlist: null}
+  - {name: Crabbea angustifolia, synonyms: [], redlist: null}
+  - {name: Ruellia patula, synonyms: [], redlist: null}
+  - {name: Raphionacme hirsuta, synonyms: [], redlist: null}
+  - {name: Pachycarpus campanulatus, synonyms: [], redlist: null}
+  - {name: Pachycarpus concolor, synonyms: [], redlist: null, pza_page: Pachycarpus concolor subsp. concolor, subspecies_pages: true}
+  - {name: Xysmalobium involucratum, synonyms: [], redlist: null}
+  - {name: Triumfetta annua, synonyms: [], redlist: null}
+  - {name: Ursinia nana, synonyms: [], redlist: null}
+  - {name: Trichodesma angustifolium, synonyms: [], redlist: null}
+  - {name: Jamesbrittenia breviflora, synonyms: [], redlist: null}
+  - {name: Jamesbrittenia tysonii, synonyms: [], redlist: null}
+  - {name: Diascia vigilis, synonyms: [], redlist: null}
+  - {name: Zaluzianskya microsiphon, synonyms: [], redlist: null}
+  - {name: Gerbera aurantiaca, synonyms: [], redlist: null}
+  - {name: Helichrysum pedunculatum, synonyms: [], redlist: null}
+  - {name: Syncolostemon teucriifolius, synonyms: [], redlist: null}
+  - {name: Syncolostemon rotundifolius, synonyms: [], redlist: null}
+  - {name: Stachys tubulosa, synonyms: [], redlist: null}
+  # Climbers
+  - {name: Kedrostis hirtella, synonyms: [], redlist: null}
+  # Water and damp-soil plants
+  - {name: Bolboschoenus maritimus, synonyms: [], redlist: null}
+  - {name: Xyris capensis, synonyms: [], redlist: null}
+  - {name: Nymphoides thunbergiana, synonyms: [], redlist: null}
+  - {name: Osmunda regalis, synonyms: [], redlist: null}
+  # Succulents
+  - {name: Frithia humilis, synonyms: [], redlist: null}
+  - {name: Delosperma nubigenum, synonyms: [], redlist: null}
+  - {name: Aloe spicata, synonyms: [], redlist: null}
+  - {name: Gonialoe variegata, synonyms: [Aloe variegata], redlist: null}
+  - {name: Kalanchoe longiflora, synonyms: [], redlist: null}
+  - {name: Euphorbia sekukuniensis, synonyms: [], redlist: null}
+  - {name: Kleinia venteri, synonyms: [], redlist: null}
+  - {name: Adromischus fallax, synonyms: [], redlist: null}
+  - {name: Crassula exilis, synonyms: [], redlist: null}
