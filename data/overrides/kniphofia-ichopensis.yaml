@@ -1,0 +1,18 @@
+# Batch 22: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: grass-like plant that grows about 1 m high
+frost:
+  value: Moderate
+  src: pza
+  quote: are known to withstand frost and freezing temperatures
+  note: 'Frost: PZA says this of many Kniphofia species, not of this one by name, and warns that constant cold and wet kills them; Moderate is entered.'
+water:
+  value: Medium
+  src: pza
+  quote: water generously in spring and summer
+soil:
+  value: Well-drained, Sandy, Loamy, Wet / marshy
+  src: pza
+  quote: Grow the plants in well-drained soil

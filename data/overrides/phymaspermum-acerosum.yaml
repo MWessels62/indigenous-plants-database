@@ -1,0 +1,25 @@
+# Batch 22: corrections made after reading each value against its source.
+height_min:
+  value: 1.5
+  src: pza
+  quote: reaching a height and width of 1.5-2 m
+height_max:
+  value: 2.0
+  src: pza
+  quote: reaching a height and width of 1.5-2 m
+spread_min:
+  value: 1.5
+  src: pza
+  quote: reaching a height and width of 1.5-2 m
+spread_max:
+  value: 2.0
+  src: pza
+  quote: reaching a height and width of 1.5-2 m
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: where the soil is well-drained and well composted
+maintenance:
+  value: Medium
+  src: pza
+  quote: prune the bush back to promote bushy growth

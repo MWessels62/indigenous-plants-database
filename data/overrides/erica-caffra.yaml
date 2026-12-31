@@ -1,0 +1,21 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- 'Height: sources differ'
+height_min:
+  value: Unknown
+  src: pza
+  quote: an upright bush or a small tree up to 4.5 m high
+height_max:
+  value: 4.5
+  src: pza
+  quote: an upright bush or a small tree up to 4.5 m high
+water:
+  value: High
+  src: pza
+  quote: It grows in acidic, damp or even wet soils which are not stagnant.
+soil:
+  value: Sandy, Loamy, Moist, Wet / marshy
+  src: pza
+  quote: It grows in acidic, damp or even wet soils which are not stagnant.
+notes:
+- 'Growing (PZA): it needs acidic soil that is about half humus and must not dry out.'

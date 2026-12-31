@@ -1,0 +1,39 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_min:
+  value: 1.5
+  src: pza
+  quote: up to 18 m on forest margins, and in the open it is wider-spreading
+height_max:
+  value: 18.0
+  src: pza
+  quote: up to 18 m on forest margins, and in the open it is wider-spreading
+  note: 'Height: 18 m in forest; often a shrub of about 1.5 m in dry bushveld (PZA).'
+leaf_habit:
+  value: Semi-deciduous
+  src: pza
+  quote: trees may be evergreen or deciduous
+shape:
+  value: Spreading
+  src: pza
+  quote: in the open it is wider-spreading, sometimes drooping
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Flowers appear irregularly from late winter to autumn.
+flowering_count:
+  value: 10
+  src: pza
+  quote: Flowers appear irregularly from late winter to autumn.
+butterfly_species:
+  value: At least 14 species (not named)
+  src: pza
+  quote: At least 14 species of butterfly use Trema orientalis as a larval food plant.
+invasive_roots:
+  value: Unknown
+  src: pza
+  quote: Roots that are damaged mechanically often send up adventitious shoots
+  note: 'Roots: PZA says damaged roots send up suckers, but gives nothing on damage to walls or paving.'
+notes:
+- 'Cold (PZA): “not as tough and cold-hardy as Celtis africana (white stinkwood)” and better suited to warmer, wetter areas; its frost tolerance is not stated, so give it a sheltered spot.'

@@ -1,0 +1,168 @@
+id: P1091
+botanical_name: Haworthiopsis scabra
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/haworthiopsis-scabra-var-starkiana
+- https://redlist.sanbi.org/species.php?species=15464-30
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, Western Cape (Gauteng not included); PlantZAfrica zones: Zone 3,
+  Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Birds ''Insects'' derived: “The ascending to spreading inflorescence carries flowers with a white corolla,
+  that attra…”.'
+- Red List assessment date 2014/03/26.
+- PlantZAfrica’s page is for var. starkiana (Schoemanspoort haworthiopsis); the values here come from
+  it.
+- 'Cold (PZA): its wild habitat is frost-free; frost tolerance is not stated, so grow it in a pot under
+  cover in winter.'
+- 'Size (PZA): the flower stalk reaches about 0.37 m; the rosette height is not given.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Haworthiopsis scabra
+  synonyms: Haworthia scabra
+  family: Asphodelaceae
+  common_en: Schoemanspoort haworthiopsis
+  common_af: Schoemanspoort dwergaalwyntjie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Fynbos, Succulent Karoo, Albany Thicket
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: 0.5
+  shape: Clumping
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White
+  flowering_months: Mar, Apr
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Haworthiopsis scabra
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Haworthia scabra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Schoemanspoort haworthiopsis (Eng.), Schoemanspoort dwergaalwyntjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Succulent Karoo'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Grow them in a sandy, slightly acidic soil medium
+  spread_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Plants rosulate, prolific from base, forming rounded clusters up to 500 mm in diameter and
+      consisting of up to 10 heads.
+  - &id004
+    src: pza
+    basis: stated
+    quote: Rosettes up to 150 mm in diameter.
+  spread_max:
+  - *id003
+  - *id004
+  shape:
+  - src: pza
+    basis: stated
+    quote: forming rounded clusters up to 500 mm in diameter
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The plants are slow growing and a liquid organic fertiliser can be added which will benefit
+      its performance.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Best grown in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is mainly in early autumn (March to April).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The ascending to spreading inflorescence carries flowers with a white corolla, that attract
+      a flying insect, resulting in cross pollination.
+  birds:
+  - src: pza
+    basis: derived
+    quote: The ascending to spreading inflorescence carries flowers with a white corolla, that attract
+      a flying insect, resulting in cross pollination.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

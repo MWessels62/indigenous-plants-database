@@ -1,0 +1,33 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: spiny monkey orange; green monkey orange
+  src: pza
+  quote: spiny monkey orange/green monkey orange
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: It should be planted in full sun, but can tolerate some shade.
+flowering_months:
+  value: Jan, Feb, Sep, Oct, Nov, Dec
+  src: pza
+  quote: (Sep-Feb/Spring - summer)
+flowering_count:
+  value: 6
+  src: pza
+  quote: (Sep-Feb/Spring - summer)
+water:
+  value: Medium
+  src: pza
+  quote: Requires a moderate amount of water
+growth_rate:
+  value: Fast
+  src: pza
+  quote: It grows relatively fast from seed
+soil:
+  value: Well-drained, Sandy, Rocky
+  src: pza
+  quote: This tree prefers sandy soils and can also grow in rocky areas.
+notes:
+- 'Strong warning (PZA): the fruit pulp is eaten, but the seeds “must be avoided” as they are poisonous, and the bark and unripe fruit are believed to hold strychnine.'

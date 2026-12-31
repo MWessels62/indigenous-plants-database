@@ -1,0 +1,176 @@
+id: P1085
+botanical_name: Gymnosporia senegalensis
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/gymnosporia-senegalensis
+- https://redlist.sanbi.org/species.php?species=1883-22
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2005/10/08.
+derived_fields:
+- biomes
+- flowering_months
+- water
+values:
+  botanical_name: Gymnosporia senegalensis
+  synonyms: ''
+  family: Celastraceae
+  common_en: red spikethorn; confetti spikethorn
+  common_af: bloupendoring; rooipendoring
+  common_other: ubuhlangwe (Zulu); isihlangu (Zulu); isihlangwane (Zulu); sephatho (Northern Sotho); mophatho
+    (Northern Sotho); sihlangu lesimhlophe (Siswati); xihlangwa (Tsonga)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream
+  flowering_months: Jun, Jul, Aug, Sep, Oct
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Foxy charaxes (Charaxes jasius saturnus); Charaxes castor flavifascianthus; Charaxes
+    cithaeron cithaeron; Hypolycaena philippus philippus
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gymnosporia senegalensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CELASTRACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red spikethorn, confetti spikethorn (Eng.); bloupendoring, rooipendoring (Afr.);
+      sephatho, mophatho (Sepedi); sihlangu lesimhlophe (siSwati); ubu…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Gymnosporia senegalensis is widespread, occurring mostly in bushveld, along rivers and dry
+      riverbeds, also in grassland, coastal and dune bush.
+  - src: pza
+    basis: derived
+    quote: Gymnosporia senegalensis is widespread, occurring mostly in bushveld, along rivers and dry
+      riverbeds, also in grassland, coastal and dune bush.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: much-branched shrub about 4 m tall, or small tree, up to 15 m high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: much-branched shrub about 4 m tall, or small tree, up to 15 m high
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: in winter and spring (June to October)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: The red spikethorn is a larval food plant for the butterflies Charaxes jasius saturnus , C.
+      castor flavifascianthus , C. cithaeron cithaeron and Hypolycaena philippus philippus .
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: Charaxes jasius saturnus , C. castor flavifascianthus , C. cithaeron cithaeron and Hypolycaena
+      philippus philippus
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds eat the fruits.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The branches are often wine-red, with slender spines up to 70 mm long.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Gymnosporia senegalensis is a moderate grower
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: in winter and spring (June to October)
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

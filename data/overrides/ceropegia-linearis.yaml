@@ -1,0 +1,24 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Biomes derived
+frost:
+  value: Tender
+  src: pza
+  quote: is evergreen, but tender to frost
+height_max:
+  value: 3.0
+  src: pza
+  quote: thin, pinkish stems 0.25–1.0(–3) m long
+  note: 'Height is the length of the trailing stems: usually 0.25–1 m, rarely 3 m (PZA).'
+biomes:
+  value: Forest
+  src: pza
+  quote: within indigenous forests
+water:
+  value: Medium
+  src: pza
+  quote: grow well in half shade with average water
+notes:
+- PlantZAfrica’s page is for subsp. woodii (string of hearts), the form sold as a houseplant; the values here come from it.
+- 'Flowering: sporadically at any time in cultivation (PZA).'
+- 'Winter (PZA): grow it in a pot and “bring indoors before the first frost”.'

@@ -1,0 +1,18 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+thorns:
+  value: Unknown
+  src: pza
+  quote: the prickly issue of polyphyly
+flowering_months:
+  value: Nov, Dec
+  src: pza
+  quote: mainly in November and December
+flowering_count:
+  value: 2
+  src: pza
+  quote: mainly in November and December
+notes:
+- 'Size (PZA): the flower stalk reaches about 0.4 m; the rosette height is not given.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'

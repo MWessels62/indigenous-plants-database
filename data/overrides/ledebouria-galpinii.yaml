@@ -1,0 +1,42 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Shape derived
+- Water needs derived
+common_en:
+  value: Kaapsche-Hoop African hyacinth
+  src: pza
+  quote: Kaapsche-Hoop African hyacinth
+flowering_months:
+  value: Oct, Nov
+  src: pza
+  quote: (October to November)
+flowering_count:
+  value: 2
+  src: pza
+  quote: (October to November)
+shape:
+  value: Clumping
+  src: pza
+  quote: bulbous plant, forming small clusters
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: in full sun or well-lit dappled shade, in a cool climate
+water:
+  value: Medium
+  src: pza
+  quote: Watering should be generous in the summer growing period
+frost:
+  value: Moderate
+  src: pza
+  quote: can withstand very cold temperatures in winter
+  note: 'Frost: derived; PZA says it withstands very cold winters while dormant in almost completely dry soil.'
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: The genus is also reported as being poisonous
+  note: 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'
+notes:
+- 'Growing (PZA): best in containers in a cool spot, kept completely dry in winter.'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

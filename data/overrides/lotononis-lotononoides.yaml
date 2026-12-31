@@ -1,0 +1,13 @@
+# Batch 22: corrections made after reading each value against its source.
+flowering_months:
+  value: Jan, Feb, Mar, Apr, Dec
+  src: pza
+  quote: from December to April
+flowering_count:
+  value: 5
+  src: pza
+  quote: from December to April
+frost:
+  value: Moderate
+  src: pza
+  quote: can take a little bit of frost

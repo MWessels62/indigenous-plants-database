@@ -1,0 +1,13 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Toxicity mentioned
+height_max:
+  value: 2.0
+  src: pza
+  quote: protruding stems that may reach up to 2 m
+pet_toxicity:
+  value: Unknown
+  src: pza
+  quote: there is no real proof of this
+notes:
+- 'Poisoning (PZA): some authorities call it poisonous “but there is no real proof of this”; an overdose of the root might be toxic. Pet toxicity stays Unknown.'

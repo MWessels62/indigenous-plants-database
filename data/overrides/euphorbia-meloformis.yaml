@@ -1,0 +1,34 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_max:
+  value: 0.1
+  src: pza
+  quote: rarely grows taller than 100 mm
+leaf_habit:
+  value: Unknown
+  src: pza
+  quote: Its tiny, linear leaves are rudimentary, deciduous
+thorns:
+  value: N
+  src: pza
+  quote: is a small, spineless succulent species
+flowering_months:
+  value: Jan, Feb, Mar, Nov, Dec
+  src: pza
+  quote: From early summer to autumn (November to March)
+flowering_count:
+  value: 5
+  src: pza
+  quote: From early summer to autumn (November to March)
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: grow best in well-drained, loamy soil
+garden_uses:
+  value: Rockery, Container
+  src: pza
+  quote: particularly in rock gardens
+notes:
+- 'Safety (PZA): the milky latex is toxic and can severely irritate skin and eyes; wear gloves.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'

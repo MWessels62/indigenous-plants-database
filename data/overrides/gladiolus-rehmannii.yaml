@@ -1,0 +1,21 @@
+# Batch 22: corrections made after reading each value against its source.
+flowering_months:
+  value: Jan, Feb, Mar
+  src: pza
+  quote: Flowering time is mid-January to March.
+flowering_count:
+  value: 3
+  src: pza
+  quote: Flowering time is mid-January to March.
+water:
+  value: Medium
+  src: pza
+  quote: give plenty of water all through the growing season
+soil:
+  value: Sandy, Loamy, Rocky
+  src: pza
+  quote: Plants grow in sandy soils, often in rocky ground
+garden_uses:
+  value: Unknown
+  src: pza
+  quote: Corms are best planted in open ground, rather than pots

@@ -1,0 +1,169 @@
+id: P1080
+botanical_name: Euphorbia obesa
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/euphorbia-obesa
+- https://redlist.sanbi.org/species.php?species=574-4025
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Younger plants have a rounded sea urchin-like shape.”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “The toxic principles
+  in the latex of euphorbias are diterpenoid esters that cause increased salivation, vomiting, and rarely
+  diarrhoea”.'
+- Red List assessment date 2022/05/13.
+- 'Frost: PZA says it can grow outdoors where frost is not too severe.'
+- 'Legal (PZA): protected by national and international (CITES) legislation; buy only from a seller registered
+  with Nature Conservation, and keep the invoice.'
+- 'Safety (PZA): the milky latex is poisonous and irritates cut skin and eyes; wear gloves.'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'
+derived_fields:
+- flowering_months
+- pet_toxicity
+- shape
+- water
+values:
+  botanical_name: Euphorbia obesa
+  synonyms: ''
+  family: Euphorbiaceae
+  common_en: sea urchin; baseball
+  common_af: vetmensie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: 0.09
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Mildly toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euphorbia obesa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family EUPHORBIACEAE
+  common_af:
+  - src: pza
+    basis: stated
+    quote: Sea Urchin, Baseball, Vetmensie
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: stated
+    quote: It can tolerate moderate shade
+  frost:
+  - src: pza
+    basis: stated
+    quote: where frost is not too severe
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: gravel-rich, well drained potting soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Euphorbia obesa can grow to 20 cm in height with a diameter of 9 cm.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Younger plants have a rounded sea urchin-like shape.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is a slow growing long lived plant and once established, it will be content in its position
+      and with its soil for years.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Euphorbia obesa is best grown as a pot plant in a sunny position such as a window sill or stoep
+      (verandah) but can also be grown out of doors in the Karoo and …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: the cyathia appear in summer
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: The toxic principles in the latex of euphorbias are diterpenoid esters that cause increased
+      salivation, vomiting, and rarely diarrhoea
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Sea Urchin, Baseball, Vetmensie
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: with a diameter of 9 cm
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: the cyathia appear in summer
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

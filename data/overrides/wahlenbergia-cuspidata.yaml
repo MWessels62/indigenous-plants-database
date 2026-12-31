@@ -1,0 +1,9 @@
+# Batch 22: corrections made after reading each value against its source.
+common_other:
+  value: ''
+  src: pza
+  quote: None recorded
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: It grows well in full sun to partial shade

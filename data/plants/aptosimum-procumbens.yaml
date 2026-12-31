@@ -1,0 +1,154 @@
+id: P1060
+botanical_name: Aptosimum procumbens
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/aptosimum-procumbens
+- https://redlist.sanbi.org/species.php?species=1043-25
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “An ideal water-wise ground-cover plant for dry gardens, Aptosimum procumbens
+  is one of th…”.'
+- Red List assessment date 2005/06/30.
+- 'Flowering: mostly spring to summer (PZA).'
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Aptosimum procumbens
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: carpet flower; Karoo violet
+  common_af: kankerbos
+  common_other: Unknown
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: North West, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Mat-forming
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container
+  flower_colour: Purple, Blue
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aptosimum procumbens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SCROPHULARIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: carpet flower, Karoo violet (Eng.); kankerbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, North West, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: An ideal water-wise ground-cover plant for dry gardens, Aptosimum procumbens is one of the
+      treasures of the arid and semi-arid parts of South Africa.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  spread_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: These perennial plants form 'carpets' of up to 1 m in diameter.
+  spread_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: They can be used as pot subjects, in hanging baskets, in flower boxes and as ground covers.
+  - src: pza
+    basis: stated
+    quote: They can be used as pot subjects, in hanging baskets, in flower boxes and as ground covers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: can appear at any time of the year but mostly during spring to summer
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The trumpet-shaped flowers are clearly designed for insect pollination and the flower petals
+      acts as ideal landing pads.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: can appear at any time of the year but mostly during spring to summer
+  shape:
+  - src: pza
+    basis: stated
+    quote: form 'carpets' of up to 1 m in diameter
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

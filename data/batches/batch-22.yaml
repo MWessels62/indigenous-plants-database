@@ -33,7 +33,7 @@ species:
   - {name: Coleus venteri, synonyms: [Plectranthus venteri], redlist: null}  # zone 4
   - {name: Syncolostemon incanus, synonyms: [], redlist: null}
   - {name: Selago canescens, synonyms: [], redlist: null}  # zone 4
-  - {name: Erica caffra, synonyms: [], redlist: null}  # zone 4
+  - {name: Erica caffra, synonyms: [], redlist: null, subspecies_pages: true}  # zone 4
   - {name: Erica mammosa, synonyms: [], redlist: null}  # zone 4
   - {name: Indigofera nigromontana, synonyms: [], redlist: null}  # zone 4
   # Bulbs
@@ -43,7 +43,7 @@ species:
   - {name: Tritonia gladiolaris, synonyms: [], redlist: null}  # zone 4
   - {name: Moraea polystachya, synonyms: [], redlist: null}  # zone 4
   - {name: Ledebouria galpinii, synonyms: [], redlist: null}  # zone 4
-  - {name: Kniphofia ichopensis, synonyms: [], redlist: null}
+  - {name: Kniphofia ichopensis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Kniphofia drepanophylla, synonyms: [], redlist: null}
   - {name: Kniphofia acraea, synonyms: [], redlist: null}
   - {name: Cyrtanthus falcatus, synonyms: [], redlist: null}
@@ -61,7 +61,7 @@ species:
   - {name: Gomphocarpus cancellatus, synonyms: [], redlist: null}  # zone 4
   - {name: Aptosimum procumbens, synonyms: [], redlist: null}  # zone 4
   - {name: Gerbera galpinii, synonyms: [], redlist: null}  # zone 4
-  - {name: Vernonia galpinii, synonyms: [], redlist: null}  # zone 4
+  - {name: Pseudopegolettia tenella, synonyms: [Vernonia galpinii, Vernonia monocephala], redlist: null, pza_page: Vernonia galpinii}  # zone 4
   - {name: Wahlenbergia cuspidata, synonyms: [], redlist: null}  # zone 4
   - {name: Lobelia aquaemontis, synonyms: [], redlist: null}  # zone 4
   # Succulents

@@ -1,0 +1,158 @@
+id: P1097
+botanical_name: Ledebouria galpinii
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ledebouria-galpinii
+- https://redlist.sanbi.org/species.php?species=3800-27
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Maintenance derived: “Ledebouria galpinii is very easy to maintain in cultivation.”.'
+- Red List assessment date 2008/07/10.
+- 'Frost: derived; PZA says it withstands very cold winters while dormant in almost completely dry soil.'
+- 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'
+- 'Growing (PZA): best in containers in a cool spot, kept completely dry in winter.'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Ledebouria galpinii
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: Kaapsche-Hoop African hyacinth
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Mpumalanga
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Purple
+  flowering_months: Oct, Nov
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria galpinii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Solitary to gregarious , deciduous, bulbous plant, forming small clusters.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: Short, damp, montane mistbelt grassland on sandy, humus-rich black reef quartzite soil, 1700
+      m.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: stated
+    quote: in full sun or well-lit dappled shade, in a cool climate
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: Watering should be generous in the summer growing period
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  shape:
+  - src: pza
+    basis: stated
+    quote: bulbous plant, forming small clusters
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The species is best suited to containers in full sun or well-lit dappled shade, in a cool climate.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: (October to November)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Ledebouria galpinii is very easy to maintain in cultivation.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Kaapsche-Hoop African hyacinth
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: (October to November)
+  frost:
+  - src: pza
+    basis: stated
+    quote: can withstand very cold temperatures in winter
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: The genus is also reported as being poisonous
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,182 @@
+id: P1065
+botanical_name: Coleus venteri
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/coleus-venteri
+- https://redlist.sanbi.org/species.php?species=1671-107
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Limpopo (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone
+  5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “A relatively new species to horticulture, Coleus venteri is a unique, aromatic,
+  sun-lovin…”.'
+- 'Maintenance derived: “Plants can be pruned to shape after flowering, if required, however they retain
+  a good na…”.'
+- Red List assessment date 2018/09/20.
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Coleus venteri
+  synonyms: Plectranthus venteri
+  family: Lamiaceae
+  common_en: Sekukuni coleus
+  common_af: sekoekoeniesalie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Purple
+  flowering_months: Mar, Apr, May
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Coleus venteri
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Plectranthus venteri
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Sekukuni coleus (Eng.); sekoekoeniesalie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Sekhukhune Mountain Bushveld'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It tolerates mild frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: A relatively new species to horticulture, Coleus venteri is a unique, aromatic, sun-loving,
+      water-wise shrub that is fast growing once established and long liv…
+  soil:
+  - src: pza
+    basis: stated
+    quote: A growth media of well-drained sandy loam or compost rich soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Erect to decumbent, multistemmed, aromatic shrub, 0.3–0.6 m high and up to 1 m across.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Erect to decumbent, multistemmed, aromatic shrub, 0.3–0.6 m high and up to 1 m across.
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: stated
+    quote: Erect to decumbent, multistemmed, aromatic shrub
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: A relatively new species to horticulture, Coleus venteri is a unique, aromatic, sun-loving,
+      water-wise shrub that is fast growing once established and long liv…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Coleus venteri makes an attractive ornamental shrublet in bushveld gardens and rockeries or
+      container plantings.
+  - src: pza
+    basis: stated
+    quote: Coleus venteri makes an attractive ornamental shrublet in bushveld gardens and rockeries or
+      container plantings.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: A single, terminal raceme, 180–280 mm long, which rarely bears a pair of side branches at the
+      base of the inflorescence, displays deep mauve to violet flowers …
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Plants can be pruned to shape after flowering, if required, however they retain a good natural
+      habit.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

@@ -1,0 +1,173 @@
+id: P1094
+botanical_name: Kniphofia acraea
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/kniphofia-acraea
+- https://redlist.sanbi.org/species.php?species=2207-1
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 5 (not Zone 4,
+  Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Shape derived: “Kniphofia acraea is a geophyte with underground rhizomes, that grows up to 700 mm tall,
+  u…”.'
+- 'Birds ''Insects'' derived: “Scent of the flowers attracts certain insects such as bees and beetles.”.'
+- Red List assessment date 2016/11/10.
+- 'Conservation: Rare, so buy only nursery-raised plants.'
+derived_fields:
+- birds
+- flowering_months
+- shape
+values:
+  botanical_name: Kniphofia acraea
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: highlands poker
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Grassland, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.7
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: Cream, Yellow
+  flowering_months: Feb, Mar, Apr
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia acraea
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is a small species with linear, non-succulent, evergreen leaves, triangular in cross section,
+      with minutely toothed margins, that can grow up to 700 mm long…
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Karoo Escarpment Grassland, Amathole Montane Grassland, Southern Mistbelt
+      Forest'
+  - src: redlist
+    basis: stated
+    quote: It grows in small seepage areas among rocks in grassy montane fynbos.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The summers are hot with maximum average temperature of 31ºC and minimum of 14ºC, with cool
+      to cold, dry winters with light frost.
+  - src: pza
+    basis: mapped
+    quote: Kniphofia acraea grows very well in cultivation and is suitable for seasonally wet areas (in
+      summer), around water features and pools, where the winter is cool…
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a well-drained soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Kniphofia acraea is a geophyte with underground rhizomes, that grows up to 700 mm tall, usually
+      producing suckers around a mother plant and forming a clump.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Kniphofia acraea is a geophyte with underground rhizomes, that grows up to 700 mm tall, usually
+      producing suckers around a mother plant and forming a clump.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can also be grown as a pot plant.
+  - src: pza
+    basis: stated
+    quote: Kniphofia acraea grows very well in cultivation and is suitable for seasonally wet areas (in
+      summer), around water features and pools, where the winter is cool…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: (February to April in South Africa)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Kniphofia acraea attracts nectar-feeding birds such as sunbirds and sugarbirds.
+  - src: pza
+    basis: derived
+    quote: Scent of the flowers attracts certain insects such as bees and beetles.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: highlands poker
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: (February to April in South Africa)
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

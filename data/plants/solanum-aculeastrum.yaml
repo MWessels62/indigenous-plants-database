@@ -1,0 +1,178 @@
+id: P1110
+botanical_name: Solanum aculeastrum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/solanum-aculeastrum
+- https://redlist.sanbi.org/species.php?species=2853-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng not included);
+  PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery
+  catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Conservation: Red List status is for Solanum aculeastrum Dunal subsp. aculeastrum. Red List assessment
+  date 2005/06/30.'
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+- 'Pet toxicity: genus named in Botha & Penrith (2009), passage not yet reviewed - left Unknown.'
+- 'Strong warning (PZA): the large yellow fruit is poisonous, ripe or unripe (solanine), and the stems
+  and leaves carry large hooked thorns; keep it away from children and pets.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Solanum aculeastrum
+  synonyms: ''
+  family: Solanaceae
+  common_en: goat bitter-apple; bitter-apple; goat apple; poison apple
+  common_af: bok-bitterappel; bitterappel; bokappel; gifappel
+  common_other: mtuma (Zulu); thola (Tswana); murulwa (Venda); umthuma (Xhosa); itunga (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Sep, Oct, Nov, Dec
+  flowering_count: 11
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Solanum aculeastrum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SOLANACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: goat bitter-apple, bitter-apple, goat apple, poison apple (Eng.); bok-bitterappel,
+      bitterappel, bokappel, gifappel (Afr.); thola (Tswana); murulw…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: S. aculeastrum subsp. aculeastrum occurs naturally in grassland, woodland and in forest margins,
+      but also in disturbed places.
+  - src: pza
+    basis: derived
+    quote: S. aculeastrum subsp. aculeastrum occurs naturally in grassland, woodland and in forest margins,
+      but also in disturbed places.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is clear that it can be grown fairly easily in high-rainfall areas and that it can tolerate
+      some frost.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It has been recorded from gentle to steep slopes and on all aspects, on various soil types
+      e.g. sandy soils, reddish brown clay-loam and brown sandy loam.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This much-branched shrub or small tree is 1-5 m high, usually heavily armed with large, sharp,
+      brown, straight to recurved, broad-based and laterally compresse…
+  height_max:
+  - *id003
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id005
+    src: pza
+    basis: stated
+    quote: This shrub or small tree, with its lobed discolorous leaves, large sharp prickles and large
+      poisonous yellow fruit, has long been used as a hedge plant.
+  hedge_type:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering time is from September to July, peaking in November and March.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: This shrub or small tree, with its lobed discolorous leaves, large sharp prickles and large
+      poisonous yellow fruit, has long been used as a hedge plant.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: because of its fast growth, its eventual size
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

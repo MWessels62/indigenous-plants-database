@@ -1,0 +1,32 @@
+# Batch 22: corrections made after reading each value against its source.
+common_en:
+  value: northern red-flowered cartwheel
+  src: pza
+  quote: northern red-flowered cartwheel
+spread_max:
+  value: 0.5
+  src: pza
+  quote: form a plant with a diameter of ±500mm
+shape:
+  value: Spreading
+  src: pza
+  quote: The stems are mostly adpressed on the soil, spreading horizontally
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: die back in winter and resprout annually
+frost:
+  value: Moderate
+  src: pza
+  quote: frost and snow are not uncommon
+  note: 'Frost: derived; PZA says frost and snow are not uncommon where it grows wild, but it dies back to a tuber in winter.'
+water:
+  value: Medium
+  src: pza
+  quote: abundant water in summer
+soil:
+  value: Well-drained, Loamy, Clay, Moist
+  src: pza
+  quote: The soil is well-drained to moist or damp
+notes:
+- 'Availability (PZA): “has never been cultivated” as far as could be established.'

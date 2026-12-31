@@ -1,0 +1,21 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: highlands poker
+  src: pza
+  quote: highlands poker
+flowering_months:
+  value: Feb, Mar, Apr
+  src: pza
+  quote: (February to April in South Africa)
+flowering_count:
+  value: 3
+  src: pza
+  quote: (February to April in South Africa)
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: in a well-drained soil
+notes:
+- 'Conservation: Rare, so buy only nursery-raised plants.'

@@ -1,0 +1,27 @@
+# Batch 22: corrections made after reading each value against its source.
+common_en:
+  value: marsh gerbera
+  src: pza
+  quote: marsh gerbera
+height_max:
+  value: 0.35
+  src: pza
+  quote: The leafless flower-stalk is up to 350 mm tall
+  note: Height is that of the flower stalk.
+frost:
+  value: Moderate
+  src: pza
+  quote: It seems to be frost-tolerant judging from where it is found.
+  note: 'Frost: PZA only infers this from where it grows wild, so Moderate is entered.'
+water:
+  value: High
+  src: pza
+  quote: It prefers moist or swampy ground and also does well in water.
+soil:
+  value: Sandy, Loamy, Moist, Wet / marshy
+  src: pza
+  quote: It prefers moist or swampy ground and also does well in water.
+biomes:
+  value: Grassland
+  src: pza
+  quote: the populations occur in grasslands used for grazing

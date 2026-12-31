@@ -1,0 +1,15 @@
+# Batch 22: corrections made after reading each value against its source.
+common_en:
+  value: Waterberg lobelia
+  src: pza
+  quote: Waterberg lobelia
+height_max:
+  value: 0.15
+  src: pza
+  quote: about 150 mm high and wide
+water:
+  value: Medium
+  src: pza
+  quote: with regular watering, especially during the warm summer months
+notes:
+- 'Cold (PZA): in its wild habitat frost is “absent or light”; its own frost tolerance is not stated, so give it a sheltered spot.'

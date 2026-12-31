@@ -1,0 +1,179 @@
+id: P1067
+botanical_name: Crassula sarmentosa
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/crassula-sarmentosa-var-sarmentosa
+- https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-356
+- https://redlist.sanbi.org/species.php?species=3835-357
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- 'Water needs derived: “Crassula sarmentosa has low water needs, is drought tolerant and semi-resistant
+  to frost.”.'
+- 'Shape derived: “Crassula sarmentosa var. sarmentosa is a sparsely branched, mat-forming to scrambling
+  per…”.'
+- 'Birds ''Insects'' derived: “Crassula sarmentosa flowers attract bees, butterflies and other insects
+  to the garden.”.'
+- 'Conservation: Red List subspecies differ – Crassula sarmentosa Harv. var. integrifolia Toelken: Rare;
+  Crassula sarmentosa Harv. var. sarmentosa: Least Concern.'
+- 'Frost: PZA says both “semi-resistant to frost” and “frost tolerant”; the lower value is used.'
+- PlantZAfrica’s page is for var. sarmentosa; the values here come from it.
+- 'Size (PZA): the trailing stems reach 0.5 to 1 m; plant height is not given.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Crassula sarmentosa
+  synonyms: ''
+  family: Crassulaceae
+  common_en: trailing jade plant
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: White, Cream, Pink
+  flowering_months: Jun, Jul, Aug
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula sarmentosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CRASSULACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: trailing jade plant (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Since it is dense and well-rounded when pruned, they are suitable for interplanting in rock
+      gardens and amongst taller shrubs and they are well-suited as a sho…
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'var. integrifolia: KwaZulu-Natal'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. sarmentosa: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Midlands Mistbelt Grassland, Moist Coast Hinterland Grassland, Northern Coastal
+      Forest, Scarp Forest, Southern Mistbelt Forest, Pondoland-Ugu Sandstone Coastal Sourveld, Fynbos,
+      Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id001
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: stated
+    quote: is drought tolerant and semi-resistant to frost
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Crassula sarmentosa has low water needs, is drought tolerant and semi-resistant to frost.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Plants thrive in sandy well-drained soils among rocks
+  shape:
+  - src: pza
+    basis: derived
+    quote: Crassula sarmentosa var. sarmentosa is a sparsely branched, mat-forming to scrambling perennial
+      succulent with irregularly shaped tubers at its base and long t…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Since it is dense and well-rounded when pruned, they are suitable for interplanting in rock
+      gardens and amongst taller shrubs and they are well-suited as a sho…
+  - src: pza
+    basis: stated
+    quote: Since it is dense and well-rounded when pruned, they are suitable for interplanting in rock
+      gardens and amongst taller shrubs and they are well-suited as a sho…
+  - src: pza
+    basis: stated
+    quote: Place the single leaves of in shallow planting trays or small containers filled with potting
+      mix for succulent plants (well-drained).
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering season is in winter to early spring (June to August).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Crassula sarmentosa flowers attract bees, butterflies and other insects to the garden.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: long trailing stems, that grow moderately
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

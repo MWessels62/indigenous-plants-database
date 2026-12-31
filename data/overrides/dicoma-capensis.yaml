@@ -1,0 +1,23 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Plants flower all year round
+flowering_count:
+  value: 12
+  src: pza
+  quote: Plants flower all year round
+shape:
+  value: Spreading
+  src: pza
+  quote: Prostrate or low spreading perennial
+soil:
+  value: Sandy, Rocky
+  src: pza
+  quote: growing on rocky hills in sandy soils or calcrete
+notes:
+- 'Flowering: peaks in April and May (PZA).'
+- 'Size (PZA): the stems lie along the ground and reach about 0.6 m.'
+- 'Growing (PZA): “Cultivation requirements are not known”.'

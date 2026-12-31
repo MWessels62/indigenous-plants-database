@@ -1,0 +1,22 @@
+# Batch 22: corrections made after reading each value against its source.
+plant_type:
+  value: Shrub
+  src: pza
+  quote: Selago canescens is an evergreen shrub with many long slender branches
+growth_rate:
+  value: Fast
+  src: pza
+  quote: Selago canescens grows easily and fast.
+water:
+  value: Medium
+  src: pza
+  quote: water them regularly throughout the year
+soil:
+  value: Well-drained, Loamy, Clay
+  src: pza
+  quote: Plant them in full sun and well-drained, composted soil.
+butterfly_species:
+  value: Ant Blues (Lepidochrysops species)
+  src: pza
+  quote: Many Selago species act as host plants to butterflies of the Lepidochrysops genus commonly known as Ant Blues.
+  note: 'Butterfly host: PZA says this of many Selago species, not of this one by name.'

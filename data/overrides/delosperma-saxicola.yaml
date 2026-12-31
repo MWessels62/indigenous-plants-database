@@ -1,0 +1,22 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+biomes:
+  value: Fynbos
+  src: pza
+  quote: Delosperma saxicola plants grow in Fynbos in full sun.
+flowering_months:
+  value: Jan, Feb, Sep, Oct, Nov, Dec
+  src: pza
+  quote: it is covered in pink to white flowers in spring and summer
+flowering_count:
+  value: 6
+  src: pza
+  quote: it is covered in pink to white flowers in spring and summer
+soil:
+  value: Well-drained, Sandy, Loamy, Adaptable
+  src: pza
+  quote: good drainage is essential
+notes:
+- 'Cold (PZA): it grows wild on mild sea cliffs, below 100 m; frost tolerance is not stated, so protect it in winter.'
+- 'Conservation: Rare, so buy only nursery-raised plants.'

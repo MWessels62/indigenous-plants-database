@@ -1,0 +1,26 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: black haworthiopsis
+  src: pza
+  quote: black haworthiopsis
+height_max:
+  value: 0.1
+  src: pza
+  quote: 100 mm high, but often shorter
+flowering_months:
+  value: Jan, Feb, Sep, Oct, Nov, Dec
+  src: pza
+  quote: arising from the centre of the plant, in spring and summer
+flowering_count:
+  value: 6
+  src: pza
+  quote: arising from the centre of the plant, in spring and summer
+soil:
+  value: Well-drained, Sandy, Loamy, Rocky
+  src: pza
+  quote: in well drained sandy soil
+notes:
+- 'Size: the variety elongata has stems up to 0.4 m long (PZA).'
+- 'Cold (PZA): in cooler areas potted plants can be moved indoors for winter; frost tolerance is not stated.'

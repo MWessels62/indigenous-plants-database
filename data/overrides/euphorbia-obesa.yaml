@@ -1,0 +1,40 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: sea urchin; baseball
+  src: pza
+  quote: Sea Urchin, Baseball, Vetmensie
+common_af:
+  value: vetmensie
+  src: pza
+  quote: Sea Urchin, Baseball, Vetmensie
+spread_max:
+  value: 0.09
+  src: pza
+  quote: with a diameter of 9 cm
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: It can tolerate moderate shade
+flowering_months:
+  value: Jan, Feb, Dec
+  src: pza
+  quote: the cyathia appear in summer
+flowering_count:
+  value: 3
+  src: pza
+  quote: the cyathia appear in summer
+frost:
+  value: Moderate
+  src: pza
+  quote: where frost is not too severe
+  note: 'Frost: PZA says it can grow outdoors where frost is not too severe.'
+soil:
+  value: Well-drained, Loamy, Clay, Adaptable
+  src: pza
+  quote: gravel-rich, well drained potting soil
+notes:
+- 'Legal (PZA): protected by national and international (CITES) legislation; buy only from a seller registered with Nature Conservation, and keep the invoice.'
+- 'Safety (PZA): the milky latex is poisonous and irritates cut skin and eyes; wear gloves.'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

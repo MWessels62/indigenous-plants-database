@@ -1,0 +1,23 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: In spring and summer (August to February)
+flowering_count:
+  value: 7
+  src: pza
+  quote: In spring and summer (August to February)
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: They thrive in both full sun and semi-shaded areas.
+water:
+  value: Medium
+  src: pza
+  quote: It prefers moist soils that are well-drained
+soil:
+  value: Well-drained, Loamy, Clay, Moist, Wet / marshy
+  src: pza
+  quote: It prefers moist soils that are well-drained

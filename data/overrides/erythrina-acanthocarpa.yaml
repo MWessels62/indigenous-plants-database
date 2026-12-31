@@ -1,0 +1,18 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Sep, Oct, Nov, Dec
+  src: pza
+  quote: a blaze of red during spring and early summer when it is flowering
+flowering_count:
+  value: 4
+  src: pza
+  quote: a blaze of red during spring and early summer when it is flowering
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: It performs best in a full sun position planted in well drained soil.
+notes:
+- 'Availability (PZA): “difficult to find in nurseries”.'
+- 'Growing (PZA): keep it fairly dry in winter.'

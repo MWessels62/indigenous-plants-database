@@ -1,0 +1,151 @@
+id: P1070
+botanical_name: Cycnium racemosum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/cycnium-racemosum
+- https://redlist.sanbi.org/species.php?species=1123-4
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+- 'Growing (PZA): it is a partial parasite that “cannot be cultivated in the absence of their host plants”,
+  so it is not a practical garden plant.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Cycnium racemosum
+  synonyms: ''
+  family: Orobanchaceae
+  common_en: large pink ink plant; large mountain ink flower; large pink mushroom flower
+  common_af: berginkplant
+  common_other: uhlabahlangane (Zulu); injanga (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: Unknown
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cycnium racemosum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family OROBANCHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large pink ink plant, large mountain ink flower, large pink mushroom flower
+      (Eng.); berginkplant (Afr.); injanga (isiXhosa); uhlabahlangane (isiZ…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Cycnium racemosum grows in open or semi-shaded grasslands and fynbos, on mountain slopes, reaching
+      altitudes of up to about 2 600 m, in the eastern parts of So…
+  - src: pza
+    basis: derived
+    quote: Cycnium racemosum grows in open or semi-shaded grasslands and fynbos, on mountain slopes, reaching
+      altitudes of up to about 2 600 m, in the eastern parts of So…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Cycnium racemosum is a perennial hemiparasitic herb that can grow up to 0.8 m tall.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: from summer to early winter (Nov.-Jun.)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: which plants it uses as a host
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: To grow this plant one would have to know which plants it uses as a host, and to first grow
+      a host plant and allow it to become established, and then to sow its seeds close to this host plant.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: from summer to early winter (Nov.-Jun.)
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

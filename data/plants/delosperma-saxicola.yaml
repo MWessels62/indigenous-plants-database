@@ -1,0 +1,177 @@
+id: P1072
+botanical_name: Delosperma saxicola
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/delosperma-saxicola
+- https://redlist.sanbi.org/species.php?species=137-150
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 2, Zone 3 (not
+  Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA).'
+- 'Water needs derived: “Its mat-forming habit makes it a great ground cover, especially for seafront,
+  water-wise,…”.'
+- 'Shape derived: “Delosperma saxicola plants have a much-branched, sprawling to mat-forming habit and
+  can g…”.'
+- Red List assessment date 2006/02/23.
+- 'Cold (PZA): it grows wild on mild sea cliffs, below 100 m; frost tolerance is not stated, so protect
+  it in winter.'
+- 'Conservation: Rare, so buy only nursery-raised plants.'
+derived_fields:
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Delosperma saxicola
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Tsitsikamma cliff vygie; Tsitsikamma cliff mesemb
+  common_af: Tsitsikamma vygie
+  common_other: Unknown
+  plant_type: Succulent, Groundcover
+  leaf_habit: Unknown
+  provinces: Eastern Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.04
+  height_max: 0.05
+  spread_min: Unknown
+  spread_max: 0.3
+  shape: Mat-forming
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Delosperma saxicola
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AIZOACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Tsitsikamma cliff vygie, Tsitsikamma cliff mesemb (Eng.); Tsitsikamma vygie
+      (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: pza
+    basis: stated
+    quote: Delosperma saxicola plants grow in Fynbos in full sun.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Its mat-forming habit makes it a great ground cover, especially for seafront, water-wise, fynbos
+      gardens, and it is covered in pink to white flowers in spring …
+  soil:
+  - src: pza
+    basis: stated
+    quote: good drainage is essential
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Delosperma saxicola plants have a much-branched, sprawling to mat-forming habit and can grow
+      to about 300 mm in diameter and about 40–50 mm high.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Delosperma saxicola plants have a much-branched, sprawling to mat-forming habit and can grow
+      to about 300 mm in diameter and about 40–50 mm high.
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Delosperma saxicola plants have a much-branched, sprawling to mat-forming habit and can grow
+      to about 300 mm in diameter and about 40–50 mm high.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This is a fast-growing plant, that will flower during the first season.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Best used as a ground cover on steep embankments or rockeries, in full sun.
+  - src: pza
+    basis: stated
+    quote: The plant is easily grown in containers but best in strong light.
+  - src: pza
+    basis: stated
+    quote: Its mat-forming habit makes it a great ground cover, especially for seafront, water-wise, fynbos
+      gardens, and it is covered in pink to white flowers in spring …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: it is covered in pink to white flowers in spring and summer
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: it is covered in pink to white flowers in spring and summer
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

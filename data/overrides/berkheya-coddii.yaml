@@ -1,0 +1,18 @@
+# Batch 22: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: The plants grow very well in full sun or part shade
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: It prefers a well-drained serpentine soil or loamy soil.
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: Host plant seletion of Chrysolina clathrata
+notes:
+- 'Thorns: the spines are on the bracts around the flower heads.'
+- 'Poisoning (PZA): the caution is about nickel, which it takes up on nickel-rich soils.'
+- 'Lifespan (PZA): 3 to 5 years.'
+- 'Conservation: Rare, so buy only nursery-raised plants.'

@@ -1,0 +1,17 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: can appear at any time of the year but mostly during spring to summer
+flowering_count:
+  value: 12
+  src: pza
+  quote: can appear at any time of the year but mostly during spring to summer
+shape:
+  value: Mat-forming
+  src: pza
+  quote: form 'carpets' of up to 1 m in diameter
+notes:
+- 'Flowering: mostly spring to summer (PZA).'

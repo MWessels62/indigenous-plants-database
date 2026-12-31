@@ -1,0 +1,13 @@
+# Batch 22: corrections made after reading each value against its source.
+growth_rate:
+  value: Fast
+  src: pza
+  quote: is a fairly fast grower and hardy
+soil:
+  value: Adaptable
+  src: pza
+  quote: tolerance of soils containing high levels of heavy metals
+  note: 'Soil: PZA lists it for brackish and metal-rich soils and gives no ordinary soil type.'
+notes:
+- 'Spreads (PZA): it “can also be invasive, especially in disturbed areas”, because it suckers from its roots.'
+- 'Cold: PZA calls it hardy in its natural habitat but does not mention frost, so Frost stays Unknown.'

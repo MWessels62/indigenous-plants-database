@@ -1,0 +1,26 @@
+# Batch 22: corrections made after reading each value against its source.
+height_max:
+  value: 1.8
+  src: pza
+  quote: growing to a height of 1.8 m if left undisturbed
+  note: 'Height: usually 0.5–1 m, up to 1.8 m if left undisturbed (PZA).'
+frost:
+  value: Tender
+  src: pza
+  quote: Protect the plant from extreme cold and frost.
+  note: 'Frost: PZA says it is very hardy and able to grow in the Highveld, but also says to protect it from extreme cold and frost; the lower value is used.'
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: can be found throughout the year but mainly in summer and autumn
+flowering_count:
+  value: 12
+  src: pza
+  quote: can be found throughout the year but mainly in summer and autumn
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: in a sunny position with well-drained, sandy, acidic soil
+notes:
+- 'Flowering: mainly December to April (PZA).'
+- 'Growing (PZA): it needs acidic soil (pH 5 to 6.5); mulch to keep the roots cool.'

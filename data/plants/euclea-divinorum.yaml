@@ -1,0 +1,154 @@
+id: P1078
+botanical_name: Euclea divinorum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/euclea-divinorum
+- https://redlist.sanbi.org/species.php?species=3699-7
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “It is single or multi-stemmed, with a rounded crown.”.'
+- Red List assessment date 2005/06/30.
+- 'Soil: PZA lists it for brackish and metal-rich soils and gives no ordinary soil type.'
+- 'Spreads (PZA): it “can also be invasive, especially in disturbed areas”, because it suckers from its
+  roots.'
+- 'Cold: PZA calls it hardy in its natural habitat but does not mention frost, so Frost stays Unknown.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Euclea divinorum
+  synonyms: ''
+  family: Ebenaceae
+  common_en: magic guarri
+  common_af: towerghwarrie
+  common_other: umhlangula (Zulu); ubophanyamazane (Zulu); umncafuzana (Zulu); mohlakola (Northern Sotho);
+    umdlelanyamatane (Siswati); nhlangula (Tsonga); mutangule (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 9.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euclea divinorum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family EBENACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: magic guarri (English); towerghwarrie (Afrikaans); mohlakola (Northern Sotho);
+      umhlangula, ubophanyamazane, umncafuzana (Zulu); umdlelanyamatane …'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Euclea divinorum is an evergreen shrub or small tree, up to 9 m high, with male and female
+      flowers on separate plants.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs naturally in bushveld, thicket, thorn scrub, on hillsides, along riverbanks and in
+      woodland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Euclea divinorum is an evergreen shrub or small tree, up to 9 m high, with male and female
+      flowers on separate plants.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: It is single or multi-stemmed, with a rounded crown.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Euclea divinorum flowers from August to December.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Although not very tasty to humans, its fruit is enjoyed by birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: is a fairly fast grower and hardy
+  soil:
+  - src: pza
+    basis: stated
+    quote: tolerance of soils containing high levels of heavy metals
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

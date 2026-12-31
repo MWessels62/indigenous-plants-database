@@ -1,0 +1,139 @@
+id: P1082
+botanical_name: Gladiolus rehmannii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/gladiolus-rehmannii
+- https://redlist.sanbi.org/species.php?species=1549-155
+notes:
+- 'Provinces: Red List used; also listed by other sources: Limpopo (PZA); Mpumalanga (PZA).'
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+values:
+  botanical_name: Gladiolus rehmannii
+  synonyms: ''
+  family: Iridaceae
+  common_en: Bushveld gladiolus
+  common_af: bosveldpypie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, North West
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus rehmannii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Bushveld gladiolus (Eng.); bosveldpypie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Gladiolus rehmannii is a summer-rainfall species in southern Africa and is largely restricted
+      to the bushveld of the northern parts of South Africa.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Plants grow in sandy soils, often in rocky ground
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Gladiolus rehmannii is a plant predominantly suited to dry bushveld conditions, with a height
+      of 300–500 mm, a corm that is globose (meaning spheroid or round …
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Corms are best planted in open ground, rather than pots
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is mid-January to March.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Flowering time is mid-January to March.
+  water:
+  - src: pza
+    basis: stated
+    quote: give plenty of water all through the growing season
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, North West'

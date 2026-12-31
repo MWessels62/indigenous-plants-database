@@ -1,0 +1,8 @@
+# Batch 22: corrections made after reading each value against its source.
+soil:
+  value: Loamy, Moist
+  src: pza
+  quote: adequate soil moisture and protection from harsh climatic conditions
+notes:
+- 'Growing (PZA): there is “no information on the propagation and cultivation” of this species; in the wild it grows above 1 800 m in sheltered, moist places.'
+- 'Conservation: Rare, so buy only nursery-raised plants.'

@@ -1,0 +1,26 @@
+# Batch 22: corrections made after reading each value against its source.
+flowering_months:
+  value: Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: almost all year round (March to December)
+flowering_count:
+  value: 10
+  src: pza
+  quote: almost all year round (March to December)
+soil:
+  value: Sandy, Clay, Rocky
+  src: pza
+  quote: plants grow in sand, stony ground, and even clay
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: After its introduction to Australia
+butterfly_species:
+  value: Unknown
+  src: pza
+  quote: the larval food for the Wanderer butterfly
+  note: 'Butterflies: PZA names it as larval food for the Wanderer butterfly in Australia only; nothing is said for South Africa.'
+notes:
+- 'Flowering: peaks from April to August (PZA).'
+- 'Spreads (PZA): it “has a weedy nature”.'
+- 'Availability (PZA): “very rarely seen at general nurseries”.'

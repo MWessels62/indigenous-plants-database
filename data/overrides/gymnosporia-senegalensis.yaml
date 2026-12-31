@@ -1,0 +1,27 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_min:
+  value: 4.0
+  src: pza
+  quote: much-branched shrub about 4 m tall, or small tree, up to 15 m high
+height_max:
+  value: 15.0
+  src: pza
+  quote: much-branched shrub about 4 m tall, or small tree, up to 15 m high
+growth_rate:
+  value: Medium
+  src: pza
+  quote: Gymnosporia senegalensis is a moderate grower
+flowering_months:
+  value: Jun, Jul, Aug, Sep, Oct
+  src: pza
+  quote: in winter and spring (June to October)
+flowering_count:
+  value: 5
+  src: pza
+  quote: in winter and spring (June to October)
+butterfly_species:
+  value: Foxy charaxes (Charaxes jasius saturnus); Charaxes castor flavifascianthus; Charaxes cithaeron cithaeron; Hypolycaena philippus philippus
+  src: pza
+  quote: Charaxes jasius saturnus , C. castor flavifascianthus , C. cithaeron cithaeron and Hypolycaena philippus philippus

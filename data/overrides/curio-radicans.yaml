@@ -1,0 +1,27 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: These flowers appear throughout the year
+flowering_count:
+  value: 12
+  src: pza
+  quote: These flowers appear throughout the year
+frost:
+  value: Tender
+  src: pza
+  quote: This species cannot be exposed to cold or wetness for long periods of time
+  note: 'Frost: PZA says it cannot be exposed to cold for long, although it also lists it for the Highveld zone; the lower value is used.'
+shape:
+  value: Spreading
+  src: pza
+  quote: The slender creeping stems root along their length
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: Repot them in sandy, well-drained soil
+notes:
+- 'Flowering: peaks in autumn and winter (PZA).'
+- 'Light (PZA): it prefers partial shade outdoors in summer.'

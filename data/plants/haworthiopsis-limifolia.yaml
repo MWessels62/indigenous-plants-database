@@ -1,0 +1,163 @@
+id: P1088
+botanical_name: Haworthiopsis limifolia
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/haworthiopsis-limifolia
+- https://redlist.sanbi.org/species.php?species=15464-17
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
+- 'Shape derived: “Haworthiopsis limifolia is a tough succulent plant that forms compact, stemless rosettes
+  …”.'
+- Red List assessment date 2014/03/17.
+- 'Frost: PZA says it will grow in frost-free areas and gives no frost tolerance.'
+- 'Flowering: mainly in winter (PZA).'
+- 'Size: PZA prints rosettes “up to 12 mm in diameter”, but leaves up to 100 mm long, so the rosette size
+  looks like a misprint and is left Unknown.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Haworthiopsis limifolia
+  synonyms: Haworthia limifolia
+  family: Asphodelaceae
+  common_en: file-leaf haworthiopsis
+  common_af: Unknown
+  common_other: isihlalakahle (Zulu); omathithibala (Zulu); umathithibala (Zulu)
+  plant_type: Succulent, Groundcover
+  leaf_habit: Unknown
+  provinces: Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Partial shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Pink, Green
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Haworthiopsis limifolia
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Haworthia limifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: file-leaf haworthiopsis (Eng.); isihlalakahle, omathithibala, umathithibala
+      (isiZulu)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Zululand Lowveld, Southern Lebombo Bushveld, Swaziland Sour Bushveld, Kaalrug
+      Mountain Bushveld, Barberton Montane Grassland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: grows best in a semi-shaded position
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: into a well-drained mixture of river sand and bark
+  shape:
+  - src: pza
+    basis: derived
+    quote: Haworthiopsis limifolia is a tough succulent plant that forms compact, stemless rosettes up
+      to 12 mm in diameter, often producing basal suckers and forming clu…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Haworthiopsis limifolia grows best in a semi-shaded position, under big succulent plants, like
+      Aloe or Euphorbia , or planted in a rock garden in between rocks…
+  - src: pza
+    basis: stated
+    quote: As a pot plant indoor, place the plant in a position that allows it to get lots of light throughout
+      the day, without constant direct sunlight.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: They can be produced at any time of the year
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The small flowers are pollinated by proboscid flies or bees.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: They can be produced at any time of the year
+  water:
+  - src: pza
+    basis: stated
+    quote: is sensitive to overwatering
+  frost:
+  - src: pza
+    basis: stated
+    quote: it will grow in frost-free, arid areas
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

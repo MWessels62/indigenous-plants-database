@@ -1,0 +1,17 @@
+# Batch 22: corrections made after reading each value against its source.
+frost:
+  value: Moderate
+  src: pza
+  quote: is drought tolerant and semi-resistant to frost
+  note: 'Frost: PZA says both “semi-resistant to frost” and “frost tolerant”; the lower value is used.'
+growth_rate:
+  value: Medium
+  src: pza
+  quote: long trailing stems, that grow moderately
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Plants thrive in sandy well-drained soils among rocks
+notes:
+- PlantZAfrica’s page is for var. sarmentosa; the values here come from it.
+- 'Size (PZA): the trailing stems reach 0.5 to 1 m; plant height is not given.'

@@ -1,0 +1,177 @@
+id: P1103
+botanical_name: Peltocalathos baurii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/peltocalathos-baurii
+- https://redlist.sanbi.org/species.php?species=15474-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Forest).
+- 'Water needs derived: “Peltocalathos baurii enjoys growing in full sun or where it receives at least
+  4 hours of …”.'
+- 'Birds ''Insects'' derived: “The nectar serves to attract pollinators such as butterflies, birds and
+  insects, which fa…”.'
+- Red List assessment date 2015/04/10.
+- 'Poisoning (PZA): the related genus Ranunculus holds toxic compounds, but nothing is recorded for this
+  species, so Pet toxicity stays Unknown.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- water
+values:
+  botanical_name: Peltocalathos baurii
+  synonyms: ''
+  family: Ranunculaceae
+  common_en: Drakensberg buttercup; nasturtium-leaved buttercup; large-leaved ranunculus
+  common_af: Unknown
+  common_other: qojoana (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Loamy, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Pond edge
+  flower_colour: Yellow
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Peltocalathos baurii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RANUNCULACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Drakensberg buttercup, nasturtium-leaved buttercup, large-leaved ranunculus
+      (Eng.); qojoana (seSotho)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland'
+  - src: pza
+    basis: derived
+    quote: Peltocalathos baurii occurs only in grassland and on forest margins, usually in wet places
+      such as damp gullies, at the base of cliffs, near streams, swamps an…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: Peltocalathos baurii enjoys growing in full sun or where it receives at least 4 hours of sunlight
+      each day and needs ample water.
+  soil:
+  - src: pza
+    basis: stated
+    quote: The soil must be consistently moist but not waterlogged.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: An excellent ornamental plant or groundcover to attract attention in marginal aquatic areas,
+      or beside streams or water features.
+  - src: pza
+    basis: stated
+    quote: An excellent ornamental plant or groundcover to attract attention in marginal aquatic areas,
+      or beside streams or water features.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: (from October to December)
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The nectar serves to attract pollinators such as butterflies, birds and insects, which facilitates
+      pollination.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The nectar serves to attract pollinators such as butterflies, birds and insects, which facilitates
+      pollination.
+  - src: pza
+    basis: derived
+    quote: The nectar serves to attract pollinators such as butterflies, birds and insects, which facilitates
+      pollination.
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: no toxicity or medicinal uses have been recorded
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: rhizomatous perennial herb about 600 mm tall
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: (from October to December)
+  shape:
+  - src: pza
+    basis: stated
+    quote: is a cluster-forming rhizomatous perennial herb
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

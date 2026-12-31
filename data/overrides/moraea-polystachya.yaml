@@ -1,0 +1,30 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 0.8
+  src: pza
+  quote: The flowering stem averages about 0.8 m tall
+  note: Height is the average flower stem; well-grown plants can be taller (PZA).
+shape:
+  value: Unknown
+  src: pza
+  quote: The flowering stem is many-branched at the top
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: in mid-summer (when the plants are dormant)
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: in a well-drained soil mixture
+frost:
+  value: Moderate
+  src: pza
+  quote: Light frost occurs
+  note: 'Frost: derived from its wild habitat, where light frost occurs (PZA).'
+notes:
+- 'Strong warning (PZA): it holds a heart poison, is “extremely toxic to stock”, and a few people have died after eating the corms by mistake; keep it away from children and pets.'
+- 'Dormancy: it rests in mid-summer, unlike most Highveld bulbs, so it wants a dry summer spot.'
+- 'Spreads (PZA): it “has a tendency to become weedy in cultivation”, so grow it in pots or a contained rockery.'
+- 'Flowering: March to May in the northern part of its range; winter or spring further south (PZA).'

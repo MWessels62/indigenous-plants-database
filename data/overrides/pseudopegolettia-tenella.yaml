@@ -1,0 +1,23 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_af:
+  value: Bloukwasbossie; Perskwasbossie
+  src: pza
+  quote: Bloukwasbossie, Perskwasbossie (Afr)
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: as it is dormant in the winter
+flowering_months:
+  value: Jan, Feb, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: appear from August to February
+flowering_count:
+  value: 7
+  src: pza
+  quote: appear from August to February
+shape:
+  value: Clumping
+  src: pza
+  quote: cushion-like clumps of leafy annual stems

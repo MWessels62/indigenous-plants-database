@@ -1,0 +1,169 @@
+id: P1115
+botanical_name: Tulbaghia natalensis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/tulbaghia-natalensis
+- https://redlist.sanbi.org/species.php?species=483-22
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Tulbaghia natalensis is an evergreen, clump-forming bulbous plant that can grow up
+  to 400…”.'
+- 'Maintenance derived: “One of South Africa’s endemic species, this attractive wild garlic is definitely
+  a go to …”.'
+- Red List assessment date 2005/10/18.
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+- shape
+values:
+  botanical_name: Tulbaghia natalensis
+  synonyms: ''
+  family: Alliaceae
+  common_en: sweet wild garlic; pink wild garlic
+  common_af: soetwildeknoffel
+  common_other: iswele lezinyoka (Zulu)
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Loamy, Clay, Moist, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Yellow, Pink
+  flowering_months: Jan, Feb, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tulbaghia natalensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ALLIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sweet wild garlic, pink wild garlic (Eng.); soetwildeknoffel (Afr.); iswele
+      lezinyoka (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Tulbaghia natalensis is an evergreen, clump-forming bulbous plant that can grow up to 400-500
+      mm tall, with a thick rhizomatous rootstock.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in areas with an elevation of 800-1 800 m in the Drakensberg and Midlands of KwaZulu-Natal
+      and Eastern Cape, in marshy or rocky grasslands, in shallow…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: They thrive in both full sun and semi-shaded areas.
+  soil:
+  - src: pza
+    basis: stated
+    quote: It prefers moist soils that are well-drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Tulbaghia natalensis is an evergreen, clump-forming bulbous plant that can grow up to 400-500
+      mm tall, with a thick rhizomatous rootstock.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia natalensis is an evergreen, clump-forming bulbous plant that can grow up to 400-500
+      mm tall, with a thick rhizomatous rootstock.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be planted in containers, in a rockery garden, as an edging plant and along a pathway.
+  - src: pza
+    basis: stated
+    quote: It can be planted in containers, in a rockery garden, as an edging plant and along a pathway.
+  - src: pza
+    basis: stated
+    quote: It can also be mass planted as a ground cover.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: In spring and summer (August to February)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: One of South Africa’s endemic species, this attractive wild garlic is definitely a go to when
+      looking for low maintenance plants.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: In spring and summer (August to February)
+  water:
+  - src: pza
+    basis: stated
+    quote: It prefers moist soils that are well-drained
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

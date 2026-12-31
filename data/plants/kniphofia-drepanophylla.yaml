@@ -1,0 +1,178 @@
+id: P1095
+botanical_name: Kniphofia drepanophylla
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/kniphofia-drepanophylla
+- https://redlist.sanbi.org/species.php?species=2207-16
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 2 (not
+  Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “This species requires plenty of water during the growing season (spring and summer)
+  if th…”.'
+- 'Birds ''Insects'' derived: “The flowers of this species attract pollinating insects such as bees and
+  butterflies to t…”.'
+- Red List assessment date 2008/04/12.
+- 'Leaf habit: PZA says it is evergreen in its mild home but dies down in winter where it freezes.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- birds
+- flowering_months
+- water
+values:
+  botanical_name: Kniphofia drepanophylla
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: sickle poker
+  common_af: sekelblaar-vuurpyl
+  common_other: umathunga (Zulu)
+  plant_type: Bulb
+  leaf_habit: Semi-deciduous
+  provinces: Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery, Pond edge
+  flower_colour: Yellow, Red
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia drepanophylla
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sickle poker (Eng.); sekelblaar-vuurpyl (Afr.); umathunga (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: surviving freezing temperatures by dying down in winter
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: Pondoland coastal grassland, Msikaba Formation Sandstone, 50-200 m.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: they must receive full sun or partial shade
+  frost:
+  - src: pza
+    basis: mapped
+    quote: In its subtropical habitat, Kniphofia drepanophylla is evergreen, but it is frost hardy in
+      South Africa, surviving freezing temperatures by dying down in winte…
+  water:
+  - src: pza
+    basis: derived
+    quote: This species requires plenty of water during the growing season (spring and summer) if they
+      are to thrive and flower well.
+  soil:
+  - src: pza
+    basis: stated
+    quote: both loam and sandy soil are recommended mediums
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Kniphofia drepanophylla is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and b…
+  - src: pza
+    basis: stated
+    quote: Kniphofia drepanophylla is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and b…
+  - src: pza
+    basis: stated
+    quote: Also suitable for containers.
+  - src: pza
+    basis: stated
+    quote: Kniphofia drepanophylla is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and b…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: between August and October
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: They are also frequently visited by nectar-feeding birds such as sunbirds and sugarbirds.
+  - src: pza
+    basis: derived
+    quote: The flowers of this species attract pollinating insects such as bees and butterflies to the
+      garden.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: grows 250–600 mm in height
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grows 250–600 mm in height
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: between August and October
+  shape:
+  - src: pza
+    basis: stated
+    quote: forming small groups
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

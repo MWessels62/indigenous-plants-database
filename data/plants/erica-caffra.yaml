@@ -1,0 +1,153 @@
+id: P1075
+botanical_name: Erica caffra
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/erica-caffra
+- https://redlist.sanbi.org/genus.php?genus=1820
+- https://redlist.sanbi.org/species.php?species=1820-117
+- https://redlist.sanbi.org/species.php?species=1820-118
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Name: PlantZAfrica uses Erica afra; Erica caffra is kept (the name used by the SANBI Red List).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Northern Cape (PZA).'
+- 'Shape derived: “Erica afra may grow as an upright bush or a small tree up to 4.5 m high.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- 'Growing (PZA): it needs acidic soil that is about half humus and must not dry out.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Erica caffra
+  synonyms: Erica afra
+  family: Ericaceae
+  common_en: water heath; sweet-scented heath
+  common_af: water-heide
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Sandy, Loamy, Moist, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 4.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Erica caffra
+  synonyms:
+  - src: pza
+    basis: stated
+    quote: Erica afra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ERICACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: water heath, sweet-scented heath (Eng.); water-heide (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. auricularis: Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. caffra: Eastern Cape, KwaZulu-Natal, Western Cape'
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It grows in acidic, damp or even wet soils which are not stagnant.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: an upright bush or a small tree up to 4.5 m high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: an upright bush or a small tree up to 4.5 m high
+  shape:
+  - src: pza
+    basis: derived
+    quote: Erica afra may grow as an upright bush or a small tree up to 4.5 m high.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Erica caffra L. var. auricularis (Salisb.) Bolus: Least Concern; Erica caffra
+      L. var. caffra: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: It grows in acidic, damp or even wet soils which are not stagnant.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

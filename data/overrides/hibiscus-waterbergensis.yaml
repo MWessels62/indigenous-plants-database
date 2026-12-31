@@ -1,0 +1,19 @@
+# Batch 22: corrections made after reading each value against its source.
+height_min:
+  value: 1.0
+  src: pza
+  quote: 1−2 m high, with few branches
+height_max:
+  value: 2.0
+  src: pza
+  quote: 1−2 m high, with few branches
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: dies back in winter when the plants become dormant
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: The habitat comprises sandy to loam soils
+notes:
+- 'Cold (PZA): it does best in “relative warm places in sandy soils in partial shade”; frost tolerance is not stated.'

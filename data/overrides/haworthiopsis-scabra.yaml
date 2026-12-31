@@ -1,0 +1,16 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- 'Spread: sources differ'
+shape:
+  value: Clumping
+  src: pza
+  quote: forming rounded clusters up to 500 mm in diameter
+soil:
+  value: Sandy, Rocky
+  src: pza
+  quote: Grow them in a sandy, slightly acidic soil medium
+notes:
+- PlantZAfrica’s page is for var. starkiana (Schoemanspoort haworthiopsis); the values here come from it.
+- 'Cold (PZA): its wild habitat is frost-free; frost tolerance is not stated, so grow it in a pot under cover in winter.'
+- 'Size (PZA): the flower stalk reaches about 0.37 m; the rosette height is not given.'

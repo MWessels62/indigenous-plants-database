@@ -1,0 +1,38 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_min:
+  value: 0.25
+  src: pza
+  quote: grows 250–600 mm in height
+height_max:
+  value: 0.6
+  src: pza
+  quote: grows 250–600 mm in height
+flowering_months:
+  value: Aug, Sep, Oct
+  src: pza
+  quote: between August and October
+flowering_count:
+  value: 3
+  src: pza
+  quote: between August and October
+leaf_habit:
+  value: Semi-deciduous
+  src: pza
+  quote: surviving freezing temperatures by dying down in winter
+  note: 'Leaf habit: PZA says it is evergreen in its mild home but dies down in winter where it freezes.'
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: they must receive full sun or partial shade
+shape:
+  value: Clumping
+  src: pza
+  quote: forming small groups
+soil:
+  value: Well-drained, Sandy, Loamy, Moist
+  src: pza
+  quote: both loam and sandy soil are recommended mediums
+notes:
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'

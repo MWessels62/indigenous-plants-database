@@ -1,0 +1,160 @@
+id: P1092
+botanical_name: Hibiscus waterbergensis
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/hibiscus-waterbergensis
+- https://redlist.sanbi.org/species.php?species=2585-107
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “An erect shrub or subshrub or slender annual herb, 1−2 m high, with few branches.”.'
+- 'Birds ''Insects'' derived: “It has been proposed that this may function to attract insects, either
+  pollinators or pre…”.'
+- Red List assessment date 2006/10/31.
+- 'Cold (PZA): it does best in “relative warm places in sandy soils in partial shade”; frost tolerance
+  is not stated.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Hibiscus waterbergensis
+  synonyms: ''
+  family: Malvaceae
+  common_en: Waterberg hibiscus
+  common_af: Waterberg hibiscus
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Deciduous
+  provinces: Limpopo
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Red
+  flowering_months: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hibiscus waterbergensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Waterberg hibiscus (Eng.); Waterberg hibiscus (Afr.).'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: The habitat comprises sandy to loam soils
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 1−2 m high, with few branches
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 1−2 m high, with few branches
+  shape:
+  - src: pza
+    basis: derived
+    quote: An erect shrub or subshrub or slender annual herb, 1−2 m high, with few branches.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: (Photos SAPlants@Wikicommons) The peak flowering period is in early summer, from October to
+      December, but plants are very dependent on spring and summer rainfa…
+  - src: pza
+    basis: stated
+    quote: In the new growing season, plants sprout in response to rainfall, which may vary, and depending
+      on when this occurs, flowering usually occurs between mid-summe…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: It has been proposed that this may function to attract insects, either pollinators or predators
+      of herbivorous insects that may attack the plant.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: dies back in winter when the plants become dormant
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

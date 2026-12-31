@@ -1916,7 +1916,7 @@ GROWS_WELL = re.compile(r"\b(?:grows? well|does well|thrives?|performs? well|wel
                         r"suitable for|successfully grown|grown successfully|"
                         r"hardy (?:in|on)|ideal for|grows? best|proven to be|"
                         r"in cultivation|commonly found|gardens they flower|mainly grows|"
-                        r"seen on|occurs in gardens|is common in)\b", re.I)
+                        r"seen on|occurs in gardens|is common in|able to grow in)\b", re.I)
 NOT_WELL = re.compile(r"\b(?:not|never|cannot|can't|struggles?|poorly|unsuitable)\b", re.I)
 
 

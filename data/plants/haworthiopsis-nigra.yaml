@@ -1,0 +1,158 @@
+id: P1089
+botanical_name: Haworthiopsis nigra
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/haworthiopsis-nigra
+- https://redlist.sanbi.org/species.php?species=15464-23
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2016/11/10.
+- 'Size: the variety elongata has stems up to 0.4 m long (PZA).'
+- 'Cold (PZA): in cooler areas potted plants can be moved indoors for winter; frost tolerance is not stated.'
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Haworthiopsis nigra
+  synonyms: Haworthia nigra
+  family: Asphodelaceae
+  common_en: black haworthiopsis
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.1
+  spread_min: Unknown
+  spread_max: 0.06
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Cream
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Haworthiopsis nigra
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Haworthia nigra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Bhisho Thornveld, Eastern Lower Karoo, Tsomo Grassland, Southern Karoo Riviere'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: in well drained sandy soil
+  spread_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: It is a slowly proliferous or stoloniferous species that forms rosettes up to 60 mm in diameter
+      and 100 mm high, but often shorter.
+  spread_max:
+  - *id002
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Haworthiopsis nigra, formerly known as Haworthia nigra, is a slow growing, dwarf, flowering
+      succulent plant, that will instantly capture your attention with it…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Haworthiopsis nigra can be used as container plant, a mini feature plant, a house plant, and
+      can be grown outdoors in a rock garden or retaining wall in dry, t…
+  - src: pza
+    basis: stated
+    quote: These attractive, little plants can also be grown in unusual containers such as teacups and
+      even tiny baby shoes.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: arising from the centre of the plant, in spring and summer
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: black haworthiopsis
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 100 mm high, but often shorter
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: arising from the centre of the plant, in spring and summer
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

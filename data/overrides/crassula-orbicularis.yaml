@@ -1,0 +1,23 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+frost:
+  value: Hardy
+  src: pza
+  quote: It is highly tolerant of harsh conditions such as frost
+flowering_months:
+  value: Jun, Jul, Aug, Sep, Oct, Nov
+  src: pza
+  quote: appearing from June to November
+flowering_count:
+  value: 6
+  src: pza
+  quote: appearing from June to November
+biomes:
+  value: Forest
+  src: pza
+  quote: from semi-desert to afromontane forest
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: Grow it in well-drained areas

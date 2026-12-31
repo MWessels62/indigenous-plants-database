@@ -1,0 +1,161 @@
+id: P1114
+botanical_name: Tritonia gladiolaris
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/tritonia-gladiolaris
+- https://redlist.sanbi.org/species.php?species=1537-76
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Water regularly in summer and heavily reduce watering when the leaves start to
+  die back a…”.'
+- Red List assessment date 2021/07/07.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Tritonia gladiolaris
+  synonyms: ''
+  family: Iridaceae
+  common_en: pencilled tritonia; yellow tritonia; lined tritonia
+  common_af: bergkatjietee
+  common_other: isidwi esimpofu (Zulu); khahla-e-nye-nyane (Siswati)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Cream, Yellow, Brown
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tritonia gladiolaris
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pencilled tritonia, yellow tritonia, lined tritonia (Eng.); bergkatjietee (Afr.);
+      khahla-e-nye-nyane (siSwati); isidwi esimpofu (isiZulu).'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Tritonia gladiolaris is a deciduous, bulbous perennial, usually 200-500 mm tall, that can reach
+      heights of up to 800 mm.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Fynbos, Grassland, Savanna'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It prefers summer rainfall regions and is able to withstand frost by dying back in winter and
+      resprouting from its underground corm.
+  water:
+  - src: pza
+    basis: derived
+    quote: Water regularly in summer and heavily reduce watering when the leaves start to die back and
+      stop watering throughout winter while they are dormant.
+  soil:
+  - src: pza
+    basis: stated
+    quote: provided that the soil is well-drained and humus-rich
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Tritonia gladiolaris is a deciduous, bulbous perennial, usually 200-500 mm tall, that can reach
+      heights of up to 800 mm.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: The plant produces erect to spreading
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It does well when planted in pots and directly into the ground, provided that the soil is well-drained
+      and humus-rich.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Cream, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The brightly coloured flowers appear from late winter to spring (August to November), in a
+      spike of 4-12 short tubed flowers with dry papery brown bracts.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

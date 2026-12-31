@@ -1,0 +1,19 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Biomes derived
+common_en:
+  value: Sabie watsonia; Graskop watsonia; Struben’s watsonia
+  src: pza
+  quote: Sabie watsonia Graskop watsonia, Struben’s watsonia
+biomes:
+  value: Grassland
+  src: pza
+  quote: thrives in well-watered grassland areas
+drought:
+  value: Medium
+  src: pza
+  quote: Watsonia strubeniae demonstrates drought tolerance
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: full sunlight and well-drained, fertile soil

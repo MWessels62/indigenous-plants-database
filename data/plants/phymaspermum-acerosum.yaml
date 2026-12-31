@@ -1,0 +1,163 @@
+id: P1104
+botanical_name: Phymaspermum acerosum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/phymaspermum-acerosum
+- https://redlist.sanbi.org/species.php?species=3340-1
+notes:
+- 'Water needs derived: “Wonderful water-wise gardening.”.'
+- 'Shape derived: “The geelblombos, from the summer rainfall area, is an erect straggly shrub, reaching
+  a he…”.'
+- 'Birds ''Insects'' derived: “Phymaspermum acerosum attracts insects and thereby improving the bird life
+  in the garden …”.'
+- Red List assessment date 2017/01/26.
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Phymaspermum acerosum
+  synonyms: ''
+  family: Asteraceae
+  common_en: Unknown
+  common_af: geelblombos
+  common_other: isibhaha-segceke (Zulu); umhlonishwa (Zulu)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.5
+  height_max: 2.0
+  spread_min: 1.5
+  spread_max: 2.0
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Yellow
+  flowering_months: Apr, May, Jun
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Phymaspermum acerosum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_af:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: geelblombos (Afr.), isibhaha-segceke, umhlonishwa (Zulu)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  water:
+  - src: pza
+    basis: derived
+    quote: Wonderful water-wise gardening.
+  soil:
+  - src: pza
+    basis: stated
+    quote: where the soil is well-drained and well composted
+  shape:
+  - src: pza
+    basis: derived
+    quote: The geelblombos, from the summer rainfall area, is an erect straggly shrub, reaching a height
+      and width of 1.5-2 m.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Because of it is rapid growth, it is used as a pioneer plant.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be used in mixed borders as one of the larger shrubs, planted in the centre or the back
+      of the bed.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs from April until June (autumn).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Phymaspermum acerosum attracts insects and thereby improving the bird life in the garden by
+      attracting insectivorous birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: reaching a height and width of 1.5-2 m
+  height_max:
+  - src: pza
+    basis: stated
+    quote: reaching a height and width of 1.5-2 m
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: reaching a height and width of 1.5-2 m
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: reaching a height and width of 1.5-2 m
+  maintenance:
+  - src: pza
+    basis: stated
+    quote: prune the bush back to promote bushy growth
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

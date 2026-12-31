@@ -1,0 +1,156 @@
+id: P1096
+botanical_name: Kniphofia ichopensis
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/kniphofia-ichopensis
+- https://redlist.sanbi.org/genus.php?genus=2207
+- https://redlist.sanbi.org/species.php?species=2207-27
+- https://redlist.sanbi.org/species.php?species=2207-28
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone 1, Zone 5 (not
+  Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- 'Maintenance derived: “Prune them after flowering for aesthetic purposes.”.'
+- 'Conservation: Red List subspecies differ – Kniphofia ichopensis Schinz var. aciformis Codd: Data Deficient
+  (DDD); Kniphofia ichopensis Schinz var. ichopensis: Least Concern.'
+- 'Frost: PZA says this of many Kniphofia species, not of this one by name, and warns that constant cold
+  and wet kills them; Moderate is entered.'
+derived_fields:
+- maintenance
+values:
+  botanical_name: Kniphofia ichopensis
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Ixopo red-hot poker
+  common_af: Ixopovuurpyl
+  common_other: icacane (Zulu)
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: Cream, Yellow, Orange, Pink
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia ichopensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Ixopo red-hot poker (Eng.), Ixopovuurpyl (Afr.) icacane (isiZulu).'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. aciformis: KwaZulu-Natal'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. ichopensis: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland'
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: stated
+    quote: are known to withstand frost and freezing temperatures
+  soil:
+  - src: pza
+    basis: stated
+    quote: Grow the plants in well-drained soil
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Large clumps can be divided and planted directly into the ground, although it is best to pot
+      them and grow them on until they are well established.
+  - src: pza
+    basis: stated
+    quote: This is a summer rainfall area, and its damp habitat makes them ideal for planting around ponds
+      provided they are given well-drained soil and are in a position…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Cream, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is in midsummer, from January to March.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Kniphofia ichopensis produces upright, brightly coloured flowers which produce a lot of nectar
+      while blooming and may attract nectar-feeders such as sunbirds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Prune them after flowering for aesthetic purposes.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grass-like plant that grows about 1 m high
+  water:
+  - src: pza
+    basis: stated
+    quote: water generously in spring and summer
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

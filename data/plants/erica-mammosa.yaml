@@ -1,0 +1,145 @@
+id: P1076
+botanical_name: Erica mammosa
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/erica-mammosa
+- https://redlist.sanbi.org/species.php?species=1820-563
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability (PZA): “This species is very hardy and is able to grow in the Highveld areas.”.'
+- 'Shape derived: “Erica mammosa is a slow-growing and long-lived, robust, erect, well-branched shrub,
+  0.5-1…”.'
+- Red List assessment date 2005/06/30.
+- 'Height: usually 0.5–1 m, up to 1.8 m if left undisturbed (PZA).'
+- 'Frost: PZA says it is very hardy and able to grow in the Highveld, but also says to protect it from
+  extreme cold and frost; the lower value is used.'
+- 'Flowering: mainly December to April (PZA).'
+- 'Growing (PZA): it needs acidic soil (pH 5 to 6.5); mulch to keep the roots cool.'
+derived_fields:
+- shape
+values:
+  botanical_name: Erica mammosa
+  synonyms: ''
+  family: Ericaceae
+  common_en: nine-pin heath
+  common_af: rooiklossieheide
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Tender
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow, Red, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Erica mammosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ERICACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: nine-pin heath (Eng.); rooiklossieheide (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a sunny position with well-drained, sandy, acidic soil
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Erica mammosa is a slow-growing and long-lived, robust, erect, well-branched shrub, 0.5-1.0
+      m tall, growing to a height of 1.8 m if left undisturbed.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: growing to a height of 1.8 m if left undisturbed
+  shape:
+  - src: pza
+    basis: derived
+    quote: Erica mammosa is a slow-growing and long-lived, robust, erect, well-branched shrub, 0.5-1.0
+      m tall, growing to a height of 1.8 m if left undisturbed.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Erica mammosa is a slow-growing and long-lived, robust, erect, well-branched shrub, 0.5-1.0
+      m tall, growing to a height of 1.8 m if left undisturbed.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Red, White, Yellow'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The tubular flowers of Erica mammosa are pollinated by sunbirds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: Protect the plant from extreme cold and frost.
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: can be found throughout the year but mainly in summer and autumn
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: can be found throughout the year but mainly in summer and autumn
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: This species is very hardy and is able to grow in the Highveld areas.

@@ -1,0 +1,22 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_max:
+  value: 1.0
+  src: pza
+  quote: has been known to reach a height of 1 m
+  note: 'Height: usually 0.3–0.4 m, but known to reach 1 m (PZA).'
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Plants flower throughout the year.
+flowering_count:
+  value: 12
+  src: pza
+  quote: Plants flower throughout the year.
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: a well-drained, sandy medium
+notes:
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'

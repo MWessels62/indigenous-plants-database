@@ -1,0 +1,33 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Shape derived
+height_max:
+  value: 0.2
+  src: pza
+  quote: grows 50 to 150 mm tall, up to 200 mm
+flowering_months:
+  value: Sep, Oct, Nov
+  src: pza
+  quote: in long, thin inflorescences, in spring
+flowering_count:
+  value: 3
+  src: pza
+  quote: in long, thin inflorescences, in spring
+shape:
+  value: Clumping
+  src: pza
+  quote: A clump-forming, spotty or zebra-striped
+frost:
+  value: Tender
+  src: pza
+  quote: so it is suited to frost-free arid areas
+  note: 'Frost: PZA suggests frost-free areas, although it also lists it for the Highveld zone; the lower value is used.'
+biomes:
+  value: Unknown
+  src: pza
+  quote: with a vegetation varying from Valley Thicket
+soil:
+  value: Well-drained, Sandy, Rocky
+  src: pza
+  quote: planting them in dry, well-drained soil

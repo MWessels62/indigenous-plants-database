@@ -1,0 +1,30 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Toxicity mentioned
+height_max:
+  value: 0.6
+  src: pza
+  quote: rhizomatous perennial herb about 600 mm tall
+flowering_months:
+  value: Oct, Nov, Dec
+  src: pza
+  quote: (from October to December)
+flowering_count:
+  value: 3
+  src: pza
+  quote: (from October to December)
+shape:
+  value: Clumping
+  src: pza
+  quote: is a cluster-forming rhizomatous perennial herb
+soil:
+  value: Loamy, Moist
+  src: pza
+  quote: The soil must be consistently moist but not waterlogged.
+pet_toxicity:
+  value: Unknown
+  src: pza
+  quote: no toxicity or medicinal uses have been recorded
+notes:
+- 'Poisoning (PZA): the related genus Ranunculus holds toxic compounds, but nothing is recorded for this species, so Pet toxicity stays Unknown.'

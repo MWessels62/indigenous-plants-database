@@ -1,0 +1,25 @@
+# Batch 22: corrections made after reading each value against its source.
+height_max:
+  value: 0.3
+  src: pza
+  quote: grows rapidly to a height of up to 300 mm
+  note: Height is that of the flower stem.
+growth_rate:
+  value: Unknown
+  src: pza
+  quote: flower stem grows rapidly
+shape:
+  value: Clumping
+  src: pza
+  quote: should be allowed to form thick clumps
+water:
+  value: Medium
+  src: pza
+  quote: A thorough drench is recommended every seven to ten days
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: provided the soil medium is sharply drained
+notes:
+- 'Growing (PZA): best in containers or hanging baskets, kept completely dry in winter.'
+- 'Conservation: Rare, so buy only nursery-raised plants.'

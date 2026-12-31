@@ -1,0 +1,135 @@
+id: P1116
+botanical_name: Wahlenbergia cuspidata
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/wahlenbergia-cuspidata
+- https://redlist.sanbi.org/species.php?species=915-35
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Plants require regular watering.”.'
+- 'Shape derived: “Wahlenbergia cuspidata is a showy, bushy, perennial herb, up to 600mm tall.”.'
+- Red List assessment date 2006/09/27.
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Wahlenbergia cuspidata
+  synonyms: ''
+  family: Campanulaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: ''
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Blue
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Wahlenbergia cuspidata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CAMPANULACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is known from the Free State, KwaZulu-Natal and Eastern Cape, where it grows on mountains
+      in damp rocky grassland, patches of riverine woodland, on the side…
+  highveld_native:
+  - *id001
+  water:
+  - src: pza
+    basis: derived
+    quote: Plants require regular watering.
+  soil:
+  - src: pza
+    basis: stated
+    quote: It grows well in full sun to partial shade, in enriched, constantly moist soil.
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Wahlenbergia cuspidata is a showy, bushy, perennial herb, up to 600mm tall.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Wahlenbergia cuspidata is a showy, bushy, perennial herb, up to 600mm tall.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: W. cuspidata flowers from November to March.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Social honeybees and solitary Lipotriches bees are the main pollinators.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: None recorded
+  sun:
+  - src: pza
+    basis: stated
+    quote: It grows well in full sun to partial shade
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

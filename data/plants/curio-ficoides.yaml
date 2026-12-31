@@ -1,0 +1,182 @@
+id: P1068
+botanical_name: Curio ficoides
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/curio-ficoides
+- https://redlist.sanbi.org/species.php?species=15410-16
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2,
+  Zone 3, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Water wise gardening.”.'
+- 'Shape derived: “Curio ficoides is an ascending, multi-stemmed, evergreen, branched, shrubby succulent,
+  50…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2012/10/16.
+- 'Flowering: autumn to winter, but sometimes at any time of the year (PZA).'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Curio ficoides
+  synonyms: Senecio ficoides
+  family: Asteraceae
+  common_en: blue chalkstick; flat-leaved senecio
+  common_af: blouharpuis
+  common_other: Unknown
+  plant_type: Succulent, Groundcover
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Albany Thicket
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.0
+  spread_min: 2.0
+  spread_max: 3.0
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Cream
+  flowering_months: Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Data Deficient (DDT)
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Curio ficoides
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Senecio ficoides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: blue chalkstick, flat-leaved senecio (Eng.); blouharpuis (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Curio ficoides is an ascending, multi-stemmed, evergreen, branched, shrubby succulent, 500–700
+      mm high, up to about 1 m tall and spreading 2–3 m in diameter.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The habitat consists of steep, exposed, rocky, sunny slopes, in Albany Thicket vegetation.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Plants will tolerate light frost, and will also grow well in seafront and coastal gardens.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Water wise gardening.
+  soil:
+  - src: pza
+    basis: stated
+    quote: but must be well drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Curio ficoides is an ascending, multi-stemmed, evergreen, branched, shrubby succulent, 500–700
+      mm high, up to about 1 m tall and spreading 2–3 m in diameter.
+  height_max:
+  - *id003
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: spreading 2–3 m in diameter
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: Curio ficoides is an ascending, multi-stemmed, evergreen, branched, shrubby succulent, 500–700
+      mm high, up to about 1 m tall and spreading 2–3 m in diameter.
+  shape:
+  - src: pza
+    basis: derived
+    quote: Curio ficoides is an ascending, multi-stemmed, evergreen, branched, shrubby succulent, 500–700
+      mm high, up to about 1 m tall and spreading 2–3 m in diameter.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Plants are fast growing and will soon form shrubs.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Best planted on rockeries or steep embankments.
+  - src: pza
+    basis: stated
+    quote: It is also easily grown in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Autumn, Winter, Sporadic/All year'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Data Deficient (DDT)'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

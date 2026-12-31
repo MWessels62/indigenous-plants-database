@@ -1,0 +1,11 @@
+# Batch 22: corrections made after reading each value against its source.
+spread_min:
+  value: 2.0
+  src: pza
+  quote: spreading 2–3 m in diameter
+soil:
+  value: Well-drained, Sandy, Loamy, Adaptable
+  src: pza
+  quote: but must be well drained
+notes:
+- 'Flowering: autumn to winter, but sometimes at any time of the year (PZA).'

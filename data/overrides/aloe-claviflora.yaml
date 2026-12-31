@@ -1,0 +1,18 @@
+# Batch 22: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+shape:
+  value: Clumping
+  src: pza
+  quote: grows in dense groups, most often in circular or half-circular patches
+flowering_months:
+  value: Aug, Sep
+  src: pza
+  quote: which is from August and September
+flowering_count:
+  value: 2
+  src: pza
+  quote: which is from August and September
+notes:
+- 'Growing (PZA): do not overwater; it does best only in low-rainfall areas, so Joburg’s wetter summers may not suit it.'
