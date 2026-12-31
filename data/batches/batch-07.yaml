@@ -7,7 +7,7 @@ batch: batch-07
 species:
   - {name: Argyrolobium tomentosum, synonyms: [], redlist: null}
   - {name: Aristea ecklonii, synonyms: [], redlist: null}
-  - {name: Aristida congesta, synonyms: [Aristida congesta congesta], redlist: null}
+  - {name: Aristida congesta, synonyms: [Aristida congesta congesta], redlist: null, subspecies_pages: true}
   - {name: Ascolepis capensis, synonyms: [], redlist: null}
   - {name: Asparagus asparagoides, synonyms: [], redlist: null}
   - {name: Asparagus laricinus, synonyms: [], redlist: null}
@@ -29,12 +29,12 @@ species:
   - {name: Begonia sutherlandii, synonyms: [Begonia sutherlandii sutherlandii], redlist: null}
   - {name: Bersama lucens, synonyms: [], redlist: null}
   - {name: Berula erecta, synonyms: [Berula thunbergii], redlist: null}
-  - {name: Bowiea volubilis, synonyms: [], redlist: null}
+  - {name: Bowiea volubilis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Bowkeria cymosa, synonyms: [], redlist: null}
   - {name: Buddleja glomerata, synonyms: [], redlist: null}
   - {name: Bulbine abyssinica, synonyms: [], redlist: null}
   - {name: Bulbine inflata, synonyms: [], redlist: null}
-  - {name: Bulbine natalensis, synonyms: [Bulbine latifolia], redlist: null}
+  - {name: Bulbine natalensis, synonyms: [Bulbine latifolia], redlist: null, subspecies_pages: true}
   - {name: Buxus macowanii, synonyms: [], redlist: null}
   - {name: Canthium ciliatum, synonyms: [], redlist: null}
   - {name: Carissa edulis, synonyms: [Carissa spinarum], redlist: null}
@@ -43,10 +43,10 @@ species:
   - {name: Cephalaria zeyheriana, synonyms: [], redlist: null}
   - {name: Chaetacanthus setiger, synonyms: [Dyschoriste setigera], redlist: null}
   - {name: Chasmanthe floribunda, synonyms: [], redlist: null}
-  - {name: Chionanthus foveolatus, synonyms: [], redlist: null}
+  - {name: Chionanthus foveolatus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Chironia laxa, synonyms: [], redlist: null}
-  - {name: Chironia linoides, synonyms: [], redlist: null}
-  - {name: Chironia palustris, synonyms: [], redlist: null}
+  - {name: Chironia linoides, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Chironia palustris, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Chloris gayana, synonyms: [], redlist: null}
   - {name: Chlorophytum bowkeri, synonyms: [], redlist: null}
   - {name: Chlorophytum krookianum, synonyms: [], redlist: null}

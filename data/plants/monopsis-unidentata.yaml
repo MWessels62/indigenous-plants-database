@@ -1,16 +1,21 @@
 id: P0458
 botanical_name: Monopsis unidentata
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/296/Plant/Monopsis-unidentata
 - https://pza.sanbi.org/monopsis-unidentata
 - https://redlist.sanbi.org/genus.php?genus=1726
+- https://redlist.sanbi.org/species.php?species=1726-26
+- https://redlist.sanbi.org/species.php?species=1726-36
+- https://redlist.sanbi.org/species.php?species=1726-27
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2 (not
-  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Western Cape (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
 - 'Birds ''Insects'' derived: “The flowers attract insects to the garden.”.'
@@ -28,7 +33,7 @@ values:
   common_other: Unknown
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
-  provinces: Eastern Cape, Western Cape
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Grassland
   highveld_native: N
   sun: Full sun, Partial shade
@@ -65,9 +70,9 @@ evidence:
     basis: stated
     quote: Monopsis unidentata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lobeliaceae'
+    quote: Family LOBELIACEAE
   common_en:
   - src: pza
     basis: stated
@@ -88,13 +93,17 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id001
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape, Western Cape'
+    quote: 'subsp. intermedia: Eastern Cape'
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Western Cape'
+    quote: 'subsp. laevicaulis: Eastern Cape, KwaZulu-Natal'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. unidentata: Eastern Cape, Western Cape'
   biomes:
   - src: rh
     basis: derived
@@ -102,6 +111,7 @@ evidence:
   highveld_native:
   - *id001
   - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -135,12 +145,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Sandy Soil'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size 10 to 15cm
   height_max:
-  - *id003
+  - *id004
   growth_rate:
   - src: rh
     basis: mapped

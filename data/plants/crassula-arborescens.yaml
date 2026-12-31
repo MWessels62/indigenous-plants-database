@@ -1,24 +1,25 @@
 id: P0131
 botanical_name: Crassula arborescens
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/541/Plant/Crassula-arborescens
 - https://pza.sanbi.org/crassula-arborescens
 - https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-26
+- https://redlist.sanbi.org/species.php?species=3835-27
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Other types per sources: Tree.'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Birds ''Insects'' derived: “Bees and other flying insects are also attracted to the flowers.”.'
 - 'Conservation: Red List subspecies differ – Crassula arborescens (Mill.) Willd. subsp. arborescens:
   Least Concern; Crassula arborescens (Mill.) Willd. subsp. undulatifolia Toelken: Critically Rare.'
 derived_fields:
-- biomes
 - birds
 values:
   botanical_name: Crassula arborescens
@@ -30,7 +31,7 @@ values:
   plant_type: Succulent, Shrub
   leaf_habit: Evergreen
   provinces: Eastern Cape, Western Cape
-  biomes: Fynbos
+  biomes: Fynbos, Succulent Karoo
   highveld_native: N
   sun: Full sun, Partial shade
   frost: Moderate
@@ -66,9 +67,9 @@ evidence:
     basis: stated
     quote: Crassula arborescens
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -97,18 +98,21 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape, Western Cape Habitat:Karooid scrub'
+    quote: 'subsp. arborescens: Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Western Cape'
+    quote: 'subsp. undulatifolia: Eastern Cape'
   biomes:
-  - src: pza
-    basis: derived
-    quote: They are associated with elements of fynbos and renosterveld in both the Western and Eastern
-      Cape habitats.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Western Little Karoo, Robertson Karoo, Koedoesberge-Moordenaars Karoo, Prince
+      Albert Succulent Karoo, Eastern Little Karoo, Little Karoo Quartz Vygieveld, South Swartberg Sandstone
+      Fynbos, North Swartberg Sandstone Fynbos, North Langeberg Sandstone Fynbos, Matjiesfontein Quartzite
+      Fynbos, Western Gwarrieveld, Oudshoorn Karroid Thicket, Mons Ruber Fynbos Thicket, Gamka Arid Thicket,
+      Eastern Gwarrieveld'
   highveld_native:
   - *id003
   - *id004

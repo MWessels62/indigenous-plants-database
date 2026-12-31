@@ -1,16 +1,16 @@
 id: P0496
 botanical_name: Plectranthus hadiensis
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/312/Plant/Plectranthus-hadiensis
 - https://pza.sanbi.org/plectranthus-hadiensis
 - https://redlist.sanbi.org/genus.php?genus=1671
+- https://redlist.sanbi.org/species.php?species=1671-37
+- https://redlist.sanbi.org/species.php?species=1671-38
+- https://redlist.sanbi.org/species.php?species=1671-39
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica page lists no horticultural
-  zones. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: var. hadiensis.'
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Birds ''Insects'' derived: “Attracts butterflies and tiny insects to the garden.”.'
@@ -29,9 +29,9 @@ values:
   common_other: lehlati (Zulu); imbozisa (Zulu); Inkunkwizi (Zulu); Lehlathi (Sotho); ilozane (Xhosa)
   plant_type: Shrub
   leaf_habit: Evergreen
-  provinces: KwaZulu-Natal
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
   biomes: Grassland, Forest
-  highveld_native: N
+  highveld_native: Y
   sun: Full sun, Partial shade
   frost: Moderate
   drought: Medium
@@ -70,9 +70,9 @@ evidence:
     basis: stated
     quote: Coleus hadiensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lamiaceae'
+    quote: Family LAMIACEAE
   common_en:
   - &id001
     src: pza
@@ -99,9 +99,17 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Kwazulu Natal'
+    quote: 'var. hadiensis: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. tomentosus: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. woodii: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: rh
     basis: derived
@@ -111,6 +119,8 @@ evidence:
     quote: Forest, Open Grassland amongst rocks
   highveld_native:
   - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -137,12 +147,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id004
+  - &id006
     src: rh
     basis: stated
     quote: Size Up to 70cm
   height_max:
-  - *id004
+  - *id006
   garden_uses:
   - src: rh
     basis: mapped
@@ -182,5 +192,8 @@ evidence:
       Concern; Plectranthus hadiensis (Forssk.) Schweinf. ex Spreng. var. woodii (Gürke) Codd: Least Concern'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Eastern Cape'

@@ -1,17 +1,15 @@
 id: P0059
 botanical_name: Polygala myrtifolia
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/180/Plant/Polygala-myrtifolia
 - https://pza.sanbi.org/polygala-myrtifolia
 - https://redlist.sanbi.org/genus.php?genus=3614
+- https://redlist.sanbi.org/species.php?species=3614-256
+- https://redlist.sanbi.org/species.php?species=3614-257
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2,
-  Zone 3, Zone 5 (not Zone 4, Highveld); Gauteng is listed in its distribution by PZA/RH (not confirmed
-  by the Red List). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: var. myrtifolia.'
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -71,9 +69,9 @@ evidence:
     basis: stated
     quote: Polygala myrtifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Polygalaceae'
+    quote: Family POLYGALACEAE
   common_en:
   - &id001
     src: pza
@@ -100,12 +98,14 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Gauteng, KwaZulu Natal, Eastern Cape, Western Cape, Northern Cape'
-  - src: pza
+    quote: 'var. myrtifolia: Eastern Cape, Gauteng, KwaZulu-Natal, Northern Cape, Western Cape'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+    quote: 'var. pinifolia: Eastern Cape, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -119,6 +119,8 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -166,18 +168,18 @@ evidence:
     quote: In the new garden it is excellent as a fast growing windbreak, hedge and colourful shrub able
       to grow in most soil types from full sun to semi-shade.
   height_min:
-  - &id003
+  - &id005
     src: rh
     basis: stated
     quote: Size 1 to 4m
-  - &id004
+  - &id006
     src: pza
     basis: stated
     quote: An evergreen shrub, the most common forms reach about 0.6 to 1.8 m in height with a few upright-growing
       stems and slender branches densely covered with leaves …
   height_max:
-  - *id003
-  - *id004
+  - *id005
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -187,38 +189,38 @@ evidence:
     quote: In the new garden it is excellent as a fast growing windbreak, hedge and colourful shrub able
       to grow in most soil types from full sun to semi-shade.
   hedge:
-  - &id005
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Hedge'
-  - &id006
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Screen plant - large'
   - &id007
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Screen plant - medium'
+    quote: 'Garden Uses: Hedge'
   - &id008
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Wind Barrier'
+    quote: 'Garden Uses: Screen plant - large'
   - &id009
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - medium'
+  - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id011
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id010
+  - &id012
     src: pza
     basis: stated
     quote: In the new garden it is excellent as a fast growing windbreak, hedge and colourful shrub able
       to grow in most soil types from full sun to semi-shade.
   hedge_type:
-  - *id005
-  - *id006
   - *id007
   - *id008
   - *id009
   - *id010
+  - *id011
+  - *id012
   garden_uses:
   - src: rh
     basis: mapped
@@ -267,5 +269,8 @@ evidence:
       L. var. pinifolia (Lam. ex Poir.) Paiva: Least Concern'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Northern Cape, Western Cape'

@@ -1,15 +1,18 @@
 id: P0606
 botanical_name: Virgilia oroboides
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/732/Plant/Virgilia-oroboides
 - https://redlist.sanbi.org/genus.php?genus=401
+- https://redlist.sanbi.org/species.php?species=401-8
+- https://redlist.sanbi.org/species.php?species=401-9
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Western Cape (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed
+  in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Birds ''Insects'' derived: “They are rich in nectar and attract many pollinating insects and birds.”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
@@ -22,12 +25,12 @@ values:
   family: Fabaceae
   common_en: Blossom Tree
   common_af: Keurboom
-  common_other: Unknown
+  common_other: Umzitsikama (Xhosa)
   plant_type: Tree
   leaf_habit: Evergreen
-  provinces: Unknown
+  provinces: Western Cape
   biomes: Unknown
-  highveld_native: Unknown
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Moderate
   drought: High
@@ -62,7 +65,7 @@ evidence:
     basis: stated
     quote: Virgilia oroboides
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family FABACEAE
   common_en:
@@ -70,8 +73,17 @@ evidence:
     src: rh
     basis: stated
     quote: 'Common Names block: Blossom Tree; Keurboom'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Brown-haired Keurboom (e), Bruinhaar-keurboom (a), Amaquasboom (a), Blossom Tree
+      (e), Keur (a), Keurboom (e), Keurboom (a), Keurhout (a), Snowdrop…
   common_af:
   - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -80,6 +92,18 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. ferruginea: Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. oroboides: Western Cape'
+  highveld_native:
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -110,23 +134,23 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id002
+  - &id005
     src: rh
     basis: stated
     quote: 'Size: up to 10m'
   height_max:
-  - *id002
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id003
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
   hedge_type:
-  - *id003
+  - *id006
   garden_uses:
   - src: rh
     basis: mapped
@@ -144,17 +168,17 @@ evidence:
     basis: stated
     quote: They are rich in nectar and attract many pollinating insects and birds.
   butterfly_host:
-  - &id004
+  - &id007
     src: rh
     basis: stated
     quote: It is the host plant for the Lucerne Blue butterfly – Lampides boeticus.
-  - &id005
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id004
-  - *id005
+  - *id007
+  - *id008
   birds:
   - src: rh
     basis: stated

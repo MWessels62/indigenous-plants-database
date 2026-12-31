@@ -20,7 +20,7 @@ species:
   # Groundcovers / perennials
   - {name: Bulbine frutescens, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=2212-24"}
   - {name: Dietes grandiflora, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1571-4"}
-  - {name: Agapanthus praecox, synonyms: [Agapanthus praecox Blue], redlist: "https://redlist.sanbi.org/genus.php?genus=481"}
+  - {name: Agapanthus praecox, synonyms: [Agapanthus praecox Blue], redlist: "https://redlist.sanbi.org/genus.php?genus=481", subspecies_pages: true}
   - {name: Plectranthus ciliatus, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1671-15"}
   # Grasses
   - {name: Themeda triandra, synonyms: [], redlist: "https://redlist.sanbi.org/species.php?species=1214-1"}

@@ -1,7 +1,7 @@
 id: P0505
 botanical_name: Resnova megaphylla
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1526/Plant/Resnova-megaphylla
 - https://pza.sanbi.org/ledebouria-megaphylla
@@ -21,7 +21,7 @@ values:
   botanical_name: Resnova megaphylla
   synonyms: Ledebouria megaphylla
   family: Hyacinthaceae
-  common_en: Unknown
+  common_en: Sekhukune African hyacinth
   common_af: Unknown
   common_other: Unknown
   plant_type: Bulb
@@ -172,6 +172,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Status and Criteria: Vulnerable'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Sekhukune African hyacinth
 inclusion:
   qualifies: true
   basis: zone4

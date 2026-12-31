@@ -1,15 +1,19 @@
 id: P0001
 botanical_name: Agapanthus praecox
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/233/Plant/Agapanthus-praecox-Blue
 - https://pza.sanbi.org/agapanthus-praecox
 - https://redlist.sanbi.org/genus.php?genus=481
+- https://redlist.sanbi.org/species.php?species=481-17
+- https://redlist.sanbi.org/species.php?species=481-18
+- https://redlist.sanbi.org/species.php?species=481-19
 notes:
 - 'Highveld suitability: no specific information in the sources checked (not native to Gauteng per the
   Red List; not listed by PlantZAfrica for Zone 4, Highveld). Kept on the owner''s experience that it
   grows well in Joburg. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Height: sources differ (RH ?–0.6 m; PZA 0.8–1.0 m; PZA 0.3–0.6 m); widest range used.'
@@ -66,9 +70,9 @@ evidence:
     basis: stated
     quote: Agapanthus praecox
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Agapanthaceae'
+    quote: Family AGAPANTHACEAE
   common_en:
   - &id001
     src: pza
@@ -98,17 +102,21 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Western Cape Biome:Grassland Habitat:Grassland,
-      Rocky Outcrops'
+    quote: 'subsp. minimus: Eastern Cape, KwaZulu-Natal, Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Western Cape'
+    quote: 'subsp. orientalis: Eastern Cape, KwaZulu-Natal, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. praecox: Eastern Cape, KwaZulu-Natal, Western Cape'
   highveld_native:
   - *id003
   - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -151,29 +159,29 @@ evidence:
     basis: mapped
     quote: 'Soil type: Clay'
   height_min:
-  - &id005
+  - &id006
     src: rh
     basis: stated
     quote: Size up to 60cm
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: It is generally 0.8 to 1 m tall and flowers in mid to late summer (December - February).
-  - &id007
+  - &id008
     src: pza
     basis: stated
     quote: occurs in Eastern Cape and southern KwaZulu-Natal and is also generally 0.8 to 1 m tall and
       flowers in mid to late summer (December - February).
-  - &id008
+  - &id009
     src: pza
     basis: stated
     quote: occurs in the southeastern Western Cape and Eastern Cape, is smaller than the other two, only
       300 to 600 mm tall, and starts flowering earlier, from early to l…
   height_max:
-  - *id005
   - *id006
   - *id007
   - *id008
+  - *id009
   growth_rate:
   - src: rh
     basis: mapped

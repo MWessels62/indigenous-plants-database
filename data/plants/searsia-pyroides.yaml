@@ -1,14 +1,18 @@
 id: P0065
 botanical_name: Searsia pyroides
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/588/Plant/Searsia-pyroides
 - https://pza.sanbi.org/searsia-pyroides
 - https://redlist.sanbi.org/genus.php?genus=5522
+- https://redlist.sanbi.org/species.php?species=5522-118
+- https://redlist.sanbi.org/species.php?species=5522-119
+- https://redlist.sanbi.org/species.php?species=5522-120
 - https://treesa.org/searsia-pyroides/
 notes:
-- 'Highveld suitability (PZA): “It is a hardy, frost-resistant plant and is well suited to highveld gardens.”.'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: var. gracilis, var. integrifolia,
+  var. pyroides.'
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -70,9 +74,9 @@ evidence:
     basis: stated
     quote: Rhus pyroides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Anacardiaceae'
+    quote: Family ANACARDIACEAE
   common_en:
   - &id001
     src: pza
@@ -98,14 +102,20 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, N. West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, N. Cape, E.
-      Cape, W. Cape'
-  - src: pza
+    quote: 'var. gracilis: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'var. integrifolia: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. pyroides: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -119,6 +129,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -154,33 +167,33 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: 2 to 6m'
   height_max:
-  - *id003
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id004
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Wind Barrier'
-  - &id005
+  - &id008
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id006
+  - &id009
     src: pza
     basis: stated
     quote: It can also be used as a hedge.
   hedge_type:
-  - *id004
-  - *id005
-  - *id006
+  - *id007
+  - *id008
+  - *id009
   garden_uses:
   - src: rh
     basis: mapped
@@ -202,17 +215,17 @@ evidence:
     quote: The inconspicuous sprays of tiny white flowers are borne from August to March, and attract
       insects and birds.
   butterfly_host:
-  - &id007
+  - &id010
     src: rh
     basis: stated
     quote: It is the host plant to the Foxtrot Copper butterfly.
-  - &id008
+  - &id011
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id007
-  - *id008
+  - *id010
+  - *id011
   birds:
   - src: rh
     basis: stated
@@ -240,8 +253,9 @@ evidence:
       (Burch.) Moffett var. pyroides: Least Concern'
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: It is a hardy, frost-resistant plant and is well suited to highveld gardens.
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Northern Cape, Western Cape'

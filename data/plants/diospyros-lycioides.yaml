@@ -1,17 +1,20 @@
 id: P0034
 botanical_name: Diospyros lycioides
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/139/Plant/Diospyros-lycioides
 - https://pza.sanbi.org/diospyros-lycioides
 - https://redlist.sanbi.org/genus.php?genus=3697
 - https://witkoppenwildflower.co.za/diospyros-lycioides-guerkei/
+- https://redlist.sanbi.org/species.php?species=3697-13
+- https://redlist.sanbi.org/species.php?species=3697-14
+- https://redlist.sanbi.org/species.php?species=3697-15
+- https://redlist.sanbi.org/species.php?species=3697-16
 - https://treesa.org/diospyros-lycioides/
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; in Gauteng: subsp. guerkei, subsp.
+  lycioides.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “For best results in your own garden add lots of compost, mulch and feed with
   slow-release…”.'
@@ -75,9 +78,9 @@ evidence:
     basis: stated
     quote: Diospyros lycioides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Ebenaceae'
+    quote: Family EBENACEAE
   common_en:
   - &id001
     src: pza
@@ -107,14 +110,23 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
-      Cape, Eastern Cape, Western Cape'
-  - src: pza
+    quote: 'subsp. guerkei: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape'
+    quote: 'subsp. lycioides: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North
+      West, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. nitens: KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. sericea: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: rh
     basis: derived
@@ -129,6 +141,10 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
+  - *id005
+  - *id006
   sun:
   - src: rh
     basis: mapped
@@ -172,25 +188,25 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id007
     src: rh
     basis: stated
     quote: Size 2 to 7m
-  - &id004
+  - &id008
     src: pza
     basis: stated
     quote: It is a deciduous to evergreen shrub to medium tree up to 5 m tall with an open crown and drooping
       branches.
   height_max:
-  - *id003
-  - *id004
+  - *id007
+  - *id008
   spread_min:
-  - &id005
+  - &id009
     src: wk
     basis: stated
     quote: 'Size: 2 -4 m ( –7m) by 2 – 4 m Stem and Bark : Single or muti-stemmed.'
   spread_max:
-  - *id005
+  - *id009
   shape:
   - src: pza
     basis: derived
@@ -204,17 +220,17 @@ evidence:
     basis: stated
     quote: The bluebush is a slow to fast-growing plant, depending on the climate.
   hedge:
-  - &id006
+  - &id010
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id007
+  - &id011
     src: pza
     basis: stated
     quote: Use it as a hedge or screening plant.
   hedge_type:
-  - *id006
-  - *id007
+  - *id010
+  - *id011
   garden_uses:
   - src: rh
     basis: mapped
@@ -280,8 +296,9 @@ evidence:
       Winter: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Eastern
+      Cape, Free State, Northern Cape, Western Cape'

@@ -8,7 +8,7 @@ batch: batch-04
 species:
   # Trees (14)
   - {name: Afrocarpus falcatus, synonyms: [Podocarpus falcatus], redlist: null}
-  - {name: Croton gratissimus, synonyms: [], redlist: null}
+  - {name: Croton gratissimus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Ekebergia capensis, synonyms: [], redlist: null}
   - {name: Harpephyllum caffrum, synonyms: [], redlist: null}
   - {name: Loxostylis alata, synonyms: [], redlist: null}
@@ -24,16 +24,16 @@ species:
   # Shrubs (13)
   - {name: Bauhinia natalensis, synonyms: [], redlist: null}
   - {name: Cassinopsis ilicifolia, synonyms: [], redlist: null}
-  - {name: Eriocephalus africanus, synonyms: [], redlist: null}
+  - {name: Eriocephalus africanus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Euryops virgineus, synonyms: [], redlist: null}
   - {name: Greyia sutherlandii, synonyms: [], redlist: null}
   - {name: Gymnosporia buxifolia, synonyms: [Maytenus heterophylla], redlist: null}
-  - {name: Hypoestes aristata, synonyms: [], redlist: null}
-  - {name: Lessertia frutescens, synonyms: [Sutherlandia frutescens], redlist: null}
+  - {name: Hypoestes aristata, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Lessertia frutescens, synonyms: [Sutherlandia frutescens], redlist: null, subspecies_pages: true}
   - {name: Lippia javanica, synonyms: [], redlist: null}
   - {name: Melianthus major, synonyms: [], redlist: null}
   - {name: Phygelius capensis, synonyms: [], redlist: null}
-  - {name: Polygala virgata, synonyms: [], redlist: null}
+  - {name: Polygala virgata, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Tetradenia riparia, synonyms: [], redlist: null}
   # Climbers (3)
   - {name: Podranea ricasoliana, synonyms: [], redlist: null}
@@ -45,7 +45,7 @@ species:
   - {name: Aloe striata, synonyms: [], redlist: null}
   - {name: Aloiampelos striatula, synonyms: [Aloe striatula], redlist: null}
   - {name: Aristaloe aristata, synonyms: [Aloe aristata], redlist: null}
-  - {name: Crassula arborescens, synonyms: [], redlist: null}
+  - {name: Crassula arborescens, synonyms: [], redlist: null, subspecies_pages: true}
   # Groundcovers and perennials (7)
   - {name: Coleus neochilus, synonyms: [Plectranthus neochilus], redlist: null}
   - {name: Dietes iridioides, synonyms: [], redlist: null}
@@ -61,5 +61,5 @@ species:
   # Bulbs (4)
   - {name: Eucomis comosa, synonyms: [], redlist: null}
   - {name: Hesperantha coccinea, synonyms: [Schizostylis coccinea], redlist: null}
-  - {name: Kniphofia ensifolia, synonyms: [Kniphofia ensifolia ensifolia], redlist: null}
+  - {name: Kniphofia ensifolia, synonyms: [Kniphofia ensifolia ensifolia], redlist: null, subspecies_pages: true}
   - {name: Merwilla plumbea, synonyms: [Scilla natalensis], redlist: null}

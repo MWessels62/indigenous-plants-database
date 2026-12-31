@@ -1,15 +1,18 @@
 id: P0136
 botanical_name: Eriocephalus africanus
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/267/Plant/Eriocephalus-africanus
 - https://pza.sanbi.org/eriocephalus-africanus
 - https://redlist.sanbi.org/genus.php?genus=3157
+- https://redlist.sanbi.org/species.php?species=3157-2
+- https://redlist.sanbi.org/species.php?species=3157-50
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Water needs derived: “Looking at the leaves that are arranged in tufts along the branches, it is easy
@@ -63,9 +66,9 @@ evidence:
     basis: stated
     quote: Eriocephalus africanus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -88,14 +91,13 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape, Northern Cape, Western Cape Habitat:Rocky mountain slopes, Rugged
-      Mountainsides, Steep, well-drained granitic slopes in grassland'
+    quote: 'var. africanus: Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Northern Cape, Western Cape'
+    quote: 'var. paniculatus: Eastern Cape, Northern Cape, Western Cape'
   highveld_native:
   - *id003
   - *id004

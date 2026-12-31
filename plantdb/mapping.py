@@ -663,6 +663,12 @@ class Builder:
                 return
         self.set("leaf_habit", U)
 
+    def _taxa_gap(self):
+        """True when some of the plant's subspecies have no Red List provinces."""
+        taxa = self.rl.get("taxa_pages") or []
+        return bool(taxa) and sum(1 for t in taxa if t["provinces"]) < max(
+            len(taxa), len(self.rl.get("infraspecific") or []))
+
     def _provinces(self):
         """Red List (SANBI's assessed distribution) decides when available;
         other sources' extra provinces are noted, not added."""
@@ -691,11 +697,25 @@ class Builder:
                 note = ("Provinces: Red List used; also listed by other sources: " +
                         "; ".join(f"{p} ({'/'.join(v)})" for p, v in extra.items()) + ".")
             taxa = self.rl.get("taxa_pages") or []
+            if taxa and self._taxa_gap():
+                # Some subspecies have no page or no province list, so the Red
+                # List cannot rule a province out: add the other sources' ones.
+                rl = rl + [p for p in extra if p not in rl]
+                note = note.replace("Red List used; also listed by", "also added from")
             if taxa:                                             # decision W38
                 short = lambda t: re.sub(r"^.*?\b((?:subsp|var)\.\s+\S+).*$", r"\1", t["taxon"])
                 gp = [short(t) for t in taxa if "Gauteng" in t["provinces"]]
                 ev = [Evidence("redlist", "stated", f"{short(t)}: {t['provinces']}") for t in taxa]
-                note = (f"Provinces: Red List pages of {'both' if len(taxa) == 2 else f'all {len(taxa)}'} subspecies/varieties combined; "
+                if self._taxa_gap():
+                    ev += [self.rh_ev("Distribution: " + ", ".join(self.rh["distribution"]), "stated")] if rh else []
+                    ev += [self.pza_ev("SA Distribution: " + ", ".join(
+                        self.pza["attributes"]["SA Distribution"]))] if pza else []
+                total = len(self.rl.get("infraspecific") or taxa)
+                listed = sum(1 for t in taxa if t["provinces"])
+                which = (f"{listed} of {total}" if self._taxa_gap() else
+                         "both" if len(taxa) == 2 else f"all {len(taxa)}")
+                note = (f"Provinces: Red List pages of {which} subspecies/varieties combined"
+                        + (" (the rest have no province list)" if self._taxa_gap() else "") + "; "
                         + (f"in Gauteng: {', '.join(gp)}." if gp else "none in Gauteng.")
                         + (" " + note if note else ""))
             self.set("provinces", _join(order(rl)), *ev, note=note)
@@ -748,7 +768,7 @@ class Builder:
     def _highveld(self):
         uses = self.rh_attr.get("Garden Uses", [])
         prov = self.fields["provinces"].value
-        rl_has = bool(self.rl.get("provinces"))
+        rl_has = bool(self.rl.get("provinces")) and not self._taxa_gap()
         if "Local to Gauteng" in uses and (not rl_has or "Gauteng" in prov):
             self.set("highveld_native", "Y", self.rh_ev("Garden Uses: Local to Gauteng"),
                      *(self.fields["provinces"].evidence if rl_has else []))
@@ -1916,7 +1936,7 @@ GROWS_WELL = re.compile(r"\b(?:grows? well|does well|thrives?|performs? well|wel
                         r"suitable for|successfully grown|grown successfully|"
                         r"hardy (?:in|on)|ideal for|grows? best|proven to be|"
                         r"in cultivation|commonly found|gardens they flower|mainly grows|"
-                        r"seen on|occurs in gardens|is common in|able to grow in)\b", re.I)
+                        r"seen on|occurs in gardens|is common in|able to grow in|can grow up to|should be planted in)\b", re.I)
 NOT_WELL = re.compile(r"\b(?:not|never|cannot|can't|struggles?|poorly|unsuitable)\b", re.I)
 
 
@@ -2086,7 +2106,7 @@ def build_record(facts: dict, batch_entry: dict) -> dict:
         e = inc["evidence"][0]
         notes.insert(pos, f"Highveld suitability ({e.src.upper()}): “{e.quote}”.")
     elif inc["basis"] == "zone4":
-        why = ("not native to Gauteng per the Red List" if b.rl.get("provinces")
+        why = ("not native to Gauteng per the Red List" if b.rl.get("provinces") and not b._taxa_gap()
                else "Red List distribution not available")
         notes.insert(pos, f"Highveld suitability: {why}, and no source checked says how it "
                           "performs in Gauteng; PlantZAfrica lists it for Zone 4 (summer "

@@ -33,7 +33,7 @@ def _lines(page: str) -> list[str]:
 
 
 def _norm(name: str) -> str:
-    return re.sub(r"[^a-z ]", "", name.lower()).strip()
+    return " ".join(re.sub(r"[^a-z ]", "", name.lower()).split())
 
 
 def page_taxon(page: str) -> str:

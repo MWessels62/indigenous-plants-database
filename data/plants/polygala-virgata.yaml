@@ -1,15 +1,16 @@
 id: P0161
 botanical_name: Polygala virgata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/694/Plant/Polygala-virgata
 - https://pza.sanbi.org/polygala-virgata
 - https://redlist.sanbi.org/genus.php?genus=3614
+- https://redlist.sanbi.org/species.php?species=3614-113
+- https://redlist.sanbi.org/species.php?species=3614-114
+- https://redlist.sanbi.org/species.php?species=3614-115
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: var. decora, var. virgata.'
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
@@ -72,9 +73,9 @@ evidence:
     basis: stated
     quote: Polygala virgata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Polygalaceae'
+    quote: Family POLYGALACEAE
   common_en:
   - &id001
     src: pza
@@ -100,14 +101,20 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Gauteng, Mpumalanga, Free State, Northern Cape, Eastern Cape, Western
-      Cape'
-  - src: pza
-    basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+    quote: 'var. decora: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
       West, Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. speciosa: Eastern Cape, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. virgata: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, Western
+      Cape'
   biomes:
   - src: pza
     basis: derived
@@ -119,6 +126,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -163,22 +173,22 @@ evidence:
     basis: mapped
     quote: 'Soil type: Clay'
   height_min:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: 1.5 to 2m'
-  - &id004
+  - &id007
     src: pza
     basis: stated
     quote: Polygala virgata is an erect, evergreen shrub and grows to a height of 1,5 to 2,5 m.
-  - &id005
+  - &id008
     src: pza
     basis: stated
     quote: It grows to a height of 1,5 - 2m.
   height_max:
-  - *id003
-  - *id004
-  - *id005
+  - *id006
+  - *id007
+  - *id008
   shape:
   - src: pza
     basis: derived
@@ -232,8 +242,9 @@ evidence:
       Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape, Northern Cape'

@@ -130,7 +130,8 @@ DECISIONS: list[Decision] = [
              "The 'source sentence' route also accepts wording that shows a "
              "plant growing on the Highveld or in Gauteng: 'proven to be', "
              "'grows best', 'in cultivation', 'commonly found', 'seen on', "
-             "'able to grow in' (added with batch 22), or "
+             "'able to grow in' (added with batch 22), 'can grow up to' and "
+             "'should be planted in' (added with batches 23 and 24), or "
              "flowering in Pretoria gardens. A bare distribution list naming "
              "Gauteng still does not count.",
              "The first wording list missed clear statements, e.g. Noltea: 'On "
@@ -810,9 +811,10 @@ DECISIONS: list[Decision] = [
              "Red List and PlantZAfrica. Found by reading every value against its "
              "source sentence.",
              "11 batch 16 plants confirmed as Gauteng natives, e.g. Protea caffra and "
-             "Lithops lesliei. Older plants with several subspecies do not have this "
-             "yet, because it needs extra downloads that the owner has not been "
-             "asked about.",
+             "Lithops lesliei. Extended on 2026-12-31 to 81 older plants with several "
+             "subspecies. If some subspecies have no province list, the Red List "
+             "cannot rule a province out, so provinces from PlantZAfrica and Random "
+             "Harvest are added too and Notes say so (e.g. Gardenia volkensii).",
              "Native provinces; Biomes; Family; Highveld native; Plant type; Frost; Water needs; Invasive roots",
              "Owner – review", "Agreed", "2026-12-30"),
 

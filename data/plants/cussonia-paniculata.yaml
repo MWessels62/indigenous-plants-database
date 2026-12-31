@@ -1,13 +1,15 @@
 id: P0031
 botanical_name: Cussonia paniculata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/35/Plant/Cussonia-paniculata
 - https://pza.sanbi.org/cussonia-paniculata
 - https://redlist.sanbi.org/genus.php?genus=4012
+- https://redlist.sanbi.org/species.php?species=4012-5
+- https://redlist.sanbi.org/species.php?species=4012-6
 notes:
-- 'Highveld suitability (PZA): “It is commonly found near Johannesburg and Pretoria.”.'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. sinuata.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Growth rate: sources differ (RH → Medium; PZA → Slow); slower value Slow used.'
@@ -25,7 +27,8 @@ values:
   common_other: umsengembuzi (Zulu); umsenge (Siswati); umsenge (Xhosa)
   plant_type: Tree
   leaf_habit: Semi-deciduous
-  provinces: Gauteng, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
   biomes: Unknown
   highveld_native: Y
   sun: Full sun
@@ -62,9 +65,9 @@ evidence:
     basis: stated
     quote: Cussonia paniculata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Araliaceae'
+    quote: Family ARALIACEAE
   common_en:
   - &id001
     src: pza
@@ -91,14 +94,13 @@ evidence:
     quote: Cussonia paniculata is a very hardy, semi-deciduous, drought resistant tree.
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Northern Cape, Western Cape, Gauteng Biome:Grassland
-      Habitat:Rocky Outcrops, Rugged Mountainsides'
+    quote: 'subsp. paniculata: Eastern Cape, KwaZulu-Natal, Northern Cape, Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Northern Cape, Western Cape'
+    quote: 'subsp. sinuata: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
   highveld_native:
   - *id003
   - *id004
@@ -193,8 +195,9 @@ evidence:
       paniculata Eckl. & Zeyh. subsp. sinuata (Reyneke & Kok) De Winter: Least Concern'
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: It is commonly found near Johannesburg and Pretoria.
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Northern Cape, Western Cape, Free State,
+      Gauteng, Limpopo, Mpumalanga, North West'

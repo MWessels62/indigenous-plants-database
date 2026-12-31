@@ -11,8 +11,8 @@ batch: batch-15
 species:
   - {name: Phyllanthus reticulatus, synonyms: [], redlist: null}
   - {name: Canthium armatum, synonyms: [Plectroniella armata], redlist: null}
-  - {name: Psychotria capensis, synonyms: [], redlist: null}
-  - {name: Psydrax obovata, synonyms: [], redlist: null}
+  - {name: Psychotria capensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Psydrax obovata, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Pterocarpus rotundifolius, synonyms: [], redlist: null}
   - {name: Rauvolfia caffra, synonyms: [], redlist: null}
   - {name: Rothmannia globosa, synonyms: [], redlist: null}
@@ -35,7 +35,7 @@ species:
   - {name: Strophanthus speciosus, synonyms: [], redlist: null}
   - {name: Strychnos madagascariensis, synonyms: [], redlist: null}
   - {name: Syzygium gerrardii, synonyms: [], redlist: null}
-  - {name: Syzygium guineense, synonyms: [], redlist: null}
+  - {name: Syzygium guineense, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Syzygium pondoense, synonyms: [], redlist: null}
   - {name: Tabernaemontana elegans, synonyms: [], redlist: null}
   - {name: Vepris trichocarpa, synonyms: [Teclea gerrardii], redlist: null}

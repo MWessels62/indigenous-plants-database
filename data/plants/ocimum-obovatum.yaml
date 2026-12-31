@@ -1,23 +1,21 @@
 id: P0464
 botanical_name: Ocimum obovatum
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1454/Plant/Ocimum-obovatum
 - https://pza.sanbi.org/ocimum-obovatum
 - https://redlist.sanbi.org/genus.php?genus=1674
+- https://redlist.sanbi.org/species.php?species=1674-4004
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List pages of 1 of 3 subspecies/varieties combined (the rest have no province list);
+  in Gauteng: subsp. obovatum.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Water needs derived: “It is a good candidate for a water-wise garden too.”.'
 - 'Conservation: Red List subspecies differ – Ocimum obovatum E.Mey. ex Benth. subsp. obovatum: Least
   Concern; Ocimum obovatum E.Mey. ex Benth. subsp. obovatum var. galpinii (Gürke) A.J.Paton: Not Evaluated;
   Ocimum obovatum E.Mey. ex Benth. subsp. obovatum var. obovatum: Not Evaluated.'
 derived_fields:
-- biomes
 - water
 values:
   botanical_name: Ocimum obovatum
@@ -29,7 +27,7 @@ values:
   plant_type: Perennial, Groundcover
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
-  biomes: Grassland
+  biomes: Grassland, Savanna, Indian Ocean Coastal Belt
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
@@ -69,9 +67,9 @@ evidence:
     basis: stated
     quote: Becium obovatum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lamiaceae'
+    quote: Family LAMIACEAE
   common_en:
   - &id001
     src: pza
@@ -100,6 +98,10 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
+  - src: redlist
+    basis: stated
+    quote: 'subsp. obovatum: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
   - src: rh
     basis: stated
     quote: 'Distribution: Gauteng, Mpumalanga, KwaZulu-Natal Midlands'
@@ -108,10 +110,9 @@ evidence:
     quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
       West'
   biomes:
-  - src: pza
-    basis: derived
-    quote: Ocimum obovatum plants are commonly found growing in grassland from the Eastern Cape, KwaZulu-Natal,
-      and Free State to Limpopo in South Africa and from Botswan…
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Indian Ocean Coastal Belt, Savanna'
   highveld_native:
   - src: rh
     basis: mapped
@@ -203,8 +204,9 @@ evidence:
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1454/Plant/Ocimum-obovatum'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

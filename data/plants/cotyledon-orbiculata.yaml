@@ -1,18 +1,25 @@
 id: P0085
 botanical_name: Cotyledon orbiculata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/538/Plant/Cotyledon-orbiculata
 - https://pza.sanbi.org/cotyledon-orbiculata
 - https://redlist.sanbi.org/genus.php?genus=3834
+- https://redlist.sanbi.org/species.php?species=3834-39
+- https://redlist.sanbi.org/species.php?species=3834-41
+- https://redlist.sanbi.org/species.php?species=3834-42
+- https://redlist.sanbi.org/species.php?species=3834-47
+- https://redlist.sanbi.org/species.php?species=3834-51
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
 - 'Other types per sources: Perennial.'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List pages of all 5 subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Gauteng (PZA); Limpopo (PZA); North West (PZA); KwaZulu-Natal (RH).'
+- Biomes partly derived from habitat wording (Grassland, Fynbos).
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -37,10 +44,9 @@ values:
   common_other: ipewula (Zulu); imphewula (Xhosa)
   plant_type: Shrub, Succulent
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
-    Cape, Northern Cape
-  biomes: Grassland, Fynbos
-  highveld_native: Y
+  provinces: Mpumalanga, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Moderate
   drought: Medium
@@ -75,9 +81,9 @@ evidence:
     basis: stated
     quote: Cotyledon orbiculata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -107,16 +113,29 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Mpumalanga, KwaZulu Natal, Eastern Cape Habitat:Rocky outcrops in grassland,
-      Fynbos and Karoo regions'
+    quote: 'var. dactylopsis: Eastern Cape, Free State, Northern Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, North West, Northern
-      Cape, Western Cape'
+    quote: 'var. flanaganii: Eastern Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. oblonga: Eastern Cape, Free State, Mpumalanga'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'var. orbiculata: Eastern Cape, Northern Cape, Western Cape'
+  - &id007
+    src: redlist
+    basis: stated
+    quote: 'var. spuria: Eastern Cape, Northern Cape, Western Cape'
   biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
   - src: pza
     basis: derived
     quote: Cotyledon orbiculata is widespread throughout South Africa, but is usually confined to rocky
@@ -128,6 +147,9 @@ evidence:
   highveld_native:
   - *id003
   - *id004
+  - *id005
+  - *id006
+  - *id007
   sun:
   - src: rh
     basis: mapped
@@ -176,12 +198,12 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id005
+  - &id008
     src: rh
     basis: stated
     quote: 'Size: 40 to 80cm'
   height_max:
-  - *id005
+  - *id008
   growth_rate:
   - src: rh
     basis: mapped

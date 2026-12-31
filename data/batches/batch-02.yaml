@@ -11,13 +11,13 @@ batch: batch-02
 species:
   # Trees (16)
   - {name: Olea europaea subsp. africana, synonyms: [Olea europaea africana, Olea africana, Olea europaea subsp. cuspidata], redlist: null}
-  - {name: Searsia pyroides, synonyms: [Rhus pyroides], redlist: null}
+  - {name: Searsia pyroides, synonyms: [Rhus pyroides], redlist: null, subspecies_pages: true}
   - {name: Searsia leptodictya, synonyms: [Rhus leptodictya], redlist: null}
   - {name: Ziziphus mucronata, synonyms: [], redlist: null}
   - {name: Erythrina lysistemon, synonyms: [], redlist: null}
-  - {name: Cussonia paniculata, synonyms: [], redlist: null}
+  - {name: Cussonia paniculata, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Halleria lucida, synonyms: [], redlist: null}
-  - {name: Ehretia rigida, synonyms: [], redlist: null}
+  - {name: Ehretia rigida, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Leucosidea sericea, synonyms: [], redlist: null}
   - {name: Vachellia sieberiana var. woodii, synonyms: [Acacia sieberiana woodii, Acacia sieberiana], redlist: null}
   - {name: Heteropyxis natalensis, synonyms: [], redlist: null}
@@ -28,36 +28,36 @@ species:
   - {name: Bolusanthus speciosus, synonyms: [], redlist: null}
   # Shrubs (11)
   - {name: Freylinia tropica, synonyms: [], redlist: null}
-  - {name: Polygala myrtifolia, synonyms: [], redlist: null}
+  - {name: Polygala myrtifolia, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Barleria obtusa, synonyms: [], redlist: null}
   - {name: Grewia occidentalis, synonyms: [], redlist: null}
-  - {name: Euryops pectinatus, synonyms: [], redlist: null}
+  - {name: Euryops pectinatus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Rhamnus prinoides, synonyms: [], redlist: null}
-  - {name: Diospyros lycioides, synonyms: [], redlist: null}
+  - {name: Diospyros lycioides, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Gardenia thunbergia, synonyms: [], redlist: null}
   - {name: Burchellia bubalina, synonyms: [], redlist: null}
   - {name: Salvia africana-lutea, synonyms: [Salvia africana lutea, Salvia aurea], redlist: null}
-  - {name: Pavetta gardeniifolia, synonyms: [Pavetta gardenifolia], redlist: null}
+  - {name: Pavetta gardeniifolia, synonyms: [Pavetta gardenifolia], redlist: null, subspecies_pages: true}
   # Groundcovers and perennials (10)
-  - {name: Gazania krebsiana, synonyms: [], redlist: null}
+  - {name: Gazania krebsiana, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Scabiosa columbaria, synonyms: [Scabiosa columbaria Blue, Scabiosa columbaria Pink], redlist: null}
   - {name: Chlorophytum comosum, synonyms: [], redlist: null}
   - {name: Pelargonium sidoides, synonyms: [], redlist: null}
-  - {name: Geranium incanum, synonyms: [], redlist: null}
+  - {name: Geranium incanum, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Dymondia margaretae, synonyms: [], redlist: null}
   - {name: Felicia amelloides, synonyms: [], redlist: null}
   - {name: Stachys aethiopica, synonyms: [], redlist: null}
   - {name: Aloe greatheadii, synonyms: [], redlist: null}
   - {name: Delosperma cooperi, synonyms: [], redlist: null}
   # Grasses (5)
-  - {name: Melinis repens, synonyms: [Rhynchelytrum repens], redlist: null}
-  - {name: Aristida junciformis, synonyms: [], redlist: null}
+  - {name: Melinis repens, synonyms: [Rhynchelytrum repens], redlist: null, subspecies_pages: true}
+  - {name: Aristida junciformis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Hyparrhenia hirta, synonyms: [], redlist: null}
   - {name: Eragrostis gummiflua, synonyms: [], redlist: null}
   - {name: Setaria megaphylla, synonyms: [], redlist: null}
   # Bulbs (8)
-  - {name: Agapanthus campanulatus, synonyms: [], redlist: null}
-  - {name: Agapanthus inapertus, synonyms: [], redlist: null}
+  - {name: Agapanthus campanulatus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Agapanthus inapertus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Crinum macowanii, synonyms: [], redlist: null}
   - {name: Scadoxus puniceus, synonyms: [Haemanthus puniceus], redlist: null}
   - {name: Zantedeschia aethiopica, synonyms: [], redlist: null}

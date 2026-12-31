@@ -1,7 +1,7 @@
 id: P0802
 botanical_name: Ledebouria marginata
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/ledebouria-marginata
 - https://redlist.sanbi.org/species.php?species=3800-9
@@ -16,7 +16,7 @@ values:
   botanical_name: Ledebouria marginata
   synonyms: ''
   family: Hyacinthaceae
-  common_en: Unknown
+  common_en: tough-leaved African hyacinth
   common_af: Unknown
   common_other: Unknown
   plant_type: Bulb
@@ -135,6 +135,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Status and Criteria: Least Concern'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: tough-leaved African hyacinth
 inclusion:
   qualifies: true
   basis: native

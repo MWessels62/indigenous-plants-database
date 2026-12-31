@@ -1,16 +1,19 @@
 id: P0631
 botanical_name: Ficus sycomorus
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/55/Plant/Ficus-sycomorus
 - https://redlist.sanbi.org/genus.php?genus=1906
+- https://redlist.sanbi.org/species.php?species=1906-46
+- https://redlist.sanbi.org/species.php?species=1906-45
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Limpopo, KwaZulu-Natal, Mpumalanga (Gauteng not included); no PlantZAfrica page.
+  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
 - 'Shape derived: “Ficus sycomorus is a fairly hardy, medium to large spreading fig tree with a distinctive
   …”.'
@@ -70,7 +73,7 @@ evidence:
     basis: stated
     quote: Ficus sycomorus
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family MORACEAE
   common_en:
@@ -92,11 +95,16 @@ evidence:
     quote: 'Evergreen or Deciduous: Semi-Deciduous'
   provinces:
   - &id002
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Biome:Thicket'
+    quote: 'subsp. gnaphalocarpa: Limpopo'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. sycomorus: KwaZulu-Natal, Limpopo, Mpumalanga'
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -130,12 +138,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Sandy Soil'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: Size 5 to 25m
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: rh
     basis: derived

@@ -11,7 +11,7 @@ species:
   - {name: Erythrina humeana, synonyms: [], redlist: null}
   - {name: Erythrina zeyheri, synonyms: [], redlist: null}
   - {name: Erythrophysa transvaalensis, synonyms: [], redlist: null}
-  - {name: Euclea natalensis, synonyms: [], redlist: null}
+  - {name: Euclea natalensis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Eucomis vandermerwei, synonyms: [Eucomis vandermerwii], redlist: null}
   - {name: Eucomis zambesiaca, synonyms: [Eucomis zambeziaca], redlist: null}
   - {name: Eumorphia prostrata, synonyms: [], redlist: null}
@@ -25,7 +25,7 @@ species:
   - {name: Faucaria tuberculosa, synonyms: [], redlist: null}
   - {name: Felicia bergeriana, synonyms: [], redlist: null}
   - {name: Felicia erigeroides, synonyms: [], redlist: null}
-  - {name: Felicia filifolia, synonyms: [], redlist: null}
+  - {name: Felicia filifolia, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Ficus abutilifolia, synonyms: [], redlist: null}
   - {name: Ficus burkei, synonyms: [], redlist: null}
   - {name: Ficus sur, synonyms: [], redlist: null}
@@ -33,14 +33,14 @@ species:
   - {name: Flueggea virosa, synonyms: [], redlist: null}
   - {name: Freesia grandiflora, synonyms: [], redlist: null}
   - {name: Freylinia visseri, synonyms: [], redlist: null}
-  - {name: Gazania rigens, synonyms: [Gazania rigens uniflora], redlist: null}
+  - {name: Gazania rigens, synonyms: [Gazania rigens uniflora], redlist: null, subspecies_pages: true}
   - {name: Geranium caffrum, synonyms: [], redlist: null}
   - {name: Gibbaeum petrense, synonyms: [], redlist: null}
   - {name: Gladiolus crassifolius, synonyms: [], redlist: null}
   - {name: Gladiolus ochroleucus, synonyms: [], redlist: null}
   - {name: Gloriosa superba, synonyms: [], redlist: null}
   - {name: Glottiphyllum cruciatum, synonyms: [], redlist: null}
-  - {name: Gomphocarpus fruticosus, synonyms: [], redlist: null}
+  - {name: Gomphocarpus fruticosus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Gomphocarpus physocarpus, synonyms: [], redlist: null}
   - {name: Greyia radlkoferi, synonyms: [], redlist: null}
   - {name: Gymnosporia harveyana, synonyms: [], redlist: null}

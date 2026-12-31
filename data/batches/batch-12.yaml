@@ -10,7 +10,7 @@ species:
   - {name: Scabiosa africana, synonyms: [], redlist: null}
   - {name: Schizocarphus nervosus, synonyms: [Schizocarpus nervosus, Scilla nervosa], redlist: null}
   - {name: Schoenoplectus corymbosus, synonyms: [], redlist: null}
-  - {name: Schotia afra, synonyms: [], redlist: null}
+  - {name: Schotia afra, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Sclerocarya birrea, synonyms: [], redlist: null}
   - {name: Sclerochiton harveyanus, synonyms: [], redlist: null}
   - {name: Scolopia mundii, synonyms: [], redlist: null}
@@ -35,7 +35,7 @@ species:
   - {name: Sporobolus stapfianus, synonyms: [], redlist: null}
   - {name: Stapelia leendertziae, synonyms: [], redlist: null}
   - {name: Steganotaenia araliacea, synonyms: [], redlist: null}
-  - {name: Stipa dregeana, synonyms: [], redlist: null}
+  - {name: Stipa dregeana, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Strelitzia juncea, synonyms: [], redlist: null}
   - {name: Syncolostemon densiflorus, synonyms: [], redlist: null}
   - {name: Syzygium cordatum, synonyms: [], redlist: null}
@@ -53,6 +53,6 @@ species:
   - {name: Vachellia gerrardii, synonyms: [Acacia gerrardii], redlist: null}
   - {name: Vachellia grandicornuta, synonyms: [Acacia grandicornuta], redlist: null}
   - {name: Vachellia hebeclada, synonyms: [Acacia hebeclada], redlist: null}
-  - {name: Vachellia luederitzii, synonyms: [Acacia luederitzii], redlist: null}
+  - {name: Vachellia luederitzii, synonyms: [Acacia luederitzii], redlist: null, subspecies_pages: true}
   - {name: Vachellia nilotica, synonyms: [Acacia nilotica], redlist: null}
   - {name: Vachellia rehmanniana, synonyms: [Acacia rehmanniana], redlist: null}

@@ -38,21 +38,21 @@ species:
   - {name: Linum africanum, synonyms: [], redlist: null}
   - {name: Lobelia anceps, synonyms: [], redlist: null}
   - {name: Lydenburgia abbottii, synonyms: [], redlist: null}
-  - {name: Macledium zeyheri, synonyms: [], redlist: null}
+  - {name: Macledium zeyheri, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Malephora purpureo-crocea, synonyms: [Malephora purpureo crocea], redlist: null}
   - {name: Maytenus undata, synonyms: [], redlist: null}
   - {name: Melianthus comosus, synonyms: [], redlist: null}
-  - {name: Melianthus dregeanus, synonyms: [], redlist: null}
-  - {name: Mentha longifolia, synonyms: [], redlist: null}
+  - {name: Melianthus dregeanus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Mentha longifolia, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Merxmuellera macowanii, synonyms: [], redlist: null}
   - {name: Metalasia muricata, synonyms: [], redlist: null}
   - {name: Miscanthus capensis, synonyms: [Miscanthus ecklonii], redlist: null}
-  - {name: Monopsis unidentata, synonyms: [], redlist: null}
+  - {name: Monopsis unidentata, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Moraea cookii, synonyms: [], redlist: null}
   - {name: Nerine laticoma, synonyms: [], redlist: null}
   - {name: Nerine platypetala, synonyms: [], redlist: null}
   - {name: Nuxia congesta, synonyms: [], redlist: null}
   - {name: Ochna natalitia, synonyms: [], redlist: null}
-  - {name: Ocimum obovatum, synonyms: [Becium obovatum], redlist: null}
+  - {name: Ocimum obovatum, synonyms: [Becium obovatum], redlist: null, subspecies_pages: true}
   - {name: Ornithogalum conicum, synonyms: [], redlist: null}
   - {name: Ornithogalum juncifolium, synonyms: [], redlist: null}

@@ -1,16 +1,21 @@
 id: P0299
 botanical_name: Bulbine natalensis
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/533/Plant/Bulbine-natalensis
 - https://pza.sanbi.org/bulbine-latifolia
 - https://redlist.sanbi.org/genus.php?genus=2212
+- https://redlist.sanbi.org/species.php?species=2212-135
+- https://redlist.sanbi.org/species.php?species=2212-29
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2 (not
-  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Western Cape (PZA/RH).'
 - 'Water needs derived: “Fleshy leaves store water and making it drought tolerant and an ideal water wise
   garden p…”.'
 - 'Height: sources differ (RH ?–0.6 m; PZA ?–0.2 m); widest range used.'
@@ -29,7 +34,7 @@ values:
   common_other: ibhucu (Zulu); khomo-ea-balisa (Sotho); incelwane (Xhosa)
   plant_type: Succulent
   leaf_habit: Evergreen
-  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
   biomes: Unknown
   highveld_native: N
   sun: Full sun, Partial shade
@@ -70,9 +75,9 @@ evidence:
     basis: stated
     quote: Bulbine latifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asphodelaceae'
+    quote: Family ASPHODELACEAE
   common_en:
   - &id001
     src: pza
@@ -99,14 +104,13 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Western Cape Habitat:Rocky grassland, Widespread
-      in hot areas'
+    quote: 'var. curvata: Eastern Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Western Cape'
+    quote: 'var. latifolia: Eastern Cape, KwaZulu-Natal, Mpumalanga'
   highveld_native:
   - *id003
   - *id004

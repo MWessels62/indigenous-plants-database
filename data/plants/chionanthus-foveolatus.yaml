@@ -1,15 +1,19 @@
 id: P0308
 botanical_name: Chionanthus foveolatus
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/27/Plant/Chionanthus-foveolatus
 - https://redlist.sanbi.org/genus.php?genus=1949
+- https://redlist.sanbi.org/species.php?species=1949-2
+- https://redlist.sanbi.org/species.php?species=1949-3
+- https://redlist.sanbi.org/species.php?species=1949-4
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng not included);
+  no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
 - 'Shape derived: “It has beautiful glossy, dark green leaves and a rounded crown.”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
@@ -25,7 +29,7 @@ values:
   common_other: Idlebedudu (Zulu); Musiri (Venda); Umdlebe (Xhosa)
   plant_type: Tree
   leaf_habit: Evergreen
-  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Unknown
   highveld_native: N
   sun: Partial shade
@@ -62,7 +66,7 @@ evidence:
     basis: stated
     quote: Chionanthus foveolatus
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family OLEACEAE
   common_en:
@@ -84,12 +88,21 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id002
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal, Eastern Cape Biome:Forest Habitat:Evergreen
-      Forest'
+    quote: 'subsp. foveolatus: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. major: Limpopo, Mpumalanga'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. tomentellus: Eastern Cape, KwaZulu-Natal, Western Cape'
   highveld_native:
   - *id002
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -111,12 +124,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Loamy - Compost rich Soil'
   height_min:
-  - &id003
+  - &id005
     src: rh
     basis: stated
     quote: Size 5 to 30m
   height_max:
-  - *id003
+  - *id005
   shape:
   - src: rh
     basis: derived

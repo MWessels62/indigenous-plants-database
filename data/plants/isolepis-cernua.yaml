@@ -1,15 +1,14 @@
 id: P0641
 botanical_name: Isolepis cernua
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/461/Plant/Isolepis-cernua
 - https://redlist.sanbi.org/genus.php?genus=2478
+- https://redlist.sanbi.org/species.php?species=2478-5
+- https://redlist.sanbi.org/species.php?species=2478-62
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: var. cernua.'
 - Water needs derived from RH 'Water Plants' category.
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
@@ -20,10 +19,11 @@ values:
   family: Cyperaceae
   common_en: Fibre-optic Grass
   common_af: Unknown
-  common_other: Unknown
+  common_other: Leshomokxoane (Sotho)
   plant_type: Grass
   leaf_habit: Evergreen
-  provinces: Western Cape, Northern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
   biomes: Unknown
   highveld_native: Y
   sun: Full sun, Partial shade
@@ -60,13 +60,21 @@ evidence:
     basis: stated
     quote: Isolepis cernua
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family CYPERACEAE
   common_en:
-  - src: rh
+  - &id001
+    src: rh
     basis: stated
     quote: 'Common Names block: Fibre-optic Grass'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Leshomokxoane (ss)
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -76,13 +84,21 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape, Western Cape, Northern Cape'
+    quote: 'var. cernua: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. setiformis: Eastern Cape, Northern Cape, Western Cape'
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -139,5 +155,9 @@ evidence:
       cernua (Vahl) Roem. & Schult. var. setiformis (Benth.) Muasya: Least Concern'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

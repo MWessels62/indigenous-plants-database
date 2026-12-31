@@ -11,16 +11,16 @@ species:
   - {name: Plectranthus aliciae, synonyms: [Coleus madagascariensis aliciae], redlist: null}
   - {name: Combretum hereroense, synonyms: [], redlist: null}
   - {name: Cotula sericea, synonyms: [], redlist: null}
-  - {name: Cotyledon barbeyi, synonyms: [], redlist: null}
+  - {name: Cotyledon barbeyi, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Cotyledon velutina, synonyms: [], redlist: null}
-  - {name: Crassula capitella, synonyms: [], redlist: null}
-  - {name: Crassula expansa, synonyms: [], redlist: null}
-  - {name: Crassula falcata, synonyms: [Crassula perfoliata], redlist: null}
-  - {name: Crassula lanuginosa, synonyms: [], redlist: null}
-  - {name: Crassula pellucida, synonyms: [Crassula pellucida marginalis], redlist: null}
+  - {name: Crassula capitella, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Crassula expansa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Crassula falcata, synonyms: [Crassula perfoliata], redlist: null, subspecies_pages: true}
+  - {name: Crassula lanuginosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Crassula pellucida, synonyms: [Crassula pellucida marginalis], redlist: null, subspecies_pages: true}
   - {name: Crassula spathulata, synonyms: [], redlist: null}
   - {name: Crassula swaziensis, synonyms: [], redlist: null}
-  - {name: Crassula tetragona, synonyms: [], redlist: null}
+  - {name: Crassula tetragona, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Crinum buphanoides, synonyms: [], redlist: null}
   - {name: Crinum campanulatum, synonyms: [], redlist: null}
   - {name: Crinum graminicola, synonyms: [], redlist: null}
@@ -32,21 +32,21 @@ species:
   - {name: Cyperus alternifolius, synonyms: [Cyperus involucratus], redlist: null}
   - {name: Cyperus laevigatus, synonyms: [], redlist: null}
   - {name: Cyrtanthus breviflorus, synonyms: [], redlist: null}
-  - {name: Cyrtanthus mackenii, synonyms: [], redlist: null}
+  - {name: Cyrtanthus mackenii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Delosperma echinatum, synonyms: [], redlist: null}
   - {name: Delosperma lavisiae, synonyms: [], redlist: null}
   - {name: Delosperma lydenburgense, synonyms: [Delosperma lydenbergense], redlist: null}
   - {name: Delosperma scabripes, synonyms: [], redlist: null}
   - {name: Delosperma versicolor, synonyms: [], redlist: null}
-  - {name: Dianthus basuticus, synonyms: [], redlist: null}
+  - {name: Dianthus basuticus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Dianthus mooiensis, synonyms: [], redlist: null}
-  - {name: Dianthus namaensis, synonyms: [], redlist: null}
+  - {name: Dianthus namaensis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Diascia integerrima, synonyms: [Diascia integerrima Pink], redlist: null}
-  - {name: Dichrostachys cinerea, synonyms: [], redlist: null}
+  - {name: Dichrostachys cinerea, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Dicliptera clinopodia, synonyms: [], redlist: null}
   - {name: Dioscorea dregeana, synonyms: [], redlist: null}
-  - {name: Diospyros austro-africana, synonyms: [Diospyros austro africana], redlist: null}
-  - {name: Dissotis princeps, synonyms: [], redlist: null}
+  - {name: Diospyros austro-africana, synonyms: [Diospyros austro africana], redlist: null, subspecies_pages: true}
+  - {name: Dissotis princeps, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Dombeya tiliacea, synonyms: [], redlist: null}
   - {name: Dovyalis lucida, synonyms: [], redlist: null}
   - {name: Dovyalis rhamnoides, synonyms: [], redlist: null}

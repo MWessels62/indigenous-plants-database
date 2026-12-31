@@ -1,14 +1,18 @@
 id: P0039
 botanical_name: Euryops pectinatus
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/151/Plant/Euryops-pectinatus
 - https://pza.sanbi.org/euryops-pectinatus
 - https://redlist.sanbi.org/genus.php?genus=3048
 - https://witkoppenwildflower.co.za/euryops-pectinatus/
+- https://redlist.sanbi.org/species.php?species=3048-100
+- https://redlist.sanbi.org/species.php?species=3048-101
 notes:
 - 'Highveld suitability (PZA): “It is completely frost hardy and as such is ideal for the Highveld garden.”.'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Northern Cape (PZA).'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Water needs derived: “Water well in winter as this is its main growing season.”.'
@@ -35,8 +39,8 @@ values:
   common_other: Unknown
   plant_type: Shrub
   leaf_habit: Evergreen
-  provinces: Western Cape, Northern Cape
-  biomes: Unknown
+  provinces: Western Cape
+  biomes: Fynbos
   highveld_native: N
   sun: Full sun, Partial shade
   frost: Hardy
@@ -72,9 +76,9 @@ evidence:
     basis: stated
     quote: Euryops pectinatus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -97,13 +101,17 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Western Cape Habitat:Rocky mountain slopes'
+    quote: 'subsp. lobulatus: Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Northern Cape, Western Cape'
+    quote: 'subsp. pectinatus: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Piketberg Sandstone Fynbos'
   highveld_native:
   - *id003
   - *id004

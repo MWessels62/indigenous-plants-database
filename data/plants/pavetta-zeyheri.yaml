@@ -1,16 +1,15 @@
 id: P0477
 botanical_name: Pavetta zeyheri
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1693/Plant/Pavetta-zeyheri-zeyheri
 - https://redlist.sanbi.org/genus.php?genus=1446
+- https://redlist.sanbi.org/species.php?species=1446-89
+- https://redlist.sanbi.org/species.php?species=1446-88
+- https://redlist.sanbi.org/species.php?species=1446-58
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
-  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
-  catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: subsp. zeyheri.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Birds ''Insects'' derived: “The flowers attract many pollinating insects and the fruit is relished
   by many bird speci…”.'
@@ -30,7 +29,7 @@ values:
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State
-  biomes: Unknown
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
   frost: Moderate
@@ -70,7 +69,7 @@ evidence:
     basis: stated
     quote: Pavetta zeyheri zeyheri
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family RUBIACEAE
   common_en:
@@ -95,13 +94,30 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id002
+    src: redlist
     basis: stated
-    quote: 'Distribution: Free State, Gauteng, Limpopo, Mpumalanga, North West'
+    quote: 'subsp. microlancea: Mpumalanga'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. middelburgensis: Mpumalanga'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. zeyheri: Free State, Gauteng, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Tshokwane-Hlane Basalt Lowveld, Delagoa Lowveld, Granite Lowveld, Zululand
+      Lowveld, Rand Highveld Grassland, Grassland, Savanna'
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -122,28 +138,28 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id002
+  - &id005
     src: rh
     basis: stated
     quote: Size to 5m
   height_max:
-  - *id002
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Moderate'
   hedge:
-  - &id003
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id004
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - large'
   hedge_type:
-  - *id003
-  - *id004
+  - *id006
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped
@@ -179,5 +195,8 @@ evidence:
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1693/Plant/Pavetta-zeyheri-zeyheri'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Mpumalanga, Free State, Gauteng, Limpopo, North West'

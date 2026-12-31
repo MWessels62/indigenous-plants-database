@@ -1,16 +1,19 @@
 id: P0609
 botanical_name: Watsonia borbonica
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/704/Plant/Watsonia-borbonica
 - https://pza.sanbi.org/watsonia-borbonica
 - https://redlist.sanbi.org/genus.php?genus=1557
+- https://redlist.sanbi.org/species.php?species=1557-14
+- https://redlist.sanbi.org/species.php?species=1557-15
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Shape derived: “Watsonia borbonica is a semi-hardy, deciduous (summer dormant) clump-forming plant
@@ -34,7 +37,7 @@ values:
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Western Cape
-  biomes: Unknown
+  biomes: Fynbos
   highveld_native: N
   sun: Full sun
   frost: Tender
@@ -70,9 +73,9 @@ evidence:
     basis: stated
     quote: Watsonia borbonica
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Iridaceae'
+    quote: Family IRIDACEAE
   common_en:
   - &id001
     src: pza
@@ -95,13 +98,18 @@ evidence:
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Western Cape Biome:Fynbos Habitat:Dry rocky hillsides, Fynbos mountainsides'
+    quote: 'subsp. ardernei: Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Western Cape'
+    quote: 'subsp. borbonica: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Hawequas Sandstone Fynbos, Breede Alluvium Fynbos, Breede Shale Fynbos, Western
+      Coastal Shale Band Vegetation, Peninsula Granite Fynbos, Boland Granite Fynbos'
   highveld_native:
   - *id003
   - *id004

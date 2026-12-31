@@ -1,15 +1,23 @@
 id: P0332
 botanical_name: Crassula tetragona
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/551/Plant/Crassula-tetragona
 - https://pza.sanbi.org/crassula-tetragona
 - https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-424
+- https://redlist.sanbi.org/species.php?species=3835-426
+- https://redlist.sanbi.org/species.php?species=3835-427
+- https://redlist.sanbi.org/species.php?species=3835-428
+- https://redlist.sanbi.org/species.php?species=3835-429
+- https://redlist.sanbi.org/species.php?species=3835-430
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 6 subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Limpopo (RH); Mpumalanga (RH); KwaZulu-Natal (RH).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH ?–1.0 m; PZA ?–0.15 m; PZA ?–1.0 m; PZA 0.1–0.2 m); widest range used.'
@@ -31,7 +39,7 @@ values:
   common_other: Unknown
   plant_type: Succulent, Shrub
   leaf_habit: Evergreen
-  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  provinces: Eastern Cape, Western Cape, Northern Cape
   biomes: Fynbos, Succulent Karoo
   highveld_native: N
   sun: Full sun, Partial shade
@@ -68,9 +76,9 @@ evidence:
     basis: stated
     quote: Crassula tetragona
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -96,14 +104,29 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Biome:Desert, Succulent Karoo Habitat:Grassland,
-      Rocky grassland'
+    quote: 'subsp. acutifolia: Eastern Cape, Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Northern Cape, Western Cape'
+    quote: 'subsp. connivens: Eastern Cape, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. lignescens: Eastern Cape, Northern Cape, Western Cape'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. robusta: Eastern Cape'
+  - &id007
+    src: redlist
+    basis: stated
+    quote: 'subsp. rudis: Northern Cape, Western Cape'
+  - &id008
+    src: redlist
+    basis: stated
+    quote: 'subsp. tetragona: Eastern Cape, Northern Cape, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -116,6 +139,10 @@ evidence:
   highveld_native:
   - *id003
   - *id004
+  - *id005
+  - *id006
+  - *id007
+  - *id008
   sun:
   - src: rh
     basis: mapped
@@ -158,30 +185,30 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id005
+  - &id009
     src: rh
     basis: stated
     quote: 'Size: up to 1m'
-  - &id006
+  - &id010
     src: pza
     basis: stated
     quote: 'Six subspecies of Crassula tetragona are recognised: subspecies acutifolia , a decumbent,
       carpet-forming shrublet up to 150 mm tall, leaves 5-15 x 1-2 mm, infl…'
-  - &id007
+  - &id011
     src: pza
     basis: stated
     quote: subspecies connivens , a stiffly upright shrublet with upward-pointing branches up to 1 m tall,
       leaves 18-27 x 1-2 mm, ascending, inflorescence round-topped wi…
-  - &id008
+  - &id012
     src: pza
     basis: stated
     quote: subspecies tetragona , succulent shrubs, upright or prostrate with erect tips, 100-200 mm tall,
       leaves 10-25 x 2-3 mm, inflorescence a dense flat-topped cluste…
   height_max:
-  - *id005
-  - *id006
-  - *id007
-  - *id008
+  - *id009
+  - *id010
+  - *id011
+  - *id012
   shape:
   - src: pza
     basis: derived
@@ -191,13 +218,13 @@ evidence:
     basis: mapped
     quote: 'Growth Rate: Moderate'
   hedge:
-  - &id009
+  - &id013
     src: pza
     basis: stated
     quote: Crassula tetragona can be planted as a low informal hedge in frost-free areas and makes a fantastic
       addition to a succulent combination planter as well.
   hedge_type:
-  - *id009
+  - *id013
   garden_uses:
   - src: rh
     basis: mapped

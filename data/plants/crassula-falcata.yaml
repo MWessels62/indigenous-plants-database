@@ -1,15 +1,20 @@
 id: P0327
 botanical_name: Crassula falcata
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/494/Plant/Crassula-falcata
 - https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-295
+- https://redlist.sanbi.org/species.php?species=3835-297
+- https://redlist.sanbi.org/species.php?species=3835-299
+- https://redlist.sanbi.org/species.php?species=3835-300
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga (Gauteng not included); no PlantZAfrica
+  page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; none in Gauteng.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Prune back from time to time to maintain a bushy habit.”.'
 - 'Birds ''Insects'' derived: “The flowers attract many pollinating insects to the garden.”.'
@@ -22,13 +27,13 @@ values:
   synonyms: Crassula perfoliata
   family: Crassulaceae
   common_en: Propeller Plant
-  common_af: Unknown
+  common_af: Heuningbossie; Rooiplakkie
   common_other: Unknown
   plant_type: Succulent
   leaf_habit: Evergreen
-  provinces: Unknown
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
   biomes: Unknown
-  highveld_native: Unknown
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Moderate
   drought: Medium
@@ -67,13 +72,21 @@ evidence:
     basis: stated
     quote: Crassula perfoliata
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family CRASSULACEAE
   common_en:
-  - src: rh
+  - &id001
+    src: rh
     basis: stated
     quote: 'Common Names block: Propeller Plant'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Heuningbossie (a), Red Treasure (e), Rooiplakkie (a)
+  common_af:
+  - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -82,6 +95,28 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. coccinea: Eastern Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. heterotricha: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. minor: Eastern Cape'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'var. perfoliata: Eastern Cape'
+  highveld_native:
+  - *id003
+  - *id004
+  - *id005
+  - *id006
   sun:
   - src: rh
     basis: mapped
@@ -102,12 +137,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id001
+  - &id007
     src: rh
     basis: stated
     quote: Size up to 60cm
   height_max:
-  - *id001
+  - *id007
   shape:
   - src: rh
     basis: derived

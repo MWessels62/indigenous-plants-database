@@ -1,0 +1,67 @@
+# Batch 25. Approved in advance by the owner 2026-12-31 ("Approve all queries").
+# Source of names: PlantZAfrica's own list of plants for horticultural Zone 4 (summer rainfall Karoo
+# and Highveld, frost in winter): 1,003 plants, 51 pages, downloaded 2026-12-31, minus plants already
+# in the database. Native status, names and all values are checked at fetch time (S08, W23).
+# pza_page: the name PlantZAfrica files the plant under, where it differs.
+batch: batch-25
+species:
+  - {name: Caesalpinia bracteata, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Grewia hexamita, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Grewia villosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Gymnanthemum myrianthum, synonyms: [Vernonia myriantha], redlist: null, subspecies_pages: true}
+  - {name: Macaranga capensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Maerua angolensis, synonyms: [], redlist: null, pza_page: Maerua angolensis subsp. angolensis, subspecies_pages: true}
+  - {name: Maytenus oleoides, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ozoroa barbertonensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Searsia batophylla, synonyms: [Rhus batophylla], redlist: null, subspecies_pages: true}
+  - {name: Searsia ciliata, synonyms: [Rhus ciliata], redlist: null, subspecies_pages: true}
+  - {name: Protea amplexicaulis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucadendron linifolium, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucadendron loeriense, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucospermum bolusii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucospermum erubescens, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucospermum formosum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucospermum saxosum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucospermum truncatulum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucospermum vestitum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Paranomus reflexus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Liparia splendens, synonyms: [], redlist: null, pza_page: Liparia splendens subsp. splendens, subspecies_pages: true}
+  - {name: Muraltia heisteria, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Relhania speciosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Salvia garipensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Salvia schlechteri, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Dissotis canescens, synonyms: [Argyrella canescens], redlist: null, subspecies_pages: true}
+  - {name: Barleria irritans, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Barleria rigida, synonyms: [], redlist: null, pza_page: Barleria rigida var. rigida, subspecies_pages: true}
+  - {name: Plumbago zeylanica, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Linzia glabra, synonyms: [Vernonia glabra], redlist: null, subspecies_pages: true}
+  - {name: Felicia elongata, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Senecio arenarius, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Senecio exuberans, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Nemesia suaveolens, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Nemesia leipoldtii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Coleus tenuicaulis, synonyms: [Plectranthus tenuicaulis], redlist: null, subspecies_pages: true}
+  - {name: Equilabium laxiflorum, synonyms: [Plectranthus laxiflorus], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium acraeum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium articulatum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium exhibens, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium grandiflorum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium multicaule, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium scabroide, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium suburbanum, synonyms: [], redlist: null, pza_page: Pelargonium suburbanum subsp. suburbanum, subspecies_pages: true}
+  - {name: Streptocarpus fanniniae, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Streptocarpus meyeri, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Streptocarpus parviflorus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Tulbaghia siebertii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ammocharis longifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Crocosmia paniculata, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Gladiolus loteniensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Wurmbea elatior, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Freesia leichtlinii, synonyms: [Freesia alba], redlist: null, pza_page: Freesia leichtlinii subsp. alba, subspecies_pages: true}
+  - {name: Drimiopsis davidsoniae, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Aloe challisii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Aloe pearsonii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Aloe chlorantha, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Haworthiopsis tessellata, synonyms: [Haworthia tessellata], redlist: null, subspecies_pages: true}
+  - {name: Alepidea macowanii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Alepidea cordifolia, synonyms: [], redlist: null, subspecies_pages: true}

@@ -1,21 +1,20 @@
 id: P0403
 botanical_name: Gomphocarpus fruticosus
-confidence: Medium
-last_updated: '2026-12-30'
+confidence: High
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/160/Plant/Gomphocarpus-fruticosus
 - https://pza.sanbi.org/gomphocarpus-fruticosus
 - https://redlist.sanbi.org/genus.php?genus=2652
+- https://redlist.sanbi.org/species.php?species=2652-62
+- https://redlist.sanbi.org/species.php?species=2652-4
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. decipiens, subsp.
+  fruticosus.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 - 'Toxicity mentioned (not dog-specific): “The plant as a whole is poisonous to livestock.”.'
-derived_fields:
-- biomes
+derived_fields: []
 values:
   botanical_name: Gomphocarpus fruticosus
   synonyms: ''
@@ -27,7 +26,8 @@ values:
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
     Cape, Northern Cape
-  biomes: Grassland
+  biomes: Grassland, Savanna, Fynbos, Succulent Karoo, Nama-Karoo, Albany Thicket, Indian Ocean Coastal
+    Belt, Desert
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
@@ -63,9 +63,9 @@ evidence:
     basis: stated
     quote: Gomphocarpus fruticosus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apocynaceae'
+    quote: Family APOCYNACEAE
   common_en:
   - &id001
     src: pza
@@ -94,22 +94,26 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
-      Cape, Eastern Cape, Western Cape Biome:Grassland'
-  - src: pza
+    quote: 'subsp. decipiens: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'subsp. fruticosus: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
   biomes:
-  - src: rh
-    basis: derived
-    quote: Disturbed areas, Grassland
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna, Albany Thicket, Desert, Fynbos, Indian Ocean Coastal Belt,
+      Nama Karoo, Succulent Karoo'
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -154,12 +158,12 @@ evidence:
     basis: mapped
     quote: 'Soil type: Clay'
   height_min:
-  - &id003
+  - &id005
     src: pza
     basis: stated
     quote: The milkweed is a fibrous, multi-stemmed shrub, growing up to 1.5-2 m high.
   height_max:
-  - *id003
+  - *id005
   growth_rate:
   - src: rh
     basis: mapped
@@ -184,17 +188,17 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id004
+  - &id006
     src: rh
     basis: stated
     quote: 'Host Plant: This is the host plant for the caterpillar of the African Monarch butterfly.'
-  - &id005
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id004
-  - *id005
+  - *id006
+  - *id007
   pet_toxicity:
   - src: pza
     basis: mapped
@@ -210,8 +214,9 @@ evidence:
       Least Concern; Gomphocarpus fruticosus (L.) Aiton f. subsp. fruticosus: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Eastern
+      Cape, Northern Cape, North West, Western Cape'

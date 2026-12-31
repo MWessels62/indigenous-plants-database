@@ -1,16 +1,17 @@
 id: P0388
 botanical_name: Felicia filifolia
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/153/Plant/Felicia-filifolia
 - https://redlist.sanbi.org/genus.php?genus=3052
+- https://redlist.sanbi.org/species.php?species=3052-58
+- https://redlist.sanbi.org/species.php?species=3052-59
+- https://redlist.sanbi.org/species.php?species=3052-60
+- https://redlist.sanbi.org/species.php?species=3052-61
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
-  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
-  catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; in Gauteng: subsp. filifolia. Provinces:
+  Red List used; also listed by other sources: Limpopo (RH).'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Birds ''Insects'' derived: “The flowers attract a whole host of insects to the garden.”.'
 - 'Maintenance derived: “Plant in full sun and prune back lightly after flowering.”.'
@@ -27,7 +28,7 @@ values:
   common_other: sehala-se-seholo (Sotho)
   plant_type: Shrub
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
     Cape
   biomes: Unknown
   highveld_native: Y
@@ -65,7 +66,7 @@ evidence:
     basis: stated
     quote: Felicia filifolia
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family ASTERACEAE
   common_en:
@@ -86,14 +87,31 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id002
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State, Northern
-      Cape, Eastern Cape, W. Cape Habitat:Bare steep areas, among boulder…'
+    quote: 'subsp. bodkinii: Eastern Cape, Northern Cape, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. filifolia: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern Cape,
+      North West, Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. schaeferi: Northern Cape, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. schlechteri: Eastern Cape, Western Cape'
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -123,12 +141,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id002
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: 1m'
   height_max:
-  - *id002
+  - *id006
   growth_rate:
   - src: rh
     basis: mapped
@@ -173,5 +191,9 @@ evidence:
       Davy subsp. schlechteri (Compton) Grau: Least Concern'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, Western Cape, Free State, Gauteng, KwaZulu-Natal,
+      Mpumalanga, North West'

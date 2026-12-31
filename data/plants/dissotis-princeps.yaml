@@ -1,15 +1,21 @@
 id: P0358
 botanical_name: Dissotis princeps
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/878/Plant/Dissotis-princeps
 - https://pza.sanbi.org/dissotis-princeps
 - https://redlist.sanbi.org/genus.php?genus=871
+- https://redlist.sanbi.org/species.php?species=871-6
+- https://redlist.sanbi.org/species.php?species=871-5
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Gauteng (RH); Mpumalanga (RH).'
+- 'Highveld native: RH tags it ''Local to Gauteng'' but the Red List distribution excludes Gauteng; conservative
+  value N used.'
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
 - 'Maintenance derived: “For best results prune back hard in winter and make sure it has sufficient water.”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
@@ -25,9 +31,9 @@ values:
   common_other: sichobochobo (Siswati); umpongamponga (Siswati)
   plant_type: Shrub, Perennial
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  provinces: Limpopo, KwaZulu-Natal
   biomes: Unknown
-  highveld_native: Y
+  highveld_native: N
   sun: Full sun
   frost: Moderate
   drought: Low
@@ -62,9 +68,9 @@ evidence:
     basis: stated
     quote: Dissotis princeps
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Melastomataceae'
+    quote: Family MELASTOMATACEAE
   common_en:
   - &id001
     src: pza
@@ -87,17 +93,17 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id002
+    src: redlist
     basis: stated
-    quote: 'Distribution: Gauteng, Mpumalanga, Limpopo Biome:Forest Natural Habitat: Forest margin, Marsh
-      edges, Moist grassland'
-  - src: pza
+    quote: 'var. candolleana: KwaZulu-Natal, Limpopo'
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: KwaZulu-Natal, Limpopo'
+    quote: 'var. princeps: KwaZulu-Natal, Limpopo'
   highveld_native:
-  - src: rh
-    basis: mapped
-    quote: 'Garden Uses: Local to Gauteng'
+  - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped

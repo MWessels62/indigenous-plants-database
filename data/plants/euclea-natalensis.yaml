@@ -1,15 +1,23 @@
 id: P0374
 botanical_name: Euclea natalensis
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/50/Plant/Euclea-natalensis
 - https://pza.sanbi.org/euclea-natalensis
 - https://redlist.sanbi.org/genus.php?genus=3699
+- https://redlist.sanbi.org/species.php?species=3699-12
+- https://redlist.sanbi.org/species.php?species=3699-13
+- https://redlist.sanbi.org/species.php?species=3699-14
+- https://redlist.sanbi.org/species.php?species=3699-15
+- https://redlist.sanbi.org/species.php?species=3699-16
+- https://redlist.sanbi.org/species.php?species=3699-17
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 6 subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Gauteng (PZA).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH 3.0–10.0 m; PZA 4.0–18.0 m; PZA 12.0–18.0 m); widest range used.'
@@ -33,9 +41,9 @@ values:
     (Tswana); Mutangule-Thavha (Venda); umTshekisani (Xhosa); umKhasa (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  provinces: Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
   biomes: Savanna, Forest
-  highveld_native: Y
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Hardy
   drought: High
@@ -70,9 +78,9 @@ evidence:
     basis: stated
     quote: Euclea natalensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Ebenaceae'
+    quote: Family EBENACEAE
   common_en:
   - &id001
     src: pza
@@ -102,14 +110,29 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape Habitat:Along rivers and streams, Associated with
-      Termite Mounds, Bushveld, Coastal Scrub, Rocky Outcrops'
+    quote: 'subsp. angustifolia: Limpopo, Mpumalanga, North West'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+    quote: 'subsp. capensis: Northern Cape, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. magutensis: KwaZulu-Natal'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. natalensis: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  - &id007
+    src: redlist
+    basis: stated
+    quote: 'subsp. obovata: Eastern Cape, KwaZulu-Natal'
+  - &id008
+    src: redlist
+    basis: stated
+    quote: 'subsp. rotundifolia: KwaZulu-Natal'
   biomes:
   - src: pza
     basis: derived
@@ -122,6 +145,10 @@ evidence:
   highveld_native:
   - *id003
   - *id004
+  - *id005
+  - *id006
+  - *id007
+  - *id008
   sun:
   - src: rh
     basis: mapped
@@ -164,31 +191,31 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id005
+  - &id009
     src: rh
     basis: stated
     quote: Size 3 to 10m
-  - &id006
+  - &id010
     src: pza
     basis: stated
     quote: Euclea natalensis is a shrub or small bushy tree, 4-10 m tall, with a dense, spreading crown,
       or under warm and well-watered conditions, a medium-sized tree 12…
-  - &id007
+  - &id011
     src: pza
     basis: stated
     quote: In arid scrub it is stunted, often less than a metre tall, while in forest or under favourable
       conditions it can form a handsome tree 12-18 m tall with spreadi…
   height_max:
-  - *id005
-  - *id006
-  - *id007
+  - *id009
+  - *id010
+  - *id011
   spread_min:
-  - &id008
+  - &id012
     src: pza
     basis: stated
     quote: It has a spread of 5-10 m.
   spread_max:
-  - *id008
+  - *id012
   shape:
   - src: rh
     basis: derived
@@ -201,17 +228,17 @@ evidence:
     basis: stated
     quote: Euclea natalensis is relatively slow growing.
   hedge:
-  - &id009
+  - &id013
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id010
+  - &id014
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id009
-  - *id010
+  - *id013
+  - *id014
   garden_uses:
   - src: rh
     basis: mapped

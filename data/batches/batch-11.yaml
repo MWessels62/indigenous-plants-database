@@ -15,7 +15,7 @@ species:
   - {name: Oxalis purpurea, synonyms: [], redlist: null}
   - {name: Panicum maximum, synonyms: [Megathyrsus maximus], redlist: null}
   - {name: Papaver aculeatum, synonyms: [], redlist: null}
-  - {name: Pavetta zeyheri, synonyms: [Pavetta zeyheri zeyheri], redlist: null}
+  - {name: Pavetta zeyheri, synonyms: [Pavetta zeyheri zeyheri], redlist: null, subspecies_pages: true}
   - {name: Pavonia praemorsa, synonyms: [], redlist: null}
   - {name: Pelargonium abrotanifolium, synonyms: [], redlist: null}
   - {name: Pelargonium acetosum, synonyms: [], redlist: null}
@@ -34,10 +34,10 @@ species:
   - {name: Pelargonium xerophyton, synonyms: [], redlist: null}
   - {name: Plectranthus ambiguus, synonyms: [], redlist: null}
   - {name: Plectranthus fruticosus, synonyms: [Plectranthus fruticosus James], redlist: null}
-  - {name: Plectranthus hadiensis, synonyms: [Coleus hadiensis], redlist: null}
+  - {name: Plectranthus hadiensis, synonyms: [Coleus hadiensis], redlist: null, subspecies_pages: true}
   - {name: Plectranthus hereroensis, synonyms: [Coleus hereroensis], redlist: null}
   - {name: Plectranthus oertendahlii, synonyms: [], redlist: null}
-  - {name: Plectranthus saccatus, synonyms: [Plectranthus saccatus Purple], redlist: null}
+  - {name: Plectranthus saccatus, synonyms: [Plectranthus saccatus Purple], redlist: null, subspecies_pages: true}
   - {name: Pogonarthria squarrosa, synonyms: [], redlist: null}
   - {name: Pollichia campestris, synonyms: [], redlist: null}
   - {name: Polygala fruticosa, synonyms: [Polygala fruticosa Petite], redlist: null}

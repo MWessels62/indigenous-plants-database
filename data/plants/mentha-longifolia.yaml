@@ -1,15 +1,16 @@
 id: P0454
 botanical_name: Mentha longifolia
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/633/Plant/Mentha-longifolia
 - https://pza.sanbi.org/mentha-longifolia
 - https://redlist.sanbi.org/genus.php?genus=1676
+- https://redlist.sanbi.org/species.php?species=1676-5
+- https://redlist.sanbi.org/species.php?species=1676-10
+- https://redlist.sanbi.org/species.php?species=1676-11
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: subsp. polyadena.'
 - Water needs derived from RH 'Water Plants' category.
 - 'Height: sources differ (RH ?–1.0 m; PZA 0.5–1.5 m); widest range used.'
 - 'Birds ''Insects'' derived: “It is an essential element of a butterfly garden and also attracts other
@@ -29,7 +30,8 @@ values:
     (Xhosa)
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
   biomes: Unknown
   highveld_native: Y
   sun: Full sun, Partial shade
@@ -66,9 +68,9 @@ evidence:
     basis: stated
     quote: Mentha longifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Lamiaceae'
+    quote: Family LAMIACEAE
   common_en:
   - &id001
     src: pza
@@ -97,17 +99,26 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Gauteng, Mpumalanga, KwaZulu Natal, Eastern Cape'
-  - src: pza
+    quote: 'subsp. capensis: Eastern Cape, Free State, Northern Cape, North West, Western Cape'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
+    quote: 'subsp. polyadena: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Western
       Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. wissii: Northern Cape, Western Cape'
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -153,18 +164,18 @@ evidence:
     basis: mapped
     quote: 'Soil type: Sandy'
   height_min:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: up to 1m'
-  - &id004
+  - &id007
     src: pza
     basis: stated
     quote: It can reach up to 1.5 m high in favourable conditions, but is usually between 0.5-1 m high
       and even shorter in dry conditions.
   height_max:
-  - *id003
-  - *id004
+  - *id006
+  - *id007
   growth_rate:
   - src: rh
     basis: mapped
@@ -199,12 +210,12 @@ evidence:
     basis: mapped
     quote: 'Special feature: Feeds honeybees'
   butterfly_host:
-  - &id005
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id005
+  - *id008
   birds:
   - src: rh
     basis: derived
@@ -222,8 +233,9 @@ evidence:
       Huds. subsp. wissii (Launert) Codd: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, North West, Western Cape,
+      Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

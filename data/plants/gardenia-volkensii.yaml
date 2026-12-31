@@ -1,16 +1,20 @@
 id: P0635
 botanical_name: Gardenia volkensii
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/159/Plant/Gardenia-volkensii
 - https://pza.sanbi.org/gardenia-volkensii
 - https://redlist.sanbi.org/genus.php?genus=1412
+- https://redlist.sanbi.org/species.php?species=1412-19
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of 1 of 3 subspecies/varieties combined (the rest have no province list);
+  none in Gauteng. Provinces: also added from other sources: KwaZulu-Natal (PZA/RH); Mpumalanga (PZA/RH);
+  North West (RH); Gauteng (RH).'
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Moderate; RH → Moderate; PZA → Tender); conservative value Tender used.'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
@@ -73,9 +77,9 @@ evidence:
     basis: stated
     quote: Gardenia volkensii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rubiaceae'
+    quote: Family RUBIACEAE
   common_en:
   - &id001
     src: pza
@@ -104,6 +108,9 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
+  - src: redlist
+    basis: stated
+    quote: 'subsp. spatulifolia: Limpopo'
   - src: rh
     basis: stated
     quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal'

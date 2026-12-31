@@ -1,16 +1,22 @@
 id: P0310
 botanical_name: Chironia linoides
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/664/Plant/Chironia-linoides
 - https://pza.sanbi.org/chironia-linoides
 - https://redlist.sanbi.org/genus.php?genus=1891
+- https://redlist.sanbi.org/species.php?species=1891-13
+- https://redlist.sanbi.org/species.php?species=1891-14
+- https://redlist.sanbi.org/species.php?species=1891-15
+- https://redlist.sanbi.org/species.php?species=1891-16
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 2, Zone 3 (not
-  Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Northern Cape, Western Cape (Gauteng not included); PlantZAfrica zones: Zone
+  2, Zone 3 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “It needs regular watering in summer and will grow in seeps and on pond edges.”.'
 - 'Shape derived: “Chironia linoides is a hardy, evergreen, many-branched, semi-succulent, low-growing,
   roun…”.'
@@ -29,7 +35,7 @@ values:
   common_other: Unknown
   plant_type: Groundcover, Perennial
   leaf_habit: Evergreen
-  provinces: Western Cape
+  provinces: Western Cape, Northern Cape
   biomes: Unknown
   highveld_native: N
   sun: Full sun, Partial shade
@@ -66,9 +72,9 @@ evidence:
     basis: stated
     quote: Chironia linoides
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Gentianaceae'
+    quote: Family GENTIANACEAE
   common_en:
   - &id001
     src: pza
@@ -94,16 +100,26 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Western Cape Habitat:Vlei or vlei margin'
+    quote: 'subsp. emarginata: Northern Cape, Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Western Cape'
+    quote: 'subsp. linoides: Northern Cape, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. macrocalyx: Western Cape'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. nana: Western Cape'
   highveld_native:
   - *id003
   - *id004
+  - *id005
+  - *id006
   sun:
   - src: rh
     basis: mapped
@@ -134,19 +150,19 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id005
+  - &id007
     src: rh
     basis: stated
     quote: 'Size: 30cm'
   height_max:
-  - *id005
+  - *id007
   spread_min:
-  - &id006
+  - &id008
     src: pza
     basis: stated
     quote: Chironia linoides is a low, shrubby perennial that grows about 30 cm high and wide.
   spread_max:
-  - *id006
+  - *id008
   shape:
   - src: rh
     basis: derived

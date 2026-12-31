@@ -1,15 +1,18 @@
 id: P0668
 botanical_name: Psydrax obovata
 confidence: Low
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/845/Plant/Psydrax-obovata
 - https://redlist.sanbi.org/genus.php?genus=1417
+- https://redlist.sanbi.org/species.php?species=1417-4
+- https://redlist.sanbi.org/species.php?species=1417-5
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape (Gauteng not included);
+  no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Birds ''Insects'' derived: “It bears dense clusters of small, white, tubular flowers from November
   to January which a…”.'
@@ -26,7 +29,7 @@ values:
   common_other: umzilambuzi (Zulu); makhulu-wa-mutomboti (Venda); umGupe (Xhosa)
   plant_type: Shrub, Tree
   leaf_habit: Evergreen
-  provinces: KwaZulu-Natal, Eastern Cape
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Forest
   highveld_native: N
   sun: Full sun, Partial shade
@@ -63,7 +66,7 @@ evidence:
     basis: stated
     quote: Psydrax obovata
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family RUBIACEAE
   common_en:
@@ -88,15 +91,20 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id002
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape Biome:Forest'
+    quote: 'subsp. elliptica: Eastern Cape, KwaZulu-Natal'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. obovata: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
   biomes:
   - src: rh
     basis: derived
     quote: Coastal dunes, Coastal forest, Coastal Scrub, Forest margin
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: rh
     basis: mapped
@@ -116,23 +124,23 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id004
     src: rh
     basis: stated
     quote: 'Size: 3 to 12m'
   height_max:
-  - *id003
+  - *id004
   growth_rate:
   - src: rh
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id004
+  - &id005
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - large'
   hedge_type:
-  - *id004
+  - *id005
   garden_uses:
   - src: rh
     basis: mapped

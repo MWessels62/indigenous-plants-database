@@ -1,15 +1,17 @@
 id: P0357
 botanical_name: Diospyros austro-africana
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/715/Plant/Diospyros-austro-africana
 - https://pza.sanbi.org/diospyros-austro-africana
 - https://redlist.sanbi.org/genus.php?genus=3697
+- https://redlist.sanbi.org/species.php?species=3697-2
+- https://redlist.sanbi.org/species.php?species=3697-3
+- https://redlist.sanbi.org/species.php?species=3697-4
+- https://redlist.sanbi.org/species.php?species=3697-5
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; in Gauteng: var. microphylla.'
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
 - 'Water needs derived: “Generally this is a water-wise plant that can tolerate cold temperatures and
@@ -72,9 +74,9 @@ evidence:
     basis: stated
     quote: Diospyros austro-africana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Ebenaceae'
+    quote: Family EBENACEAE
   common_en:
   - &id001
     src: pza
@@ -104,18 +106,27 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Gauteng, North West, Free State, Mpumalanga, Cape Peninsula, Northern Cape,
-      Eastern Cape Natural Habitat: Rocky hillsides and on Mountain stream …'
+    quote: 'var. austro-africana: Northern Cape, Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North West,
-      Northern Cape, Western Cape'
+    quote: 'var. microphylla: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern Cape,
+      North West, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. rubriflora: Eastern Cape, Free State, KwaZulu-Natal'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'var. rugosa: Western Cape'
   highveld_native:
   - *id003
   - *id004
+  - *id005
+  - *id006
   sun:
   - src: rh
     basis: mapped
@@ -152,18 +163,18 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id005
+  - &id007
     src: rh
     basis: stated
     quote: 'Size: 6 to 10m'
-  - &id006
+  - &id008
     src: pza
     basis: stated
     quote: Diospyros austro-africana is a multistemmed shrub or small tree, somewhat rounded, 2 to 10
       m high.
   height_max:
-  - *id005
-  - *id006
+  - *id007
+  - *id008
   shape:
   - src: pza
     basis: derived
@@ -178,12 +189,12 @@ evidence:
     quote: Diospyros austro-africana is slow growing, a good rockery plant and can be used in a mixed
       border or as a screening shrub.
   hedge:
-  - &id007
+  - &id009
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id007
+  - *id009
   garden_uses:
   - src: rh
     basis: mapped
@@ -226,12 +237,12 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id008
+  - &id010
     src: pza
     basis: stated
     quote: The larvae of the Natal Copper butterfly feed off this plant.
   butterfly_species:
-  - *id008
+  - *id010
   birds:
   - src: pza
     basis: derived
@@ -250,8 +261,9 @@ evidence:
       var. rugosa (E.Mey. ex A.DC.) De Winter: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Northern Cape, Western Cape, Eastern Cape, Free State, Gauteng, KwaZulu-Natal,
+      Mpumalanga, North West'

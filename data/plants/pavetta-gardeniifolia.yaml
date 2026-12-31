@@ -1,15 +1,16 @@
 id: P0056
 botanical_name: Pavetta gardeniifolia
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/859/Plant/Pavetta-gardenifolia
 - https://pza.sanbi.org/pavetta-gardeniifolia
 - https://redlist.sanbi.org/genus.php?genus=1446
+- https://redlist.sanbi.org/species.php?species=1446-26
+- https://redlist.sanbi.org/species.php?species=1446-27
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: var. gardeniifolia, var.
+  subtomentosa.'
 - 'Water needs derived: “Water well in summer.”.'
 - 'Height: sources differ (RH 2.0–4.0 m; PZA ?–4.0 m); widest range used.'
 - 'Birds ''Insects'' derived: “The flowers attract a whole host of birds including sunbirds and insects
@@ -68,9 +69,9 @@ evidence:
     basis: stated
     quote: Pavetta gardenifolia
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Rubiaceae'
+    quote: Family RUBIACEAE
   common_en:
   - &id001
     src: pza
@@ -95,16 +96,20 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
-  - src: pza
+    quote: 'var. gardeniifolia: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+    quote: 'var. subtomentosa: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
   highveld_native:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -147,26 +152,26 @@ evidence:
     basis: mapped
     quote: 'Soil type: Clay'
   height_min:
-  - &id003
+  - &id005
     src: rh
     basis: stated
     quote: 'Size: 2 to 4 m'
-  - &id004
+  - &id006
     src: pza
     basis: stated
     quote: Usually a deciduous shrub (3 m high x 2 m wide), Pavetta gardeniifolia may occasionally develop
       into a small tree up to 4 m high.
   height_max:
-  - *id003
-  - *id004
+  - *id005
+  - *id006
   spread_min:
-  - &id005
+  - &id007
     src: pza
     basis: stated
     quote: Usually a deciduous shrub (3 m high x 2 m wide), Pavetta gardeniifolia may occasionally develop
       into a small tree up to 4 m high.
   spread_max:
-  - *id005
+  - *id007
   growth_rate:
   - src: rh
     basis: mapped
@@ -176,12 +181,12 @@ evidence:
     quote: Relatively slow-growing, neat and compact, it seems to prefer a light, well-drained soil enriched
       with plenty of leaf mould (and then some more) and/or lots of…
   hedge:
-  - &id006
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - large'
   hedge_type:
-  - *id006
+  - *id008
   garden_uses:
   - src: rh
     basis: mapped
@@ -208,12 +213,12 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id007
+  - &id009
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id007
+  - *id009
   birds:
   - src: pza
     basis: stated
@@ -237,8 +242,8 @@ evidence:
       A.Rich. var. subtomentosa K.Schum.: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

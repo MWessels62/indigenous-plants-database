@@ -1,17 +1,15 @@
 id: P0119
 botanical_name: Vachellia robusta
 confidence: Medium
-last_updated: '2026-12-28'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/645/Plant/Acacia-robusta-subsp-robusta
 - https://redlist.sanbi.org/genus.php?genus=15470
 - https://witkoppenwildflower.co.za/vachellia-robusta-subsp-robusta/
+- https://redlist.sanbi.org/species.php?species=15470-27
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
-  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
-  catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of 1 of 2 subspecies/varieties combined (the rest have no province list);
+  in Gauteng: subsp. robusta.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Birds ''Insects'' derived: “Pollinators: Butterflies and bees, as well as many other important pollinating
   insects ar…”.'
@@ -28,8 +26,8 @@ values:
   common_other: umngamanzi (Zulu); mokhu (Tswana); muvumba-ngwena (Venda)
   plant_type: Tree
   leaf_habit: Deciduous
-  provinces: Gauteng, Mpumalanga, North West, KwaZulu-Natal
-  biomes: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
@@ -72,7 +70,7 @@ evidence:
     basis: stated
     quote: Acacia robusta
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family FABACEAE
   common_en:
@@ -93,9 +91,24 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
+  - src: redlist
+    basis: stated
+    quote: 'subsp. robusta: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
   - src: rh
     basis: stated
     quote: 'Distribution: North West, Gauteng, Mpumalanga, KwaZulu Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Marikana Thornveld, Lydenburg Thornveld, KwaZulu-Natal Highland Thornveld,
+      Andesite Mountain Bushveld, Central Sandy Bushveld, Loskop Mountain Bushveld, Loskop Thornveld,
+      Springbokvlakte Thornveld, Western Sandy Bushveld, Waterberg Mountain Bushveld, Makhado Sweet Bushveld,
+      Sekhukhune Plains Bushveld, Sekhukhune Mountain Bushveld, Klerksdorp Thornveld, Dwarsberg-Swartruggens
+      Mountain Bushveld, Bhisho Thornveld, Moot Plains Bushveld, Gold Reef Mountain Bushveld, Mafikeng
+      Bushveld, Kimberley Thornveld, Southern Lebombo Bushveld, Western Maputaland Clay Bushveld, Zululand
+      Lowveld, Musina Mopane Bushveld, Thukela Valley Bushveld, Thukela Thornveld, KwaZulu-Natal Hinterland
+      Thornveld, Eastern Valley Bushveld, Zeerust Thornveld'
   highveld_native:
   - src: rh
     basis: mapped
@@ -207,5 +220,9 @@ evidence:
       & Boatwr.: Least Concern; Vachellia robusta (Burch.) Kyal. & Boatwr. subsp. robusta: Least Concern'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

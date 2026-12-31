@@ -114,7 +114,7 @@ def _in_subspecies_pages(quote: str, urls: list[str], key: str) -> bool:
     item (name, province, habitat) must be on one of the cited pages; a
     subspecies' own province list must be on one page as a whole."""
     pages = [u for u in urls if "redlist.sanbi.org/species.php" in u]
-    if len(pages) < 2:
+    if len(pages) < 2 and not (pages and any("redlist.sanbi.org/genus.php" in u for u in urls)):
         return False
     if any(_quote_in_source(quote, u, key) for u in pages):
         return True

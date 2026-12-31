@@ -1,7 +1,7 @@
 id: P0778
 botanical_name: Diascia rigescens
 confidence: Low
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/diascia-rigescens
 - https://redlist.sanbi.org/species.php?species=1121-62
@@ -16,7 +16,7 @@ values:
   botanical_name: Diascia rigescens
   synonyms: ''
   family: Scrophulariaceae
-  common_en: Unknown
+  common_en: twinspur; bride's saddle
   common_af: Unknown
   common_other: Unknown
   plant_type: Perennial
@@ -113,6 +113,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Status and Criteria: Least Concern'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: twinspur
 inclusion:
   qualifies: true
   basis: sentence

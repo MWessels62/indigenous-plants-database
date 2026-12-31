@@ -1,7 +1,7 @@
 id: P0245
 botanical_name: Aloe hardyi
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/927/Plant/Aloe-hardyi
 - https://pza.sanbi.org/aloe-hardyi
@@ -20,7 +20,7 @@ values:
   botanical_name: Aloe hardyi
   synonyms: ''
   family: Asphodelaceae
-  common_en: Unknown
+  common_en: Penge aloe
   common_af: Unknown
   common_other: Unknown
   plant_type: Shrub, Succulent
@@ -156,6 +156,10 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'Status and Criteria: Rare'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Penge aloe
 inclusion:
   qualifies: true
   basis: zone4

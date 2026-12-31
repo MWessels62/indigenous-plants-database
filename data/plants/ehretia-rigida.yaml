@@ -1,16 +1,17 @@
 id: P0036
 botanical_name: Ehretia rigida
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/148/Plant/Ehretia-rigida
 - https://pza.sanbi.org/ehretia-rigida
 - https://redlist.sanbi.org/genus.php?genus=1489
 - https://witkoppenwildflower.co.za/ehretia-rigida-nervifolia/
+- https://redlist.sanbi.org/species.php?species=1489-22
+- https://redlist.sanbi.org/species.php?species=1489-4
+- https://redlist.sanbi.org/species.php?species=1489-21
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: subsp. nervifolia.'
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -73,9 +74,9 @@ evidence:
     basis: stated
     quote: Ehretia rigida
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Boraginaceae'
+    quote: Family BORAGINACEAE
   common_en:
   - &id001
     src: pza
@@ -104,13 +105,18 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State'
-  - src: pza
+    quote: 'subsp. nervifolia: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'subsp. rigida: Eastern Cape, Northern Cape, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. silvatica: Eastern Cape, KwaZulu-Natal'
   biomes:
   - src: pza
     basis: derived
@@ -128,6 +134,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -163,24 +172,24 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: Size 2 to 5m
-  - &id004
+  - &id007
     src: pza
     basis: stated
     quote: Ehretia rigida can grow up to 9 m in height.
   height_max:
-  - *id003
-  - *id004
+  - *id006
+  - *id007
   spread_min:
-  - &id005
+  - &id008
     src: wk
     basis: stated
     quote: 'Size: 2 – 5 m (–7 m) by 3 – 5 m.'
   spread_max:
-  - *id005
+  - *id008
   shape:
   - src: pza
     basis: derived
@@ -191,37 +200,37 @@ evidence:
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id006
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Hedge'
-  - &id007
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Screen plant - large'
-  - &id008
-    src: rh
-    basis: mapped
-    quote: 'Garden Uses: Security barrier'
   - &id009
     src: rh
     basis: mapped
-    quote: 'Garden Uses: Wind Barrier'
+    quote: 'Garden Uses: Hedge'
   - &id010
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Screen plant - large'
+  - &id011
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Security barrier'
+  - &id012
+    src: rh
+    basis: mapped
+    quote: 'Garden Uses: Wind Barrier'
+  - &id013
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
-  - &id011
+  - &id014
     src: pza
     basis: stated
     quote: It can be pruned to make a shape and can also be used as a hedge in a garden.
   hedge_type:
-  - *id006
-  - *id007
-  - *id008
   - *id009
   - *id010
   - *id011
+  - *id012
+  - *id013
+  - *id014
   garden_uses:
   - src: rh
     basis: mapped
@@ -283,8 +292,9 @@ evidence:
       subsp. silvatica Retief & A.E.van Wyk: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West,
+      Eastern Cape, Northern Cape, Western Cape'

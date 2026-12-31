@@ -1,16 +1,17 @@
 id: P0605
 botanical_name: Vigna vexillata
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/812/Plant/Vigna-vexillata
 - https://redlist.sanbi.org/genus.php?genus=417
+- https://redlist.sanbi.org/species.php?species=417-47
+- https://redlist.sanbi.org/species.php?species=417-48
+- https://redlist.sanbi.org/species.php?species=417-49
+- https://redlist.sanbi.org/species.php?species=417-50
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page; Gauteng is listed
-  in its distribution by RH (not confirmed by the Red List). Sold in Gauteng: listed in Random Harvest''s
-  catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; in Gauteng: var. angustifolia, var.
+  vexillata.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Vigna vexillata is a hardy, deciduous herbaceous climber or scrambler that has long,
   hair…”.'
@@ -26,7 +27,7 @@ values:
   family: Fabaceae
   common_en: Wild Sweetpea
   common_af: Wilde ertjie
-  common_other: Unknown
+  common_other: Isikhwali (Zulu); Ubombo (Zulu); Umcwasibe (Zulu); Umnxwasibe (Zulu)
   plant_type: Climber
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
@@ -66,7 +67,7 @@ evidence:
     basis: stated
     quote: Vigna vexillata
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family FABACEAE
   common_en:
@@ -74,8 +75,17 @@ evidence:
     src: rh
     basis: stated
     quote: 'Common Names block: Wild Sweetpea; Wilde ertjie'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Isikhwali (z), Ubombo (z), Umcwasibe (z), Umnxwasibe (z), Wild Sweetpea (e), Wild-cowpea
+      (e), Wilde-akkerboontjie (a), Wilde-ertjie (a)
   common_af:
   - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -85,13 +95,29 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - &id002
-    src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West Biome:Grassland Habitat:Disturbed areas, Forest margin, Grassla…'
+    quote: 'var. angustifolia: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. davyi: KwaZulu-Natal, Mpumalanga'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. ovata: Eastern Cape, KwaZulu-Natal'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'var. vexillata: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
   highveld_native:
-  - *id002
+  - *id003
+  - *id004
+  - *id005
+  - *id006
   sun:
   - src: rh
     basis: mapped
@@ -109,12 +135,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id007
     src: rh
     basis: stated
     quote: 'Size: climbs to 3m'
   height_max:
-  - *id003
+  - *id007
   shape:
   - src: rh
     basis: derived
@@ -157,5 +183,9 @@ evidence:
       var. vexillata: Least Concern'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

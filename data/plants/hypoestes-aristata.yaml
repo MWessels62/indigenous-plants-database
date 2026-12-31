@@ -1,15 +1,19 @@
 id: P0146
 botanical_name: Hypoestes aristata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/286/Plant/Hypoestes-aristata
 - https://pza.sanbi.org/hypoestes-aristata
 - https://redlist.sanbi.org/genus.php?genus=3936
+- https://redlist.sanbi.org/species.php?species=3936-2
+- https://redlist.sanbi.org/species.php?species=3936-3
+- https://redlist.sanbi.org/species.php?species=3936-4
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Drought: sources differ (RH → Medium; PZA → High); conservative value Medium used. RH ''Drought Hardy''
   read as Medium (RH does not define its scale).'
@@ -35,7 +39,7 @@ values:
   common_other: uhladlwana olukhulu (Zulu); uhlonyane (Zulu); uhlalwane (Zulu)
   plant_type: Shrub
   leaf_habit: Evergreen
-  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Grassland, Forest
   highveld_native: N
   sun: Full sun, Partial shade, Shade
@@ -72,9 +76,9 @@ evidence:
     basis: stated
     quote: Hypoestes aristata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Acanthaceae'
+    quote: Family ACANTHACEAE
   common_en:
   - &id001
     src: pza
@@ -101,13 +105,17 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: KwaZulu Natal, Eastern Cape, Mpumalanga'
+    quote: 'var. alba: KwaZulu-Natal, Limpopo, Mpumalanga'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+    quote: 'var. aristata: Eastern Cape, KwaZulu-Natal, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. thiniorum: Eastern Cape, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -119,6 +127,7 @@ evidence:
   highveld_native:
   - *id003
   - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -166,17 +175,17 @@ evidence:
     basis: mapped
     quote: 'Soil type: Sandy'
   height_min:
-  - &id005
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: 30 to 90cm'
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: Hypoestes aristata is a fast-growing shrub that grows up to 1.5 m high.
   height_max:
-  - *id005
   - *id006
+  - *id007
   shape:
   - src: rh
     basis: derived
@@ -190,12 +199,12 @@ evidence:
     basis: stated
     quote: Hypoestes aristata is a fast-growing shrub that grows up to 1.5 m high.
   hedge:
-  - &id007
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
   hedge_type:
-  - *id007
+  - *id008
   garden_uses:
   - src: rh
     basis: mapped

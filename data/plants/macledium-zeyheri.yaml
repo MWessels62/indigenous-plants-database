@@ -1,16 +1,17 @@
 id: P0449
 botanical_name: Macledium zeyheri
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/260/Plant/Macledium-zeyheri
 - https://pza.sanbi.org/macledium-zeyheri
 - https://redlist.sanbi.org/genus.php?genus=7462
+- https://redlist.sanbi.org/species.php?species=7462-10
+- https://redlist.sanbi.org/species.php?species=7462-26
+- https://redlist.sanbi.org/species.php?species=7462-9
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: subsp. zeyheri.'
+- Biomes partly derived from habitat wording (Grassland).
 - 'Drought: RH contradicts itself (RH → Medium; RH → Low), so no other source decides; its most conservative
   value is used. RH ''Drought Hardy'' read as Medium (RH does not define its scale).'
 - 'Water needs derived: “Use well-drained soil, adding plenty of compost and water regularly in summer.”.'
@@ -31,8 +32,8 @@ values:
     mahlabane (Siswati); somanheva (Siswati); umlunge (Xhosa); umqele (Xhosa)
   plant_type: Perennial
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
-  biomes: Grassland
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Hardy
@@ -68,9 +69,9 @@ evidence:
     basis: stated
     quote: Macledium zeyheri
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -96,13 +97,22 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal'
-  - src: pza
+    quote: 'subsp. argyrophyllum: Eastern Cape, KwaZulu-Natal'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+    quote: 'subsp. thyrsiflorum: Mpumalanga'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. zeyheri: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
   biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Legogote Sour Bushveld, Barberton Serpentine Sourveld'
   - src: pza
     basis: derived
     quote: They are commonly found in open grasslands, in open flat areas or on gentle slopes.
@@ -110,6 +120,9 @@ evidence:
   - src: rh
     basis: mapped
     quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -140,12 +153,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: Size 15 to 20cm
   height_max:
-  - *id003
+  - *id006
   garden_uses:
   - src: rh
     basis: mapped
@@ -177,8 +190,9 @@ evidence:
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/260/Plant/Macledium-zeyheri'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga, Gauteng, Limpopo, North
+      West'

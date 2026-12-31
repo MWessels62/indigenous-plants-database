@@ -12,12 +12,12 @@ species:
   - {name: Afrocanthium inerme, synonyms: [Canthium inerme], redlist: null}
   - {name: Afrocanthium mundianum, synonyms: [], redlist: null}
   - {name: Afrocarpus elongatus, synonyms: [Podocarpus elongatus], redlist: null}
-  - {name: Agapanthus caulescens, synonyms: [], redlist: null}
+  - {name: Agapanthus caulescens, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Agathosma ovata, synonyms: [], redlist: null}
   - {name: Albuca nelsonii, synonyms: [], redlist: null}
   - {name: Albuca shawii, synonyms: [], redlist: null}
   - {name: Allophylus dregeanus, synonyms: [], redlist: null}
-  - {name: Alloteropsis semialata, synonyms: [], redlist: null}
+  - {name: Alloteropsis semialata, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Aloe africana, synonyms: [], redlist: null}
   - {name: Aloe angelica, synonyms: [], redlist: null}
   - {name: Aloe boylei, synonyms: [], redlist: null}
@@ -35,12 +35,12 @@ species:
   - {name: Aloe parvibracteata, synonyms: [], redlist: null}
   - {name: Aloe petricola, synonyms: [], redlist: null}
   - {name: Aloe petrophila, synonyms: [], redlist: null}
-  - {name: Aloe reitzii, synonyms: [], redlist: null}
+  - {name: Aloe reitzii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Aloe rupestris, synonyms: [], redlist: null}
   - {name: Aloe suprafoliata, synonyms: [], redlist: null}
   - {name: Aloe verecunda, synonyms: [], redlist: null}
   - {name: Aloe vogtsii, synonyms: [], redlist: null}
-  - {name: Aloiampelos ciliaris, synonyms: [Aloe ciliaris], redlist: null}
+  - {name: Aloiampelos ciliaris, synonyms: [Aloe ciliaris], redlist: null, subspecies_pages: true}
   - {name: Aloiampelos tenuior, synonyms: [Aloe tenuior], redlist: null}
   - {name: Amaryllis belladonna, synonyms: [], redlist: null}
   - {name: Anacampseros rufescens, synonyms: [], redlist: null}

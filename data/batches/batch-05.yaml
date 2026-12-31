@@ -16,7 +16,7 @@ species:
   - {name: Ficus ingens, synonyms: [], redlist: null}
   - {name: Mimusops zeyheri, synonyms: [], redlist: null}
   - {name: Rothmannia capensis, synonyms: [], redlist: null}
-  - {name: Salix mucronata, synonyms: [Salix mucronata woodii], redlist: null}
+  - {name: Salix mucronata, synonyms: [Salix mucronata woodii], redlist: null, subspecies_pages: true}
   - {name: Senegalia burkei, synonyms: [Acacia burkei], redlist: null}
   - {name: Vachellia tortilis, synonyms: [Acacia tortilis], redlist: null}
   - {name: Vangueria infausta, synonyms: [], redlist: null}
@@ -45,13 +45,13 @@ species:
   - {name: Aloe peglerae, synonyms: [], redlist: null}
   - {name: Aloe vanbalenii, synonyms: [], redlist: null}
   - {name: Aloidendron barberae, synonyms: [Aloe barberae, Aloidendron barberae bainesii], redlist: null}
-  - {name: Carpobrotus edulis, synonyms: [], redlist: null}
-  - {name: Crassula sarcocaulis, synonyms: [], redlist: null}
+  - {name: Carpobrotus edulis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Crassula sarcocaulis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Stapelia gigantea, synonyms: [], redlist: null}
   # Groundcovers and perennials (6)
   - {name: Asystasia gangetica, synonyms: [], redlist: null}
   - {name: Gunnera perpensa, synonyms: [], redlist: null}
-  - {name: Helichrysum cymosum, synonyms: [], redlist: null}
+  - {name: Helichrysum cymosum, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Hermannia pinnata, synonyms: [], redlist: null}
   - {name: Pelargonium tomentosum, synonyms: [], redlist: null}
   - {name: Plectranthus verticillatus, synonyms: [Coleus verticillatus], redlist: null}
@@ -63,4 +63,4 @@ species:
   - {name: Ammocharis coranica, synonyms: [], redlist: null}
   - {name: Eucomis pallidiflora, synonyms: [Eucomis pallidiflora subsp. pole-evansii, Eucomis pallidiflora pole evansii], redlist: null}
   - {name: Haemanthus albiflos, synonyms: [], redlist: null}
-  - {name: Zantedeschia albomaculata, synonyms: [], redlist: null}
+  - {name: Zantedeschia albomaculata, synonyms: [], redlist: null, subspecies_pages: true}

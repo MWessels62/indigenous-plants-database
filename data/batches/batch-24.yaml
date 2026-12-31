@@ -1,0 +1,71 @@
+# Batch 24. Approved in advance by the owner 2026-12-31 ("Approve all queries").
+# Source of names: PlantZAfrica's own list of plants for horticultural Zone 4 (summer rainfall Karoo
+# and Highveld, frost in winter): 1,003 plants, 51 pages, downloaded 2026-12-31, minus plants already
+# in the database. Native status, names and all values are checked at fetch time (S08, W23).
+# pza_page: the name PlantZAfrica files the plant under, where it differs.
+batch: batch-24
+species:
+  # Trees and shrubs
+  - {name: Cassine peragua, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Combretum vendae, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Balanites maughamii, synonyms: [], redlist: null, pza_page: Balanites maughamii subsp. maughamii, subspecies_pages: true}
+  - {name: Euclea pseudebenus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ficus ilicina, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Protea laurifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Protea coronata, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Protea scolymocephala, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Leucadendron sessile, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Mimetes cucullatus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Morella cordifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Tarchonanthus littoralis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Tarchonanthus trilobus, synonyms: [], redlist: null, pza_page: Tarchonanthus trilobus var. trilobus, subspecies_pages: true}
+  - {name: Tephrosia grandiflora, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Melianthus villosus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Hymenolepis crithmifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Euryops abrotanifolius, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Phylica ericoides, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Phylica buxifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Macowania corymbosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Vaccinium exul, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Erica alopecurus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Barleria monticola, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Barleria meyeriana, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Barleria gueinzii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Garuleum bipinnatum, synonyms: [], redlist: null, subspecies_pages: true}
+  # Perennials, annuals and restios
+  - {name: Dimorphotheca tragus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Felicia heterophylla, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ursinia cakilefolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Heliophila coronopifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Senecio glastifolius, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Senecio deltoideus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Helichrysum foetidum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Berkheya griquana, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Syncolostemon latidens, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Coleus grandidentatus, synonyms: [Plectranthus grandidentatus], redlist: null, subspecies_pages: true}
+  - {name: Stachys rugosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium scabrum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Pelargonium transvaalense, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Streptocarpus confusus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Cannomois grandis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Restio paniculatus, synonyms: [], redlist: null, subspecies_pages: true}
+  # Bulbs
+  - {name: Nerine humilis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Nerine gibsonii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ornithogalum regale, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ledebouria zebrina, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ledebouria concolor, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ledebouria crispa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ledebouria floribunda, synonyms: [], redlist: null, subspecies_pages: true}
+  # Succulents
+  - {name: Aloidendron ramosissimum, synonyms: [Aloe ramosissima], redlist: null, subspecies_pages: true}
+  - {name: Aloe mudenensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Aloe pictifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Aloe falcata, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Aloe saundersiae, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Cotyledon tomentosa, synonyms: [], redlist: null, pza_page: Cotyledon tomentosa subsp. ladismithiensis, subspecies_pages: true}
+  - {name: Kalanchoe alticola, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Curio crassulifolius, synonyms: [Senecio crassulifolius], redlist: null, subspecies_pages: true}
+  - {name: Drosanthemum striatum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Gasteria disticha, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Sceletium tortuosum, synonyms: [], redlist: null, subspecies_pages: true}

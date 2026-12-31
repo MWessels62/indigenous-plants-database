@@ -1,15 +1,22 @@
 id: P0022
 botanical_name: Agapanthus inapertus
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/230/Plant/Agapanthus-inapertus
 - https://pza.sanbi.org/agapanthus-inapertus
 - https://redlist.sanbi.org/genus.php?genus=481
+- https://redlist.sanbi.org/species.php?species=481-11
+- https://redlist.sanbi.org/species.php?species=481-12
+- https://redlist.sanbi.org/species.php?species=481-13
+- https://redlist.sanbi.org/species.php?species=481-14
+- https://redlist.sanbi.org/species.php?species=481-15
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 5 subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Gauteng (PZA/RH); Northern Cape (PZA).'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Water needs derived: “The deciduous Agapanthus inapertus is ideal for a summer rainfall water-wise
   garden as it…”.'
@@ -27,9 +34,9 @@ values:
   common_other: Hlakahla (Zulu); hlakahla (Siswati)
   plant_type: Bulb
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Northern Cape
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
   biomes: Unknown
-  highveld_native: Y
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Moderate
   drought: Medium
@@ -64,9 +71,9 @@ evidence:
     basis: stated
     quote: Agapanthus inapertus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Agapanthaceae'
+    quote: Family AGAPANTHACEAE
   common_en:
   - &id001
     src: pza
@@ -92,16 +99,31 @@ evidence:
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, Gauteng, KwaZulu Natal Biome:Grassland Habitat:Wooded Grassland'
+    quote: 'subsp. hollandii: Mpumalanga'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Mpumalanga, Northern Cape'
+    quote: 'subsp. inapertus: Limpopo, Mpumalanga'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. intermedius: KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. parviflorus: Mpumalanga'
+  - &id007
+    src: redlist
+    basis: stated
+    quote: 'subsp. pendulus: Mpumalanga'
   highveld_native:
   - *id003
   - *id004
+  - *id005
+  - *id006
+  - *id007
   sun:
   - src: rh
     basis: mapped
@@ -139,12 +161,12 @@ evidence:
     basis: stated
     quote: They grow well in most soils, but will thrive in a rich, well drained, composted soil.
   height_min:
-  - &id005
+  - &id008
     src: rh
     basis: stated
     quote: Size 1 to 1.5m
   height_max:
-  - *id005
+  - *id008
   shape:
   - src: rh
     basis: derived

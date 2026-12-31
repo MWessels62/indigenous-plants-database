@@ -1,15 +1,19 @@
 id: P0352
 botanical_name: Dianthus namaensis
 confidence: Low
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/809/Plant/Dianthus-namaensis
 - https://redlist.sanbi.org/genus.php?genus=3958
+- https://redlist.sanbi.org/species.php?species=3958-24
+- https://redlist.sanbi.org/species.php?species=3958-25
+- https://redlist.sanbi.org/species.php?species=3958-26
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, Northern Cape, Western Cape (Gauteng not included); no PlantZAfrica
+  page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Dianthus namaensis is an extremely hardy almost tufted evergreen perennial with narrow
   gr…”.'
@@ -26,7 +30,7 @@ values:
   common_other: Unknown
   plant_type: Perennial
   leaf_habit: Evergreen
-  provinces: Northern Cape
+  provinces: Eastern Cape, Western Cape, Northern Cape
   biomes: Unknown
   highveld_native: N
   sun: Full sun
@@ -63,7 +67,7 @@ evidence:
     basis: stated
     quote: Dianthus namaensis
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family CARYOPHYLLACEAE
   common_en:
@@ -84,11 +88,21 @@ evidence:
       green leaves and masses of pale-yellow flowers.
   provinces:
   - &id002
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Northern Cape Biome:Grassland Natural Habitat: Grassland'
+    quote: 'var. dinteri: Eastern Cape, Northern Cape, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. junceus: Northern Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. namaensis: Northern Cape'
   highveld_native:
   - *id002
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped

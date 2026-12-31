@@ -1,19 +1,21 @@
 id: P0354
 botanical_name: Dichrostachys cinerea
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/866/Plant/Dichrostachys-cinerea
 - https://pza.sanbi.org/dichrostachys-cinerea
 - https://redlist.sanbi.org/genus.php?genus=448
 - https://witkoppenwildflower.co.za/dichrostachys-cinerea-2/
+- https://redlist.sanbi.org/species.php?species=448-4002
+- https://redlist.sanbi.org/species.php?species=448-2
+- https://redlist.sanbi.org/species.php?species=448-3
+- https://redlist.sanbi.org/species.php?species=448-4
+- https://redlist.sanbi.org/species.php?species=448-6
 - https://treesa.org/dichrostachys-cinerea/
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 5 (not Zone
-  4, Highveld); Gauteng is listed in its distribution by PZA/RH (not confirmed by the Red List). Sold
-  in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of 2 of 5 subspecies/varieties combined (the rest have no province list);
+  in Gauteng: subsp. africana, subsp. nyassana.'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Water needs derived: “It requires little water and full sun; mature plants can withstand moderate frost,
   but yo…”.'
@@ -46,8 +48,8 @@ values:
   common_other: uGagane (Zulu); Keye (Tswana)
   plant_type: Shrub, Tree
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
-  biomes: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Northern Cape
+  biomes: Savanna
   highveld_native: Y
   sun: Full sun, Partial shade
   frost: Moderate
@@ -83,9 +85,9 @@ evidence:
     basis: stated
     quote: Dichrostachys cinerea
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Fabaceae'
+    quote: Family FABACEAE
   common_en:
   - &id001
     src: pza
@@ -114,17 +116,47 @@ evidence:
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
   - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. africana: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape,
+      North West'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. africana: '
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. africana: '
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. africana: '
+  - &id007
+    src: redlist
+    basis: stated
+    quote: 'subsp. nyassana: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id008
     src: rh
     basis: stated
     quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal, Free State Biome Grassland,
       Savanna Habitat Wooded grassland and dry savanna.'
-  - &id004
+  - &id009
     src: pza
     basis: stated
     quote: 'SA Distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
   highveld_native:
   - *id003
   - *id004
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  - *id009
   sun:
   - src: rh
     basis: mapped
@@ -172,31 +204,31 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id005
+  - &id010
     src: rh
     basis: stated
     quote: 'Size: 3 to 7 m'
-  - &id006
+  - &id011
     src: pza
     basis: stated
     quote: Dichrostachys cinerea is a spiny, deciduous shrub or small tree, up to 7 m high, with a rounded
       crown, 3 m wide.
   height_max:
-  - *id005
-  - *id006
+  - *id010
+  - *id011
   spread_min:
-  - &id007
+  - &id012
     src: pza
     basis: stated
     quote: Dichrostachys cinerea is a spiny, deciduous shrub or small tree, up to 7 m high, with a rounded
       crown, 3 m wide.
-  - &id008
+  - &id013
     src: wk
     basis: stated
     quote: 'Size: 2 – 6 m by 2 – 5 m.'
   spread_max:
-  - *id007
-  - *id008
+  - *id012
+  - *id013
   shape:
   - src: pza
     basis: derived
@@ -207,22 +239,22 @@ evidence:
     basis: mapped
     quote: 'Growth Rate: Fast Growing'
   hedge:
-  - &id009
+  - &id014
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
-  - &id010
+  - &id015
     src: rh
     basis: mapped
     quote: 'Garden Uses: Screen plant - medium'
-  - &id011
+  - &id016
     src: rh
     basis: stated
     quote: Excellent plant for a security hedge or barrier planting.
   hedge_type:
-  - *id009
-  - *id010
-  - *id011
+  - *id014
+  - *id015
+  - *id016
   garden_uses:
   - src: rh
     basis: mapped
@@ -288,5 +320,9 @@ evidence:
     quote: 'Listed in Random Harvest catalogue: https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/866/Plant/Dichrostachys-cinerea'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

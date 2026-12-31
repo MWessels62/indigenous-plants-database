@@ -1,18 +1,22 @@
 id: P0323
 botanical_name: Cotyledon barbeyi
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/537/Plant/Cotyledon-barbeyi
 - https://pza.sanbi.org/cotyledon-barbeyi
 - https://redlist.sanbi.org/genus.php?genus=3834
+- https://redlist.sanbi.org/species.php?species=3834-2
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 5 (not Zone
-  4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga, North West (Gauteng not included); PlantZAfrica
+  zones: Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
+  indigenous nursery).'
+- 'Provinces: Red List pages of 1 of 2 subspecies/varieties combined (the rest have no province list);
+  none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
 - 'Water needs derived: “It is also a good plant for low maintenance and waterwise gardening as it can
@@ -80,9 +84,9 @@ evidence:
     basis: stated
     quote: Cotyledon barbeyi
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -105,11 +109,15 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. barbeyi: KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id004
     src: rh
     basis: stated
     quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Habitat:Bushveld, Rocky Outcrops, Scrub,
       Woodland'
-  - &id004
+  - &id005
     src: pza
     basis: stated
     quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga, North West'
@@ -121,6 +129,7 @@ evidence:
   highveld_native:
   - *id003
   - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -158,18 +167,18 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id005
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: 1m'
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: Cotyledon barbeyi is a robust, much branched, perennial, succulent herb that grows to a height
       of 1-2m.
   height_max:
-  - *id005
   - *id006
+  - *id007
   growth_rate:
   - src: rh
     basis: mapped

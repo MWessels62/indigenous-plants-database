@@ -24,18 +24,18 @@ species:
   - {name: Faidherbia albida, synonyms: [], redlist: null}
   - {name: Ficus burtt-davyi, synonyms: [Ficus burtt davyii], redlist: null}
   - {name: Ficus craterostoma, synonyms: [], redlist: null}
-  - {name: Ficus sycomorus, synonyms: [], redlist: null}
+  - {name: Ficus sycomorus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Galpinia transvaalica, synonyms: [], redlist: null}
   - {name: Garcinia gerrardii, synonyms: [], redlist: null}
   - {name: Gardenia cornuta, synonyms: [], redlist: null}
-  - {name: Gardenia volkensii, synonyms: [], redlist: null}
+  - {name: Gardenia volkensii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Gonioma kamassi, synonyms: [Gonioma kamassii], redlist: null}
   - {name: Grewia lasiocarpa, synonyms: [], redlist: null}
   - {name: Gymnosporia bachmannii, synonyms: [], redlist: null}
   - {name: Hoslundia opposita, synonyms: [], redlist: null}
   - {name: Ipomoea albivenia, synonyms: [], redlist: null}
-  - {name: Isolepis cernua, synonyms: [], redlist: null}
-  - {name: Justicia petiolaris, synonyms: [], redlist: null}
+  - {name: Isolepis cernua, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Justicia petiolaris, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Karomia speciosa, synonyms: [], redlist: null}
   - {name: Kigelia africana, synonyms: [], redlist: null}
   - {name: Kirkia acuminata, synonyms: [], redlist: null}
@@ -50,7 +50,7 @@ species:
   - {name: Millettia grandis, synonyms: [], redlist: null}
   - {name: Mimusops caffra, synonyms: [], redlist: null}
   - {name: Mitriostigma axillare, synonyms: [], redlist: null}
-  - {name: Nymphaea nouchali, synonyms: [], redlist: null}
+  - {name: Nymphaea nouchali, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Oxyanthus pyriformis, synonyms: [], redlist: null}
   - {name: Pachypodium saundersii, synonyms: [Pachypodium saundersiae], redlist: null}
   - {name: Pavetta lanceolata, synonyms: [], redlist: null}

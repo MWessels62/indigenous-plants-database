@@ -7,11 +7,11 @@
 batch: batch-13
 species:
   - {name: Vepris lanceolata, synonyms: [], redlist: null}
-  - {name: Vigna vexillata, synonyms: [], redlist: null}
-  - {name: Virgilia oroboides, synonyms: [], redlist: null}
+  - {name: Vigna vexillata, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Virgilia oroboides, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Wahlenbergia rivularis, synonyms: [], redlist: null}
   - {name: Watsonia angusta, synonyms: [], redlist: null}
-  - {name: Watsonia borbonica, synonyms: [], redlist: null}
+  - {name: Watsonia borbonica, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Watsonia pillansii, synonyms: [], redlist: null}
   - {name: Xerophyta viscosa, synonyms: [], redlist: null}
   - {name: Zaluzianskya katharinae, synonyms: [], redlist: null}

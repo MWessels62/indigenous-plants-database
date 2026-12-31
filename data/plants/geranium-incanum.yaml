@@ -1,15 +1,18 @@
 id: P0044
 botanical_name: Geranium incanum
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/277/Plant/Geranium-incanum
 - https://pza.sanbi.org/geranium-incanum
 - https://redlist.sanbi.org/genus.php?genus=1978
+- https://redlist.sanbi.org/species.php?species=1978-26
+- https://redlist.sanbi.org/species.php?species=1978-27
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Birds ''Insects'' derived: “It bears masses of purple flowers nearly all year round that attract insects
   to the garde…”.'
@@ -63,9 +66,9 @@ evidence:
     basis: stated
     quote: Geranium incanum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Geraniaceae'
+    quote: Family GERANIACEAE
   common_en:
   - &id001
     src: pza
@@ -95,13 +98,13 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape, Western Cape'
+    quote: 'var. incanum: Eastern Cape, Western Cape'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Western Cape'
+    quote: 'var. multifidum: Eastern Cape, Western Cape'
   highveld_native:
   - *id003
   - *id004

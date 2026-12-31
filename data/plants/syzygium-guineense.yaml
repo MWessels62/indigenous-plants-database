@@ -1,17 +1,20 @@
 id: P0691
 botanical_name: Syzygium guineense
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/857/Plant/Syzygium-guineense
 - https://pza.sanbi.org/syzygium-guineense
 - https://redlist.sanbi.org/genus.php?genus=2948
+- https://redlist.sanbi.org/species.php?species=2948-34
+- https://redlist.sanbi.org/species.php?species=2948-3
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2,
-  Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
-  nursery).'
+  Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue
+  (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
 - 'Height: sources differ (RH ?–10.0 m; PZA 15.0–20.0 m); widest range used.'
@@ -71,9 +74,9 @@ evidence:
     basis: stated
     quote: Syzygium guineense
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Myrtaceae'
+    quote: Family MYRTACEAE
   common_en:
   - &id001
     src: pza
@@ -99,13 +102,13 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Habitat:Woodland'
+    quote: 'subsp. barotsense: KwaZulu-Natal, Limpopo, Mpumalanga'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'subsp. guineense: KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived

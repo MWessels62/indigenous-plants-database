@@ -1,15 +1,16 @@
 id: P0148
 botanical_name: Lessertia frutescens
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/695/Plant/Sutherlandia-frutescens
 - https://pza.sanbi.org/lessertia-frutescens
 - https://redlist.sanbi.org/genus.php?genus=269
+- https://redlist.sanbi.org/species.php?species=269-79
+- https://redlist.sanbi.org/species.php?species=269-83
+- https://redlist.sanbi.org/species.php?species=269-85
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; in Gauteng: subsp. microphylla.'
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Height: sources differ (RH ?–0.5 m; PZA 0.5–1.0 m); widest range used.'
 - 'Birds ''Insects'' derived: “They attract Sunbirds and insects to the garden.”.'
@@ -28,9 +29,10 @@ values:
   common_other: umnwele (Zulu); umnwele (Xhosa)
   plant_type: Shrub
   leaf_habit: Evergreen
-  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
-  biomes: Unknown
-  highveld_native: N
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Succulent Karoo
+  highveld_native: Y
   sun: Full sun
   frost: Hardy
   drought: High
@@ -69,9 +71,9 @@ evidence:
     basis: stated
     quote: Sutherlandia frutescens
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Fabaceae'
+    quote: Family FABACEAE
   common_en:
   - &id001
     src: pza
@@ -99,18 +101,41 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Mpumalanga, KwaZulu Natal, Free State, Northern Cape, Eastern Cape, Western
-      Cape Habitat:Arid areas between rocks'
-  - &id004
-    src: pza
-    basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga, Northern Cape, Western
+    quote: 'subsp. frutescens: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga, Northern Cape, Western
       Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. microphylla: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape,
+      North West, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. speciosa: Northern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Xhariep Karroid Grassland, Namaqualand Blomveld, Namaqualand Shale Shrubland,
+      Namaqualand Klipkoppe Shrubland, Eastern Upper Karoo, Northern Upper Karoo, Upper Karoo Hardeveld,
+      Western Upper Karoo, Gamka Karoo, Bushmanland Basin Shrubland, Kalahari Karroid Shrubland, Namaqualand
+      Riviere, Besemkaree Koppies Shrubland, Hantam Karoo, Karoo Escarpment Grassland, Matjiesfontein
+      Shale Renosterveld, Roggeveld Shale Renosterveld, Nieuwoudtville Shale Renosterveld, Uniondale Shale
+      Renosterveld, Swartberg Shale Renosterveld, Vanrhynsdorp Shale Renosterveld, Muscadel Riviere, Southern
+      Karoo Riviere, Bushmanland Vloere, Southern Kalahari Mekgacha, Bushmanland Arid Grassland, Makhado
+      Sweet Bushveld, Kimberley Thornveld, Koranna-Langeberg Mountain Bushveld, Olifantshoek Plains Thornveld,
+      Kuruman Mountain Bushveld, Gold Reef Mountain Bushveld, Marikana Thornveld, Pilanesberg Mountain
+      Bushveld, Dwarsberg-Swartruggens Mountain Bushveld, Zeerust Thornveld, Sekhukhune Mountain Bushveld,
+      Ohrigstad Mountain Bushveld, Namaqualand Heuweltjieveld, Mamabolo Mountain Bushveld, Namaqualand
+      Inland Duneveld, Springbokvlakte Thornveld, Andesite Mountain Bushveld, Gauteng Shale Mountain Bushveld,
+      Dwaalboom Thornveld, Western Little Karoo, Tanqua Karoo, Tanqua Escarpment Shrubland, Agter-Sederberg
+      Shrubland, Prince Albert Succulent Karoo, Eastern Little Karoo, Kuruman Thornveld, Poung Dolomite
+      Mountain Bushveld'
   highveld_native:
   - *id003
   - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -147,17 +172,17 @@ evidence:
     basis: stated
     quote: It is a tough, hardy plant that does well in full sun and tolerates all soil types.
   height_min:
-  - &id005
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: to 50cm'
-  - &id006
+  - &id007
     src: pza
     basis: stated
     quote: Lessertia frutescens is an attractive, small, soft-wooded shrublet, 0.5 to 1 m in height.
   height_max:
-  - *id005
   - *id006
+  - *id007
   growth_rate:
   - src: rh
     basis: mapped
@@ -215,8 +240,9 @@ evidence:
       & R.A.Dyer) J.C.Manning & Boatwr.: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga, Northern Cape,
+      Western Cape, Gauteng, Limpopo, North West'

@@ -1,16 +1,22 @@
 id: P0642
 botanical_name: Justicia petiolaris
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/291/Plant/Justicia-petiolaris
 - https://pza.sanbi.org/justicia-petiolaris
 - https://redlist.sanbi.org/genus.php?genus=3907
+- https://redlist.sanbi.org/species.php?species=3907-52
+- https://redlist.sanbi.org/species.php?species=3907-54
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng. Provinces: Red List
+  used; also listed by other sources: Gauteng (PZA/RH); North West (PZA/RH).'
 - Biomes derived from habitat wording.
+- 'Highveld native: RH tags it ''Local to Gauteng'' but the Red List distribution excludes Gauteng; conservative
+  value N used.'
 - 'Frost: sources differ (RH → Hardy; PZA → Moderate); conservative value Moderate used.'
 - 'Water needs derived: “Hardiness - Drought: Needs Watering”.'
 - 'Shape derived: “Plants are spreading, low-growing bushes.”.'
@@ -34,9 +40,9 @@ values:
   common_other: Unknown
   plant_type: Shrub, Perennial
   leaf_habit: Evergreen
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
   biomes: Forest
-  highveld_native: Y
+  highveld_native: N
   sun: Full sun, Partial shade
   frost: Moderate
   drought: Low
@@ -71,9 +77,9 @@ evidence:
     basis: stated
     quote: Justicia petiolaris
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Acanthaceae'
+    quote: Family ACANTHACEAE
   common_en:
   - &id001
     src: pza
@@ -98,21 +104,22 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - src: rh
+  - &id003
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal'
-  - src: pza
+    quote: 'subsp. bowiei: Eastern Cape'
+  - &id004
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+    quote: 'subsp. petiolaris: KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
     quote: Justicia petiolaris is found in woodlands and forest margins through eastern South and tropical
       Africa.
   highveld_native:
-  - src: rh
-    basis: mapped
-    quote: 'Garden Uses: Local to Gauteng'
+  - *id003
+  - *id004
   sun:
   - src: rh
     basis: mapped
@@ -162,13 +169,13 @@ evidence:
     basis: mapped
     quote: 'Soil type: Sandy'
   height_min:
-  - &id003
+  - &id005
     src: pza
     basis: stated
     quote: Semi-hardy, evergreen, much-branched, herbaceous perennials or shrublets, 100 mm to 1 m high,
       with oval-shaped, hairy or velvety leaves.
   height_max:
-  - *id003
+  - *id005
   shape:
   - src: pza
     basis: derived
@@ -181,17 +188,17 @@ evidence:
     basis: stated
     quote: Easy and fast-growing, best placed in semi-shade, although they will grow in full shade.
   hedge:
-  - &id004
+  - &id006
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge - clipped'
-  - &id005
+  - &id007
     src: rh
     basis: mapped
     quote: 'Garden Uses: Hedge'
   hedge_type:
-  - *id004
-  - *id005
+  - *id006
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped
@@ -222,12 +229,12 @@ evidence:
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
   butterfly_host:
-  - &id006
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id006
+  - *id008
   birds:
   - src: pza
     basis: derived

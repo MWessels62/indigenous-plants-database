@@ -1,15 +1,18 @@
 id: P0328
 botanical_name: Crassula lanuginosa
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/884/Plant/Crassula-lanuginosa
 - https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-212
+- https://redlist.sanbi.org/species.php?species=3835-213
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape (Gauteng not included); no PlantZAfrica page. Sold in Gauteng: listed
+  in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Birds ''Insects'' derived: “The delicate flat-topped clusters of white flowers are borne in summer
   and attract insect…”.'
@@ -62,7 +65,7 @@ evidence:
     basis: stated
     quote: Crassula lanuginosa
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family CRASSULACEAE
   plant_type:
@@ -78,11 +81,16 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id001
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Eastern Cape'
+    quote: 'var. lanuginosa: Eastern Cape'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. pachystemon: Eastern Cape'
   highveld_native:
   - *id001
+  - *id002
   sun:
   - src: rh
     basis: mapped
@@ -103,12 +111,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id002
+  - &id003
     src: rh
     basis: stated
     quote: 'Size: 5 to 15 cm'
   height_max:
-  - *id002
+  - *id003
   growth_rate:
   - src: rh
     basis: mapped

@@ -1,15 +1,15 @@
 id: P0021
 botanical_name: Agapanthus campanulatus
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/726/Plant/Agapanthus-campanulatus
 - https://pza.sanbi.org/agapanthus-campanulatus
 - https://redlist.sanbi.org/genus.php?genus=481
+- https://redlist.sanbi.org/species.php?species=481-2
+- https://redlist.sanbi.org/species.php?species=481-3
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. patens.'
 - Biomes derived from habitat wording.
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Water needs derived: “To get the best out of Agapanthus campanulatus, feed generously every spring
@@ -68,9 +68,9 @@ evidence:
     basis: stated
     quote: Agapanthus campanulatus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Agapanthaceae'
+    quote: Family AGAPANTHACEAE
   common_en:
   - &id001
     src: pza
@@ -100,14 +100,13 @@ evidence:
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Gauteng, KwaZulu Natal, Free State, Eastern Cape, Mpumalanga Biome:Grassland
-      Habitat:Moist grassland on rocky slopes'
+    quote: 'subsp. campanulatus: Eastern Cape, Free State, KwaZulu-Natal'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'subsp. patens: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
@@ -208,8 +207,8 @@ evidence:
       campanulatus F.M.Leight. subsp. patens (F.M.Leight.) F.M.Leight.: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Gauteng, Limpopo, Mpumalanga'

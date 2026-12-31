@@ -1,15 +1,18 @@
 id: P0186
 botanical_name: Crassula sarcocaulis
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/549/Plant/Crassula-sarcocaulis
 - https://pza.sanbi.org/crassula-sarcocaulis
 - https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-352
+- https://redlist.sanbi.org/species.php?species=3835-353
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “It’s also a tough, water-wise, drought- and cold-tolerant plant, that does well
   in contai…”.'
@@ -73,9 +76,9 @@ evidence:
     basis: stated
     quote: Crassula sarcocaulis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -101,14 +104,13 @@ evidence:
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
   - &id003
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Biome:Desert, Succulent Karoo Habitat:Damp
-      grassland, Rocky Outcrops'
+    quote: 'subsp. rupicola: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
   - &id004
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'subsp. sarcocaulis: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived

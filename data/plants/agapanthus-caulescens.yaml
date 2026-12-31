@@ -1,17 +1,22 @@
 id: P0227
 botanical_name: Agapanthus caulescens
 confidence: Low
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/909/Plant/Agapanthus-caulescens
 - https://pza.sanbi.org/agapanthus-caulescens
 - https://redlist.sanbi.org/genus.php?genus=481
+- https://redlist.sanbi.org/species.php?species=481-4
+- https://redlist.sanbi.org/species.php?species=481-5
+- https://redlist.sanbi.org/species.php?species=481-6
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); PlantZAfrica zones: Zone 1, Zone 2,
-  Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
-  indigenous nursery).'
+  Red List distribution: KwaZulu-Natal, Mpumalanga, Eastern Cape, Free State, Limpopo (Gauteng not included);
+  PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in
+  Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of 2 of 3 subspecies/varieties combined (the rest have no province list);
+  none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Conservation: Red List subspecies differ – Agapanthus caulescens Spreng. subsp. angustifolius F.M.Leight.:
   Least Concern; Agapanthus caulescens Spreng. subsp. caulescens: Not Evaluated; Agapanthus caulescens
@@ -27,7 +32,7 @@ values:
   common_other: Hlakahla (Siswati)
   plant_type: Bulb
   leaf_habit: Deciduous
-  provinces: Mpumalanga, KwaZulu-Natal
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
   biomes: Grassland
   highveld_native: N
   sun: Full sun
@@ -64,9 +69,9 @@ evidence:
     basis: stated
     quote: Agapanthus caulescens
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Agapanthaceae'
+    quote: Family AGAPANTHACEAE
   common_en:
   - &id001
     src: pza
@@ -89,6 +94,18 @@ evidence:
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
   - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. angustifolius: KwaZulu-Natal, Mpumalanga'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. caulescens: '
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. gracilis: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id006
     src: pza
     basis: stated
     quote: 'SA Distribution: KwaZulu-Natal, Mpumalanga'
@@ -98,6 +115,9 @@ evidence:
     quote: All plants are found in grassland in the open, often between rocks and boulders.
   highveld_native:
   - *id003
+  - *id004
+  - *id005
+  - *id006
   sun:
   - src: rh
     basis: mapped
@@ -110,12 +130,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Loamy - Compost rich Soil'
   height_min:
-  - &id004
+  - &id007
     src: rh
     basis: stated
     quote: 'Size: 0.6 - 1.8m'
   height_max:
-  - *id004
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped

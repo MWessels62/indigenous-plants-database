@@ -1,15 +1,17 @@
 id: P0210
 botanical_name: Salix mucronata
 confidence: Medium
-last_updated: '2026-12-29'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/99/Plant/Salix-mucronata-woodii
 - https://pza.sanbi.org/salix-mucronata
 - https://redlist.sanbi.org/genus.php?genus=3617
+- https://redlist.sanbi.org/species.php?species=3617-10
+- https://redlist.sanbi.org/species.php?species=3617-11
+- https://redlist.sanbi.org/species.php?species=3617-13
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of 2 of 3 subspecies/varieties combined (the rest have no province list);
+  in Gauteng: subsp. woodii. Provinces: also added from other sources: Eastern Cape (PZA).'
 - 'Drought: sources differ (RH → Low; PZA → High); conservative value Low used.'
 - Water needs derived from RH 'Water Plants' category.
 - 'Shape derived: “Salix mucronata woodii is a very hardy, deciduous, small willow with graceful, drooping
@@ -73,9 +75,9 @@ evidence:
     basis: stated
     quote: Salix mucronata woodii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Salicaceae'
+    quote: Family SALICACEAE
   common_en:
   - &id001
     src: pza
@@ -105,6 +107,15 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
+  - src: redlist
+    basis: stated
+    quote: 'subsp. hirsuta: Northern Cape, Western Cape'
+  - src: redlist
+    basis: stated
+    quote: 'subsp. mucronata: '
+  - src: redlist
+    basis: stated
+    quote: 'subsp. woodii: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
   - src: rh
     basis: stated
     quote: 'Distribution: Limpopo, North West Province, Gauteng, Mpumalanga, KwaZulu Natal'
@@ -224,8 +235,9 @@ evidence:
       Immelman: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Northern Cape, Western Cape, Free State, Gauteng, KwaZulu-Natal,
+      Limpopo, Mpumalanga, North West'

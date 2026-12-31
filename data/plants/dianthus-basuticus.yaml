@@ -1,15 +1,20 @@
 id: P0350
 botanical_name: Dianthus basuticus
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/825/Plant/Dianthus-basuticus
 - https://redlist.sanbi.org/genus.php?genus=3958
+- https://redlist.sanbi.org/species.php?species=3958-4003
+- https://redlist.sanbi.org/species.php?species=3958-4
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga, Western Cape (Gauteng not
+  included); no PlantZAfrica page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous
+  nursery).'
+- 'Provinces: Red List pages of 2 of 4 subspecies/varieties combined (the rest have no province list);
+  none in Gauteng.'
 - RH 'Drought Hardy' read as Medium (RH does not define its scale).
 - 'Shape derived: “Dianthus basuticus is a delicate looking almost tufted evergreen to deciduous perennial
   t…”.'
@@ -29,11 +34,11 @@ values:
   family: Caryophyllaceae
   common_en: Dianthus
   common_af: Lesothose Grootblom
-  common_other: Unknown
+  common_other: Hlokoa-la-tsela (Sotho)
   plant_type: Perennial
   leaf_habit: Deciduous
-  provinces: KwaZulu-Natal
-  biomes: Unknown
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Fynbos
   highveld_native: N
   sun: Full sun
   frost: Hardy
@@ -69,7 +74,7 @@ evidence:
     basis: stated
     quote: Dianthus basuticus
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family CARYOPHYLLACEAE
   common_en:
@@ -77,8 +82,16 @@ evidence:
     src: rh
     basis: stated
     quote: 'Common Names block: Dianthus; Lesothose Grootblom'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Hlokoa-la-tsela (ss), Lesotho Carnation (e)
   common_af:
   - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: derived
@@ -88,13 +101,28 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Deciduous'
   provinces:
-  - &id002
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. basuticus: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. fourcadei: Eastern Cape, Western Cape'
+  - &id005
     src: rh
     basis: stated
     quote: 'Distribution: KwaZulu Natal, Lesotho Biome:Grassland Natural Habitat: Grassland and rocky
       slopes'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Langkloof Shale Renosterveld, Uniondale Shale Renosterveld, Kouga
+      Grassy Sandstone Fynbos, Kouga Sandstone Fynbos'
   highveld_native:
-  - *id002
+  - *id003
+  - *id004
+  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -118,12 +146,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id006
     src: rh
     basis: stated
     quote: 'Size: Up to 25cm'
   height_max:
-  - *id003
+  - *id006
   shape:
   - src: rh
     basis: derived

@@ -1,15 +1,20 @@
 id: P0396
 botanical_name: Gazania rigens
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/276/Plant/Gazania-rigens-uniflora
 - https://redlist.sanbi.org/genus.php?genus=3080
+- https://redlist.sanbi.org/species.php?species=3080-52
+- https://redlist.sanbi.org/species.php?species=3080-53
+- https://redlist.sanbi.org/species.php?species=3080-54
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  Red List gives no province list (assessed below species level); no PlantZAfrica page. Sold in Gauteng:
-  listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+  Red List distribution: Eastern Cape, Western Cape, KwaZulu-Natal (Gauteng not included); no PlantZAfrica
+  page. Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng indigenous nursery).'
+- 'Provinces: Red List pages of 2 of 3 subspecies/varieties combined (the rest have no province list);
+  none in Gauteng.'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Hardiness - Drought: Drought Resistant”.'
 - 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
@@ -22,10 +27,10 @@ values:
   family: Asteraceae
   common_en: Trailing Gazania
   common_af: Rankbotterblom
-  common_other: Unknown
+  common_other: Ubendle (Zulu)
   plant_type: Groundcover
   leaf_habit: Evergreen
-  provinces: Eastern Cape, Western Cape
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
   biomes: Grassland
   highveld_native: N
   sun: Full sun
@@ -66,7 +71,7 @@ evidence:
     basis: stated
     quote: Gazania rigens uniflora
   family:
-  - src: rh
+  - src: redlist
     basis: stated
     quote: Family ASTERACEAE
   common_en:
@@ -74,8 +79,16 @@ evidence:
     src: rh
     basis: stated
     quote: 'Common Names block: Trailing Gazania; Rankbotterblom'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Ubendle (z)
   common_af:
   - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
   plant_type:
   - src: rh
     basis: mapped
@@ -85,7 +98,19 @@ evidence:
     basis: mapped
     quote: 'Evergreen or Deciduous: Evergreen'
   provinces:
-  - &id002
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. leucolaena: Eastern Cape, Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. rigens: '
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. uniflora: Eastern Cape, KwaZulu-Natal, Western Cape'
+  - &id006
     src: rh
     basis: stated
     quote: 'Distribution: Eastern Cape, Western Cape Biome:Grassland'
@@ -94,7 +119,10 @@ evidence:
     basis: derived
     quote: Coastal dunes, Grassland
   highveld_native:
-  - *id002
+  - *id003
+  - *id004
+  - *id005
+  - *id006
   sun:
   - src: rh
     basis: mapped
@@ -116,12 +144,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id003
+  - &id007
     src: rh
     basis: stated
     quote: 'Size: 15 to 30 cm'
   height_max:
-  - *id003
+  - *id007
   garden_uses:
   - src: rh
     basis: mapped
@@ -145,12 +173,12 @@ evidence:
     basis: stated
     quote: 'Butterflies: The yellow flowers attract many butterflies to the garden.'
   butterfly_host:
-  - &id004
+  - &id008
     src: rh
     basis: mapped
     quote: 'Garden Uses: Butterfly Host'
   butterfly_species:
-  - *id004
+  - *id008
   nursery:
   - src: rh
     basis: stated

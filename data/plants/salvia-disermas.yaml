@@ -1,7 +1,7 @@
 id: P0812
 botanical_name: Salvia disermas
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/salvia-disermas
 - https://redlist.sanbi.org/species.php?species=1685-20
@@ -24,7 +24,7 @@ values:
   botanical_name: Salvia disermas
   synonyms: ''
   family: Lamiaceae
-  common_en: Unknown
+  common_en: wild giant sage; Transvaal sage
   common_af: Dassibos; Dassiebos; Grootblousalie; Grootsalie; Teesalie; Witsalie
   common_other: mogasane (Tswana)
   plant_type: Perennial, Shrub
@@ -160,6 +160,10 @@ evidence:
   - src: pza
     basis: stated
     quote: herbaceous perennial shrub, 0.3-1.2m
+  common_en:
+  - src: pza
+    basis: stated
+    quote: wild giant sage
 inclusion:
   qualifies: true
   basis: native
