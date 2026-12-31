@@ -129,7 +129,8 @@ DECISIONS: list[Decision] = [
     Decision("S09", "Scope",
              "The 'source sentence' route also accepts wording that shows a "
              "plant growing on the Highveld or in Gauteng: 'proven to be', "
-             "'grows best', 'in cultivation', 'commonly found', 'seen on', or "
+             "'grows best', 'in cultivation', 'commonly found', 'seen on', "
+             "'able to grow in' (added with batch 22), or "
              "flowering in Pretoria gardens. A bare distribution list naming "
              "Gauteng still does not count.",
              "The first wording list missed clear statements, e.g. Noltea: 'On "
@@ -830,8 +831,8 @@ DECISIONS: list[Decision] = [
              "Elionurus muticus, Euphorbia clavarioides, Heteropogon contortus, "
              "Melinis repens and Nuxia congesta. Heteropogon contortus moved from "
              "High to Medium confidence.",
-             "Water needs; Frost; Height; Spread", "Claude – proposed",
-             "In use – not reviewed", "2026-12-30"),
+             "Water needs; Frost; Height; Spread", "Owner – review",
+             "Agreed", "2026-12-31"),
 
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",
