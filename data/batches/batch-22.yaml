@@ -1,0 +1,83 @@
+# Batch 22. DRAFT for the owner to approve. Nothing has been fetched and nothing is in the Sheet.
+# Chosen because a web search (2026-12-31) showed a PlantZAfrica page for the plant.
+# "zone 4" = a search summary said PlantZAfrica lists the plant for Zone 4 (summer rainfall Karoo and
+# Highveld, frost in winter); to be confirmed on the page. The others have some sign of frost tolerance,
+# or nothing found yet on frost, and may end up NOT YET PROVEN (S08).
+# Native status, names and all values are checked at fetch time (S08, W23). Names may still
+# change to the Red List's accepted name.
+# pza_page: the name PlantZAfrica files the plant under, where it differs.
+#
+# Held back for the owner to decide:
+#   cycads (permits are needed to own or move them): Encephalartos cupidus, E. cycadifolius,
+#     E. eugene-maraisii, E. laevifolius, E. middelburgensis (and E. lanatus from batch 21)
+#   hardly ever grown in gardens: Disa nivea, Pachycarpus natalensis, Protea cryophila, Satyrium coriifolium
+# Left out:
+#   not South African (W23): Aloe polyphylla (Lesotho)
+#   same plant under another name: Aloe mutabilis (P0002), Chaenostoma cordatum (P0167),
+#     Crassula perfoliata var. minor (P0327), Curio repens (P0533)
+batch: batch-22
+species:
+  # Trees and shrubs
+  - {name: Erythrina acanthocarpa, synonyms: [], redlist: null}  # zone 4
+  - {name: Trema orientalis, synonyms: [], redlist: null}  # zone 4
+  - {name: Strychnos spinosa, synonyms: [], redlist: null}  # zone 4
+  - {name: Grewia robusta, synonyms: [], redlist: null}
+  - {name: Cadaba aphylla, synonyms: [], redlist: null}
+  - {name: Gymnosporia senegalensis, synonyms: [], redlist: null}
+  - {name: Euclea divinorum, synonyms: [], redlist: null}
+  - {name: Searsia tomentosa, synonyms: [], redlist: null}
+  - {name: Solanum aculeastrum, synonyms: [], redlist: null}
+  - {name: Phymaspermum acerosum, synonyms: [], redlist: null}
+  - {name: Calpurnia reflexa, synonyms: [], redlist: null}
+  - {name: Hibiscus waterbergensis, synonyms: [], redlist: null}  # zone 4
+  - {name: Coleus venteri, synonyms: [Plectranthus venteri], redlist: null}  # zone 4
+  - {name: Syncolostemon incanus, synonyms: [], redlist: null}
+  - {name: Selago canescens, synonyms: [], redlist: null}  # zone 4
+  - {name: Erica caffra, synonyms: [], redlist: null}  # zone 4
+  - {name: Erica mammosa, synonyms: [], redlist: null}  # zone 4
+  - {name: Indigofera nigromontana, synonyms: [], redlist: null}  # zone 4
+  # Bulbs
+  - {name: Gladiolus rehmannii, synonyms: [], redlist: null}  # zone 4
+  - {name: Tulbaghia natalensis, synonyms: [], redlist: null}  # zone 4
+  - {name: Watsonia strubeniae, synonyms: [], redlist: null}  # zone 4
+  - {name: Tritonia gladiolaris, synonyms: [], redlist: null}  # zone 4
+  - {name: Moraea polystachya, synonyms: [], redlist: null}  # zone 4
+  - {name: Ledebouria galpinii, synonyms: [], redlist: null}  # zone 4
+  - {name: Kniphofia ichopensis, synonyms: [], redlist: null}
+  - {name: Kniphofia drepanophylla, synonyms: [], redlist: null}
+  - {name: Kniphofia acraea, synonyms: [], redlist: null}
+  - {name: Cyrtanthus falcatus, synonyms: [], redlist: null}
+  - {name: Sandersonia aurantiaca, synonyms: [], redlist: null}
+  # Perennials and veld flowers
+  - {name: Cycnium racemosum, synonyms: [], redlist: null}  # zone 4
+  - {name: Xysmalobium pedifoetidum, synonyms: [], redlist: null}  # zone 4
+  - {name: Peltocalathos baurii, synonyms: [], redlist: null}  # zone 4
+  - {name: Senecio macrocephalus, synonyms: [], redlist: null}  # zone 4
+  - {name: Lotononis lotononoides, synonyms: [], redlist: null}  # zone 4
+  - {name: Pelargonium reniforme, synonyms: [], redlist: null}  # zone 4
+  - {name: Pelargonium radens, synonyms: [], redlist: null}
+  - {name: Berkheya coddii, synonyms: [], redlist: null}
+  - {name: Dicoma capensis, synonyms: [], redlist: null}  # zone 4
+  - {name: Gomphocarpus cancellatus, synonyms: [], redlist: null}  # zone 4
+  - {name: Aptosimum procumbens, synonyms: [], redlist: null}  # zone 4
+  - {name: Gerbera galpinii, synonyms: [], redlist: null}  # zone 4
+  - {name: Vernonia galpinii, synonyms: [], redlist: null}  # zone 4
+  - {name: Wahlenbergia cuspidata, synonyms: [], redlist: null}  # zone 4
+  - {name: Lobelia aquaemontis, synonyms: [], redlist: null}  # zone 4
+  # Succulents
+  - {name: Haworthiopsis nigra, synonyms: [Haworthia nigra], redlist: null}  # zone 4
+  - {name: Haworthiopsis reinwardtii, synonyms: [Haworthia reinwardtii], redlist: null}  # zone 4
+  - {name: Haworthiopsis limifolia, synonyms: [Haworthia limifolia], redlist: null}
+  - {name: Haworthiopsis coarctata, synonyms: [Haworthia coarctata], redlist: null}
+  - {name: Haworthiopsis attenuata, synonyms: [Haworthia attenuata], redlist: null}
+  - {name: Haworthiopsis scabra, synonyms: [Haworthia scabra], redlist: null, pza_page: Haworthiopsis scabra var. starkiana, subspecies_pages: true}
+  - {name: Curio radicans, synonyms: [Senecio radicans], redlist: null}  # zone 4
+  - {name: Curio ficoides, synonyms: [Senecio ficoides], redlist: null}
+  - {name: Crassula orbicularis, synonyms: [], redlist: null}  # zone 4
+  - {name: Crassula sarmentosa, synonyms: [], redlist: null, pza_page: Crassula sarmentosa var. sarmentosa, subspecies_pages: true}
+  - {name: Euphorbia obesa, synonyms: [], redlist: null}  # zone 4
+  - {name: Euphorbia meloformis, synonyms: [], redlist: null}  # zone 4
+  - {name: Delosperma saxicola, synonyms: [], redlist: null}
+  - {name: Delosperma waterbergense, synonyms: [], redlist: null}
+  - {name: Aloe claviflora, synonyms: [], redlist: null}
+  - {name: Ceropegia linearis, synonyms: [], redlist: null, pza_page: Ceropegia linearis subsp. woodii, subspecies_pages: true}
