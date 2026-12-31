@@ -1,0 +1,73 @@
+# Batch 19. DRAFT for the owner to approve. Nothing has been fetched and nothing is in the Sheet.
+# Chosen because a web search (2026-12-31) showed a PlantZAfrica page for the plant.
+# Native status, names and all values are checked at fetch time (S08, W23). Names may still
+# change to the Red List's accepted name.
+# pza_page: the name PlantZAfrica files the plant under, where it differs.
+batch: batch-19
+species:
+  # Trees and shrubs
+  - {name: Vangueria esculenta, synonyms: [], redlist: null}
+  - {name: Ximenia caffra, synonyms: [Ximenia afra], redlist: null}
+  - {name: Lannea edulis, synonyms: [], redlist: null, pza_page: Lannea edulis var. edulis, subspecies_pages: true}
+  - {name: Ochna pretoriensis, synonyms: [], redlist: null}
+  - {name: Elaeodendron transvaalense, synonyms: [], redlist: null}
+  - {name: Maerua cafra, synonyms: [], redlist: null}
+  - {name: Prunus africana, synonyms: [], redlist: null}
+  - {name: Dombeya pulchra, synonyms: [], redlist: null}
+  - {name: Chaetachme aristata, synonyms: [], redlist: null}
+  - {name: Protea subvestita, synonyms: [], redlist: null}
+  - {name: Protea laetans, synonyms: [], redlist: null}
+  - {name: Searsia erosa, synonyms: [], redlist: null}
+  - {name: Diospyros dichrophylla, synonyms: [], redlist: null}
+  - {name: Withania somnifera, synonyms: [], redlist: null}
+  - {name: Crotalaria capensis, synonyms: [], redlist: null}
+  - {name: Pearsonia sessilifolia, synonyms: [], redlist: null}
+  - {name: Justicia flava, synonyms: [], redlist: null}
+  - {name: Hermannia grandiflora, synonyms: [], redlist: null}
+  # Bulbs
+  - {name: Gladiolus oppositiflorus, synonyms: [], redlist: null}
+  - {name: Gladiolus robertsoniae, synonyms: [], redlist: null}
+  - {name: Kniphofia thodei, synonyms: [], redlist: null}
+  - {name: Ornithogalum candicans, synonyms: [Galtonia candicans], redlist: null}
+  - {name: Ornithogalum viridiflorum, synonyms: [Galtonia viridiflora], redlist: null}
+  - {name: Nerine filifolia, synonyms: [], redlist: null}
+  - {name: Nerine undulata, synonyms: [], redlist: null}
+  - {name: Watsonia lepida, synonyms: [], redlist: null}
+  - {name: Watsonia latifolia, synonyms: [], redlist: null}
+  - {name: Ledebouria confusa, synonyms: [], redlist: null}
+  - {name: Rhodohypoxis baurii, synonyms: [], redlist: null}
+  - {name: Dierama tysonii, synonyms: [], redlist: null}
+  - {name: Bonatea speciosa, synonyms: [], redlist: null}
+  # Ferns
+  - {name: Pellaea calomelanos, synonyms: [], redlist: null}
+  - {name: Alsophila dregei, synonyms: [Cyathea dregei], redlist: null}
+  # Climbers and creepers
+  - {name: Coccinia rehmannii, synonyms: [], redlist: null}
+  - {name: Cucumis africanus, synonyms: [], redlist: null}
+  - {name: Momordica balsamina, synonyms: [], redlist: null, pza_page: Momordica balsamica}
+  - {name: Momordica cardiospermoides, synonyms: [], redlist: null, pza_page: Momordica cardiospermum}
+  - {name: Dipogon lignosus, synonyms: [], redlist: null}
+  - {name: Ipomoea oblongata, synonyms: [], redlist: null}
+  - {name: Pentarrhinum insipidum, synonyms: [], redlist: null}
+  # Perennials
+  - {name: Helichrysum odoratissimum, synonyms: [], redlist: null}
+  - {name: Helichrysum cooperi, synonyms: [], redlist: null}
+  - {name: Helichrysum drakensbergense, synonyms: [], redlist: null}
+  - {name: Lotononis calycina, synonyms: [], redlist: null}
+  - {name: Neorautanenia ficifolia, synonyms: [], redlist: null}
+  - {name: Asclepias albens, synonyms: [], redlist: null}
+  - {name: Wahlenbergia undulata, synonyms: [], redlist: null}
+  - {name: Cleome gynandra, synonyms: [], redlist: null, pza_page: Cleome gynandra 0}
+  - {name: Talinum caffrum, synonyms: [], redlist: null}
+  - {name: Ranunculus multifidus, synonyms: [], redlist: null}
+  - {name: Plectranthus grallatus, synonyms: [], redlist: null}
+  - {name: Syncolostemon transvaalensis, synonyms: [Hemizygia transvaalensis], redlist: null}
+  - {name: Syncolostemon canescens, synonyms: [Hemizygia canescens], redlist: null}
+  - {name: Geranium drakensbergensis, synonyms: [], redlist: null}
+  - {name: Scabiosa drakensbergensis, synonyms: [], redlist: null}
+  # Succulents
+  - {name: Aloe kniphofioides, synonyms: [], redlist: null}
+  - {name: Aloe albida, synonyms: [], redlist: null}
+  - {name: Aloe andersonii, synonyms: [], redlist: null}
+  - {name: Kalanchoe waterbergensis, synonyms: [], redlist: null}
+  - {name: Anacampseros filamentosa, synonyms: [], redlist: null, pza_page: Anacampseros filamentosa subsp. filamentosa, subspecies_pages: true}
