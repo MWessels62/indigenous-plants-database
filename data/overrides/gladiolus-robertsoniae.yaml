@@ -1,0 +1,19 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Unknown
+  src: pza
+  quote: slightly rounded or pointed at the edges
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: thrives in full sun but can tolerate partial shade
+water:
+  value: Medium
+  src: pza
+  quote: watering once a week during spring and summer
+soil:
+  value: Well-drained, Loamy, Clay
+  src: pza
+  quote: It needs well-draining soil ranging from sandy loam to clay loam

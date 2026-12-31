@@ -1,0 +1,157 @@
+id: P0881
+botanical_name: Aloe andersonii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/aloe-andersonii
+- https://redlist.sanbi.org/species.php?species=2206-4053
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Forest).
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2019/01/17.
+- 'Frost: derived; PZA says it grows where winters have frost and occasional snow, but not how much it
+  tolerates.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Aloe andersonii
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Mount Anderson cliff aloe
+  common_af: Mount Anderson-grasaalwyn
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Mpumalanga
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: 0.3
+  shape: Clumping
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Orange
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe andersonii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Mount Anderson cliff aloe (Eng.); Mount Anderson-grasaalwyn (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Long Tom Pass Montane Grassland'
+  - src: pza
+    basis: derived
+    quote: The vegetation of Mount Anderson is Lydenburg Mountain Grassland (Mesic Highveld Grasssland
+      Bioregion) and Northern Afromontane Forest in protected kloofs (Muc…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  spread_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Aloe andersonii has a perennial rootstock and plants sprout from the base, forming dense clusters,
+      up to 300 mm in diameter.
+  spread_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: forming dense clusters, up to 300 mm in diameter
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Plants are slow growing and in shady conditions to compensate, the leaves should grow longer.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The plant is best grown in containers and hanging baskets.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Plants flower in spring and should attract sunbirds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+  water:
+  - src: pza
+    basis: stated
+    quote: The plant should also be regularly watered.
+  frost:
+  - src: pza
+    basis: stated
+    quote: Winters are cool with frost and occasional snow
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

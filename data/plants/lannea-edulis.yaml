@@ -1,0 +1,153 @@
+id: P0908
+botanical_name: Lannea edulis
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/lannea-edulis-var-edulis
+- https://redlist.sanbi.org/species.php?species=864-2
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Lannea edulis in full sun, in well drained soil with moderate water during its
+  spring-sum…”.'
+- 'Conservation: Red List status is for Lannea edulis (Sond.) Engl. var. edulis. Red List assessment date
+  2005/06/30.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Lannea edulis
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: grape lannea; wild grape
+  common_af: wildedruif
+  common_other: umgabunkhomo (Zulu); mutsambatsi (Siswati); phepo (Tswana)
+  plant_type: Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Cream
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lannea edulis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ANACARDIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grape lannea, wild grape (Eng.); wildedruif (Afr.); umgabunkhomo (isiZulu);
+      mutsambatsi (siSwati); phepo (Setswana).'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Lannea edulis var. edulis is a small, deciduous shrub that grows 300 to 500 mm tall.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: L. edulis occurs in open, rocky grassland, open woodland, and bushveld and is conspicuous on
+      burnt ground.
+  - src: pza
+    basis: derived
+    quote: L. edulis occurs in open, rocky grassland, open woodland, and bushveld and is conspicuous on
+      burnt ground.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Lannea edulis in full sun, in well drained soil with moderate water during its spring-summer
+      growing season.
+  soil:
+  - src: pza
+    basis: stated
+    quote: in well drained soil with moderate water
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Lannea edulis var. edulis is a small, deciduous shrub that grows 300 to 500 mm tall.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This plant can be grown as an ornamental in a sunny rockery, as the bright red fruits will
+      provide seasonal colour.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are white to cream-coloured, crowded on short spikes and are borne at ground level
+      in late winter to spring (August to October), before or with the…
+  birds:
+  - src: pza
+    basis: stated
+    quote: edulis bears red, fleshy berries that are eaten by mice, birds and humans.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

@@ -1,0 +1,15 @@
+# Batch 19: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: it needs a sunny spot in well-drained (sandy), acidic soils
+garden_uses:
+  value: Screen
+  src: pza
+  quote: or informal hedge or screen
+hedge_type:
+  value: Informal, Screen
+  src: pza
+  quote: or informal hedge or screen
+notes:
+- 'Growing (PZA): it needs low humidity, low-nutrient feeding and undisturbed roots, and is “an option for people in summer-rainfall areas that struggle to grow Cape proteas”.'

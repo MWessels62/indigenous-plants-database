@@ -1,0 +1,175 @@
+id: P0887
+botanical_name: Chaetacme aristata
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/chaetachme-aristata
+- https://redlist.sanbi.org/species.php?species=3439-1
+notes:
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Chaetacme aristata
+  synonyms: Chaetachme aristata
+  family: Ulmaceae
+  common_en: thorny elm
+  common_af: doringolm; basterwitpeer
+  common_other: umbhangbangwe (Zulu); umkaboti (Zulu); umkaboti (Xhosa); umkhovothi (Xhosa); mula-nguluvhe
+    (Venda); muthavhalunzhi (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Low
+  water: High
+  soil: Well-drained, Sandy, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Green
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chaetacme aristata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Chaetachme aristata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ULMACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: thorny elm (Eng.); doringolm, basterwitpeer (Afr.); mula-nguluvhe, muthavhalunzhi
+      (Tshivenda); umbhangbangwe, umkaboti (isiZulu); umkaboti, umkho…'
+  common_af:
+  - *id001
+  common_other:
+  - src: pza
+    basis: stated
+    quote: umkaboti, umkhovothi (isiXhoza)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The tree can also be found in coastal wooded grasslands and bushveld, where it forms part of
+      the understory in more open woodland areas.
+  - src: pza
+    basis: derived
+    quote: The tree can also be found in coastal wooded grasslands and bushveld, where it forms part of
+      the understory in more open woodland areas.
+  - src: pza
+    basis: derived
+    quote: It is often found along floodplains, riverbanks, and the edges of forests.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: The tree prefers moist, well-drained soils
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It can grow as dense spiny shrub or a tree up to 15 m tall, although it typically reaches heights
+      of around 10-12 m in more challenging environments.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: its sprawling, bushy growth habit
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: between October and December
+  birds:
+  - src: pza
+    basis: stated
+    quote: These fruits are an important food source for many bird species, including thick-billed weavers,
+      as well as small mammals such as bats.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Often referred to as the thorny elm, its glossy leaves, thorny branches and its size make it
+      stand out in its native habitats.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: between October and December
+  drought:
+  - src: pza
+    basis: stated
+    quote: ensure the tree is not exposed to prolonged drought
+  water:
+  - src: pza
+    basis: stated
+    quote: The tree prefers moist, well-drained soils and thrives in riparian zones where water is abundant.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

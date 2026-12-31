@@ -1,0 +1,18 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+plant_type:
+  value: Bulb
+  src: pza
+  quote: perennate with their elongated storage tubers
+  note: 'Plant type: a ground orchid that grows from storage tubers; entered as Bulb, the closest option in the list.'
+shape:
+  value: Unknown
+  src: pza
+  quote: The single, erect anther
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: in a well-drained growing medium
+notes:
+- 'Cold (PZA): “winter temperatures can drop to 5 degrees Celsius”; frost is not mentioned, so Frost stays Unknown.'

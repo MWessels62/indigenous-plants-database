@@ -1,0 +1,5 @@
+# Batch 19: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: in well drained soil with moderate water

@@ -1,0 +1,22 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_max:
+  value: 25.0
+  src: treesa
+  quote: is usually up to 25m high
+  note: 'Height: 25 m is from Tree SA; PZA gives a crown of 10–20 m and says it is usually medium-sized in gardens.'
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec
+  src: pza
+  quote: (Oct. to May)
+flowering_count:
+  value: 8
+  src: pza
+  quote: (Oct. to May)
+water:
+  value: Medium
+  src: pza
+  quote: preferring areas where there is regular rain
+notes:
+- 'Poison detail (Tree SA): “Leaves and seeds contain hydrogen cyanide”.'

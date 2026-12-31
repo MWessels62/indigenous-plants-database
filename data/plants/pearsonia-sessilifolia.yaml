@@ -1,0 +1,152 @@
+id: P0920
+botanical_name: Pearsonia sessilifolia
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/pearsonia-sessilifolia
+- https://redlist.sanbi.org/genus.php?genus=276
+- https://redlist.sanbi.org/species.php?species=276-12
+- https://redlist.sanbi.org/species.php?species=276-13
+- https://redlist.sanbi.org/species.php?species=276-14
+- https://redlist.sanbi.org/species.php?species=276-15
+notes:
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; in Gauteng: subsp. sessilifolia.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (4 taxa).'
+- 'Sun: PZA lists semi-shade, but its text says it grows among rocks in grassland and may fail in a shady
+  spot; both are entered.'
+- 'Flowering (PZA): early spring, and it “has been known to flower in autumn as well”.'
+- 'Growing (PZA): hard to raise from the wild and should not be moved once planted.'
+derived_fields:
+- flowering_months
+values:
+  botanical_name: Pearsonia sessilifolia
+  synonyms: ''
+  family: Fabaceae
+  common_en: Unknown
+  common_af: silwerertjietee; vaalertjietee
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Orange
+  flowering_months: Sep
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pearsonia sessilifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_af:
+  - src: pza
+    basis: stated
+    quote: silwerertjietee, vaalertjietee
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'subsp. filifolia: KwaZulu-Natal, Mpumalanga'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. marginata: KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. sessilifolia: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. swaziensis: Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Barberton Serpentine Sourveld, Midlands Mistbelt Grassland, Northern KwaZulu-Natal
+      Moist Grassland, Low Escarpment Moist Grassland, Southern KwaZulu-Natal Moist Grassland, Drakensberg
+      Foothill Moist Grassland, Soweto Highveld Grassland, Barberton Montane Grassland, KaNgwane Montane
+      Grassland, Paulpietersburg Moist Grassland, Wakkerstroom Montane Grassland, Eastern Highveld Grassland'
+  highveld_native:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  sun:
+  - src: pza
+    basis: stated
+    quote: would therefore not necessarily germinate and grow in a shady spot
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is in early spring
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Pearsonia sessilifolia (Harv.) Dummer subsp. filifolia (Bolus) Polhill: Least
+      Concern; Pearsonia sessilifolia (Harv.) Dummer subsp. marginata (Schinz) Polhill: Least Concern;
+      Pearsonia sessilifolia (Harv.) Dummer subsp. sessilifolia: Least Concern; Pearsonia sessilifolia
+      (Harv.) Dummer subsp. swaziensis (Bolus) Polhill: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Single, slender stems, 0.1-1.2 m high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: Single, slender stems, 0.1-1.2 m high
+  frost:
+  - src: pza
+    basis: stated
+    quote: frequent winter frost and fires
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Flowering time is in early spring
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Mpumalanga, Limpopo, Gauteng, North West'

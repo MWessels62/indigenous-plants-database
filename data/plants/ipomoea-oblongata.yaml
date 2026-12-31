@@ -1,0 +1,165 @@
+id: P0904
+botanical_name: Ipomoea oblongata
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ipomoea-oblongata
+- https://redlist.sanbi.org/species.php?species=1625-89
+notes:
+- 'Provinces: Red List used; also listed by other sources: Northern Cape (PZA).'
+- Biomes derived from habitat wording.
+- 'Birds ''Insects'' derived: “The bright mauve flowers of Ipomoea oblongata attract birds, and insects
+  such as ants and…”.'
+- Red List assessment date 2005/06/30.
+- 'Spreads (PZA): “it is sometimes regarded as a weed”.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+values:
+  botanical_name: Ipomoea oblongata
+  synonyms: ''
+  family: Convolvulaceae
+  common_en: wild morning glory; Boqo morning glory
+  common_af: krismisblom
+  common_other: ubhoqo (Zulu); mothokgo (Sotho)
+  plant_type: Perennial, Groundcover
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: Unknown
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ipomoea oblongata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CONVOLVULACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: wild morning glory, Boqo morning glory
+  common_af:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild morning glory, Boqo morning glory (Eng); krismisblom (Afr); ubhoqo (isiZulu);
+      mothokgo (Sesotho)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Its natural habitat is in bushveld, savanna and grassland, where it is often seen on wet and
+      sandy soils and it is sometimes regarded as a weed.
+  - src: pza
+    basis: derived
+    quote: Its natural habitat is in bushveld, savanna and grassland, where it is often seen on wet and
+      sandy soils and it is sometimes regarded as a weed.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: Plant it in full sun or semi shade
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a well-drained soil
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: The dark mauve, trumpet-like flowers
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: between October and April
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The bright mauve flowers of Ipomoea oblongata attract birds, and insects such as ants and bees,
+      that pollinate the flowers.
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: caterpillars of the order Lepidoptera
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: Some beetles, and caterpillars of the order Lepidoptera, feed on species of Ipomoea .
+  birds:
+  - src: pza
+    basis: derived
+    quote: The bright mauve flowers of Ipomoea oblongata attract birds, and insects such as ants and bees,
+      that pollinate the flowers.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: between October and April
+  shape:
+  - src: pza
+    basis: stated
+    quote: with long stems stretched out flat on the ground
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: annual stems that grow up to 2 m long
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: with long stems stretched out flat on the ground
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

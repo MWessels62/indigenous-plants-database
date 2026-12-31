@@ -1,0 +1,154 @@
+id: P0892
+botanical_name: Dierama tysonii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/dierama-tysonii
+- https://redlist.sanbi.org/species.php?species=1544-44
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Feed with compost and water well in spring and summer, but less in winter.”.'
+- 'Shape derived: “Dierama tysonii is an evergreen, herbaceous perennial that grows 450–850 mm tall, in
+  smal…”.'
+- Red List assessment date 2015/05/19.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Dierama tysonii
+  synonyms: ''
+  family: Iridaceae
+  common_en: Tyson’s hairbells
+  common_af: grasklokkies
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.45
+  height_max: 0.85
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Pink
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dierama tysonii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Tyson’s hairbells (Eng.); grasklokkies (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The graceful hairbells are one of our most loved native plants; these perennial herbs have
+      evergreen grass-like foliage, with slender, wiry stems from which cl…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Midlands Mistbelt Grassland, Mabela Sandy Grassland, East Griqualand Grassland,
+      Drakensberg Foothill Moist Grassland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  water:
+  - src: pza
+    basis: derived
+    quote: Feed with compost and water well in spring and summer, but less in winter.
+  soil:
+  - src: pza
+    basis: stated
+    quote: ensure that the soil is free draining
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Dierama tysonii is an evergreen, herbaceous perennial that grows 450–850 mm tall, in small
+      clumps.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Dierama tysonii is an evergreen, herbaceous perennial that grows 450–850 mm tall, in small
+      clumps.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Dieramas are used as cut flowers and are very beautiful when planted in pots and rock gardens
+      and mixed borders, because of their evergreen foliage and strikin…
+  - src: pza
+    basis: stated
+    quote: Dieramas are used as cut flowers and are very beautiful when planted in pots and rock gardens
+      and mixed borders, because of their evergreen foliage and strikin…
+  - src: pza
+    basis: stated
+    quote: The simplest way to propagate D. tysonii is by splitting a clump, making sure that the individual
+      plants and their cormlets are intact, and replant immediately…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs from midwinter to spring (July–September).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

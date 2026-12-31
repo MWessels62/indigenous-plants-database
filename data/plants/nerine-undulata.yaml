@@ -1,0 +1,155 @@
+id: P0916
+botanical_name: Nerine undulata
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/nerine-undulata
+- https://redlist.sanbi.org/species.php?species=2078-34
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2004/06/30.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Nerine undulata
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: nerine
+  common_af: seeroogblom; berglelie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Pink
+  flowering_months: Mar, Apr, May, Jun, Jul
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nerine undulata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AMARYLLIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: nerine (Eng.); seeroogblom, berglelie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is almost evergreen and produces very dainty, soft pink, spider-like flowers which can give
+      a wonderful display when mass-planted.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In the area between Kirkwood and the Kei River it prefers rocky and mountainous areas with
+      loamy and sandy to gravelly soils in full shade or partial sun in gr…
+  - src: pza
+    basis: derived
+    quote: In the area between Kirkwood and the Kei River it prefers rocky and mountainous areas with
+      loamy and sandy to gravelly soils in full shade or partial sun in gr…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: can take full morning sun or light shade throughout the day
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Nerine undulata is a summer-growing bulbous perennial, up to about 1 m high when in flower.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Nerine undulata is particularly effective when planted in large groups in rockeries.
+  - src: pza
+    basis: stated
+    quote: The horticultural value of this species cannot be over-emphasized as it makes extraordinary
+      colour displays in the garden or in pots.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers can be seen any time from March to July and sometimes into August.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

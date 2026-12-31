@@ -1,0 +1,35 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Toxicity mentioned
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: flowers and fruits throughout the year, but mainly from October to May
+flowering_count:
+  value: 12
+  src: pza
+  quote: flowers and fruits throughout the year, but mainly from October to May
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: It thrives in full sun and semi-shade
+shape:
+  value: Climbing
+  src: pza
+  quote: prostrate or climbing, to 5 m long
+thorns:
+  value: Unknown
+  src: pza
+  quote: short blunt spines
+pet_toxicity:
+  value: Toxic
+  src: pza
+  quote: The fruit is suspected of poisoning dogs and pigs.
+  note: 'Pet toxicity: PZA says the fruit “is suspected of poisoning dogs and pigs”, and the green fruit causes vomiting and diarrhoea; Toxic is entered.'
+synonyms:
+  value: ''
+  src: pza
+  quote: Momordica balsamica
+notes:
+- 'Name: PlantZAfrica files this plant under “Momordica balsamica”, a misprint.'

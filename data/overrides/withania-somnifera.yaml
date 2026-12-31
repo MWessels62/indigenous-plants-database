@@ -1,0 +1,11 @@
+# Batch 19: corrections made after reading each value against its source.
+height_max:
+  value: 2.0
+  src: pza
+  quote: a small shrub to 2 m high
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: It is found in light shade as well as full sun
+notes:
+- 'Spreads (PZA): “it can become a weed in disturbed areas, cultivated lands and overgrazed pasture”.'

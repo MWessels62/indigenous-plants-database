@@ -1,0 +1,160 @@
+id: P0934
+botanical_name: Vangueria esculenta
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/vangueria-esculenta
+- https://redlist.sanbi.org/species.php?species=1430-6
+notes:
+- Biomes derived from habitat wording.
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Height: 2–6 m in gardens (PZA); in the wild it can exceed 12 m.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Vangueria esculenta
+  synonyms: ''
+  family: Rubiaceae
+  common_en: Chirinda wild-medlar; forest wild-medlar
+  common_af: Chirinda-wildemispel; bosmispel; blinkblaarmispel
+  common_other: mobilo (Lobedu)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: 6.0
+  height_min: 2.0
+  height_max: 12.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow, Green
+  flowering_months: Dec
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vangueria esculenta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Chirinda wild-medlar, forest wild-medlar, (Eng.); Chirinda-wildemispel, bosmispel,
+      blinkblaarmispel (Afr.); mobilo (Lobedu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This small, deciduous tree can reach a height of 2–6 m in the domestic garden environment,
+      yet when growing in its natural habitat, it can exceed 12 m in heigh…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Vangueria esculenta is better known to occur in the Chirinda Forest in Zimbabwe, at altitudes
+      of 1 100–1 800 m.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: it prefers soils with good drainage
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: This small, deciduous tree can reach a height of 2–6 m in the domestic garden environment,
+      yet when growing in its natural habitat, it can exceed 12 m in heigh…
+  height_min:
+  - src: pza
+    basis: stated
+    quote: when growing in its natural habitat, it can exceed 12 m in height
+  height_max:
+  - src: pza
+    basis: stated
+    quote: when growing in its natural habitat, it can exceed 12 m in height
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Insects are responsible for the pollination of this plant.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The dispersal of seeds is by birds that eat the fruit and drop the seeds in different locations.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  drought:
+  - src: pza
+    basis: stated
+    quote: It can withstand long periods of drought when established
+  water:
+  - src: pza
+    basis: stated
+    quote: It can withstand long periods of drought when established
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'

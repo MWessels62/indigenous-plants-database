@@ -1,0 +1,34 @@
+# Batch 19: corrections made after reading each value against its source.
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  src: pza
+  quote: flowers and fruits from about September to May
+flowering_count:
+  value: 9
+  src: pza
+  quote: flowers and fruits from about September to May
+flower_colour:
+  value: Yellow
+  src: pza
+  quote: Flowers pale to dark yellow with green veins
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: Stems annual
+frost:
+  value: Moderate
+  src: pza
+  quote: At least the underground parts are frost hardy.
+  note: 'Frost: PZA says only that the underground parts are frost hardy, so Moderate is entered.'
+soil:
+  value: Well-drained, Sandy, Loamy, Clay, Rocky
+  src: pza
+  quote: common on deep and well-drained soils such as white, red or brown sand
+shape:
+  value: Spreading
+  src: pza
+  quote: usually prostrate, but will climb on bushes
+notes:
+- 'Strong warning (PZA): the form with small, bitter fruit is poisonous; “incidents of human and cattle poisoning have been recorded”.'
+- PZA calls it “an unlikely subject for the suburban garden”; it is best treated as a climber.
+- 'Thorns: the fruit is prickly, not the stems.'

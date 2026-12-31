@@ -1,0 +1,19 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: that resprouts annually from underground tuberous stems
+shape:
+  value: Unknown
+  src: pza
+  quote: are fleshy, erect to reclining
+water:
+  value: Medium
+  src: pza
+  quote: easy to grow in well-watered, light shade
+soil:
+  value: Loamy, Moist
+  src: pza
+  quote: in a moist position in light shade

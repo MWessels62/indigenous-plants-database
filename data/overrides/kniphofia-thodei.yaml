@@ -1,0 +1,22 @@
+# Batch 19: corrections made after reading each value against its source.
+height_min:
+  value: 0.3
+  src: pza
+  quote: is 300–500 mm long, extending above the leaves
+height_max:
+  value: 0.5
+  src: pza
+  quote: is 300–500 mm long, extending above the leaves
+  note: Height is that of the flower stalk.
+drought:
+  value: Medium
+  src: pza
+  quote: can tolerate some drought once established
+water:
+  value: Medium
+  src: pza
+  quote: It prefers a moderate amount of water
+soil:
+  value: Well-drained, Loamy, Clay
+  src: pza
+  quote: full sun to partial shade in well-drained soil

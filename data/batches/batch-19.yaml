@@ -7,21 +7,21 @@ batch: batch-19
 species:
   # Trees and shrubs
   - {name: Vangueria esculenta, synonyms: [], redlist: null}
-  - {name: Ximenia caffra, synonyms: [Ximenia afra], redlist: null}
+  - {name: Ximenia caffra, synonyms: [Ximenia afra], redlist: null, subspecies_pages: true}
   - {name: Lannea edulis, synonyms: [], redlist: null, pza_page: Lannea edulis var. edulis, subspecies_pages: true}
   - {name: Ochna pretoriensis, synonyms: [], redlist: null}
   - {name: Elaeodendron transvaalense, synonyms: [], redlist: null}
   - {name: Maerua cafra, synonyms: [], redlist: null}
   - {name: Prunus africana, synonyms: [], redlist: null}
   - {name: Dombeya pulchra, synonyms: [], redlist: null}
-  - {name: Chaetachme aristata, synonyms: [], redlist: null}
+  - {name: Chaetacme aristata, synonyms: [Chaetachme aristata], redlist: null, pza_page: Chaetachme aristata}
   - {name: Protea subvestita, synonyms: [], redlist: null}
   - {name: Protea laetans, synonyms: [], redlist: null}
   - {name: Searsia erosa, synonyms: [], redlist: null}
   - {name: Diospyros dichrophylla, synonyms: [], redlist: null}
   - {name: Withania somnifera, synonyms: [], redlist: null}
   - {name: Crotalaria capensis, synonyms: [], redlist: null}
-  - {name: Pearsonia sessilifolia, synonyms: [], redlist: null}
+  - {name: Pearsonia sessilifolia, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Justicia flava, synonyms: [], redlist: null}
   - {name: Hermannia grandiflora, synonyms: [], redlist: null}
   # Bulbs
@@ -35,7 +35,7 @@ species:
   - {name: Watsonia lepida, synonyms: [], redlist: null}
   - {name: Watsonia latifolia, synonyms: [], redlist: null}
   - {name: Ledebouria confusa, synonyms: [], redlist: null}
-  - {name: Rhodohypoxis baurii, synonyms: [], redlist: null}
+  - {name: Rhodohypoxis baurii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Dierama tysonii, synonyms: [], redlist: null}
   - {name: Bonatea speciosa, synonyms: [], redlist: null}
   # Ferns
@@ -53,7 +53,7 @@ species:
   - {name: Helichrysum odoratissimum, synonyms: [], redlist: null}
   - {name: Helichrysum cooperi, synonyms: [], redlist: null}
   - {name: Helichrysum drakensbergense, synonyms: [], redlist: null}
-  - {name: Lotononis calycina, synonyms: [], redlist: null}
+  - {name: Leobordea divaricata, synonyms: [Lotononis calycina], redlist: null, pza_page: Lotononis calycina}
   - {name: Neorautanenia ficifolia, synonyms: [], redlist: null}
   - {name: Asclepias albens, synonyms: [], redlist: null}
   - {name: Wahlenbergia undulata, synonyms: [], redlist: null}

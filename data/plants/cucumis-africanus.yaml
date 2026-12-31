@@ -1,0 +1,164 @@
+id: P0891
+botanical_name: Cucumis africanus
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/cucumis-africanus
+- https://redlist.sanbi.org/species.php?species=1931-1
+notes:
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Avoid the form with small, bitter and poisonous fruit!”.'
+- 'Frost: PZA says only that the underground parts are frost hardy, so Moderate is entered.'
+- 'Strong warning (PZA): the form with small, bitter fruit is poisonous; “incidents of human and cattle
+  poisoning have been recorded”.'
+- PZA calls it “an unlikely subject for the suburban garden”; it is best treated as a climber.
+- 'Thorns: the fruit is prickly, not the stems.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Cucumis africanus
+  synonyms: ''
+  family: Cucurbitaceae
+  common_en: wild cucumber; wild gherkin
+  common_af: wilde agurkie; doringkomkommertjie
+  common_other: isende-lenja (Zulu); uselwa-lwemamba (Zulu); monyaku (Northern Sotho); mthangazana (Xhosa)
+  plant_type: Climber, Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cucumis africanus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CUCURBITACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild cucumber, wild gherkin (Eng.); wilde agurkie, doringkomkommertjie (Afr.);
+      monyaku (Pedi); mthangazana (Xhosa); isende-lenja, uselwa-lwemamba…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Stems annual
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Also listed are savanna and various kinds of woodland e.g.
+  - src: pza
+    basis: derived
+    quote: 'Collectors have recorded the following: Karoo and Karroid types such as Namaqualand Broken
+      Veld, Karroid Merxmuellera Mountain Veld, also with Schmidtia kalaha…'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: stated
+    quote: At least the underground parts are frost hardy.
+  soil:
+  - src: pza
+    basis: stated
+    quote: common on deep and well-drained soils such as white, red or brown sand
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Bees visit the flowers, presumably other insects too.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Avoid the form with small, bitter and poisonous fruit!
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The fruits of this species, looking like small, prickly and striped cucumbers, were pickled
+      and preserved in old Cape kitchens.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: flowers and fruits from about September to May
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: flowers and fruits from about September to May
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: Flowers pale to dark yellow with green veins
+  shape:
+  - src: pza
+    basis: stated
+    quote: usually prostrate, but will climb on bushes
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'

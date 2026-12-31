@@ -1,0 +1,134 @@
+id: P0888
+botanical_name: Cleome gynandra
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/cleome-gynandra-0
+- https://redlist.sanbi.org/species.php?species=1132-17
+notes:
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Life cycle (PZA): an annual herb; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+- 'Spreads (PZA): “it is considered an agricultural weed”, though grown as a vegetable.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Cleome gynandra
+  synonyms: ''
+  family: Brassicaceae
+  common_en: African cabbage; spider-wisp
+  common_af: snotterbelletjie
+  common_other: morotho (Northern Sotho); murudi (Venda)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Medium
+  water: Unknown
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Pink
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cleome gynandra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BRASSICACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: African cabbage, spider-wisp (Eng.); murudi (Venda); snotterbelletjie (Afr.);
+      morotho (Northern Sotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: in full sun or semishade
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This is an erect, annual herb up to 250-600 mm tall, much branched and sometimes becoming woody
+      with age.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: This is an erect, annual herb
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Cleome gynandra is pollinated by ants and flying insects.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  drought:
+  - src: pza
+    basis: stated
+    quote: it tolerates some drought
+  maintenance:
+  - src: pza
+    basis: stated
+    quote: The plant does not require any maintenance.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

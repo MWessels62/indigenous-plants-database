@@ -1,0 +1,33 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_max:
+  value: 0.55
+  src: pza
+  quote: an elongated flower stalk of up to 550 mm long
+  note: Height is that of the flower stalk.
+flowering_months:
+  value: Nov, Dec
+  src: pza
+  quote: between November and December
+flowering_count:
+  value: 2
+  src: pza
+  quote: between November and December
+water:
+  value: Medium
+  src: pza
+  quote: The plant should be well watered throughout spring and summer.
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: should be grown in a well drained soil
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: in a position of morning sunlight or light dappled shade
+frost:
+  value: Moderate
+  src: pza
+  quote: whereas frost occurs in winter
+  note: 'Frost: derived; PZA says frost occurs in winter where it grows, but not how much it tolerates.'

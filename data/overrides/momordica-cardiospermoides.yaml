@@ -1,0 +1,16 @@
+# Batch 19: corrections made after reading each value against its source.
+frost:
+  value: Tender
+  src: pza
+  quote: It can be grown from seed in mainly frost-free areas
+  note: 'Frost: derived; PZA says it can be grown in mainly frost-free areas.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: well-drained sandy and sandy-loam soil
+synonyms:
+  value: ''
+  src: pza
+  quote: Momordica cardiospermum
+notes:
+- 'Name: PlantZAfrica files this plant under “Momordica cardiospermum”, a misprint.'

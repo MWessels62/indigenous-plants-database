@@ -1,0 +1,26 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: grey-leaved African hyacinth
+  src: pza
+  quote: grey-leaved African hyacinth
+flowering_months:
+  value: Sep, Oct, Nov
+  src: pza
+  quote: September to November in South Africa
+flowering_count:
+  value: 3
+  src: pza
+  quote: September to November in South Africa
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: The genus is also reported as being poisonous
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: well-drained sandy loam soil
+notes:
+- 'Poisoning (PZA) refers to the genus: it is “reported as being poisonous”.'
+- 'Frost (PZA): it tolerates severe frost “provided it is kept dry” in winter.'

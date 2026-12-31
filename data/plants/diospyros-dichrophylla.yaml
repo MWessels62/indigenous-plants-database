@@ -1,0 +1,175 @@
+id: P0893
+botanical_name: Diospyros dichrophylla
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/diospyros-dichrophylla
+- https://redlist.sanbi.org/species.php?species=3697-8
+notes:
+- 'Highveld suitability (PZA): “This plant does well in the Pretoria National Botanical Garden and can
+  tolerate much more drought than indicated from its distribution.”.'
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “It is said that the fruit is taken by birds although it is
+  alleged to be poisonous.”.'
+- 'Height: normally 2–3 m; up to 13 m in some instances (PZA).'
+derived_fields:
+- biomes
+values:
+  botanical_name: Diospyros dichrophylla
+  synonyms: ''
+  family: Ebenaceae
+  common_en: poison star-apple
+  common_af: gifsterappel
+  common_other: umnqandane (Zulu)
+  plant_type: Tree, Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Medium
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 13.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Cream
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diospyros dichrophylla
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family EBENACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: poison star-apple (Eng.); gifsterappel (Afr.); umnqandane (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: The poison star-apple is a shrub or tree
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The poison star-apple is found in coastal scrub, coastal sandy flats, in open grassland, wooded
+      ravines, on wooded rocky hillsides and along forest margins.
+  - src: pza
+    basis: derived
+    quote: The poison star-apple is found in coastal scrub, coastal sandy flats, in open grassland, wooded
+      ravines, on wooded rocky hillsides and along forest margins.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This plant can tolerate some frost, and temperatures ranging between 8º and 39º C, but predominantly
+      prefers the more moist areas with a high rainfall of 1000 …
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: The poison star-apple is a shrub or tree, normally 2-3 m high, but can grow up to 13 m in some
+      instances.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: can grow up to 13 m in some instances
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The plants are slow growing but extremely rewarding as the female trees bear masses of fruit
+      that are attractive to the eye, and are ideal on the highveld for …
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are borne singly, on long, lax, leaf stalks, are bell-shaped, drooping and creamy
+      white and can be seen from November to March.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers are pollinated by insects.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: It is said that the fruit is taken by birds although it is alleged to be poisonous.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  drought:
+  - src: pza
+    basis: stated
+    quote: can tolerate much more drought than indicated from its distribution
+  birds:
+  - src: pza
+    basis: stated
+    quote: It is said that the fruit is taken by birds
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: This plant does well in the Pretoria National Botanical Garden and can tolerate much more drought
+      than indicated from its distribution.

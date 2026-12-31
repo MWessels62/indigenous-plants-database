@@ -1,0 +1,45 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: wild morning glory; Boqo morning glory
+  src: pza
+  quote: wild morning glory, Boqo morning glory
+flowering_months:
+  value: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  src: pza
+  quote: between October and April
+flowering_count:
+  value: 7
+  src: pza
+  quote: between October and April
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: Plant it in full sun or semi shade
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: in a well-drained soil
+shape:
+  value: Spreading
+  src: pza
+  quote: with long stems stretched out flat on the ground
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: annual stems that grow up to 2 m long
+flower_colour:
+  value: Pink, Purple
+  src: pza
+  quote: The dark mauve, trumpet-like flowers
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: caterpillars of the order Lepidoptera
+garden_uses:
+  value: Groundcover
+  src: pza
+  quote: with long stems stretched out flat on the ground
+notes:
+- 'Spreads (PZA): “it is sometimes regarded as a weed”.'

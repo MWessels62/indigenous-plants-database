@@ -1,0 +1,144 @@
+id: P0899
+botanical_name: Gladiolus robertsoniae
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/gladiolus-robertsoniae
+- https://redlist.sanbi.org/species.php?species=1549-156
+notes:
+- Red List assessment date 2013/01/17.
+derived_fields:
+- shape
+values:
+  botanical_name: Gladiolus robertsoniae
+  synonyms: ''
+  family: Iridaceae
+  common_en: Robertson’s sword lily; Robertson’s gladiolus
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, Free State
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery
+  flower_colour: White, Purple
+  flowering_months: Oct, Nov, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus robertsoniae
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Robertson’s sword lily, Robertson’s gladiolus. (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Gladiolus robertsoniae is a deciduous bulbous plant that grows 200-450 mm in height.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Soweto Highveld Grassland, Frankfort Highveld Grassland, Amersfoort Highveld
+      Clay Grassland'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: stated
+    quote: thrives in full sun but can tolerate partial shade
+  soil:
+  - src: pza
+    basis: stated
+    quote: It needs well-draining soil ranging from sandy loam to clay loam
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Gladiolus robertsoniae is a deciduous bulbous plant that grows 200-450 mm in height.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: stated
+    quote: slightly rounded or pointed at the edges
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The plant has a rapid growth rate, making it suitable for quick seasonal displays.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Gladiolus can be planted in rows for cut flowers, or in groups in borders among other flowers,
+      for the best effect of massed flowers.
+  - src: pza
+    basis: stated
+    quote: Because of their beauty, many species, cultivars and hybrids of Gladiolus are widely used in
+      horticulture, planted in herbaceous borders, beds and rockeries, i…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers bloom in spring to early summer (from October to December) and emit a sweet, spicy,
+      clove-like or carnation-like fragrance, which persists both dur…
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Its fragrant flowers attract pollinators, contributing to the biodiversity of its environment.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+  water:
+  - src: pza
+    basis: stated
+    quote: watering once a week during spring and summer
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, Mpumalanga'

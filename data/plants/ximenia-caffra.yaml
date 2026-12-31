@@ -1,0 +1,198 @@
+id: P0939
+botanical_name: Ximenia caffra
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ximenia-caffra
+- https://redlist.sanbi.org/genus.php?genus=3816
+- https://redlist.sanbi.org/species.php?species=3816-3
+- https://redlist.sanbi.org/species.php?species=3816-4
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: var. caffra.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- 'Partly parasitic (PZA): it “will grow better once in the ground where it can make contact with other
+  plant roots”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Ximenia caffra
+  synonyms: Ximenia afra
+  family: Olacaceae
+  common_en: large sourplum
+  common_af: grootsuurpruim
+  common_other: umThunduluka-obmvu (Zulu); Morokologa (Northern Sotho)
+  plant_type: Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Medium
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Cream, Green
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Natal bar; Silvery bar; Bowker's sapphire; Saffron sapphire; Brown playboy; Bush
+    scarlet
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ximenia caffra
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Ximenia afra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family OLACACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large sourplum (Eng.); grootsuurpruim (Afr.); umThunduluka-obmvu (Zulu); Morokologa
+      (Northern Sotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Ximenia afra is a deciduous tree up to 6 m tall with an untidy open crown.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. caffra: Gauteng, Limpopo, Mpumalanga, North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. natalensis: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The tree is found in woodlands and grasslands and on rocky outcrops and, sometimes on termites
+      mounds.
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The growth rate is moderate, up to 0.5 m per year; it can withstand moderate frost and it is
+      drought-resistant, but needs full sun.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Ximenia afra is a deciduous tree up to 6 m tall with an untidy open crown.
+  height_max:
+  - *id004
+  hedge:
+  - &id005
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id005
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are small, sweet-scented and creamy-green and borne from August to October in single-stem
+      clusters in the axils of the spines or on the dwarf branc…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: The larvae of various butterflies including the Natal bar, Silvery bar, Bowker's sapphire,Saffron
+      sapphire, Brown playboy and Bush scarlet butterfly feed on the leaves.
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: The larvae of various butterflies including the Natal bar, Silvery bar, Bowker's sapphire
+  birds:
+  - src: pza
+    basis: stated
+    quote: It is suited to growing in a bush clump or as part of a boundary screen in the garden to attract
+      fruit-eating birds and various butterflies.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Branchlets are spine-tipped.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: The root system is non-aggressive.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Ximenia caffra Sond. var. caffra: Least Concern; Ximenia caffra Sond. var.
+      natalensis Sond.: Least Concern'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The growth rate is moderate, up to 0.5 m per year
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal'

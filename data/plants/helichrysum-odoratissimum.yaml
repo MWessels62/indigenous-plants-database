@@ -1,0 +1,143 @@
+id: P0902
+botanical_name: Helichrysum odoratissimum
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/helichrysum-odoratissimum
+- https://redlist.sanbi.org/species.php?species=3240-4023
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Mpumalanga (PZA).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2010/04/08.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Helichrysum odoratissimum
+  synonyms: ''
+  family: Asteraceae
+  common_en: most fragrant helichrysum
+  common_af: kooigoed; kruie
+  common_other: imphepho (Zulu); imphepho (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Limpopo, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Helichrysum odoratissimum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: most fragrant helichrysum (Eng.); kooigoed, kruie (Afr.); imphepho (Xhosa &
+      Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: The soil must be light and well-drained
+  shape:
+  - src: pza
+    basis: stated
+    quote: It forms large clumps in grassy or rocky slopes
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Set this aromatic plant out in groups of 3-5 or mass plant in a sunny position, to form a superb
+      and dazzling ground cover, especially when in flower.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 50 cm high
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers throughout the year
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Flowers throughout the year
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

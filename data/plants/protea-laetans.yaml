@@ -1,0 +1,163 @@
+id: P0924
+botanical_name: Protea laetans
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/protea-laetans
+- https://redlist.sanbi.org/species.php?species=799-66
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Savanna, Forest).
+- 'Shape derived: “Protea laetans is a slender, upright, sparsely branched tree, 2 to 5 m tall.”.'
+- Red List assessment date 2019/10/14.
+- 'Growing (PZA): it needs low humidity, low-nutrient feeding and undisturbed roots, and is “an option
+  for people in summer-rainfall areas that struggle to grow Cape proteas”.'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Protea laetans
+  synonyms: ''
+  family: Proteaceae
+  common_en: Blyde protea; Blyde sugarbush
+  common_af: Blydesuikerbos
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga
+  biomes: Grassland, Savanna, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: Red, Brown
+  flowering_months: Mar, Apr, May, Jun, Jul, Aug, Sep
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea laetans
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Blyde protea, Blyde sugarbush (Eng.); Blydesuikerbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: It grows in grassland on quartzite soils, at 1000-1600 m. It is a long-lived species (generation
+      length 50-100 years), and survives fires by resprouting from u…
+  - src: pza
+    basis: derived
+    quote: They are found in grassland and open bushveld and form a low sparse woodland with a grass understory,
+      or grow in association with Faurea galpinii (Forest Beech…
+  - src: pza
+    basis: derived
+    quote: They are found in grassland and open bushveld and form a low sparse woodland with a grass understory,
+      or grow in association with Faurea galpinii (Forest Beech…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: it needs a sunny spot in well-drained (sandy), acidic soils
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Protea laetans is a slender, upright, sparsely branched tree, 2 to 5 m tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Protea laetans is a slender, upright, sparsely branched tree, 2 to 5 m tall.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Protea laetans is relatively slow-growing in cultivation, and flowers may be seen in the second
+      or third season, but plants may take up to 10 years to flower f…
+  hedge:
+  - src: pza
+    basis: stated
+    quote: Protea laetans would look good planted in a small grove or woodland in larger gardens, or used
+      as a large shrub to small tree, or as a backdrop planting, or in…
+  hedge_type:
+  - src: pza
+    basis: stated
+    quote: or informal hedge or screen
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Red'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers are produced during autumn-winter-spring (March to September), but mainly during autumn
+      (April and May).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: or informal hedge or screen
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

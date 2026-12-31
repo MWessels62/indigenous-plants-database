@@ -1,0 +1,22 @@
+# Batch 19: corrections made after reading each value against its source.
+height_min:
+  value: 2.0
+  src: pza
+  quote: when growing in its natural habitat, it can exceed 12 m in height
+height_max:
+  value: 12.0
+  src: pza
+  quote: when growing in its natural habitat, it can exceed 12 m in height
+  note: 'Height: 2–6 m in gardens (PZA); in the wild it can exceed 12 m.'
+drought:
+  value: High
+  src: pza
+  quote: It can withstand long periods of drought when established
+water:
+  value: Low
+  src: pza
+  quote: It can withstand long periods of drought when established
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: it prefers soils with good drainage

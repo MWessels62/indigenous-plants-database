@@ -1,0 +1,142 @@
+id: P0938
+botanical_name: Withania somnifera
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/withania-somnifera
+- https://redlist.sanbi.org/species.php?species=2856-2
+notes:
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+- 'Spreads (PZA): “it can become a weed in disturbed areas, cultivated lands and overgrazed pasture”.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Withania somnifera
+  synonyms: ''
+  family: Solanaceae
+  common_en: winter cherry
+  common_af: bitterappelliefie; geneesblaarbossie; koorshout
+  common_other: ubuvimbha (Zulu); ashwagandha (Hindi); bofepha (Sotho); ubuvuma (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Green
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Withania somnifera
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SOLANACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: winter cherry (Eng.); bitterappelliefie, geneesblaarbossie, koorshout (Afr.);
+      bofepha (Sotho); ubuvuma (Xhosa); ubuvimbha (Zulu); ashwagandha (Hi…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in a large number of vegetation types in dry areas to areas with a fairly high rainfall
+      such as coastal vegetation, grassland (also on termite mounds)…
+  - src: pza
+    basis: derived
+    quote: It grows in a large number of vegetation types in dry areas to areas with a fairly high rainfall
+      such as coastal vegetation, grassland (also on termite mounds)…
+  - src: pza
+    basis: derived
+    quote: It grows in a large number of vegetation types in dry areas to areas with a fairly high rainfall
+      such as coastal vegetation, grassland (also on termite mounds)…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: It is found in light shade as well as full sun
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  spread_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Withania somnifera is a small shrub to 2 m high and to 1 m across.
+  spread_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: In southern Africa the flowering time is mostly from October to June, while the fruiting time
+      is mostly from October to July.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruit is relished by birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: a small shrub to 2 m high
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

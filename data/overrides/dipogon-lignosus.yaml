@@ -1,0 +1,24 @@
+# Batch 19: corrections made after reading each value against its source.
+common_en:
+  value: Cape sweet pea; mile-a-minute vine; dolichos pea
+  src: pza
+  quote: mile-a-minute vine, dolichos pea (Australia)
+common_other:
+  value: Unknown
+  src: pza
+  quote: mile-a-minute vine, dolichos pea (Australia)
+frost:
+  value: Moderate
+  src: pza
+  quote: It prefers the milder climate zones, where frost is minimal.
+  note: 'Frost: derived; PZA calls it hardy but says it prefers places where frost is minimal and may lose its leaves in frost.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: in a well-drained soil
+leaf_habit:
+  value: Semi-deciduous
+  src: pza
+  quote: This plant is a semi-evergreen, hardy perennial
+notes:
+- 'Spreads (PZA): “it should be cultivated with care as it is known to be invasive in some areas” (Australia and New Zealand).'

@@ -1,0 +1,144 @@
+id: P0898
+botanical_name: Gladiolus oppositiflorus
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/gladiolus-oppositiflorus
+- https://redlist.sanbi.org/species.php?species=1549-124
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2014/08/05.
+derived_fields: []
+values:
+  botanical_name: Gladiolus oppositiflorus
+  synonyms: ''
+  family: Iridaceae
+  common_en: Transkei gladiolus; salmon gladiolus
+  common_af: Transkeiswaardlelie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.6
+  height_max: 1.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Orange, Pink
+  flowering_months: Feb, Mar, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gladiolus oppositiflorus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Transkei gladiolus, salmon gladiolus
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Transkei gladiolus, salmon gladiolus'
+  - src: redlist
+    basis: stated
+    quote: Common Names Salmon Gladiolus (e), Transkeiswaardlelie (a)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: light, well-drained, sandy loam soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Gladiolus oppositiflorus is a summer-growing plant, 0.6-1.6 m high, with above ground parts
+      disappearing during winter.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Corms are best planted in open ground, rather than pots
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: some flowering from November to December, and others from February to March
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The dark red markings on the lower parts of the flower are there to guide the insect towards
+      the inner parts of the flower and are called nectar guides.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: above ground parts disappearing during winter
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: some flowering from November to December, and others from February to March
+  water:
+  - src: pza
+    basis: stated
+    quote: give plenty of water all through the growing season
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

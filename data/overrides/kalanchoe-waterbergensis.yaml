@@ -1,0 +1,18 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+leaf_habit:
+  value: Unknown
+  src: pza
+  quote: a rocky, deciduous, open woodland
+shape:
+  value: Unknown
+  src: pza
+  quote: tapering into erect styles
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: Grow plants in well-drained soil
+notes:
+- 'Conservation: not found on the SANBI Red List website; PZA says it was assessed as Least Concern (Smith et al. 2022).'
+- 'Frost (PZA): its habitat has only “occasional light frosts”; tolerance is not stated, so Frost stays Unknown. Best in a container outside the bushveld.'

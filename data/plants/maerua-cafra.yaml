@@ -1,0 +1,187 @@
+id: P0911
+botanical_name: Maerua cafra
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/maerua-cafra
+- https://redlist.sanbi.org/species.php?species=1129-4
+- https://treesa.org/maerua-cafra/
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: It is a slow-growing, drought resistant shrub.”.'
+- Red List assessment date 2005/06/30.
+- 'Frost: derived; PZA says it must have a protected spot in cold gardens.'
+derived_fields:
+- biomes
+- drought
+- water
+values:
+  botanical_name: Maerua cafra
+  synonyms: ''
+  family: Brassicaceae
+  common_en: common bush-cherry; white-wood
+  common_af: witbos
+  common_other: Untswantswane (Zulu); Umphunzisa (Xhosa); Umqomoqomo (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 9.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: White
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Maerua cafra
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BRASSICACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Common bush-cherry, White-wood
+  common_af:
+  - src: pza
+    basis: stated
+    quote: Witbos
+  common_other:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Common bush-cherry, White-wood, Witbos'
+  - src: redlist
+    basis: stated
+    quote: Common Names Bush Maerua (e), Common Bush-cherry (e), Gewone Witbos (a), Spider Bush (e), Umphunzisa
+      (x), Umqomoqomo (x), Untswantswane (z), White-wood (e), Wi…
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Maerua cafra is an evergreen shrub or small tree that grows up to a height of 2-9m, depending
+      on the local conditions.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is a common plant in the bushveld regions, wooded grassland and along the forest margins,
+      also occuring in rocky areas.
+  - src: pza
+    basis: derived
+    quote: It is a common plant in the bushveld regions, wooded grassland and along the forest margins,
+      also occuring in rocky areas.
+  - src: pza
+    basis: derived
+    quote: It is a common plant in the bushveld regions, wooded grassland and along the forest margins,
+      also occuring in rocky areas.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: derived
+    quote: It is a slow-growing, drought resistant shrub.
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: It is a slow-growing, drought resistant shrub.'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Maerua cafra is an evergreen shrub or small tree that grows up to a height of 2-9m, depending
+      on the local conditions.
+  height_max:
+  - *id002
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: You may need to be patient as it is slow growing in some gardens.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: If grown to an acceptable height, it is an ideal shrub for the mixed border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs in early spring from August to October.
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: This Tree with its straight trunk and light bark lacks spines and may reach 10 high.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It must be planted in a protected spot in cold gardens.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

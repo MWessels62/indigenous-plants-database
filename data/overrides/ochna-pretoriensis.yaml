@@ -1,0 +1,24 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 2.0
+  src: pza
+  quote: a much-branched evergreen shrub up to ± 2 m high
+plant_type:
+  value: Shrub
+  src: pza
+  quote: a much-branched evergreen shrub up to ± 2 m high
+shape:
+  value: Unknown
+  src: pza
+  quote: usually erect pedicels
+growth_rate:
+  value: Unknown
+  src: pza
+  quote: Seedlings tend to grow slowly
+leaf_habit:
+  value: Semi-deciduous
+  src: pza
+  quote: Leaves are dark green, shiny, tardily deciduous
+  note: 'Leaf habit: PZA calls it evergreen but also “tardily deciduous”, with flowers appearing before the leaves; Semi-deciduous is entered.'

@@ -1,0 +1,161 @@
+id: P0923
+botanical_name: Plectranthus grallatus
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/plectranthus-grallatus
+- https://redlist.sanbi.org/species.php?species=1671-35
+notes:
+- Biomes derived from habitat wording.
+- 'Birds ''Insects'' derived: “Flowers are pollinated by insects; mosquitoes have been noticed feeding
+  on the nectar, th…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Plectranthus grallatus
+  synonyms: ''
+  family: Lamiaceae
+  common_en: Drakensberg spurflower; tuberous spurflower
+  common_af: Drakensberg spoorsalie; knolspoorsalie
+  common_other: umnyamawempunzi (Zulu)
+  plant_type: Perennial, Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Plectranthus grallatus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Drakensberg spurflower, tuberous spurflower (Eng.); Drakensberg spoorsalie,
+      knolspoorsalie (Afr.); umnyamawempunzi (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Plectranthus grallatus is usually found at high altitudes (1 300 up to 3 000 m) in Afromontane
+      Forest, where it grows on forest floors and on forest margins, a…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: An herbaceous shrub, that resprouts annually from underground tuberous stems, with large, decorative,
+      soft leaves and white flowers in late summer; easy to gro…
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a moist position in light shade
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Plectranthus grallatus is a soft-wooded, herbaceous, sparsely branched shrub, 0.2–1.5 m tall,
+      with underground tuberous stems, spreading vegetatively.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: are fleshy, erect to reclining
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is in midsummer to autumn (December to May) with a peak in February.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Flowers are pollinated by insects; mosquitoes have been noticed feeding on the nectar, the
+      flowers also attract insects such as honeybees, butterflies, carpent…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: that resprouts annually from underground tuberous stems
+  water:
+  - src: pza
+    basis: stated
+    quote: easy to grow in well-watered, light shade
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

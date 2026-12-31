@@ -1,0 +1,21 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: Drakensberg cranesbill
+  src: pza
+  quote: Drakensberg cranesbill
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Flowers appear year round
+flowering_count:
+  value: 12
+  src: pza
+  quote: Flowers appear year round
+garden_uses:
+  value: Border, Container
+  src: pza
+  quote: makes a wonderful border bedding plant
+notes:
+- 'Water (PZA): tagged drought resistant, but it “prefers permanently moist conditions” and “requires regular watering”.'

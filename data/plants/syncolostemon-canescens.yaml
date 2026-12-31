@@ -1,0 +1,168 @@
+id: P0931
+botanical_name: Syncolostemon canescens
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/syncolostemon-canescens
+- https://redlist.sanbi.org/species.php?species=1704-45
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Woody based stems, covered in long, greyish hairs, grow upright, branching near the
+  base,…”.'
+- 'Maintenance derived: “Prune them back hard after flowering to keep them bushy and to promote flowering.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- maintenance
+- shape
+values:
+  botanical_name: Syncolostemon canescens
+  synonyms: Hemizygia canescens
+  family: Lamiaceae
+  common_en: coconut-scented sagebush; grey-haired sagebush
+  common_af: Los-my-uit
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Syncolostemon canescens
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Hemizygia canescens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: coconut-scented sagebush, grey-haired sagebush'
+  - src: redlist
+    basis: stated
+    quote: Common Names Los-my-uit (a)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows among rocks in open woodland, marginal grassland and open places, and along watercourses
+      in semi-arid woodland.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The soft herbaceous growth is killed by frost, but the woody base of the plant generally survives
+      and it resprouts in the spring.
+  soil:
+  - src: pza
+    basis: stated
+    quote: fertile, well-drained soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Syncolostemon canescens is an attractive, herbaceous perennial, 250–600 mm tall, with strongly
+      aromatic foliage.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Woody based stems, covered in long, greyish hairs, grow upright, branching near the base, with
+      longest in the middle and shortest near the edge, which gives th…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is well suited to grassland gardens and rockeries.
+  - src: pza
+    basis: stated
+    quote: Also suitable for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is mid-summer to autumn (December to April).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The tubular flowers are pollinated by insects, probably by long-tongued flies.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Prune them back hard after flowering to keep them bushy and to promote flowering.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: coconut-scented sagebush, grey-haired sagebush
+  water:
+  - src: pza
+    basis: stated
+    quote: with water during its spring and summer growing season
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

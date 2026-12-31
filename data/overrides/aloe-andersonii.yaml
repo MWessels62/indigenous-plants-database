@@ -1,0 +1,16 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Clumping
+  src: pza
+  quote: forming dense clusters, up to 300 mm in diameter
+water:
+  value: Medium
+  src: pza
+  quote: The plant should also be regularly watered.
+frost:
+  value: Moderate
+  src: pza
+  quote: Winters are cool with frost and occasional snow
+  note: 'Frost: derived; PZA says it grows where winters have frost and occasional snow, but not how much it tolerates.'

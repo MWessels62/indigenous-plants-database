@@ -1,0 +1,25 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_max:
+  value: 0.1
+  src: pza
+  quote: they grow taller, reaching approximately 100 mm
+  note: 'Height: 50–80 mm in the wild, about 100 mm in the nursery (PZA).'
+frost:
+  value: Tender
+  src: pza
+  quote: should be protected from frost and cold breezes
+  note: 'Frost: PZA says it withstands sporadic light frost but should be protected from frost; the lower value is used.'
+flowering_months:
+  value: Jan, Feb, Dec
+  src: pza
+  quote: The flowers are produced in summer, after rainfall.
+flowering_count:
+  value: 3
+  src: pza
+  quote: The flowers are produced in summer, after rainfall.
+soil:
+  value: Well-drained, Sandy, Rocky, Loamy
+  src: pza
+  quote: open, free-draining, mineral-rich, rocky or sandy soil

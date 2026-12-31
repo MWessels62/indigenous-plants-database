@@ -1,0 +1,147 @@
+id: P0886
+botanical_name: Bonatea speciosa
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/bonatea-speciosa
+- https://redlist.sanbi.org/species.php?species=2830-24
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone
+  1, Zone 2, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2009/09/06.
+- 'Plant type: a ground orchid that grows from storage tubers; entered as Bulb, the closest option in
+  the list.'
+- 'Cold (PZA): “winter temperatures can drop to 5 degrees Celsius”; frost is not mentioned, so Frost stays
+  Unknown.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Bonatea speciosa
+  synonyms: ''
+  family: Orchidaceae
+  common_en: green wood orchid
+  common_af: moederkappie; Oktoberlelie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Green
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Bonatea speciosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ORCHIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: green wood orchid (Eng.); moederkappie, Oktoberlelie (Afr.)'
+  common_af:
+  - *id001
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The plants are deciduous and measure mostly about 0.4 - 0.6 m in height.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Southern Coastal Forest, Knysna Sand Fynbos, St Francis Dune Thicket, Kasouga
+      Dune Thicket, Hartenbos Dune Thicket, Goukamma Dune Thicket'
+  - src: redlist
+    basis: stated
+    quote: Sandy soils, in fynbos, coastal scrub, on forest margins and sometimes in savanna or open woodland.
+      Altitude sea level up to 1200 m.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a well-drained growing medium
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: The plants are deciduous and measure mostly about 0.4 - 0.6 m in height.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: The single, erect anther
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is also comparatively easy to grow both in pots and in flowerbeds in the garden which has
+      added to its popularity.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: At night, the strongly evening scented flowers attract hawkmoths which act as the pollinators
+      of the orchid.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: perennate with their elongated storage tubers
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

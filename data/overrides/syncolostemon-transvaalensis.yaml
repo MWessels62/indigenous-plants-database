@@ -1,0 +1,26 @@
+# Batch 19: corrections made after reading each value against its source.
+frost:
+  value: Moderate
+  src: pza
+  quote: young plants should be protected from frost
+  note: 'Frost: PZA says it is hardy to Highveld conditions (-5 °C) but young plants need protection.'
+spread_min:
+  value: 0.7
+  src: pza
+  quote: 0.7 - 1 m tall with an equivalent spread
+spread_max:
+  value: 1.0
+  src: pza
+  quote: 0.7 - 1 m tall with an equivalent spread
+shape:
+  value: Rounded
+  src: pza
+  quote: rounded herbaceous shrublet
+maintenance:
+  value: Medium
+  src: pza
+  quote: should be pruned heavily in mid-winter
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: nutrient-rich, well-drained, compost-enriched soil

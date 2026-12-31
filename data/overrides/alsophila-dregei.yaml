@@ -1,0 +1,28 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- 'Frost: PZA contradicts'
+height_max:
+  value: 7.0
+  src: pza
+  quote: can grow up to 7 m tall, more commonly only about 3 m tall
+  note: 'Height: more commonly about 3 m (PZA).'
+frost:
+  value: Moderate
+  src: pza
+  quote: It will tolerate light frost with little damage
+growth_rate:
+  value: Slow
+  src: pza
+  quote: it is slow growing
+  note: 'Growth: PZA calls it both “relatively fast” and “slow growing”; Slow is used.'
+water:
+  value: High
+  src: pza
+  quote: as long as it receives sufficient moisture
+soil:
+  value: Well-drained, Sandy, Loamy, Moist
+  src: pza
+  quote: reasonably moist conditions
+notes:
+- 'Tree fern: it has no flowers.'
+- 'Protected plant (PZA): “plants may not be removed from the wild”; buy only nursery-raised plants.'

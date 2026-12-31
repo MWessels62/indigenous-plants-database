@@ -1,0 +1,29 @@
+# Batch 19: corrections made after reading each value against its source.
+common_en:
+  value: Transkei gladiolus; salmon gladiolus
+  src: pza
+  quote: Transkei gladiolus, salmon gladiolus
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: above ground parts disappearing during winter
+flowering_months:
+  value: Feb, Mar, Nov, Dec
+  src: pza
+  quote: some flowering from November to December, and others from February to March
+flowering_count:
+  value: 4
+  src: pza
+  quote: some flowering from November to December, and others from February to March
+water:
+  value: Medium
+  src: pza
+  quote: give plenty of water all through the growing season
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: light, well-drained, sandy loam soil
+garden_uses:
+  value: Unknown
+  src: pza
+  quote: Corms are best planted in open ground, rather than pots

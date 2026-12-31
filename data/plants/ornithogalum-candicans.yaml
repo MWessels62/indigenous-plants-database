@@ -1,0 +1,167 @@
+id: P0918
+botanical_name: Ornithogalum candicans
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ornithogalum-candicans
+- https://redlist.sanbi.org/species.php?species=3796-384
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA).'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “There are a
+  number of species that have been identified as toxic, with O. thyrsoides (Fig. 5) and O. saundersiae
+  particularly incriminated”. Severity: “0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal
+  to dogs within 4 days”.'
+- Red List assessment date 2017/10/06.
+- Height is that of the flower stalk.
+derived_fields:
+- pet_toxicity
+values:
+  botanical_name: Ornithogalum candicans
+  synonyms: Galtonia candicans
+  family: Hyacinthaceae
+  common_en: berg lily; summer hyacinth; Cape hyacinth
+  common_af: berglelie; Kaapse hiasint
+  common_other: isidwa esimhlope (Zulu)
+  plant_type: Bulb, Perennial
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, Free State, KwaZulu-Natal
+  biomes: Grassland, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.25
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Green
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ornithogalum candicans
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Galtonia candicans
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: berg lily, summer hyacinth, Cape hyacinth (Eng.); berglelie, Kaapse hiasint
+      (Afr.); isidwa esimhlope (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Eastern Free State Sandy Grassland, Northern Drakensberg Highland Grassland,
+      Northern KwaZulu-Natal Moist Grassland, Low Escarpment Moist Grassland, Drakensberg Foothill Moist
+      Grassland, Basotho Montane Shrubland, Wakkerstroom Montane Grassland, Lesotho Highland Basalt Grassland,
+      uKhahlamba Basalt Grassland, Drakensberg-Amathole Afromontane Fynbos, KwaZulu-Natal Highland Thornveld,
+      Drakensberg Afroalpine Heathland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Since the bulbs are dormant in winter, they are extremely frost hardy and are ideal for areas
+      with high summer rain and cold, dry winters.
+  soil:
+  - src: pza
+    basis: stated
+    quote: good drainage is essential to prevent bulbs from rotting
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in summer (December to February) and the sturdy inflorescences (racemes) may grow
+      up to 1.25 m long.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: There are a number of species that have been identified as toxic, with O. thyrsoides (Fig.
+      5) and O. saundersiae particularly incriminated
+  - src: botha2009
+    basis: derived
+    quote: 0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal to dogs within 4 days
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: may grow up to 1.25 m long
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This bulbous species is winter-dormant
+  water:
+  - src: pza
+    basis: stated
+    quote: Water plants regularly in spring and summer
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,151 @@
+id: P0882
+botanical_name: Aloe kniphofioides
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/aloe-kniphofioides
+- https://redlist.sanbi.org/species.php?species=2206-134
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
+- Red List assessment date 2019/03/14.
+- Height is that of the flower stalk.
+- 'Frost: derived; PZA says frost occurs in winter where it grows, but not how much it tolerates.'
+derived_fields:
+- flowering_months
+values:
+  botanical_name: Aloe kniphofioides
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: grass aloe; red poker grass aloe
+  common_af: grasaalwyn
+  common_other: Unknown
+  plant_type: Bulb, Succulent
+  leaf_habit: Unknown
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.55
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Orange, Red
+  flowering_months: Nov, Dec
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe kniphofioides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grass aloe, red poker grass aloe (Eng.); grasaalwyn (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Midlands Mistbelt Grassland, Northern KwaZulu-Natal Moist Grassland, Northern
+      Escarpment Quartzite Sourveld, Barberton Montane Grassland, KaNgwane Montane Grassland, Paulpietersburg
+      Moist Grassland, Wakkerstroom Montane Grassland, Eastern Highveld Grassland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: in a position of morning sunlight or light dappled shade
+  soil:
+  - src: pza
+    basis: stated
+    quote: should be grown in a well drained soil
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In summer rainfall areas the plant can also be cultivated in a rockery provided that the position
+      has deep soil and it is well drained, as it is the case in it…
+  - src: pza
+    basis: stated
+    quote: A. kniphofioides grow best in earthenware containers as they absorb any access moisture after
+      irrigating.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: between November and December
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowering is prolific after fire, attracting a great number of pollinators.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Some of the significant pollinators are Sunbirds (species of Nectarinia ).
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: an elongated flower stalk of up to 550 mm long
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: between November and December
+  water:
+  - src: pza
+    basis: stated
+    quote: The plant should be well watered throughout spring and summer.
+  frost:
+  - src: pza
+    basis: stated
+    quote: whereas frost occurs in winter
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

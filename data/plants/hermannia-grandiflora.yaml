@@ -1,0 +1,175 @@
+id: P0903
+botanical_name: Hermannia grandiflora
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/hermannia-grandiflora
+- https://redlist.sanbi.org/species.php?species=1852-98
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Although the flowers do not last long, the desert rose will provide a spectacular
+  spring/…”.'
+- 'Shape derived: “Hermannia grandiflora is a mounding/spreading, perennial shrub, up to about 1 m high.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “It enjoys full sun and a hot spot in the garden or rockery and can also be grown
+  as a pot…”.'
+- Red List assessment date 2019/11/10.
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Hermannia grandiflora
+  synonyms: ''
+  family: Malvaceae
+  common_en: desert rose
+  common_af: klokkiebos; heuningbossie; ouma-se-kappie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Succulent Karoo
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Red, Pink
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hermannia grandiflora
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: desert rose (Eng.); klokkiebos, heuningbossie, ouma-se-kappie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Koedoesberge-Moordenaars Karoo, Tanqua Karoo, Prince Albert Succulent Karoo,
+      Roggeveld Karoo, Hantam Karoo, Eastern Upper Karoo, Upper Karoo Hardeveld, Western Upper Karoo,
+      Eastern Lower Karoo, Gamka Karoo, Bushmanland Basin Shrubland, Karoo Escarpment Grassland, Southern
+      Karoo Riviere, Bushmanland Vloere'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Although the flowers do not last long, the desert rose will provide a spectacular spring/summer
+      show and is ideally suited to water-wise gardens.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It grows in just about any soil you give it but prefers a well-drained potting medium.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Hermannia grandiflora is a mounding/spreading, perennial shrub, up to about 1 m high.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Hermannia grandiflora is a mounding/spreading, perennial shrub, up to about 1 m high.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Hermannia grandiflora is fairly slow-growing even under ideal conditions.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This striking species is as yet unknown in horticulture despite its alluring name, and is really
+      worth growing as a pot plant, or in the garden or rock garden.
+  - src: pza
+    basis: stated
+    quote: This striking species is as yet unknown in horticulture despite its alluring name, and is really
+      worth growing as a pot plant, or in the garden or rock garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It enjoys full sun and a hot spot in the garden or rockery and can also be grown as a pot plant,
+      although it would have to be pruned to shape regularly.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

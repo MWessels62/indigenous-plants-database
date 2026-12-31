@@ -1,0 +1,29 @@
+# Batch 19: corrections made after reading each value against its source.
+height_max:
+  value: 0.6
+  src: pza
+  quote: forms cushions of about 60 cm high
+shape:
+  value: Rounded
+  src: pza
+  quote: forms cushions of about 60 cm high
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: They grow in full sun to semi-shade
+water:
+  value: Medium
+  src: pza
+  quote: regular watering in summer
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: The plants require good drainage
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: During winter the plants go dormant
+garden_uses:
+  value: Rockery
+  src: pza
+  quote: it is best to display Wahlenbergia undulata in a rockery or raised bed

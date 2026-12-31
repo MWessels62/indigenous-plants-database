@@ -1,0 +1,5 @@
+# Batch 19: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: can take full morning sun or light shade throughout the day

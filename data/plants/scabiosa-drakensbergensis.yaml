@@ -1,0 +1,167 @@
+id: P0929
+botanical_name: Scabiosa drakensbergensis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/scabiosa-drakensbergensis
+- https://redlist.sanbi.org/species.php?species=2742-11
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Free State, KwaZulu-Natal, Limpopo (Gauteng not included); PlantZAfrica zones:
+  Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked
+  (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Mulch well, and water regularly.”.'
+- 'Maintenance derived: “Prune lightly and regularly overall to maintain an informal yet tidy shape.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+- water
+values:
+  botanical_name: Scabiosa drakensbergensis
+  synonyms: ''
+  family: Dipsacaceae
+  common_en: Drakensberg scabious; pincushion
+  common_af: koringblom
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Limpopo, Free State, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Scabiosa drakensbergensis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family DIPSACACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Drakensberg scabious, pincushion (Eng.); koringblom (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This leafy evergreen perennial herb can produce quite a big lanky spread and can reach a height
+      of up to 1.5 m tall.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, KwaZulu-Natal, Limpopo'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Scabiosa drakensbergensis occurs naturally in rocky places, on margins of scrub and in grassland
+      areas at altitudes of 1 500-2 000 m.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: although it can tolerate some shade for part of the day
+  water:
+  - src: pza
+    basis: derived
+    quote: Mulch well, and water regularly.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This leafy evergreen perennial herb can produce quite a big lanky spread and can reach a height
+      of up to 1.5 m tall.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: New plants grow fast, flowering usually within their first year.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be used on a rockery or in a mixed border in groups of 3 or 5 to give an effective display
+      but can also be massed, to edge a long border.
+  - src: pza
+    basis: stated
+    quote: It can be used on a rockery or in a mixed border in groups of 3 or 5 to give an effective display
+      but can also be massed, to edge a long border.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: starting in October and usually finishing around April
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Prune lightly and regularly overall to maintain an informal yet tidy shape.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: starting in October and usually finishing around April
+  shape:
+  - src: pza
+    basis: stated
+    quote: can produce quite a big lanky spread
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

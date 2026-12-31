@@ -1,0 +1,19 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+frost:
+  value: Moderate
+  src: pza
+  quote: It is moderately frost hardy and will tolerate short periods of frost.
+birds:
+  value: Nectar
+  src: pza
+  quote: mostly the visitors are sunbirds and sugarbirds
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: a position in full sun with well-drained, acidic soil
+water:
+  value: Medium
+  src: pza
+  quote: requires moderate watering throughout the year for a period of 3 years, until the plant is established

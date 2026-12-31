@@ -1,0 +1,37 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Water needs derived
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: but often found on the bush throughout the year
+flowering_count:
+  value: 12
+  src: pza
+  quote: but often found on the bush throughout the year
+drought:
+  value: Low
+  src: pza
+  quote: as it has poor drought tolerance
+  note: 'Drought: PZA tags it drought resistant but its text says it “has poor drought tolerance”; the lower value is used.'
+water:
+  value: Medium
+  src: pza
+  quote: Crotalaria likes a reasonable, regular amount of water
+butterfly_host:
+  value: Y
+  src: pza
+  quote: Blue butterfly larvae, of the family Lycaenidae, parasitize the pods.
+hedge:
+  value: Good
+  src: pza
+  quote: decorative hedge, an informal shrub border or as a screen
+hedge_type:
+  value: Informal, Screen
+  src: pza
+  quote: decorative hedge, an informal shrub border or as a screen
+garden_uses:
+  value: Border, Screen
+  src: pza
+  quote: decorative hedge, an informal shrub border or as a screen

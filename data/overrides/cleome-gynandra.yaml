@@ -1,0 +1,22 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Upright
+  src: pza
+  quote: This is an erect, annual herb
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: in full sun or semishade
+drought:
+  value: Medium
+  src: pza
+  quote: it tolerates some drought
+maintenance:
+  value: Low
+  src: pza
+  quote: The plant does not require any maintenance.
+notes:
+- 'Life cycle (PZA): an annual herb; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+- 'Spreads (PZA): “it is considered an agricultural weed”, though grown as a vegetable.'

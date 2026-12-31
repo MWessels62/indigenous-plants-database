@@ -1,0 +1,15 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+sun:
+  value: Full sun, Shade
+  src: pza
+  quote: grows in full sun or shade
+water:
+  value: Low
+  src: pza
+  quote: Drought resistant
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: prefers sandy or well-drained soils

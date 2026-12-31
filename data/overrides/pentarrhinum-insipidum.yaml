@@ -1,0 +1,12 @@
+# Batch 19: corrections made after reading each value against its source.
+frost:
+  value: Hardy
+  src: pza
+  quote: from areas with strong frost to hot and humid areas
+  note: 'Frost: PZA says it grows in areas with strong frost, but to protect it for the first couple of winters.'
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: It dies back in unfavourable conditions and resprouts in springtime.
+notes:
+- 'Spreads (PZA): “an aggressive grower” that “exhibits invasive tendencies” in disturbed areas; best kept in a container.'

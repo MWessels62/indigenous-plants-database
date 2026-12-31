@@ -1,0 +1,35 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_af:
+  value: silwerertjietee; vaalertjietee
+  src: pza
+  quote: silwerertjietee, vaalertjietee
+height_min:
+  value: 0.1
+  src: pza
+  quote: Single, slender stems, 0.1-1.2 m high
+height_max:
+  value: 1.2
+  src: pza
+  quote: Single, slender stems, 0.1-1.2 m high
+frost:
+  value: Hardy
+  src: pza
+  quote: frequent winter frost and fires
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: would therefore not necessarily germinate and grow in a shady spot
+  note: 'Sun: PZA lists semi-shade, but its text says it grows among rocks in grassland and may fail in a shady spot; both are entered.'
+flowering_months:
+  value: Sep
+  src: pza
+  quote: Flowering time is in early spring
+flowering_count:
+  value: 1
+  src: pza
+  quote: Flowering time is in early spring
+notes:
+- 'Flowering (PZA): early spring, and it “has been known to flower in autumn as well”.'
+- 'Growing (PZA): hard to raise from the wild and should not be moved once planted.'

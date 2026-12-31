@@ -1,0 +1,15 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Unknown
+  src: pza
+  quote: Plants are usually solitary
+water:
+  value: Medium
+  src: pza
+  quote: keep moist until established, whereafter water moderately
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Plant the corms in a well-drained loamy soil

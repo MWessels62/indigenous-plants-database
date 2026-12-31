@@ -1,0 +1,32 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Shape derived
+flowering_months:
+  value: Oct, Nov, Dec
+  src: pza
+  quote: between October and December
+flowering_count:
+  value: 3
+  src: pza
+  quote: between October and December
+drought:
+  value: Low
+  src: pza
+  quote: ensure the tree is not exposed to prolonged drought
+water:
+  value: High
+  src: pza
+  quote: The tree prefers moist, well-drained soils and thrives in riparian zones where water is abundant.
+soil:
+  value: Well-drained, Sandy, Loamy, Moist
+  src: pza
+  quote: The tree prefers moist, well-drained soils
+shape:
+  value: Spreading
+  src: pza
+  quote: its sprawling, bushy growth habit
+common_other:
+  value: umbhangbangwe (Zulu); umkaboti (Zulu); umkaboti (Xhosa); umkhovothi (Xhosa); mula-nguluvhe (Venda); muthavhalunzhi (Venda)
+  src: pza
+  quote: umkaboti, umkhovothi (isiXhoza)

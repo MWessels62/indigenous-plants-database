@@ -1,0 +1,11 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Spreading
+  src: pza
+  quote: A prostrate and generally trailing perennial herb
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: in well-drained soil with moderate water

@@ -1,0 +1,23 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 0.5
+  src: pza
+  quote: up to 50 cm high
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Flowers throughout the year
+flowering_count:
+  value: 12
+  src: pza
+  quote: Flowers throughout the year
+shape:
+  value: Clumping
+  src: pza
+  quote: It forms large clumps in grassy or rocky slopes
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: The soil must be light and well-drained

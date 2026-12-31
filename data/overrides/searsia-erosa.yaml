@@ -1,0 +1,21 @@
+# Batch 19: corrections made after reading each value against its source.
+common_en:
+  value: broom karee
+  src: pza
+  quote: Broom karee
+common_af:
+  value: besembos
+  src: pza
+  quote: Besembos
+height_max:
+  value: 4.0
+  src: pza
+  quote: grows to about 4 m. in height
+frost:
+  value: Hardy
+  src: pza
+  quote: plunge to -10ºC in winter
+soil:
+  value: Well-drained, Rocky
+  src: pza
+  quote: It grows well on stony and gravel soil as these are well drained.

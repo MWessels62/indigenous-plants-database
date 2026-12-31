@@ -1,0 +1,184 @@
+id: P0883
+botanical_name: Alsophila dregei
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/alsophila-dregei
+- https://redlist.sanbi.org/species.php?species=493-2
+- https://treesa.org/alsophila-dregei/
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- 'Thorns: sources differ (PZA → Y; TREESA → N); more cautious value Y used.'
+- Red List assessment date 2020/01/30.
+- 'Height: more commonly about 3 m (PZA).'
+- 'Growth: PZA calls it both “relatively fast” and “slow growing”; Slow is used.'
+- 'Tree fern: it has no flowers.'
+- 'Protected plant (PZA): “plants may not be removed from the wild”; buy only nursery-raised plants.'
+derived_fields: []
+values:
+  botanical_name: Alsophila dregei
+  synonyms: Cyathea dregei
+  family: Cyatheaceae
+  common_en: grassland tree fern; common tree fern
+  common_af: grasveldboomvaring; gewone boomvaring
+  common_other: isikhomakhoma (Zulu); umphanga (Zulu); isihihi (Xhosa)
+  plant_type: Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Moderate
+  drought: Unknown
+  water: High
+  soil: Well-drained, Sandy, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Pond edge
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Alsophila dregei
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Cyathea dregei
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CYATHEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: grassland tree fern, common tree fern, (Eng.); grasveldboomvaring, gewone boomvaring,
+      (Afr.); isihihi (Xho.); isikhomakhoma, umphanga (Zul.)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Drakensberg Highland Grassland, Wolkberg Dolomite Grassland, Woodbush
+      Granite Grassland, Northern Escarpment Afromontane Fynbos, Northern Escarpment Quartzite Sourveld,
+      Northern Escarpment Dolomite Grassland, Barberton Montane Grassland, KaNgwane Montane Grassland,
+      Paulpietersburg Moist Grassland, Wakkerstroom Montane Grassland, Eastern Highveld Grassland, Rand
+      Highveld Grassland, Lesotho Highland Basalt Grassland, KwaZulu-Natal Coastal Belt Grassland, Drakensberg-Amathole
+      Afromontane Fynbos, Steenkampsberg Montane Grassland, Southern Drakensberg Highland Grassland, Amathole
+      Mistbelt Grassland, Drakensberg Afroalpine Heathland, Amathole Montane Grassland, Northern Coastal
+      Forest, Scarp Forest, Northern Mistbelt Forest, Southern Mistbelt Forest, Northern Afrotemperate
+      Forest, Southern Afrotemperate Forest, KwaZulu-Natal Coastal Belt Thornveld, Pondoland-Ugu Sandstone
+      Coastal Sourveld, uKhahlamba Basalt Grassland, Northern KwaZulu-Natal Moist Grassland, Ngongoni
+      Veld, KwaZulu-Natal Hinterland Thornveld, Legogote Sour Bushveld, Tzaneen Sour Bushveld, Swaziland
+      Sour Bushveld, Gold Reef Mountain Bushveld, Ohrigstad Mountain Bushveld, Poung Dolomite Mountain
+      Bushveld, Soutpansberg Mountain Bushveld, Waterberg Mountain Bushveld, Loskop Mountain Bushveld,
+      Midlands Mistbelt Grassland, Soutpansberg Summit Sourveld, KwaZulu-Natal Highland Thornveld, Waterberg-Magaliesberg
+      Summit Sourveld, Low Escarpment Moist Grassland, Moist Coast Hinterland Grassland, Ithala Quartzite
+      Sourveld, Dry Coast Hinterland Grassland, Tsomo Grassland, Mthatha Moist Grassland, East Griqualand
+      Grassland, Southern KwaZulu-Natal Moist Grassland, Drakensberg Foothill Moist Grassland, Northern
+      Zululand Mistbelt Grassland, Soweto Highveld Grassland, Long Tom Pass Montane Grassland, KwaZulu-Natal
+      Sandstone Sourveld, Mooi River Highland Grassland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It will tolerate light frost with little damage
+  soil:
+  - src: pza
+    basis: stated
+    quote: reasonably moist conditions
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Alsophila dregei has a black or dark brown trunk, usually unbranched, 200–450 mm in diameter,
+      up to 900 mm at the base in old specimens, and can grow up to 7 m…
+  height_max:
+  - src: pza
+    basis: stated
+    quote: can grow up to 7 m tall, more commonly only about 3 m tall
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: it is slow growing
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: It is a superb form plant, ideal to plant beside a pond or stream.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Some birds, such as thrushes and robin-chats, build their nests in the crown.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The leaf stalk and rachis are covered with rusty brown hairs and scales, becoming less hairy
+      to hairless, and the stalk is prickly at the base.
+  - src: treesa
+    basis: stated
+    quote: This spineless, unbranched and erect Fern caudex is furry and up to 7m high.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: as long as it receives sufficient moisture
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

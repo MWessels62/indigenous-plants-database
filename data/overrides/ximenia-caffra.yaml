@@ -1,0 +1,11 @@
+# Batch 19: corrections made after reading each value against its source.
+growth_rate:
+  value: Medium
+  src: pza
+  quote: The growth rate is moderate, up to 0.5 m per year
+butterfly_species:
+  value: Natal bar; Silvery bar; Bowker's sapphire; Saffron sapphire; Brown playboy; Bush scarlet
+  src: pza
+  quote: The larvae of various butterflies including the Natal bar, Silvery bar, Bowker's sapphire
+notes:
+- 'Partly parasitic (PZA): it “will grow better once in the ground where it can make contact with other plant roots”.'

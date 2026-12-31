@@ -1,0 +1,10 @@
+# Batch 19: corrections made after reading each value against its source.
+height_max:
+  value: 0.15
+  src: pza
+  quote: There is a single inflorescence (90-150 mm)
+  note: Height is that of the flower stalk.
+water:
+  value: Medium
+  src: pza
+  quote: It is essential to water these plants well throughout the growing season.

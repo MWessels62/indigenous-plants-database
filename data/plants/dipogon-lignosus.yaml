@@ -1,0 +1,171 @@
+id: P0894
+botanical_name: Dipogon lignosus
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/dipogon-lignosus
+- https://redlist.sanbi.org/species.php?species=316-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Other types per sources: Groundcover.'
+- 'Provinces: Red List used; also listed by other sources: Gauteng (PZA); KwaZulu-Natal (PZA); Mpumalanga
+  (PZA); Northern Cape (PZA).'
+- 'Water needs derived: “This plant is a semi-evergreen, hardy perennial with fragrant eye-catching flowers
+  and mi…”.'
+- 'Shape derived: “Dipogon lignosus is an herbaceous perennial with a climbing habit, becoming woody below.”.'
+- 'Maintenance derived: “Dipogon is fast-growing and needs to be pruned every season to keep it tame.”.'
+- Red List assessment date 2011/10/12.
+- 'Frost: derived; PZA calls it hardy but says it prefers places where frost is minimal and may lose its
+  leaves in frost.'
+- 'Spreads (PZA): “it should be cultivated with care as it is known to be invasive in some areas” (Australia
+  and New Zealand).'
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Dipogon lignosus
+  synonyms: ''
+  family: Fabaceae
+  common_en: Cape sweet pea; mile-a-minute vine; dolichos pea
+  common_af: bosklimop; rankertjie; wilde-ertjie
+  common_other: Unknown
+  plant_type: Climber, Perennial
+  leaf_habit: Semi-deciduous
+  provinces: Eastern Cape, Western Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dipogon lignosus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: mile-a-minute vine, dolichos pea (Australia)
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Cape sweet pea (Eng.), mile-a-minute vine, dolichos pea (Australia); bosklimop,
+      rankertjie, wilde-ertjie (Afr.) (= Dolichos lignosus L. and D. gi…'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: mile-a-minute vine, dolichos pea (Australia)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This plant is a semi-evergreen, hardy perennial
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Fynbos'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: This plant is a semi-evergreen, hardy perennial with fragrant eye-catching flowers and minimal
+      watering needs, making it a worthy garden subject, but it should…
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a well-drained soil
+  shape:
+  - src: pza
+    basis: derived
+    quote: Dipogon lignosus is an herbaceous perennial with a climbing habit, becoming woody below.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This fast growing twiner is evergreen in warmer climates, but may become deciduous in areas
+      where frost occurs.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In Australia and New Zealand this plant has become a highly invasive weed, climbing into and
+      smothering trees and shrubs, as well as spreading sideways and cov…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers occur throughout spring and summer (August to January).
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Dipogon is fast-growing and needs to be pruned every season to keep it tame.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It prefers the milder climate zones, where frost is minimal.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

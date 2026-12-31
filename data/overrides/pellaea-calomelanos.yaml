@@ -1,0 +1,13 @@
+# Batch 19: corrections made after reading each value against its source.
+height_max:
+  value: 0.35
+  src: pza
+  quote: fronds are up to 350 mm long
+  note: Height is that of the fronds.
+soil:
+  value: Loamy, Rocky
+  src: pza
+  quote: it usually grows at the base of rocks
+notes:
+- 'Fern: the Plant type list has no “fern” option, so Plant type stays Unknown; it has no flowers.'
+- PZA calls it “the most common fern in Gauteng”.

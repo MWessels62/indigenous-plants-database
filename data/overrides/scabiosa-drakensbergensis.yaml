@@ -1,0 +1,19 @@
+# Batch 19: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  src: pza
+  quote: starting in October and usually finishing around April
+flowering_count:
+  value: 7
+  src: pza
+  quote: starting in October and usually finishing around April
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: although it can tolerate some shade for part of the day
+shape:
+  value: Spreading
+  src: pza
+  quote: can produce quite a big lanky spread

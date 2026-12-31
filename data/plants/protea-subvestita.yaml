@@ -1,0 +1,171 @@
+id: P0925
+botanical_name: Protea subvestita
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/protea-subvestita
+- https://redlist.sanbi.org/species.php?species=799-139
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Limpopo (PZA); Western Cape (PZA).'
+- 'Shape derived: “Protea subvestita is an upright, bushy, evergreen shrub or small tree that grows 2–5
+  m hi…”.'
+- Red List assessment date 2019/06/13.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Protea subvestita
+  synonyms: ''
+  family: Proteaceae
+  common_en: waterlily sugarbush
+  common_af: lippeblomsuikerbos
+  common_other: isiqalaba (Zulu); igwanishe (Xhosa); isiqane (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream, Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea subvestita
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: waterlily sugarbush (Eng.); lippeblomsuikerbos (Afr); igwanishe, isiqane (isiXhosa);
+      isiqalaba (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Protea subvestita is an upright, bushy, evergreen shrub or small tree that grows 2–5 m high,
+      with a single trunk of about 300 mm in diameter.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Midlands Mistbelt Grassland, Mooi River Highland Grassland, Low Escarpment
+      Moist Grassland, Mthatha Moist Grassland, East Griqualand Grassland, Drakensberg Foothill Moist
+      Grassland, Eastern Free State Sandy Grassland, Wakkerstroom Montane Grassland, Lesotho Highland
+      Basalt Grassland, uKhahlamba Basalt Grassland, Drakensberg-Amathole Afromontane Fynbos, Northern
+      Drakensberg Highland Grassland, Southern Drakensberg Highland Grassland, Amathole Mistbelt Grassland,
+      Amathole Montane Grassland'
+  - src: redlist
+    basis: stated
+    quote: It is confined to infrequently burned habitats, often associated with gullies, scarps and forest
+      margins. Occasional fires are required for successful recruitm…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It is moderately frost hardy and will tolerate short periods of frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: requires moderate watering throughout the year for a period of 3 years, until the plant is
+      established
+  soil:
+  - src: pza
+    basis: stated
+    quote: a position in full sun with well-drained, acidic soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Protea subvestita is an upright, bushy, evergreen shrub or small tree that grows 2–5 m high,
+      with a single trunk of about 300 mm in diameter.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Protea subvestita is an upright, bushy, evergreen shrub or small tree that grows 2–5 m high,
+      with a single trunk of about 300 mm in diameter.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in summer, from December to June, and produces them more abundantly in mid to late
+      summer, from January to March.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: mostly the visitors are sunbirds and sugarbirds
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

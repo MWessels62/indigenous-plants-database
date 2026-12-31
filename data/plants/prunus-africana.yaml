@@ -1,0 +1,177 @@
+id: P0926
+botanical_name: Prunus africana
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/prunus-africana
+- https://redlist.sanbi.org/species.php?species=3457-1
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- 'Shape derived: “Prunus africana is a medium to large, handsome evergreen tree with a spreading crown
+  of 1…”.'
+- Red List assessment date 2022/07/22.
+- 'Toxicity mentioned (not dog-specific): “It is also reputed to be very poisonous and to have magical
+  properties.”.'
+- 'Height: 25 m is from Tree SA; PZA gives a crown of 10–20 m and says it is usually medium-sized in gardens.'
+- 'Poison detail (Tree SA): “Leaves and seeds contain hydrogen cyanide”.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Prunus africana
+  synonyms: ''
+  family: Rosaceae
+  common_en: red stinkwood; African almond
+  common_af: rooistinkhout; Afrika-amandel; Wilde-kersieboom
+  common_other: Inyazangoma-elimnyama (Zulu); Inkokhokho (Zulu); Ngubozinyeweni (Zulu); Umdumezulu (Zulu);
+    Umlalume (Zulu); Mogohloro (Northern Sotho); Mulala-maanga (Venda); uMkakase (Xhosa); Inyazangoma
+    (Xhosa); Itywina-elikhul (Xhosa); Umdumizulu (Xhosa); Umkhakhase (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 25.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Cream
+  flowering_months: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit, Nesting
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Prunus africana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ROSACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red stinkwood, African almond ( Eng. ); rooistinkhout, Afrika-amandel, Wilde-kersieboom
+      (Afr.); Inyazangoma-elimnyama, Inkokhokho, Ngubozinyeweni…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Prunus africana is a medium to large, handsome evergreen tree with a spreading crown of 10
+      to 20 m when mature.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Eastern Valley Bushveld, Gold Reef Mountain Bushveld, Ohrigstad Mountain Bushveld,
+      Poung Dolomite Mountain Bushveld, Mamabolo Mountain Bushveld, Soutpansberg Mountain Bushveld, Northern
+      Coastal Forest, Scarp Forest, Northern Mistbelt Forest, Southern Mistbelt Forest, Northern Afrotemperate
+      Forest'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This It is a moderately fast-growing tree which is sensitive to heavy frost, preferring areas
+      where there is regular rain; it will tolerate moderate frosts.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Prunus africana is a medium to large, handsome evergreen tree with a spreading crown of 10
+      to 20 m when mature.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This It is a moderately fast-growing tree which is sensitive to heavy frost, preferring areas
+      where there is regular rain; it will tolerate moderate frosts.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: (Oct. to May)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Birds enjoy the tree for its fruit and good sites for nesting.
+  - src: pza
+    basis: stated
+    quote: Birds enjoy the tree for its fruit and good sites for nesting.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: It is also reputed to be very poisonous and to have magical properties.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  height_max:
+  - src: treesa
+    basis: stated
+    quote: is usually up to 25m high
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: (Oct. to May)
+  water:
+  - src: pza
+    basis: stated
+    quote: preferring areas where there is regular rain
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
