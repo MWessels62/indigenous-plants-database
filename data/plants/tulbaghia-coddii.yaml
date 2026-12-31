@@ -1,24 +1,24 @@
-id: ''
+id: P0994
 botanical_name: Tulbaghia coddii
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/tulbaghia-coddii
+- https://redlist.sanbi.org/species.php?species=483-11
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
 - 'Shape derived: “Tulbaghia coddii is a delicate, evergreen, clump forming, bulbous geophyte that grows
   150…”.'
+- Red List assessment date 2011/09/22.
 - 'Height: leaves 150–250 mm, flower stalks up to 300 mm (PZA).'
 derived_fields:
-- biomes
 - shape
 values:
   botanical_name: Tulbaghia coddii
   synonyms: ''
-  family: Amaryllidaceae
+  family: Alliaceae
   common_en: poet’s garlic; Codd’s wild garlic
   common_af: Unknown
   common_other: Unknown
@@ -54,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Rare
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Tulbaghia coddii
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Amaryllidaceae'
+    quote: Family ALLIACEAE
   common_en:
   - src: pza
     basis: stated
@@ -79,14 +79,13 @@ evidence:
       mm tall.
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Mpumalanga'
+    quote: 'Provincial distribution: Mpumalanga'
   biomes:
-  - src: pza
-    basis: derived
-    quote: Its distribution range in South Africa is between Mount Sheba, Graskop and Mariepskop where
-      it grows in abundance on damp grassland, on the edges of wet and bo…
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Long Tom Pass Montane Grassland, Northern Escarpment Quartzite Sourveld'
   highveld_native:
   - *id001
   sun:
@@ -143,6 +142,10 @@ evidence:
     basis: stated
     quote: Generally Tulbaghia flowers attract both bees and butterflies during daytime, and some species
       produce their floral fragrance at night which suggests that they…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
 inclusion:
   qualifies: true
   basis: zone4

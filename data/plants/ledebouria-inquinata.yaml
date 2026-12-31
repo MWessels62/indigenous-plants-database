@@ -1,14 +1,15 @@
-id: ''
+id: P0971
 botanical_name: Ledebouria inquinata
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/ledebouria-inquinata
+- https://redlist.sanbi.org/species.php?species=3800-7
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA); KwaZulu-Natal (PZA); Northern
+  Cape (PZA).'
 - Biomes derived from habitat wording.
+- Red List assessment date 2005/09/15.
 - 'Frost: derived; PZA says the dormant bulbs sit through winters with severe frost in some areas, and
   must be kept completely dry in winter.'
 - Poisoning (PZA) refers to the whole genus, as a precaution.
@@ -25,7 +26,7 @@ values:
   common_other: icubudwana (Zulu); bokhoe (Sotho); inqwebebane (Xhosa); ubuhlungu (Xhosa)
   plant_type: Bulb
   leaf_habit: Deciduous
-  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
   biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
@@ -55,16 +56,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Ledebouria inquinata
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
   common_en:
   - &id001
     src: pza
@@ -84,10 +85,9 @@ evidence:
       usually broad at the base, which then taper to a drawn-out leaf ape…
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern
-      Cape'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
   biomes:
   - src: pza
     basis: derived
@@ -134,6 +134,10 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   flowering_count:
   - src: pza
     basis: stated
@@ -148,8 +152,8 @@ evidence:
     quote: the entire genus should be regarded as being poisonous as a precaution
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

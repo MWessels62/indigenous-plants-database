@@ -15,6 +15,10 @@ flowering_count:
   value: 1
   src: pza
   quote: Flowering is in mid-winter (July).
+spread_min:
+  value: Unknown
+  src: pza
+  quote: The aerial branches are ascending, 30–120 mm long
 spread_max:
   value: Unknown
   src: pza
@@ -29,3 +33,4 @@ soil:
   quote: in a well-drained place such as a rockery
 notes:
 - 'Frost (PZA): it is called “frost hardy”, although its bushveld habitat has only light frost.'
+- 'Critically Endangered (Red List) and known only from around Polokwane: buy nursery-raised plants only.'

@@ -1,14 +1,13 @@
-id: ''
+id: P0977
 botanical_name: Osmunda regalis
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/osmunda-regalis
+- https://redlist.sanbi.org/species.php?species=2956-1
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
 - 'Fern: it has no flowers.'
 - 'Cold (PZA): it “requires a cold winter”; frost itself is not mentioned, so Frost stays Unknown.'
 derived_fields:
@@ -54,16 +53,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Osmunda regalis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Osmundaceae'
+    quote: Family OSMUNDACEAE
   common_en:
   - &id001
     src: pza
@@ -77,10 +76,10 @@ evidence:
     quote: 'Plant Type: Perennial'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -130,14 +129,19 @@ evidence:
   - src: pza
     basis: mapped
     quote: 'Special feature: Feature plant'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated
     quote: if it receives plenty of moisture and will thrive in wet, boggy soils
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

@@ -1,21 +1,21 @@
-id: ''
+id: P0955
 botanical_name: Eucomis montana
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/eucomis-montana
+- https://redlist.sanbi.org/species.php?species=3790-8
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2016/06/28.
 - Height is that of the flower stalk.
 - Protected by law (PZA); buy only nursery-raised plants.
 - 'Cold (PZA): winter dormancy “enables it to survive the cold conditions”; frost itself is not mentioned,
   so Frost stays Unknown.'
 derived_fields:
-- biomes
 - flowering_months
 values:
   botanical_name: Eucomis montana
@@ -56,16 +56,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Eucomis montana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Hyacinthaceae'
+    quote: Family HYACINTHACEAE
   plant_type:
   - src: pza
     basis: stated
@@ -76,14 +76,13 @@ evidence:
     quote: Since they go dormant in winter
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Mpumalanga'
+    quote: 'Provincial distribution: Mpumalanga'
   biomes:
-  - src: pza
-    basis: derived
-    quote: In South Africa it is only found in the Mpumalanga Province, where it grows in rocky montane
-      grassland, on damp grassy slopes in colonies.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland'
   highveld_native:
   - *id001
   sun:
@@ -123,6 +122,10 @@ evidence:
   - src: pza
     basis: derived
     quote: 'Flowering season: Late Summer'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   common_en:
   - src: pza
     basis: stated

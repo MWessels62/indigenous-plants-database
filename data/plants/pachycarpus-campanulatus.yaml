@@ -1,15 +1,16 @@
-id: ''
+id: P0979
 botanical_name: Pachycarpus campanulatus
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/pachycarpus-campanulatus
+- https://redlist.sanbi.org/genus.php?genus=2693
+- https://redlist.sanbi.org/species.php?species=2693-3
+- https://redlist.sanbi.org/species.php?species=2693-4
 notes:
-- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
-  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2 (not Zone 4, Highveld). Not found
-  in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: var. sutherlandii.'
 - Biomes derived from habitat wording.
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 - 'Availability (PZA): “not known to be cultivated, nor available from nurseries”.'
 derived_fields:
 - biomes
@@ -23,9 +24,9 @@ values:
   common_other: ishongwe (Zulu)
   plant_type: Bulb, Perennial
   leaf_habit: Unknown
-  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
   biomes: Grassland
-  highveld_native: N
+  highveld_native: Y
   sun: Full sun
   frost: Unknown
   drought: Unknown
@@ -53,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Pachycarpus campanulatus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Apocynaceae'
+    quote: Family APOCYNACEAE
   common_en:
   - &id001
     src: pza
@@ -82,15 +83,20 @@ evidence:
     quote: 'Plant Type: Perennial'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'var. campanulatus: Eastern Cape, KwaZulu-Natal'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. sutherlandii: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
     quote: There are ± 30 species, 27 of which are found widespread in grasslands of southern Africa.
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -100,12 +106,12 @@ evidence:
     basis: mapped
     quote: 'Soil type: Loam'
   height_min:
-  - &id003
+  - &id004
     src: pza
     basis: stated
     quote: A slender, geophytic herb, up to 750 mm high.
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: pza
     basis: stated
@@ -123,7 +129,15 @@ evidence:
     basis: stated
     quote: Hemipepsis hilaris and Halictidae species (bee family) have rarely been observed visiting the
       flowers of P .
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Pachycarpus campanulatus (Harv.) N.E.Br. var. campanulatus: Least Concern;
+      Pachycarpus campanulatus (Harv.) N.E.Br. var. sutherlandii N.E.Br.: Least Concern'
 inclusion:
   qualifies: true
-  basis: unproven
-  evidence: []
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Free State, Gauteng, Limpopo, Mpumalanga'

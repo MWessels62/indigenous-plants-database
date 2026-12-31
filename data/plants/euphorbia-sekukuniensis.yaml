@@ -1,23 +1,25 @@
-id: ''
+id: P0956
 botanical_name: Euphorbia sekukuniensis
 confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/euphorbia-sekukuniensis
+- https://redlist.sanbi.org/species.php?species=574-325
 - https://treesa.org/euphorbia-sekukuniensis/
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 5 (not Zone 4, Highveld). Not found in the
-  Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+  Red List distribution: Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica zones: Zone 5 (not Zone
+  4, Highveld). Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Grassland).
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
 - 'Birds ''Insects'' derived: “Flowers of Euphorbia sekukuniensis attract butterflies, bees and other
   insects Fertilized…”.'
 - 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “The toxic principles
   in the latex of euphorbias are diterpenoid esters that cause increased salivation, vomiting, and rarely
   diarrhoea”.'
+- Red List assessment date 2008/06/23.
 - 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
 derived_fields:
 - biomes
@@ -64,16 +66,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Rare
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Euphorbia sekukuniensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Euphorbiaceae'
+    quote: Family EUPHORBIACEAE
   common_en:
   - &id001
     src: pza
@@ -87,14 +89,13 @@ evidence:
     quote: 'Plant Type: Tree'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
   biomes:
-  - src: pza
-    basis: derived
-    quote: The Sekhukhune euphorbia occurs in the Savanna Biome, Central Bushveld Bioregion and Grassland
-      Biome, Mesic Highveld Grassland Bioregion.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Sekhukhune Mountain Bushveld, Ohrigstad Mountain Bushveld'
   - src: pza
     basis: derived
     quote: The Sekhukhune euphorbia occurs in the Savanna Biome, Central Bushveld Bioregion and Grassland
@@ -179,6 +180,10 @@ evidence:
   - src: treesa
     basis: stated
     quote: Young branches have paired spines.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
   flowering_count:
   - src: pza
     basis: stated

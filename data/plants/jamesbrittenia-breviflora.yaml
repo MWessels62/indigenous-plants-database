@@ -1,14 +1,16 @@
-id: ''
+id: P0964
 botanical_name: Jamesbrittenia breviflora
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/jamesbrittenia-breviflora
+- https://redlist.sanbi.org/species.php?species=1074-18
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - 'Maintenance derived: “A fairly hard prune is recommended on older plants.”.'
+- Red List assessment date 2020/02/28.
 - 'Lifespan (PZA): plants last only about three years.'
 derived_fields:
 - flowering_months
@@ -23,7 +25,7 @@ values:
   plant_type: Perennial, Groundcover
   leaf_habit: Unknown
   provinces: KwaZulu-Natal, Eastern Cape
-  biomes: Unknown
+  biomes: Grassland
   highveld_native: N
   sun: Full sun, Partial shade
   frost: Moderate
@@ -52,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Medium
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Jamesbrittenia breviflora
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Scrophulariaceae'
+    quote: Family SCROPHULARIACEAE
   common_other:
   - src: pza
     basis: stated
@@ -75,9 +77,17 @@ evidence:
     quote: 'Plant Type: Ground Cover'
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Midlands Mistbelt Grassland, Mooi River Highland Grassland, Northern KwaZulu-Natal
+      Moist Grassland, Low Escarpment Moist Grassland, Moist Coast Hinterland Grassland, East Griqualand
+      Grassland, Southern KwaZulu-Natal Moist Grassland, Drakensberg Foothill Moist Grassland, Lesotho
+      Highland Basalt Grassland, uKhahlamba Basalt Grassland, Northern Drakensberg Highland Grassland,
+      Southern Drakensberg Highland Grassland, Drakensberg Afroalpine Heathland'
   highveld_native:
   - *id001
   sun:
@@ -121,6 +131,10 @@ evidence:
   - src: pza
     basis: derived
     quote: A fairly hard prune is recommended on older plants.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   flowering_count:
   - src: pza
     basis: stated

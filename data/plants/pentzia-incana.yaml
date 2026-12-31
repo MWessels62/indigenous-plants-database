@@ -1,18 +1,19 @@
-id: ''
+id: P0982
 botanical_name: Pentzia incana
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/pentzia-incana
+- https://redlist.sanbi.org/species.php?species=3288-26
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List used; also listed by other sources: Gauteng (PZA); North West (PZA).'
 - 'Water needs derived: “This is a fast-growing, water-wise plant that can be enhanced with proper pruning
   when ne…”.'
+- Red List assessment date 2012/11/15.
 derived_fields:
-- biomes
 - water
 values:
   botanical_name: Pentzia incana
@@ -25,9 +26,9 @@ values:
   common_other: mohantsoana (Sotho)
   plant_type: Shrub, Groundcover
   leaf_habit: Unknown
-  provinces: Gauteng, North West, Free State, Eastern Cape, Western Cape, Northern Cape
-  biomes: Fynbos, Succulent Karoo, Nama-Karoo
-  highveld_native: Y
+  provinces: Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Fynbos, Succulent Karoo, Nama-Karoo, Desert
+  highveld_native: N
   sun: Full sun
   frost: Hardy
   drought: High
@@ -55,16 +56,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Pentzia incana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -84,22 +85,13 @@ evidence:
     quote: 'Plant Type: Ground Cover'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, North West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, Western Cape'
   biomes:
-  - src: pza
-    basis: derived
-    quote: In South Africa it is found in different biomes and vegetation-types which include Succulent
-      Karoo, Nama Karoo, Fynbos and Renosterveld.
-  - src: pza
-    basis: derived
-    quote: In South Africa it is found in different biomes and vegetation-types which include Succulent
-      Karoo, Nama Karoo, Fynbos and Renosterveld.
-  - src: pza
-    basis: derived
-    quote: In South Africa it is found in different biomes and vegetation-types which include Succulent
-      Karoo, Nama Karoo, Fynbos and Renosterveld.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Desert, Fynbos, Nama Karoo, Succulent Karoo'
   highveld_native:
   - *id002
   sun:
@@ -159,6 +151,10 @@ evidence:
   - src: pza
     basis: stated
     quote: Sunbirds and/or rodents also visit it in search of food and nectar.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: zone4

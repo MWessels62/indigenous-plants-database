@@ -1,14 +1,19 @@
-id: ''
+id: P0953
 botanical_name: Eriocephalus racemosus
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/eriocephalus-racemosus
+- https://redlist.sanbi.org/genus.php?genus=3157
+- https://redlist.sanbi.org/species.php?species=3157-62
+- https://redlist.sanbi.org/species.php?species=3157-25
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 3 (not Zone 4, Highveld).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+  Red List distribution: Northern Cape, Western Cape, Eastern Cape (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 3 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked
+  (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “This is a very hardy plant and a plus for every garden as it ‘drinks’ very little
   water.”.'
 - 'Shape derived: “Eriocephalus racemosus is a dense, erect shrub that can easily reach a height of 1.5
@@ -17,6 +22,7 @@ notes:
   also attract ins…”.'
 - 'Maintenance derived: “Thin the bush out by regular pruning to allow for air circulation, to prevent
   an environm…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 derived_fields:
 - birds
 - maintenance
@@ -61,16 +67,16 @@ values:
   invasive_roots: Unknown
   maintenance: Medium
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Eriocephalus racemosus
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -85,11 +91,16 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Northern Cape, Western Cape'
+    quote: 'var. affinis: Northern Cape, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. racemosus: Eastern Cape, Western Cape'
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -111,25 +122,25 @@ evidence:
     basis: stated
     quote: the soil must be well drained in order to prevent overwatering
   height_min:
-  - &id003
+  - &id004
     src: pza
     basis: stated
     quote: Eriocephalus racemosus is a dense, erect shrub that can easily reach a height of 1.5 m, with
       silver-hairy leaves which are linear and highly aromatic and dense…
   height_max:
-  - *id003
+  - *id004
   shape:
   - src: pza
     basis: derived
     quote: Eriocephalus racemosus is a dense, erect shrub that can easily reach a height of 1.5 m, with
       silver-hairy leaves which are linear and highly aromatic and dense…
   hedge:
-  - &id004
+  - &id005
     src: pza
     basis: mapped
     quote: 'Special feature: Hedge/screen'
   hedge_type:
-  - *id004
+  - *id005
   garden_uses:
   - src: pza
     basis: mapped
@@ -158,6 +169,11 @@ evidence:
     basis: derived
     quote: Thin the bush out by regular pruning to allow for air circulation, to prevent an environment
       for fungal growth.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Eriocephalus racemosus L. var. affinis (DC.) Harv.: Least Concern; Eriocephalus
+      racemosus L. var. racemosus: Least Concern'
 inclusion:
   qualifies: true
   basis: unproven

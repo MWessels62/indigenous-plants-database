@@ -1,14 +1,16 @@
-id: ''
+id: P0940
 botanical_name: Adromischus fallax
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/adromischus-fallax
+- https://redlist.sanbi.org/species.php?species=3831-12
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- Biomes partly derived from habitat wording (Albany Thicket).
+- Red List assessment date 2019/11/09.
 - Height is that of the flower stalk.
 derived_fields:
 - biomes
@@ -22,7 +24,7 @@ values:
   plant_type: Succulent
   leaf_habit: Unknown
   provinces: Eastern Cape
-  biomes: Albany Thicket
+  biomes: Grassland, Albany Thicket
   highveld_native: N
   sun: Partial shade, Shade
   frost: Moderate
@@ -51,16 +53,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Rare
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Adromischus fallax
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   common_en:
   - &id001
     src: pza
@@ -74,10 +76,13 @@ evidence:
     quote: 'Plant Type: Succulent'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape'
+    quote: 'Provincial distribution: Eastern Cape'
   biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Karoo Escarpment Grassland, Escarpment Arid Thicket'
   - src: pza
     basis: derived
     quote: The associated vegetation consists of Camdebo Escarpment Thicket of the Albany Thicket Biome
@@ -123,6 +128,10 @@ evidence:
   - src: pza
     basis: stated
     quote: The tubular flower has pink lobes, and is pollinated by insects.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
   height_max:
   - src: pza
     basis: stated

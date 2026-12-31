@@ -1,15 +1,18 @@
-id: ''
+id: P0951
 botanical_name: Diascia vigilis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/diascia-vigilis
+- https://redlist.sanbi.org/species.php?species=1121-78
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+  Red List distribution: Free State, KwaZulu-Natal (Gauteng not included); PlantZAfrica zones: Zone 1,
+  Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked (Random
+  Harvest).'
 - Biomes derived from habitat wording.
+- Red List assessment date 2005/04/05.
 - 'Frost (PZA): its hardiness is “variable and seems to be area specific”, so Frost stays Unknown.'
 derived_fields:
 - biomes
@@ -56,16 +59,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Diascia vigilis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Scrophulariaceae'
+    quote: Family SCROPHULARIACEAE
   common_en:
   - &id001
     src: pza
@@ -84,9 +87,9 @@ evidence:
       perennial.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Free State, KwaZulu-Natal'
+    quote: 'Provincial distribution: Free State, KwaZulu-Natal'
   biomes:
   - src: pza
     basis: derived
@@ -150,6 +153,10 @@ evidence:
   - src: pza
     basis: stated
     quote: These glands are oil-bearing cells called elaiophores and the oil attracts pollinators.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_max:
   - src: pza
     basis: stated

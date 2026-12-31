@@ -14,7 +14,7 @@ species:
   - {name: Searsia pondoensis, synonyms: [], redlist: null}
   - {name: Greyia flanaganii, synonyms: [], redlist: null}
   - {name: Anisodontea scabrosa, synonyms: [], redlist: null}
-  - {name: Eriocephalus racemosus, synonyms: [], redlist: null}
+  - {name: Eriocephalus racemosus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Melolobium candicans, synonyms: [], redlist: null}
   - {name: Pentzia incana, synonyms: [], redlist: null}
   - {name: Euryops chrysanthemoides, synonyms: [], redlist: null}
@@ -39,11 +39,11 @@ species:
   - {name: Crabbea angustifolia, synonyms: [], redlist: null}
   - {name: Ruellia patula, synonyms: [], redlist: null}
   - {name: Raphionacme hirsuta, synonyms: [], redlist: null}
-  - {name: Pachycarpus campanulatus, synonyms: [], redlist: null}
+  - {name: Pachycarpus campanulatus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Pachycarpus concolor, synonyms: [], redlist: null, pza_page: Pachycarpus concolor subsp. concolor, subspecies_pages: true}
   - {name: Xysmalobium involucratum, synonyms: [], redlist: null}
   - {name: Triumfetta annua, synonyms: [], redlist: null}
-  - {name: Ursinia nana, synonyms: [], redlist: null}
+  - {name: Ursinia nana, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Trichodesma angustifolium, synonyms: [], redlist: null}
   - {name: Jamesbrittenia breviflora, synonyms: [], redlist: null}
   - {name: Jamesbrittenia tysonii, synonyms: [], redlist: null}
@@ -55,7 +55,7 @@ species:
   - {name: Syncolostemon rotundifolius, synonyms: [], redlist: null}
   - {name: Stachys tubulosa, synonyms: [], redlist: null}
   # Climbers
-  - {name: Kedrostis hirtella, synonyms: [], redlist: null}
+  - {name: Kedrostis leloja, synonyms: [Kedrostis hirtella], redlist: null, pza_page: Kedrostis hirtella}
   # Water and damp-soil plants
   - {name: Bolboschoenus maritimus, synonyms: [], redlist: null}
   - {name: Xyris capensis, synonyms: [], redlist: null}
@@ -70,4 +70,4 @@ species:
   - {name: Euphorbia sekukuniensis, synonyms: [], redlist: null}
   - {name: Kleinia venteri, synonyms: [], redlist: null}
   - {name: Adromischus fallax, synonyms: [], redlist: null}
-  - {name: Crassula exilis, synonyms: [], redlist: null}
+  - {name: Crassula exilis, synonyms: [], redlist: null, subspecies_pages: true}

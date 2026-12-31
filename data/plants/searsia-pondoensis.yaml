@@ -1,15 +1,18 @@
-id: ''
+id: P0986
 botanical_name: Searsia pondoensis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/searsia-pondoensis
+- https://redlist.sanbi.org/species.php?species=5522-111
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Eastern Cape (PZA).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2005/07/29.
 derived_fields:
 - biomes
 - water
@@ -22,7 +25,7 @@ values:
   common_other: inHlangushane (Siswati)
   plant_type: Perennial, Shrub
   leaf_habit: Unknown
-  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
   biomes: Grassland
   highveld_native: N
   sun: Full sun
@@ -52,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Searsia pondoensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Anacardiaceae'
+    quote: Family ANACARDIACEAE
   common_en:
   - &id001
     src: pza
@@ -80,9 +83,9 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
@@ -130,6 +133,10 @@ evidence:
     basis: stated
     quote: Most of the fruit of other species of Searsia attract birds and are pollinated by bees and
       butterflies; it’s likely that the same is true for this species.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   frost:
   - src: pza
     basis: stated

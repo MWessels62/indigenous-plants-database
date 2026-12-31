@@ -1,17 +1,19 @@
-id: ''
+id: P0981
 botanical_name: Parinari capensis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/parinari-capensis-subsp-capensis
+- https://redlist.sanbi.org/genus.php?genus=1007
+- https://redlist.sanbi.org/species.php?species=1007-1
+- https://redlist.sanbi.org/species.php?species=1007-2
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. capensis.'
 - Biomes derived from habitat wording.
 - 'Shape derived: “The dwarf suffrutex, which is normally less than 200 mm tall, has a fascinating growth
   pa…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 - 'Frost: PZA says it “has a low tolerance for frost”, although it also lists it for the Highveld zone.'
 derived_fields:
 - biomes
@@ -58,16 +60,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Parinari capensis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Chrysobalanaceae'
+    quote: Family CHRYSOBALANACEAE
   common_en:
   - &id001
     src: pza
@@ -91,9 +93,13 @@ evidence:
     quote: a large evergreen tree of southern and tropical Africa
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+    quote: 'subsp. capensis: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. incohata: KwaZulu-Natal'
   biomes:
   - src: pza
     basis: derived
@@ -105,6 +111,7 @@ evidence:
       where it thrives in a variety of habitats, including grassland, …
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -147,6 +154,11 @@ evidence:
   - src: pza
     basis: stated
     quote: Regular pruning may be necessary to shape the tree
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Parinari capensis Harv. subsp. capensis: Least Concern; Parinari capensis Harv.
+      subsp. incohata F.White: Least Concern'
   height_max:
   - src: pza
     basis: stated
@@ -161,8 +173,8 @@ evidence:
     quote: in the months of September and October
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

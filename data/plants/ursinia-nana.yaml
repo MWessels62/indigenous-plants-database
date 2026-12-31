@@ -1,15 +1,18 @@
-id: ''
+id: P0995
 botanical_name: Ursinia nana
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/ursinia-nana
+- https://redlist.sanbi.org/genus.php?genus=3084
+- https://redlist.sanbi.org/species.php?species=3084-45
+- https://redlist.sanbi.org/species.php?species=3084-46
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. leptophylla, subsp.
+  nana.'
 - 'Birds ''Insects'' derived: “The purpose of planting perennials and annuals together, is to acquire
   various flowering …”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
 - 'Life cycle (PZA): an annual that lives about 5 months; the Plant type list has no “annual” option,
   so Plant type stays Unknown.'
 - 'Spreads (PZA): it “can be weedy on agricultural and disturbed lands”.'
@@ -29,7 +32,7 @@ values:
   leaf_habit: Unknown
   provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
     Cape, Northern Cape
-  biomes: Unknown
+  biomes: Grassland, Savanna, Fynbos, Succulent Karoo, Desert
   highveld_native: Y
   sun: Full sun
   frost: Unknown
@@ -58,16 +61,16 @@ values:
   invasive_roots: Low
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Ursinia nana
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -80,12 +83,85 @@ evidence:
   - *id001
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
-      West, Northern Cape, Western Cape'
+    quote: 'subsp. leptophylla: Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. nana: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Kahams Mountain Desert, Roggeveld Karoo, Lesotho Highland Basalt Grassland,
+      Western Little Karoo, Central Richtersveld Mountain Shrubland, Koedoesberge-Moordenaars Karoo, Tanqua
+      Karoo, Gamka Karoo, Bushmanland Arid Grassland, Bushmanland Basin Shrubland, Eastern Upper Karoo,
+      Hantam Karoo, Sundays Mesic Thicket, Eastern Free State Clay Grassland, Eastern Free State Sandy
+      Grassland, Basotho Montane Shrubland, Besemkaree Koppies Shrubland, Matjiesfontein Quartzite Fynbos,
+      Northern Upper Karoo, Tanqua Wash Riviere, Southern Karoo Riviere, Bushmanland Vloere, Kuruman Thornveld,
+      Namaqualand Riviere, Karoo Escarpment Grassland, Albany Alluvial Vegetation, Upper Karoo Hardeveld,
+      Roggeveld Shale Renosterveld, Namaqualand Klipkoppe Shrubland, Matjiesfontein Shale Renosterveld,
+      Kuruman Mountain Bushveld, Western Upper Karoo, Namaqualand Blomveld, Bushmanland Sandy Grassland,
+      Eastern Lower Karoo, Eastern Gariep Rocky Desert, Kouga Grassy Sandstone Fynbos, Tarkastad Montane
+      Shrubland, Lower Gariep Broken Veld, Amathole Montane Grassland, Kouga Sandstone Fynbos, North Swartberg
+      Sandstone Fynbos, Hantam Plateau Dolerite Renosterveld, Namaqualand Granite Renosterveld, South
+      Langeberg Sandstone Fynbos, Eastern Ruens Shale Renosterveld, Humansdorp Shale Renosterveld, Central
+      Mountain Shale Renosterveld, Swellendam Silcrete Fynbos, Garden Route Shale Fynbos, Soweto Highveld
+      Grassland, Garden Route Granite Fynbos, uKhahlamba Basalt Grassland, Xhariep Karroid Grassland,
+      Central Free State Grassland, Rand Highveld Grassland, Knysna Sand Fynbos, Senqu Montane Shrubland,
+      Soutpansberg Summit Sourveld, Montagu Shale Renosterveld, Gordonia Duneveld, Motherwell Karroid
+      Thicket, Escarpment Arid Thicket, Prince Albert Succulent Karoo, Eastern Little Karoo, Ghaap Plateau
+      Vaalbosveld, Tanqua Escarpment Shrubland, Grass Ridge Bontveld, Grahamstown Grassland Thicket, Stinkfonteinberge
+      Eastern Apron Shrubland, Aggeneys Gravel Vygieveld, Doubledrift Karroid Thicket, Kimberley Thornveld,
+      Bushmanland Inselberg Shrubland, Sundays Valley Thicket, Baviaans Valley Thicket, Albany Valley
+      Thicket, Namaqualand Shale Shrubland, Namaqualand Heuweltjieveld, Upper Gariep Alluvial Vegetation,
+      Cape Lowland Alluvial Vegetation, Gold Reef Mountain Bushveld, St Francis Dune Thicket, Anenous
+      Plateau Shrubland, Soutpansberg Mountain Bushveld, Goukamma Dune Thicket, Moot Plains Bushveld,
+      Escarpment Valley Thicket, Canca Limestone Fynbos, Fish Mesic Thicket, Swartruggens Quartzite Fynbos,
+      Escarpment Mesic Thicket, Montagu Shale Fynbos, Stinkfonteinberge Quartzite Fynbos, Breede Quartzite
+      Fynbos, Suurberg Quartzite Fynbos, Bokkeveld Sandstone Fynbos, Fish Valley Thicket, Overberg Sandstone
+      Fynbos, North Langeberg Sandstone Fynbos, Bethelsdorp Bontveld, North Outeniqua Sandstone Fynbos,
+      South Outeniqua Sandstone Fynbos, Graafwater Sandstone Fynbos, Tsitsikamma Sandstone Fynbos, South
+      Rooiberg Sandstone Fynbos, North Kammanassie Sandstone Fynbos, South Kammanassie Sandstone Fynbos,
+      Kogelberg Sandstone Fynbos, Helskloof Canyon Desert, Western Coastal Shale Band Vegetation, Northern
+      Inland Shale Band Vegetation, Western Gariep Hills Desert, Western Gariep Lowland Desert, Eastern
+      Gariep Plains Desert, Peninsula Granite Fynbos, Northern Nababiepsberge Mountain Desert, Eastern
+      Inland Shale Band Vegetation, Hamburg Dune Thicket, Saldanha Flats Strandveld, Willowmore Gwarrieveld,
+      Lower Gariep Alluvial Vegetation, Highveld Alluvial Vegetation, Muscadel Riviere, Western Gwarrieveld,
+      Mons Ruber Fynbos Thicket, Cape Winelands Shale Fynbos, Peninsula Shale Fynbos, Suurberg Shale Fynbos,
+      Gamka Arid Thicket, Richtersveld Sheet Wash Desert, Boland Granite Fynbos, Central Coastal Shale
+      Band Vegetation, Elim Ferricrete Fynbos, Oudshoorn Karroid Thicket, Albertinia Sand Fynbos, Cape
+      Flats Sand Fynbos, Hopefield Sand Fynbos, Leipoldtville Sand Fynbos, Nanaga Savanna Thicket, Greyton
+      Shale Fynbos, Noms Mountain Desert, Central Knersvlakte Vygieveld, Drakensberg Foothill Moist Grassland,
+      Kosiesberg Succulent Shrubland, Rooiberg Quartz Vygieveld, Kamiesberg Mountains Shrubland, Platbakkies
+      Succulent Shrubland, Kobee Succulent Shrubland, Knersvlakte Dolomite Vygieveld, Vanrhynsdorp Gannabosveld,
+      Umdaus Mountains Succulent Shrubland, Knersvlakte Quartz Vygieveld, Eenriet Plains Succulent Shrubland,
+      Southern Namaqualand Quartzite Klipkoppe Shrubland, Northern Knersvlakte Vygieveld, Midlands Mistbelt
+      Grassland, Mooi River Highland Grassland, Low Escarpment Moist Grassland, Moist Coast Hinterland
+      Grassland, Bedford Dry Grassland, Breede Shale Renosterveld, Knersvlakte Shale Vygieveld, Makhado
+      Sweet Bushveld, Bhisho Thornveld, KwaZulu-Natal Sandstone Sourveld, KwaZulu-Natal Hinterland Thornveld,
+      Kuruman Vaalbosveld, Koranna-Langeberg Mountain Bushveld, Postmasburg Thornveld, Olifantshoek Plains
+      Thornveld, Kathu Bushveld, Southern Richtersveld Scorpionstailveld, Sekhukhune Mountain Bushveld,
+      Northern Free State Shrubland, Andesite Mountain Bushveld, Robertson Karoo, Agter-Sederberg Shrubland,
+      Swartruggens Quartzite Karoo, Little Karoo Quartz Vygieveld, Namaqualand Spinescent Grassland, Rosyntjieberg
+      Succulent Shrubland, Northern Richtersveld Scorpionstailveld, Marikana Thornveld, Nieuwoudtville-Roggeveld
+      Dolerite Renosterveld, East Griqualand Grassland, Ceres Shale Renosterveld, Baviaanskloof Shale
+      Renosterveld, Uniondale Shale Renosterveld, Swartberg Shale Renosterveld, Western Ruens Shale Renosterveld,
+      Peninsula Shale Renosterveld, Vanrhynsdorp Shale Renosterveld, Swartland Shale Renosterveld, Swartland
+      Granite Renosterveld, South Eastern Coastal Thornveld, Ruens Silcrete Renosterveld, Swartland Silcrete
+      Renosterveld, Swartland Alluvium Renosterveld, Breede Alluvium Renosterveld, Loerie Conglomerate
+      Fynbos, Kango Conglomerate Fynbos, Peninsula Sandstone Fynbos, Cederberg Sandstone Fynbos, Kango
+      Limestone Renosterveld, Aliwal North Dry Grassland, Long Tom Pass Montane Grassland, Steenkampsberg
+      Montane Grassland, Waterberg-Magaliesberg Summit Sourveld, Northern Escarpment Quartzite Sourveld,
+      Leolo Summit Sourveld, Sekhukhune Montane Grassland, Eastern Highveld Grassland, Egoli Granite Grassland,
+      Albany Bontveld, Winburg Grassy Shrubland, Algoa Sandstone Fynbos, Carletonville Dolomite Grassland,
+      Vaal-Vet Sandy Grassland, Northern Drakensberg Highland Grassland, Southern Drakensberg Highland
+      Grassland, Stormberg Plateau Grassland, Amathole Mistbelt Grassland, Drakensberg Afroalpine Heathland,
+      Cape Flats Dune Strandveld, Bloemfontein Karroid Shrubland'
   highveld_native:
   - *id002
+  - *id003
   sun:
   - src: pza
     basis: mapped
@@ -104,21 +180,21 @@ evidence:
     basis: stated
     quote: in well-drained, sandy, gravel or loam soil
   height_min:
-  - &id003
-    src: pza
-    basis: stated
-    quote: Ursinia nana is a member of the sunflower family (Asteraceae) which grows to a height of about
-      200 mm and with a spread of 150 mm.
-  height_max:
-  - *id003
-  spread_min:
   - &id004
     src: pza
     basis: stated
     quote: Ursinia nana is a member of the sunflower family (Asteraceae) which grows to a height of about
       200 mm and with a spread of 150 mm.
-  spread_max:
+  height_max:
   - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: Ursinia nana is a member of the sunflower family (Asteraceae) which grows to a height of about
+      200 mm and with a spread of 150 mm.
+  spread_max:
+  - *id005
   garden_uses:
   - src: pza
     basis: stated
@@ -149,6 +225,11 @@ evidence:
   - src: pza
     basis: stated
     quote: Roots are non-invasive.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Ursinia nana DC. subsp. leptophylla Prassler: Least Concern; Ursinia nana DC.
+      subsp. nana: Least Concern'
   flowering_count:
   - src: pza
     basis: stated
@@ -163,8 +244,9 @@ evidence:
     quote: An attractive, spreading, annual herb with yellow flowers
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Free State, Gauteng, Limpopo, Mpumalanga, Northern Cape, North West,
+      Eastern Cape, KwaZulu-Natal, Western Cape'

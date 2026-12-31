@@ -1,17 +1,18 @@
-id: ''
+id: P0969
 botanical_name: Kleinia venteri
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/kleinia-venteri
+- https://redlist.sanbi.org/species.php?species=3239-27
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- Red List assessment date 2021/03/24.
 - 'Frost (PZA): it is called “frost hardy”, although its bushveld habitat has only light frost.'
+- 'Critically Endangered (Red List) and known only from around Polokwane: buy nursery-raised plants only.'
 derived_fields:
-- biomes
 - flowering_months
 - shape
 - water
@@ -35,7 +36,7 @@ values:
   garden_height_max: Unknown
   height_min: Unknown
   height_max: 0.07
-  spread_min: 0.03
+  spread_min: Unknown
   spread_max: Unknown
   shape: Unknown
   growth_rate: Unknown
@@ -54,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Critically Endangered
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Kleinia venteri
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -82,14 +83,13 @@ evidence:
       network of white, succulent stems (stolons) about 13–19 mm in …
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Limpopo'
+    quote: 'Provincial distribution: Limpopo'
   biomes:
-  - src: pza
-    basis: derived
-    quote: Plants grow in Polokwane Plateau Bushveld in an open grassy Acacia caffra and A. tortilis savanna,
-      at an altitude of about 1 300–1 500 m above sea level.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Polokwane Plateau Bushveld'
   highveld_native:
   - *id002
   sun:
@@ -129,8 +129,7 @@ evidence:
   spread_min:
   - src: pza
     basis: stated
-    quote: The aerial branches are ascending, 30–120 mm long and 3–11 mm in diameter, articulated where
-      the side shoots join, green and covered with a pale powdery bloom.
+    quote: The aerial branches are ascending, 30–120 mm long
   spread_max:
   - src: pza
     basis: stated
@@ -159,6 +158,10 @@ evidence:
   - src: pza
     basis: stated
     quote: The whitish tubular flowers within the flower head suggest pollination by an insect.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Critically Endangered'
   flowering_count:
   - src: pza
     basis: stated

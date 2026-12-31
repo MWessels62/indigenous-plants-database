@@ -1,15 +1,17 @@
-id: ''
+id: P0993
 botanical_name: Triumfetta annua
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/triumfetta-annua
+- https://redlist.sanbi.org/species.php?species=934-4001
 notes:
 - 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Shape derived: “Triumfetta annua is a spreading, annual herb or shrub, 0.1–9 m tall.”.'
+- Red List assessment date 2005/06/30.
 - 'Life cycle (PZA): an annual herb or shrub; the Plant type list has no “annual” option, so Plant type
   stays Unknown.'
 - 'Height: PZA prints “0.1–9 m tall”, which looks like a misprint for a small annual, so the maximum stays
@@ -58,16 +60,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Triumfetta annua
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Malvaceae'
+    quote: Family MALVACEAE
   common_en:
   - &id001
     src: pza
@@ -152,6 +154,10 @@ evidence:
   - src: pza
     basis: stated
     quote: The fruits are burs with specially adapted hooks or barbs
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   flowering_count:
   - src: pza
     basis: stated

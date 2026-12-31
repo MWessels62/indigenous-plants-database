@@ -1,16 +1,19 @@
-id: ''
+id: P0966
 botanical_name: Justicia campylostemon
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/justicia-campylostemon
+- https://redlist.sanbi.org/species.php?species=3907-10
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
   it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
-  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga (Gauteng not included); PlantZAfrica
+  zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng nursery catalogue checked
+  (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Shape derived: “Justicia campylostemon is a fast growing, multi-branched shrub up to 3 m that is naturall…”.'
+- Red List assessment date 2006/01/19.
 derived_fields:
 - biomes
 - flowering_months
@@ -54,16 +57,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Justicia campylostemon
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Acanthaceae'
+    quote: Family ACANTHACEAE
   common_en:
   - &id001
     src: pza
@@ -82,9 +85,9 @@ evidence:
       flowers almost all year long, that does well in the shade.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
   - src: pza
     basis: derived
@@ -114,6 +117,10 @@ evidence:
   - src: pza
     basis: stated
     quote: from summer until late autumn (Dec.-May)
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   height_max:
   - src: pza
     basis: stated

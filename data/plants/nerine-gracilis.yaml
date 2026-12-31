@@ -1,20 +1,18 @@
-id: ''
+id: P0974
 botanical_name: Nerine gracilis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/nerine-gracilis
+- https://redlist.sanbi.org/species.php?species=2078-16
 notes:
-- 'Highveld suitability (PZA): “It is probably very resistant to cold as it grows in areas with lowest
-  winter temperatures in South Africa and is suitable for Highveld gardens.”.'
-- Biomes derived from habitat wording.
 - 'Water needs derived: “Nerine gracilis is frost tolerant, requires ample water, cool temperatures, and
   clay soil…”.'
+- Red List assessment date 2013/01/16.
 - 'Pets (PZA): plant it only “in areas where pets cannot access them”.'
 - 'Growing (PZA): in the wild it grows in clay that is waterlogged in summer; in gardens PZA suggests
   a free-draining mix, best in containers.'
 derived_fields:
-- biomes
 - shape
 - water
 values:
@@ -56,16 +54,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Vulnerable
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Nerine gracilis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Amaryllidaceae'
+    quote: Family AMARYLLIDACEAE
   plant_type:
   - src: pza
     basis: stated
@@ -76,14 +74,15 @@ evidence:
     quote: Nerine gracilis is a fast-growing, deciduous, summer flowering, perennial bulb 160-360 mm tall.
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Free State, Gauteng, Mpumalanga, North West'
+    quote: 'Provincial distribution: Free State, Gauteng, Mpumalanga, North West'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It occurs in damp grassland in heavy clay, growing in seasonally wet depressions in shallow
-      soil over dolerite rock sheets.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Ithala Quartzite Sourveld, Soweto Highveld Grassland, Frankfort Highveld Grassland,
+      Steenkampsberg Montane Grassland, Sekhukhune Montane Grassland, Paulpietersburg Moist Grassland,
+      Eastern Highveld Grassland, Rand Highveld Grassland, Western Highveld Sandy Grassland'
   highveld_native:
   - *id001
   sun:
@@ -133,6 +132,10 @@ evidence:
   - src: pza
     basis: stated
     quote: Nerines are poisonous to animals (pets) when eaten
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
   common_en:
   - src: pza
     basis: stated
@@ -147,9 +150,8 @@ evidence:
     quote: 160-360 mm tall
 inclusion:
   qualifies: true
-  basis: sentence
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: It is probably very resistant to cold as it grows in areas with lowest winter temperatures
-      in South Africa and is suitable for Highveld gardens.
+    quote: 'Provincial distribution: Free State, Gauteng, Mpumalanga, North West'

@@ -1,15 +1,17 @@
-id: ''
+id: P0972
 botanical_name: Melolobium candicans
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/melolobium-candicans
+- https://redlist.sanbi.org/species.php?species=282-6
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - Biomes derived from habitat wording.
 - 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2005/06/30.
 - 'Poisoning (PZA): “suspected of causing poisoning in small stock, but nothing definite is on record”,
   so Pet toxicity stays Unknown.'
 derived_fields:
@@ -54,16 +56,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Melolobium candicans
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Fabaceae'
+    quote: Family FABACEAE
   common_en:
   - &id001
     src: pza
@@ -80,9 +82,9 @@ evidence:
     quote: 'Plant Type: Shrub'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, North West, Northern Cape, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, North West, Western Cape'
   biomes:
   - src: pza
     basis: derived
@@ -142,6 +144,10 @@ evidence:
     basis: stated
     quote: A widespread, thorny, aromatic, dwarf shrublet with divaricately branched, white-velvety stems
       ending in sharp spines, yellow flowers and hairy pods.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
   basis: zone4

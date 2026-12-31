@@ -1,19 +1,18 @@
-id: ''
+id: P0949
 botanical_name: Crinum paludosum
 confidence: Low
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/crinum-paludosum
+- https://redlist.sanbi.org/species.php?species=2087-23
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
 - 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Phenanthridine
   alkaloids are present in many popular garden lilies (Narcissus narcissus, jonquil, daffodil; Tulipa
   – tulip; Amaryllis – amaryllis, crinum; Hyac…”. Severity: “in severe cases ataxia, collapse, hypothermia,
   hypotension, bradycardia, severe abdominal pain, hyperglycaemia and dehydration may be present, and
   the affected…”.'
+- Red List assessment date 2017/05/23.
 - 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
 - 'Leaf habit: PZA says the leaves die back in autumn “but not entirely”, and that the plant goes dormant
   after flowering; Deciduous is entered.'
@@ -31,7 +30,7 @@ values:
   plant_type: Bulb
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, North West, KwaZulu-Natal
-  biomes: Unknown
+  biomes: Savanna, Indian Ocean Coastal Belt
   highveld_native: Y
   sun: Full sun, Shade
   frost: Unknown
@@ -60,16 +59,20 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Crinum paludosum
   family:
+  - src: redlist
+    basis: stated
+    quote: Family AMARYLLIDACEAE
+  common_en:
   - src: pza
     basis: stated
-    quote: 'Family: Amaryllidaceae'
+    quote: bushveld vlei lily
   plant_type:
   - src: pza
     basis: stated
@@ -80,9 +83,13 @@ evidence:
     quote: After flowering, the leaves die off and the plant goes dormant.
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, North West'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Indian Ocean Coastal Belt, Savanna'
   highveld_native:
   - *id001
   sun:
@@ -128,10 +135,10 @@ evidence:
     basis: derived
     quote: in severe cases ataxia, collapse, hypothermia, hypotension, bradycardia, severe abdominal pain,
       hyperglycaemia and dehydration may be present, and the affected animal may not recover
-  common_en:
-  - src: pza
+  conservation:
+  - src: redlist
     basis: stated
-    quote: bushveld vlei lily
+    quote: 'Status and Criteria: Least Concern'
   flowering_count:
   - src: pza
     basis: stated
@@ -142,8 +149,8 @@ evidence:
     quote: given plenty of water
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, North West'

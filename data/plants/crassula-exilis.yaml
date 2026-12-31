@@ -1,15 +1,24 @@
-id: ''
+id: P0948
 botanical_name: Crassula exilis
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/crassula-exilis
+- https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-150
+- https://redlist.sanbi.org/species.php?species=3835-151
+- https://redlist.sanbi.org/species.php?species=3835-943
+- https://redlist.sanbi.org/species.php?species=3835-152
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
   in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
   Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of all 4 subspecies/varieties combined; none in Gauteng.'
 - 'Water needs derived: “Plants do not require much water and are resilient during dry spells.”.'
 - Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: Red List subspecies differ – Crassula exilis Harv. subsp. cooperi (Regel) Toelken: Least
+  Concern; Crassula exilis Harv. subsp. exilis: Rare; Crassula exilis Harv. subsp. picturata (Boom) G.D.Rowley:
+  Least Concern; Crassula exilis Harv. subsp. sedifolia (N.E.Br.) Toelken: Least Concern.'
 - Height is that of the flower heads.
 derived_fields:
 - flowering_months
@@ -24,7 +33,7 @@ values:
   plant_type: Succulent
   leaf_habit: Unknown
   provinces: Eastern Cape, Northern Cape
-  biomes: Unknown
+  biomes: Grassland
   highveld_native: N
   sun: Full sun, Partial shade, Shade
   frost: Unknown
@@ -60,20 +69,39 @@ evidence:
     basis: stated
     quote: Crassula exilis
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Crassulaceae'
+    quote: Family CRASSULACEAE
   plant_type:
   - src: pza
     basis: stated
     quote: 'Plant Type: Succulent'
   provinces:
   - &id001
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Northern Cape'
+    quote: 'subsp. cooperi: Eastern Cape, Northern Cape'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. exilis: Northern Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. picturata: Eastern Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. sedifolia: Northern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Namaqualand Blomveld, Namaqualand Klipkoppe Shrubland, Bushmanland Arid Grassland'
   highveld_native:
   - *id001
+  - *id002
+  - *id003
+  - *id004
   sun:
   - src: pza
     basis: mapped

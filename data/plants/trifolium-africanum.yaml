@@ -1,20 +1,18 @@
-id: ''
+id: P0992
 botanical_name: Trifolium africanum
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/trifolium-africanum
+- https://redlist.sanbi.org/species.php?species=363-4001
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List used; also listed by other sources: Western Cape (PZA).'
 - 'Birds ''Insects'' derived: “Trifolium africanum have colourful flowers that attract insects to assist
   in pollination.”.'
 - 'Maintenance derived: “It requires very little maintenance, can be watered twice a week in summer and
   once in wi…”.'
+- Red List assessment date 2015/06/15.
 derived_fields:
-- biomes
 - birds
 - maintenance
 values:
@@ -27,8 +25,8 @@ values:
     moqoiqoi (Sotho); moqophi (Sotho)
   plant_type: Perennial, Groundcover
   leaf_habit: Unknown
-  provinces: Gauteng, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
-  biomes: Grassland
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Fynbos
   highveld_native: Y
   sun: Partial shade
   frost: Hardy
@@ -57,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Low
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Trifolium africanum
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Fabaceae'
+    quote: Family FABACEAE
   common_en:
   - &id001
     src: pza
@@ -86,14 +84,31 @@ evidence:
     quote: 'Plant Type: Ground Cover'
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Western Cape'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North
+      West'
   biomes:
-  - src: pza
-    basis: derived
-    quote: The genus Trifolium has a cosmopolitan distribution, occurring from western Africa, to southern
-      America and to the Mediterranean in the north, where it is rest…
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Vaal Reefs Dolomite Sinkhole Woodland, Wakkerstroom Montane Grassland, Amersfoort
+      Highveld Clay Grassland, Eastern Highveld Grassland, Rand Highveld Grassland, Zastron Moist Grassland,
+      Bloemfontein Karroid Shrubland, Winburg Grassy Shrubland, Central Free State Grassland, Besemkaree
+      Koppies Shrubland, Xhariep Karroid Grassland, Aliwal North Dry Grassland, Carletonville Dolomite
+      Grassland, Amathole Montane Grassland, Klerksdorp Thornveld, Sekhukhune Montane Grassland, Vredefort
+      Dome Granite Grassland, Vaal-Vet Sandy Grassland, Karoo Escarpment Grassland, Western Lesotho Basalt
+      Shrubland, Lesotho Highland Basalt Grassland, uKhahlamba Basalt Grassland, Drakensberg-Amathole
+      Afromontane Fynbos, Northern Drakensberg Highland Grassland, Southern Drakensberg Highland Grassland,
+      Stormberg Plateau Grassland, Amathole Mistbelt Grassland, Drakensberg Afroalpine Heathland, Western
+      Highveld Sandy Grassland, Drakensberg Foothill Moist Grassland, Mooi River Highland Grassland, Income
+      Sandy Grassland, KwaZulu-Natal Highland Thornveld, Northern KwaZulu-Natal Moist Grassland, Low Escarpment
+      Moist Grassland, Moist Coast Hinterland Grassland, Dry Coast Hinterland Grassland, Bedford Dry Grassland,
+      Tarkastad Montane Shrubland, Queenstown Thornveld, Tsomo Grassland, Mthatha Moist Grassland, Paulpietersburg
+      Moist Grassland, Southern KwaZulu-Natal Moist Grassland, KaNgwane Montane Grassland, Northern Zululand
+      Mistbelt Grassland, Tsakane Clay Grassland, Soweto Highveld Grassland, Northern Free State Shrubland,
+      Frankfort Highveld Grassland, Basotho Montane Shrubland, Eastern Free State Sandy Grassland, Long
+      Tom Pass Montane Grassland, Steenkampsberg Montane Grassland, Eastern Free State Clay Grassland,
+      Lydenburg Thornveld, Senqu Montane Shrubland, Midlands Mistbelt Grassland, East Griqualand Grassland'
   highveld_native:
   - *id002
   sun:
@@ -141,14 +156,19 @@ evidence:
   - src: pza
     basis: derived
     quote: It requires very little maintenance, can be watered twice a week in summer and once in winter.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
   water:
   - src: pza
     basis: stated
     quote: can be watered twice a week in summer and once in winter
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North
+      West'

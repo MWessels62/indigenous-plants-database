@@ -1,22 +1,19 @@
-id: ''
+id: P0946
 botanical_name: Callilepis leptophylla
-confidence: Low
+confidence: Medium
 last_updated: '2026-12-31'
 source_urls:
 - https://pza.sanbi.org/callilepis-leptophylla
+- https://redlist.sanbi.org/species.php?species=2999-6
 notes:
-- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
-  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
-  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
-- Biomes derived from habitat wording.
 - 'Water needs derived: “Callilepis leptophylla can be planted in the garden in a sunny position in well-drained
   s…”.'
 - 'Birds ''Insects'' derived: “Its beautiful flowerheads attract insects and bees for pollination.”.'
+- Red List assessment date 2016/06/28.
 - 'Toxicity mentioned (not dog-specific): “The rootstock is toxic if eaten.”.'
 - 'Strong warning: PZA says the rootstock “is toxic if eaten”; keep it away from children and digging
   dogs.'
 derived_fields:
-- biomes
 - birds
 - water
 values:
@@ -29,7 +26,7 @@ values:
   plant_type: Perennial
   leaf_habit: Deciduous
   provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
-  biomes: Grassland
+  biomes: Grassland, Savanna
   highveld_native: Y
   sun: Full sun
   frost: Unknown
@@ -58,16 +55,16 @@ values:
   invasive_roots: Unknown
   maintenance: Unknown
   nursery: Unknown
-  conservation: Unknown
+  conservation: Least Concern
 evidence:
   botanical_name:
   - src: batch
     basis: stated
     quote: Callilepis leptophylla
   family:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Family: Asteraceae'
+    quote: Family ASTERACEAE
   common_en:
   - &id001
     src: pza
@@ -87,13 +84,13 @@ evidence:
     quote: Callilepis plants are deciduous, dying back in the winter months and resprouting in the spring.
   provinces:
   - &id002
-    src: pza
+    src: redlist
     basis: stated
-    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It grows amongst the grasses in grassland and in open woodland, often on rocky slopes.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna'
   highveld_native:
   - *id002
   sun:
@@ -145,10 +142,14 @@ evidence:
   - src: pza
     basis: mapped
     quote: The rootstock is toxic if eaten.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
 inclusion:
   qualifies: true
-  basis: zone4
+  basis: native
   evidence:
-  - src: pza
+  - src: redlist
     basis: stated
-    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
