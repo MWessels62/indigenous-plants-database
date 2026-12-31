@@ -1,0 +1,91 @@
+# Batch 21. DRAFT - not approved yet; nothing has been fetched.
+# Source of names: PlantZAfrica's own list of plants recorded in Gauteng (461 plants, 24 pages,
+# downloaded 2026-12-31 with the owner's approval), minus plants already in the database.
+# Native status, names and all values are checked at fetch time (S08, W23). Names may still
+# change to the Red List's accepted name.
+# pza_page: the name PlantZAfrica files the plant under, where it differs.
+#
+# On that list but held back for the owner to decide (16):
+#   weedy: Commelina benghalensis, Cyathula uncinulata, Helichrysum argyrosphaerum, Portulaca oleracea,
+#     Seriphium plumosum, Sesamum senecioides, Setaria verticillata
+#   not suited to ordinary gardens, or little sign of cultivation: Brachycorythis conica,
+#     Drimia sanguinea, Encephalartos lanatus, Holothrix randii, Orthanthera jasminiflora,
+#     Stenostelma umbelliferum
+#   crop plants, or native status in Gauteng to be checked: Citrullus lanatus, Cotula coronopifolia,
+#     Lagenaria siceraria
+# Left out (17):
+#   not South African (W23): Agave americana, Cichorium intybus, Cirsium vulgare, Clitoria ternatea
+#     (Red List: naturalised exotic), Portulaca grandiflora, Tagetes minuta
+#   mosses: Bryum argenteum, Fabronia pilifera, Funaria hygrometrica, Haplocladium angustifolium,
+#     Polytrichum commune, Trichostomum brachydontium
+#   mistletoes (grow only on other plants): Tapinanthus oleifolius, Tapinanthus rubromarginatus
+#   same plant under another name: Clerodendron glabrum (P0705), Zysmalobium involucratum (P0998),
+#     Ceratotheca triloba (= Sesamum trilobum)
+batch: batch-21
+species:
+  # Trees and shrubs
+  - {name: Diplorhynchus condylocarpon, synonyms: [], redlist: null}
+  - {name: Erica cerinthoides, synonyms: [], redlist: null}
+  - {name: Hyperacanthus amoenus, synonyms: [], redlist: null}
+  - {name: Lycium horridum, synonyms: [], redlist: null}
+  - {name: Mimusops obovata, synonyms: [], redlist: null}
+  - {name: Osteospermum moniliferum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Plumbago zeylanica, synonyms: [], redlist: null}
+  - {name: Pouzolzia mixta, synonyms: [], redlist: null}
+  - {name: Rotheca louwalbertsii, synonyms: [], redlist: null}
+  - {name: Vepris reflexa, synonyms: [], redlist: null}
+  - {name: Ximenia americana, synonyms: [], redlist: null, pza_page: Ximenia americana var. microphylla}
+  - {name: Chrysocoma ciliata, synonyms: [], redlist: null}
+  - {name: Barleria dinteri, synonyms: [], redlist: null}
+  - {name: Barleria lancifolia, synonyms: [], redlist: null}
+  - {name: Barleria virgula, synonyms: [], redlist: null}
+  - {name: Coleus kirkii, synonyms: [], redlist: null}
+  - {name: Aeollanthus buchnerianus, synonyms: [], redlist: null}
+  # Climbers
+  - {name: Abrus laevigatus, synonyms: [], redlist: null}
+  - {name: Dioscorea sylvatica, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Secamone alpini, synonyms: [], redlist: null}
+  - {name: Trochomeria macrocarpa, synonyms: [], redlist: null}
+  - {name: Tylosema esculentum, synonyms: [], redlist: null}
+  - {name: Hylodesmum repandum, synonyms: [], redlist: null}
+  # Bulbs
+  - {name: Crinum lugardiae, synonyms: [], redlist: null}
+  - {name: Drimiopsis burkei, synonyms: [], redlist: null}
+  - {name: Hypoxis colchicifolia, synonyms: [], redlist: null}
+  - {name: Ledebouria asperifolia, synonyms: [], redlist: null}
+  - {name: Ledebouria glauca, synonyms: [], redlist: null}
+  - {name: Ledebouria luteola, synonyms: [], redlist: null}
+  - {name: Ledebouria minima, synonyms: [], redlist: null}
+  - {name: Ledebouria ovatifolia, synonyms: [], redlist: null, pza_page: Ledebouria ovatifolia subsp. ovatifolia}
+  - {name: Ledebouria papillata, synonyms: [], redlist: null}
+  # Perennials, annuals and groundcovers
+  - {name: Aeollanthus rehmannii, synonyms: [], redlist: null}
+  - {name: Aerva leucura, synonyms: [], redlist: null}
+  - {name: Alepidea setifera, synonyms: [], redlist: null}
+  - {name: Arctotis venusta, synonyms: [], redlist: null}
+  - {name: Argyrolobium rupestre, synonyms: [], redlist: null, pza_page: Argyrolobium rupestre subsp. rupestre}
+  - {name: Aristea torulosa, synonyms: [], redlist: null}
+  - {name: Asparagus ramosissimus, synonyms: [], redlist: null}
+  - {name: Cerastium arabidis, synonyms: [], redlist: null}
+  - {name: Chironia krebsii, synonyms: [], redlist: null}
+  - {name: Cynoglossum hispidum, synonyms: [], redlist: null}
+  - {name: Hebenstretia dura, synonyms: [], redlist: null}
+  - {name: Helichrysum lineare, synonyms: [], redlist: null}
+  - {name: Hilliardiella aristata, synonyms: [], redlist: null}
+  - {name: Jatropha zeyheri, synonyms: [], redlist: null}
+  - {name: Lasiospermum bipinnatum, synonyms: [], redlist: null}
+  - {name: Peperomia tetraphylla, synonyms: [], redlist: null}
+  - {name: Rhynchosia albissima, synonyms: [], redlist: null}
+  - {name: Salvia repens, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Senecio oxyriifolius, synonyms: [], redlist: null}
+  - {name: Senna italica, synonyms: [], redlist: null, pza_page: Senna italica subsp. arachoides}
+  - {name: Sesamum trilobum, synonyms: [Ceratotheca triloba], redlist: null}
+  - {name: Streptocarpus vandeleurii, synonyms: [], redlist: null}
+  - {name: Trichodesma physaloides, synonyms: [], redlist: null}
+  # Water plants and grasses
+  - {name: Berula repanda, synonyms: [], redlist: null}
+  - {name: Hemarthria altissima, synonyms: [], redlist: null}
+  # Succulents
+  - {name: Delosperma leendertziae, synonyms: [], redlist: null}
+  - {name: Delosperma sutherlandii, synonyms: [], redlist: null}
+  - {name: Orbea melanantha, synonyms: [], redlist: null}
