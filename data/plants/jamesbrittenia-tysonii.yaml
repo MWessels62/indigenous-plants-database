@@ -1,0 +1,177 @@
+id: ''
+botanical_name: Jamesbrittenia tysonii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/jamesbrittenia-tysonii
+notes:
+- 'Highveld suitability (PZA): “It thrives in dry shrubland ecosystems with summer rainfall including
+  the Upper Karoo, Sub-Escarpment Grassland, Dry Highveld Grassland and Dwarf Karroid Shrub…”.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Jamesbrittenia tysonii is an evergreen, moderately fast-growing, upright, perennial
+  shrub…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “This plant requires little maintenance and thrives in a variety of conditions,
+  making it …”.'
+- 'Frost: PZA says it has not been tested, but should withstand about -5 °C judging by its habitat; Moderate
+  is entered to be cautious.'
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Jamesbrittenia tysonii
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: Karoo jaybee; wild phlox
+  common_af: witbergheuningkaroo; witsafraanbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: 0.5
+  shape: Upright
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Yellow
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Jamesbrittenia tysonii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Karoo jaybee, wild phlox (Eng.) witbergheuningkaroo, witsafraanbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Jamesbrittenia tysonii is an evergreen, moderately fast-growing, upright, perennial shrublet,
+      300–500 mm high and with a spread of 500 mm.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It thrives in dry shrubland ecosystems with summer rainfall including the Upper Karoo, Sub-Escarpment
+      Grassland, Dry Highveld Grassland and Dwarf Karroid Shrub…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: stated
+    quote: Although frost hardiness has not been tested
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: growing in rocky, sandy, well-drained soils
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Jamesbrittenia tysonii is an evergreen, moderately fast-growing, upright, perennial shrublet,
+      300–500 mm high and with a spread of 500 mm.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Jamesbrittenia tysonii is an evergreen, moderately fast-growing, upright, perennial shrublet,
+      300–500 mm high and with a spread of 500 mm.
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Jamesbrittenia tysonii is an evergreen, moderately fast-growing, upright, perennial shrublet,
+      300–500 mm high and with a spread of 500 mm.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Jamesbrittenia tysonii is an evergreen, moderately fast-growing, upright, perennial shrublet,
+      300–500 mm high and with a spread of 500 mm.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Even though Jamesbrittenia tysonii may not have medicinal, edible, craft or magical uses, like
+      most plants in the Scrophulariaceae family, it has an aesthetic …
+  - src: pza
+    basis: stated
+    quote: This plant does well at Kirstenbosch National Botanical Garden in Cape Town where it has been
+      grown as a bedding plant, and is well-suited to Karoo, Grassland …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This plant requires little maintenance and thrives in a variety of conditions, making it an
+      ideal garden plant.
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It thrives in dry shrubland ecosystems with summer rainfall including the Upper Karoo, Sub-Escarpment
+      Grassland, Dry Highveld Grassland and Dwarf Karroid Shrub…

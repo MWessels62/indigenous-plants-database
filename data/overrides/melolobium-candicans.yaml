@@ -1,0 +1,7 @@
+# Batch 20: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: This plant should be grown in a position in semi-shade to full sun.
+notes:
+- 'Poisoning (PZA): “suspected of causing poisoning in small stock, but nothing definite is on record”, so Pet toxicity stays Unknown.'

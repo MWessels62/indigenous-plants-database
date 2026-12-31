@@ -1,0 +1,7 @@
+# Batch 20: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Sandy, Loamy, Adaptable
+  src: pza
+  quote: in well-drained, moderately fertile soil
+notes:
+- 'Cold (PZA): “In wet or cold climates it needs well-drained soil and a warm, sunny position”; frost is not mentioned, so Frost stays Unknown.'

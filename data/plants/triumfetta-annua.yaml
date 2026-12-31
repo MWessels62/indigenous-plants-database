@@ -1,0 +1,165 @@
+id: ''
+botanical_name: Triumfetta annua
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/triumfetta-annua
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Triumfetta annua is a spreading, annual herb or shrub, 0.1–9 m tall.”.'
+- 'Life cycle (PZA): an annual herb or shrub; the Plant type list has no “annual” option, so Plant type
+  stays Unknown.'
+- 'Height: PZA prints “0.1–9 m tall”, which looks like a misprint for a small annual, so the maximum stays
+  Unknown.'
+- 'Spreads (PZA): it grows “as a weed in cultivated land”, and its burs cling to clothing and fur.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Triumfetta annua
+  synonyms: ''
+  family: Malvaceae
+  common_en: bur weed; lesser cockle bur; annual triumfetta
+  common_af: klitsbossie
+  common_other: umhlabangubo (Xhosa)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay, Rocky, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Triumfetta annua
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bur weed, lesser cockle bur, annual triumfetta (Eng.); klitsbossie (Afr.); umhlabangubo
+      (isiXhosa)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: a spreading, annual herb or shrub
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in open sour bushveld, grasslands, mixed woodland, forest stream banks and cultivated
+      land.
+  - src: pza
+    basis: derived
+    quote: It grows in open sour bushveld, grasslands, mixed woodland, forest stream banks and cultivated
+      land.
+  - src: pza
+    basis: derived
+    quote: It grows in open sour bushveld, grasslands, mixed woodland, forest stream banks and cultivated
+      land.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: well drained, very dry or poorly drained conditions
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Triumfetta annua is a spreading, annual herb or shrub, 0.1–9 m tall.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 0.1–9 m tall
+  shape:
+  - src: pza
+    basis: derived
+    quote: Triumfetta annua is a spreading, annual herb or shrub, 0.1–9 m tall.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: New shoots develop, grow fast and continue to develop, allowing harvest throughout the rainy
+      season.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering season is in summer.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The fruits are burs with specially adapted hooks or barbs
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Flowering season is in summer.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

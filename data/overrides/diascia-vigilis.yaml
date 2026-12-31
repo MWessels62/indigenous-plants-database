@@ -1,0 +1,35 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+- Water needs derived
+height_max:
+  value: 0.3
+  src: pza
+  quote: The mature plants reach up to 300 mm high
+shape:
+  value: Mat-forming
+  src: pza
+  quote: forming a mat of light green leaves
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Nov, Dec
+  src: pza
+  quote: abundantly in late spring through summer and in favourable conditions into autumn
+flowering_count:
+  value: 7
+  src: pza
+  quote: abundantly in late spring through summer and in favourable conditions into autumn
+drought:
+  value: Medium
+  src: pza
+  quote: it is fairly drought tolerant too
+water:
+  value: Medium
+  src: pza
+  quote: thrives with adequate watering
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: and requires good drainage
+notes:
+- 'Frost (PZA): its hardiness is “variable and seems to be area specific”, so Frost stays Unknown.'

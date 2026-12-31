@@ -1,0 +1,13 @@
+# Batch 20: corrections made after reading each value against its source.
+common_en:
+  value: blue-bells
+  src: pza
+  quote: blue-bells
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: a perennial herb with annual stems from a woody rootstock
+soil:
+  value: Sandy, Loamy, Rocky
+  src: pza
+  quote: Blue-bells grow in red, sandy loam and stony soils.

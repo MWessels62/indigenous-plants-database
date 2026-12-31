@@ -1,0 +1,31 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Water needs derived
+flowering_months:
+  value: Aug, Sep, Oct
+  src: pza
+  quote: from spring to early summer (Aug. –Oct.)
+flowering_count:
+  value: 3
+  src: pza
+  quote: from spring to early summer (Aug. –Oct.)
+growth_rate:
+  value: Fast
+  src: pza
+  quote: The growth rate is fast
+shape:
+  value: Spreading
+  src: pza
+  quote: An attractive, spreading, annual herb with yellow flowers
+soil:
+  value: Well-drained, Sandy, Loamy, Rocky
+  src: pza
+  quote: in well-drained, sandy, gravel or loam soil
+water:
+  value: Low
+  src: pza
+  quote: It is slightly succulent and can tolerate drought and windy conditions
+notes:
+- 'Life cycle (PZA): an annual that lives about 5 months; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+- 'Spreads (PZA): it “can be weedy on agricultural and disturbed lands”.'

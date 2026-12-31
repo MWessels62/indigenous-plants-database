@@ -1,0 +1,155 @@
+id: ''
+botanical_name: Nerine gracilis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/nerine-gracilis
+notes:
+- 'Highveld suitability (PZA): “It is probably very resistant to cold as it grows in areas with lowest
+  winter temperatures in South Africa and is suitable for Highveld gardens.”.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Nerine gracilis is frost tolerant, requires ample water, cool temperatures, and
+  clay soil…”.'
+- 'Pets (PZA): plant it only “in areas where pets cannot access them”.'
+- 'Growing (PZA): in the wild it grows in clay that is waterlogged in summer; in gardens PZA suggests
+  a free-draining mix, best in containers.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Nerine gracilis
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: delicate nerine
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, North West, Free State
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.16
+  height_max: 0.36
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Pink
+  flowering_months: Feb, Mar, Apr
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nerine gracilis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Nerine gracilis is a fast-growing, deciduous, summer flowering, perennial bulb 160-360 mm tall.
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in damp grassland in heavy clay, growing in seasonally wet depressions in shallow
+      soil over dolerite rock sheets.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Nerine gracilis is frost tolerant, requires ample water, cool temperatures, and clay soil with
+      high saturation.
+  water:
+  - src: pza
+    basis: derived
+    quote: Nerine gracilis is frost tolerant, requires ample water, cool temperatures, and clay soil with
+      high saturation.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Grow Nerine gracilis in free-draining sandy soil
+  shape:
+  - src: pza
+    basis: stated
+    quote: erect or suberect, with smooth, weakly channeled upper surfaces
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Nerine gracilis is a fast-growing, deciduous, summer flowering, perennial bulb 160-360 mm tall.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Because this is a dwarf species, it is best grown in containers, planted close together and
+      massed for best effect.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from summer to autumn (February to April) with a peak in March.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: Nerines are poisonous to animals (pets) when eaten
+  common_en:
+  - src: pza
+    basis: stated
+    quote: delicate nerine
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 160-360 mm tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 160-360 mm tall
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It is probably very resistant to cold as it grows in areas with lowest winter temperatures
+      in South Africa and is suitable for Highveld gardens.

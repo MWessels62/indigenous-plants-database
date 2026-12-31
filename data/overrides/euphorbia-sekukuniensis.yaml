@@ -1,0 +1,15 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Aug
+  src: pza
+  quote: in late winter to early spring (August)
+flowering_count:
+  value: 1
+  src: pza
+  quote: in late winter to early spring (August)
+soil:
+  value: Clay, Rocky
+  src: pza
+  quote: in shallow norite soils, on rocky outcrops

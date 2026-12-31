@@ -1,0 +1,33 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+common_en:
+  value: bushveld vlei lily
+  src: pza
+  quote: bushveld vlei lily
+shape:
+  value: Unknown
+  src: pza
+  quote: are suberect to spreading
+flowering_months:
+  value: Jan, Dec
+  src: pza
+  quote: They appear from December to January.
+flowering_count:
+  value: 2
+  src: pza
+  quote: They appear from December to January.
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: After flowering, the leaves die off and the plant goes dormant.
+  note: 'Leaf habit: PZA says the leaves die back in autumn “but not entirely”, and that the plant goes dormant after flowering; Deciduous is entered.'
+sun:
+  value: Full sun, Shade
+  src: pza
+  quote: may also be grown in on a shady area with well-aerated soil
+water:
+  value: High
+  src: pza
+  quote: given plenty of water

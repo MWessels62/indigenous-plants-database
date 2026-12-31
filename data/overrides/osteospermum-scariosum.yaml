@@ -1,0 +1,13 @@
+# Batch 20: corrections made after reading each value against its source.
+height_max:
+  value: 0.3
+  src: pza
+  quote: A perennial herb or dwarf shrub to 300 mm
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: one to several erect or ascending annual stems
+soil:
+  value: Well-drained, Sandy, Loamy, Clay, Rocky, Moist, Adaptable
+  src: pza
+  quote: prefers well-drained, evenly moist soil

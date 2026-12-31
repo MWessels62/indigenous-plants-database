@@ -1,0 +1,151 @@
+id: ''
+botanical_name: Melolobium candicans
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/melolobium-candicans
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Poisoning (PZA): “suspected of causing poisoning in small stock, but nothing definite is on record”,
+  so Pet toxicity stays Unknown.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Melolobium candicans
+  synonyms: ''
+  family: Fabaceae
+  common_en: honey bush
+  common_af: heuningbossie; stroopbossie; voëltjie-kan-nie-sit-nie
+  common_other: sehlabane (Sotho)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: North West, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Yellow, Orange
+  flowering_months: Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Melolobium candicans
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: honey bush (Eng.), heuningbossie, stroopbossie, voëltjie-kan-nie-sit-nie (Afr.),
+      sehlabane (Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, North West, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows well in a wide range of habitats, on stony ridges kopppies and riverbanks, in grassland
+      and Karroid scrub.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: This plant should be grown in a position in semi-shade to full sun.
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Usually found growing wild in arid regions, it is drought-tolerant and resistant to frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A rigid, spiny shrublet 0.3 to 0.5 m high.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It produces yellow flowers that fade to reddish-orange, borne at the ends of branches from
+      midwinter to midsummer (July to December).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The copious nectar attracts bees and wasps.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: A widespread, thorny, aromatic, dwarf shrublet with divaricately branched, white-velvety stems
+      ending in sharp spines, yellow flowers and hairy pods.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

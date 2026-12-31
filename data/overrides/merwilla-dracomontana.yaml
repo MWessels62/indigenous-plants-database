@@ -1,0 +1,16 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+common_en:
+  value: miniature blue squill; mountain squill; dragon mountain squill; alpine squill
+  src: pza
+  quote: miniature blue squill, moutain squill, dragon mountain squill, alpine squill
+drought:
+  value: Medium
+  src: pza
+  quote: The miniature blue squill is relatively tolerant of drought.
+  note: 'Drought: PZA tags it drought resistant but its text says only “relatively tolerant”; the lower value is used.'
+water:
+  value: Medium
+  src: pza
+  quote: it should be watered in spring and summer

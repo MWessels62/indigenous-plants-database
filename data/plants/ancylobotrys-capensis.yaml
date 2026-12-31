@@ -1,0 +1,186 @@
+id: ''
+botanical_name: Ancylobotrys capensis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ancylobotrys-capensis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “The rock milk apricot is an evergreen, multistemmed, densely branched, scrambling shrub,
+  …”.'
+- 'Birds ''Insects'' derived: “The wild apricot is pollinated by bees and other insects searching for
+  nectar and attract…”.'
+- 'Toxicity mentioned (not dog-specific): “Some authors say the fruit are both edible and poisonous, probably
+  referring to the milky latex in the skin t…”.'
+- 'Height: 1–2 m as a shrub, up to 5 m as a climber (PZA).'
+- 'Frost: PZA says an established plant is “rather frost-tolerant” and resprouts, but young plants need
+  protection; the lower value is used.'
+- 'Growing (PZA): it likes sun on its branches but cool, shaded roots; suggested for “difficult rocky
+  patches in a highveld garden”.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Ancylobotrys capensis
+  synonyms: ''
+  family: Apocynaceae
+  common_en: rock milk apricot; wild apricot; dwarf wild apricot; wild peach
+  common_af: klipmelkappelkoos; wilde-appelkoos; wilde-perske
+  common_other: umdongwe (Zulu); morobe (Northern Sotho)
+  plant_type: Climber, Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Rocky
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Aug, Sep
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ancylobotrys capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apocynaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rock milk apricot, wild apricot, dwarf wild apricot, wild peach ( Eng. ); klipmelkappelkoos,
+      wilde-appelkoos, wilde-perske (Afr.); morobe (Northe…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The rock milk apricot is an evergreen, multistemmed, densely branched, scrambling shrub, 1-2
+      m high or a lean, intertwining climber in which case it reaches he…
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The wild apricot is a characteristic species of dry bush in rocky situations and grows in grassland
+      and bushveld, mainly on the scarp and summit of rocky outcr…
+  - src: pza
+    basis: derived
+    quote: The wild apricot is a characteristic species of dry bush in rocky situations and grows in grassland
+      and bushveld, mainly on the scarp and summit of rocky outcr…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It should be protected from frost in the cold months while young.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It is common on quartzite koppies
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 1-2 m high or a lean, intertwining climber
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 1-2 m high or a lean, intertwining climber
+  shape:
+  - src: pza
+    basis: derived
+    quote: The rock milk apricot is an evergreen, multistemmed, densely branched, scrambling shrub, 1-2
+      m high or a lean, intertwining climber in which case it reaches he…
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Unfortunately, these plants are extremely slow growers so if you decide to plant this species
+      you have to be very patient.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The starry white flowers appear mainly from August to September and then sporadically in early
+      summer.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The wild apricot is pollinated by bees and other insects searching for nectar and attracted
+      by the perfume.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Some authors say the fruit are both edible and poisonous, probably referring to the milky latex
+      in the skin that is typically poisonous in most members of the …
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

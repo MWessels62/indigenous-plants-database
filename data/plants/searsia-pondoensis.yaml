@@ -1,0 +1,143 @@
+id: ''
+botanical_name: Searsia pondoensis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/searsia-pondoensis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Searsia pondoensis
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: many-veined currant
+  common_af: veelnerftaaibos
+  common_other: inHlangushane (Siswati)
+  plant_type: Perennial, Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia pondoensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Anacardiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: many-veined currant (Engl.); veelnerftaaibos (Afr.); inHlangushane (SiSwati)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species occurs from the Eastern Cape to Limpopo Province in grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: should be grown in full sun in a well-drained soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Searsia pondoensis is a dwarf shrub which grows up to 1 m high, with a woody rootstock.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: This shrub has yellowish green flowers that are borne in axillary and terminal sprays, crowded
+      on short branches, from January to April.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Most of the fruit of other species of Searsia attract birds and are pollinated by bees and
+      butterflies; it’s likely that the same is true for this species.
+  frost:
+  - src: pza
+    basis: stated
+    quote: This shrub is resistant to drought and frost
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

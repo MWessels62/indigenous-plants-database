@@ -1,0 +1,127 @@
+id: ''
+botanical_name: Empodium elongatum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/empodium-elongatum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+derived_fields:
+- biomes
+values:
+  botanical_name: Empodium elongatum
+  synonyms: ''
+  family: Hypoxidaceae
+  common_en: autumn star
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Mpumalanga, Free State, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Empodium elongatum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hypoxidaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species grows in grassland, in well-drained to seasonally moist loam or clay soil, in full
+      sun or semi-shade.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: well-drained to seasonally moist loam or clay soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Empodium elongatum is a small geophytic herb, 150-200 mm tall, growing solitarily.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Related species, E. gloriosum and E. plicatum are grown in the United Kingdom as pot plants
+      but not to the same extent as Rhodohypoxis .
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Plants flower from October to January with a peak in November.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The species is possibly pollinated by bees.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: autumn star
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

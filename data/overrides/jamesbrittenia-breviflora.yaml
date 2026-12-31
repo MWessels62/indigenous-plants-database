@@ -1,0 +1,33 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_other:
+  value: ''
+  src: pza
+  quote: There are no recorded common names for this species
+flowering_months:
+  value: Jan, Feb, Mar, Oct, Nov, Dec
+  src: pza
+  quote: flowering occurs mainly between October and March
+flowering_count:
+  value: 6
+  src: pza
+  quote: flowering occurs mainly between October and March
+drought:
+  value: Low
+  src: pza
+  quote: the slightest drought causes severe branch loss
+water:
+  value: High
+  src: pza
+  quote: Plants need to be watered daily in summer and once per week in winter.
+shape:
+  value: Spreading
+  src: pza
+  quote: by its sprawling habit
+soil:
+  value: Well-drained, Loamy, Clay, Moist
+  src: pza
+  quote: remain moist during summer but are very well drained
+notes:
+- 'Lifespan (PZA): plants last only about three years.'

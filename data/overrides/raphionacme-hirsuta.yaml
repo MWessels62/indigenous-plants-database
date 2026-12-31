@@ -1,0 +1,19 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: in spring to early summer (Aug.–Dec.)
+flowering_count:
+  value: 5
+  src: pza
+  quote: in spring to early summer (Aug.–Dec.)
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: It usually goes dormant during the winter season
+soil:
+  value: Well-drained, Sandy, Loamy, Rocky
+  src: pza
+  quote: Grow it in a sunny spot, in well-drained soil.

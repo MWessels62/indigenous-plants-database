@@ -1,0 +1,146 @@
+id: ''
+botanical_name: Jamesbrittenia breviflora
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/jamesbrittenia-breviflora
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Maintenance derived: “A fairly hard prune is recommended on older plants.”.'
+- 'Lifespan (PZA): plants last only about three years.'
+derived_fields:
+- flowering_months
+- maintenance
+values:
+  botanical_name: Jamesbrittenia breviflora
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: ''
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Low
+  water: High
+  soil: Well-drained, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Yellow, Red, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Jamesbrittenia breviflora
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: There are no recorded common names for this species
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is a high-altitude plant so is not accustomed to very high temperatures (above 35º C) but
+      should handle light frosts in winter.
+  soil:
+  - src: pza
+    basis: stated
+    quote: remain moist during summer but are very well drained
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be grown successfully as a potted plant or as a colourful component in a herbaceous
+      border in the garden, and displays best where the masses of small fl…
+  - src: pza
+    basis: stated
+    quote: If this is noticed, immediate immersion of the entire pot (if growing in a pot) into a basin
+      of water and drastic pruning might just save it.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Red, Pink, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: flowering occurs mainly between October and March
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Various insects pollinate members of the genus, but the pollinator of J. breviflora is unknown.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: A fairly hard prune is recommended on older plants.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: flowering occurs mainly between October and March
+  drought:
+  - src: pza
+    basis: stated
+    quote: the slightest drought causes severe branch loss
+  water:
+  - src: pza
+    basis: stated
+    quote: Plants need to be watered daily in summer and once per week in winter.
+  shape:
+  - src: pza
+    basis: stated
+    quote: by its sprawling habit
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

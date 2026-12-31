@@ -1,0 +1,170 @@
+id: ''
+botanical_name: Ursinia nana
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ursinia-nana
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Birds ''Insects'' derived: “The purpose of planting perennials and annuals together, is to acquire
+  various flowering …”.'
+- 'Life cycle (PZA): an annual that lives about 5 months; the Plant type list has no “annual” option,
+  so Plant type stays Unknown.'
+- 'Spreads (PZA): it “can be weedy on agricultural and disturbed lands”.'
+derived_fields:
+- birds
+- drought
+- flowering_months
+- water
+values:
+  botanical_name: Ursinia nana
+  synonyms: ''
+  family: Asteraceae
+  common_en: small ursinia; yellow margaret
+  common_af: kleinbergmargriet; geelmagriet
+  common_other: sehalikane (Sotho)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: 0.15
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Low
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ursinia nana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: small ursinia, yellow margaret (Eng.); kleinbergmargriet, geelmagriet (Afr.);
+      sehalikane (SS)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: derived
+    quote: It is slightly succulent and can tolerate drought and windy conditions, which has enabled it
+      to colonize drier areas.
+  water:
+  - src: pza
+    basis: stated
+    quote: It is slightly succulent and can tolerate drought and windy conditions
+  soil:
+  - src: pza
+    basis: stated
+    quote: in well-drained, sandy, gravel or loam soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Ursinia nana is a member of the sunflower family (Asteraceae) which grows to a height of about
+      200 mm and with a spread of 150 mm.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Ursinia nana is a member of the sunflower family (Asteraceae) which grows to a height of about
+      200 mm and with a spread of 150 mm.
+  spread_max:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The species can be used for ornamental purposes, as a bedding plant or container plant, in
+      coastal gardens, water-wise gardens, rockeries and patios.
+  - src: pza
+    basis: stated
+    quote: With its spreading habit and fine foliage, this species can also be used in hanging baskets
+      or containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: from spring to early summer (Aug. –Oct.)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The purpose of planting perennials and annuals together, is to acquire various flowering patterns,
+      flower colours and to attract beneficial insect pollinators.
+  invasive_roots:
+  - src: pza
+    basis: stated
+    quote: Roots are non-invasive.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: from spring to early summer (Aug. –Oct.)
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The growth rate is fast
+  shape:
+  - src: pza
+    basis: stated
+    quote: An attractive, spreading, annual herb with yellow flowers
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

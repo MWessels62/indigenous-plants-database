@@ -1,0 +1,16 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+frost:
+  value: Moderate
+  src: pza
+  quote: severe frost occurs in the areas where the plants grow
+  note: 'Frost: derived; PZA says severe frost occurs where it grows, but not how much it tolerates in gardens.'
+water:
+  value: Medium
+  src: pza
+  quote: many growers are reluctant to water their plants sufficiently
+garden_uses:
+  value: Container
+  src: pza
+  quote: makes an attractive potplant

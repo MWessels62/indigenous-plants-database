@@ -1,0 +1,30 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+common_en:
+  value: delicate nerine
+  src: pza
+  quote: delicate nerine
+height_min:
+  value: 0.16
+  src: pza
+  quote: 160-360 mm tall
+height_max:
+  value: 0.36
+  src: pza
+  quote: 160-360 mm tall
+shape:
+  value: Unknown
+  src: pza
+  quote: erect or suberect, with smooth, weakly channeled upper surfaces
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: Grow Nerine gracilis in free-draining sandy soil
+pet_toxicity:
+  value: Toxic
+  src: pza
+  quote: Nerines are poisonous to animals (pets) when eaten
+notes:
+- 'Pets (PZA): plant it only “in areas where pets cannot access them”.'
+- 'Growing (PZA): in the wild it grows in clay that is waterlogged in summer; in gardens PZA suggests a free-draining mix, best in containers.'

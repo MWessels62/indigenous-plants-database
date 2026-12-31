@@ -1,0 +1,16 @@
+# Batch 20: corrections made after reading each value against its source.
+frost:
+  value: Hardy
+  src: pza
+  quote: In South Africa it can be considered frost hardy
+  note: 'Frost: PZA says frost hardy in South Africa, but it may not survive outdoors where winters are colder than about -1 to -7 °C.'
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: but flowers are usually found on the bush throughout the year
+flowering_count:
+  value: 12
+  src: pza
+  quote: but flowers are usually found on the bush throughout the year
+notes:
+- Flowering peaks from March to September (PZA).

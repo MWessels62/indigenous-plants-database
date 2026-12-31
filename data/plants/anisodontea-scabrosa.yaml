@@ -1,0 +1,170 @@
+id: ''
+botanical_name: Anisodontea scabrosa
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/anisodontea-scabrosa
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Feed with a slow release 3.1.5 for vigorous growth and water regularly throughout
+  summer …”.'
+- 'Shape derived: “It has an upright branching habit with partially woody stems.”.'
+- Flowering peaks from September to December (PZA).
+- 'Climate (PZA): it does “not favour humid climates with hot wet summers”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Anisodontea scabrosa
+  synonyms: ''
+  family: Malvaceae
+  common_en: rough-leaf African mallow; sand rose; pink mallow; hairy mallow
+  common_af: sandroos; pienk-kiesieblaar; harigemalva
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Container
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Anisodontea scabrosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Malvaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rough-leaf African mallow, sand rose, pink mallow, hairy mallow (Eng.); sandroos,
+      pienk-kiesieblaar, harigemalva (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Anisodontea scabrosa is an evergreen perennial shrub of variable size but reaching heights
+      of 2-3m.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: They tolerate light shade, but flower better in full sun.
+  frost:
+  - src: pza
+    basis: mapped
+    quote: They are hardy plants able to withstand frost.
+  - src: pza
+    basis: mapped
+    quote: Being frost tolerant they are able to grow away from the coast.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Feed with a slow release 3.1.5 for vigorous growth and water regularly throughout summer to
+      promote abundant flowering.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Use a well drained sandy soil medium.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Anisodontea scabrosa is an evergreen perennial shrub of variable size but reaching heights
+      of 2-3m.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: It has an upright branching habit with partially woody stems.
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id005
+    src: pza
+    basis: stated
+    quote: Excellent for the indigenous garden, Anisodontea scabrosa can form a delightful informal hedge
+      in a cottage-style garden with its showy pink flowers and fresh …
+  hedge_type:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: Very suitable for growing as a pot plant and they can be used as bonsai specimens.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: flowering all year but mostly during spring and early summer
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: flowering all year but mostly during spring and early summer
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

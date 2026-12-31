@@ -1,0 +1,150 @@
+id: ''
+botanical_name: Gonialoe variegata
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/gonialoe-variegata
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 2, Zone 3 (not Zone 4, Highveld). Not found
+  in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Maintenance derived: “Once established, it lasts for many years with little care.”.'
+- 'Growing (PZA): “very easy to kill plants through overwatering and poor drainage”.'
+derived_fields:
+- biomes
+- maintenance
+- water
+values:
+  botanical_name: Gonialoe variegata
+  synonyms: Aloe variegata
+  family: Asphodelaceae
+  common_en: partridge breast aloe
+  common_af: kanniedood; bontalwyn
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Succulent Karoo
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.25
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Orange
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gonialoe variegata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Aloe variegata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: partridge breast aloe (Eng.); kanniedood, bontalwyn (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The associated vegetation is predominantly the Namaqualand and Succulent Karoo veld of South
+      Africa.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: in partial shade among low karoo bush
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: in rocky crevices or in between rocks
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: A smallish rock garden that provides some shelter, provides the best growing conditions.
+  - src: pza
+    basis: stated
+    quote: There is no doubt that Aloe variegata is a very attractive plant for garden and container planting.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers are 35-45 mm long and flowering time is July to September.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Gonialoe variegata produces nectar and is therefore pollinated by sugarbirds as well as winged
+      and crawling insects such as ants which are small enough to ente…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Once established, it lasts for many years with little care.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: reach a height of no more than 250 mm
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

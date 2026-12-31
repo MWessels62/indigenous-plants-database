@@ -1,0 +1,20 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Shape derived
+flowering_months:
+  value: Jan, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Flowers are produced in spring and early summer (Sep. to Jan.)
+flowering_count:
+  value: 5
+  src: pza
+  quote: Flowers are produced in spring and early summer (Sep. to Jan.)
+shape:
+  value: Upright
+  src: pza
+  quote: Argyrolobium robustum is an erect, sparsely branched, perennial herb
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: with annual stems that are triangular in cross-section

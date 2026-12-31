@@ -1,0 +1,152 @@
+id: ''
+botanical_name: Tulbaghia coddii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/tulbaghia-coddii
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Tulbaghia coddii is a delicate, evergreen, clump forming, bulbous geophyte that grows
+  150…”.'
+- 'Height: leaves 150–250 mm, flower stalks up to 300 mm (PZA).'
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Tulbaghia coddii
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: poet’s garlic; Codd’s wild garlic
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Evergreen
+  provinces: Mpumalanga
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Pond edge
+  flower_colour: White, Yellow, Pink, Purple
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tulbaghia coddii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Amaryllidaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: poet’s garlic, Codd’s wild garlic (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Tulbaghia coddii is a delicate, evergreen, clump forming, bulbous geophyte that grows 150–250
+      mm tall.
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Its distribution range in South Africa is between Mount Sheba, Graskop and Mariepskop where
+      it grows in abundance on damp grassland, on the edges of wet and bo…
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Grow this plant species in moist, well-drained soil
+  height_min:
+  - src: pza
+    basis: stated
+    quote: a flower stalk that is 150–300 mm long
+  height_max:
+  - src: pza
+    basis: stated
+    quote: a flower stalk that is 150–300 mm long
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tulbaghia coddii is a delicate, evergreen, clump forming, bulbous geophyte that grows 150–250
+      mm tall.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: There are no recorded medicinal or cultural uses for Tulbaghia coddii , but it is a charming
+      species that can be used as an ornamental in the garden and is ide…
+  - src: pza
+    basis: stated
+    quote: It grows well in full sun and partial shade where it can be grouped together or mass planted
+      as a groundcover.
+  - src: pza
+    basis: stated
+    quote: Its distribution range in South Africa is between Mount Sheba, Graskop and Mariepskop where
+      it grows in abundance on damp grassland, on the edges of wet and bo…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Yellow, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It produces pale pink to white, sweetly scented flowers in spring to summer (September to February),
+      in an umbel of up to 5 flowers at the tip of a flower stal…
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Generally Tulbaghia flowers attract both bees and butterflies during daytime, and some species
+      produce their floral fragrance at night which suggests that they…
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

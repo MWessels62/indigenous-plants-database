@@ -1,0 +1,159 @@
+id: ''
+botanical_name: Kalanchoe longiflora
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/kalanchoe-longiflora
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Other types per sources: Groundcover.'
+- 'Water needs derived: “It is suitable for containers, rock gardens, retaining walls and water-wise or
+  arid garde…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
+  Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
+  with small amounts of plants ingested being able to induce severe illness.”.'
+- 'Toxicity mentioned (not dog-specific): “Also, many kalanchoes are poisonous to grazing animals such
+  as cows, sheep and goats, causing botulism-like s…”.'
+derived_fields:
+- pet_toxicity
+- water
+values:
+  botanical_name: Kalanchoe longiflora
+  synonyms: ''
+  family: Crassulaceae
+  common_en: Tugela cliff-kalanchoe; long-flower kalanchoe
+  common_af: Tugela kransplakkie
+  common_other: Unknown
+  plant_type: Shrub, Succulent
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: May, Jun
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kalanchoe longiflora
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Crassulaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Tugela cliff-kalanchoe, long-flower kalanchoe (Eng.); Tugela kransplakkie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is suitable for containers, rock gardens, retaining walls and water-wise or arid gardens.
+  soil:
+  - src: pza
+    basis: stated
+    quote: in well-drained soil in a position that gets full sun
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A sparse shrublet up to 400 mm high with branches that lie along the ground with the tips growing
+      upward (decumbent).
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Planted in smaller groups, its unusual light-coloured foliage can be used to create contrast,
+      or a point of interest in a mixed border or shrubbery.
+  - src: pza
+    basis: stated
+    quote: It is suitable for containers, rock gardens, retaining walls and water-wise or arid gardens.
+  - src: pza
+    basis: stated
+    quote: It is suitable for containers, rock gardens, retaining walls and water-wise or arid gardens.
+  - src: pza
+    basis: stated
+    quote: Planted en masse it is an excellent groundcover and edging plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The Kirstenbosch plants flower from autumn to winter (May-June).
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  - src: botha2009
+    basis: derived
+    quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
+      illness.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

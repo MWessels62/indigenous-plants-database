@@ -1,0 +1,31 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+plant_type:
+  value: Unknown
+  src: pza
+  quote: a spreading, annual herb or shrub
+  note: 'Life cycle (PZA): an annual herb or shrub; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+height_max:
+  value: Unknown
+  src: pza
+  quote: 0.1–9 m tall
+  note: 'Height: PZA prints “0.1–9 m tall”, which looks like a misprint for a small annual, so the maximum stays Unknown.'
+flowering_months:
+  value: Jan, Feb, Dec
+  src: pza
+  quote: Flowering season is in summer.
+flowering_count:
+  value: 3
+  src: pza
+  quote: Flowering season is in summer.
+thorns:
+  value: Unknown
+  src: pza
+  quote: The fruits are burs with specially adapted hooks or barbs
+soil:
+  value: Sandy, Loamy, Clay, Rocky, Adaptable
+  src: pza
+  quote: well drained, very dry or poorly drained conditions
+notes:
+- 'Spreads (PZA): it grows “as a weed in cultivated land”, and its burs cling to clothing and fur.'

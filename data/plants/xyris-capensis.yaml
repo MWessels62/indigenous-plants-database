@@ -1,0 +1,130 @@
+id: ''
+botanical_name: Xyris capensis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/xyris-capensis
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Water needs derived from PZA plant type 'Aquatic'.
+derived_fields:
+- water
+values:
+  botanical_name: Xyris capensis
+  synonyms: ''
+  family: Xyridaceae
+  common_en: Cape yellow-eyed grass; common xyris
+  common_af: Unknown
+  common_other: udoyi oluncane (Zulu); umuzi (Siswati); hloho-tsa-makaka (Sotho); kaka-hlothona (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Moist, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.06
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Pond edge
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Xyris capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Xyridaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape yellow-eyed grass, common xyris (Eng.); hloho-tsa-makaka, kaka-hlothona
+      (Sesotho); umuzi (SiSwati); udoyi oluncane (isiZulu)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: requires a moist, humus-rich soil in sun or semi-shade
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Plant Type: Aquatic'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Xyris capensis is a rush-like herbaceous plant, mostly perennial but occasionally annual, up
+      to 60–300 mm tall, which occurs in clumps.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is also suitable for containers.
+  - src: pza
+    basis: stated
+    quote: It is well suited to the bog garden and wet or damp areas of the garden and can be planted
+      at the edge of ponds.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is during summer, from November to February.
+  soil:
+  - src: pza
+    basis: stated
+    quote: It occurs in marshes, on river banks and grassy seepage areas
+  shape:
+  - src: pza
+    basis: stated
+    quote: which occurs in clumps
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

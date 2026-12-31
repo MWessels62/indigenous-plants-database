@@ -1,0 +1,149 @@
+id: ''
+botanical_name: Merwilla dracomontana
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/merwilla-dracomontana
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Toxicity mentioned (not dog-specific): “Merwilla bulbs are known to be poisonous to humans and livestock.”.'
+- 'Drought: PZA tags it drought resistant but its text says only “relatively tolerant”; the lower value
+  is used.'
+derived_fields:
+- water
+values:
+  botanical_name: Merwilla dracomontana
+  synonyms: Scilla dracomontana
+  family: Hyacinthaceae
+  common_en: miniature blue squill; mountain squill; dragon mountain squill; alpine squill
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Medium
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.15
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Blue
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Merwilla dracomontana
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Scilla dracomontana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Merwilla dracomontana , previously known as Scilla dracomontana , is a deciduous, summer-growing
+      bulb, that goes dormant in winter.
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Merwilla dracomontana is regarded as frost hardy since it can survive the cold Drakensberg
+      winter temperatures that sometimes drop as low as -7°C.
+  drought:
+  - src: pza
+    basis: stated
+    quote: The miniature blue squill is relatively tolerant of drought.
+  water:
+  - src: pza
+    basis: stated
+    quote: it should be watered in spring and summer
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Merwilla dracomontana grows up to 150 mm in height and produces shorter inflorescences and
+      smaller bulbs than the common Merwilla plumbea .
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The miniature blue squill is used in gardening as container and rock garden subjects, but it
+      is not as popular as the tall blue squill, Merwilla plumbea in the…
+  - src: pza
+    basis: stated
+    quote: When grown in containers, it is best to put them indoors or inside greenhouses during the cold
+      winter months.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs in spring (September to November) with blue, pale blue or violet, star-shaped
+      flowers, which consist of 6 petals.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Merwilla bulbs are known to be poisonous to humans and livestock.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: miniature blue squill, moutain squill, dragon mountain squill, alpine squill
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

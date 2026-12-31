@@ -1,0 +1,9 @@
+# Batch 20: corrections made after reading each value against its source.
+common_en:
+  value: autumn star
+  src: pza
+  quote: autumn star
+soil:
+  value: Well-drained, Loamy, Clay
+  src: pza
+  quote: well-drained to seasonally moist loam or clay soil

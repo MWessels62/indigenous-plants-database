@@ -1,0 +1,147 @@
+id: ''
+botanical_name: Stachys tubulosa
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/stachys-tubulosa
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Maintenance derived: “As with many herbaceous perennials, plants must be cut back after flowering as
+  they can b…”.'
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+values:
+  botanical_name: Stachys tubulosa
+  synonyms: ''
+  family: Lamiaceae
+  common_en: mauve sage; mauve stachys
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial, Groundcover
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Stachys tubulosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Best grown in shady conditions, Stachys tubulosa is an attractive, evergreen and hardy plant
+      that displays its tubular mauve flowers during the summer season.
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Stachys tubulosa is found at 420–1 830 m altitude, in moist, shady forest and forest margins
+      in Swaziland, KwaZulu-Natal and Eastern Cape.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It needs well-drained and composted soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: This is a soft, straggling, herbaceous perennial that grows 100–400 mm high.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This plant prefers shade and makes an attractive groundcover.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: in summer, from November to April
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: As with many herbaceous perennials, plants must be cut back after flowering as they can become
+      untidy.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: mauve sage, mauve stachys
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: in summer, from November to April
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

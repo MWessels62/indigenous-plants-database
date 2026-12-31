@@ -1,0 +1,13 @@
+# Batch 20: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: requires a moist, humus-rich soil in sun or semi-shade
+soil:
+  value: Moist, Wet / marshy
+  src: pza
+  quote: It occurs in marshes, on river banks and grassy seepage areas
+shape:
+  value: Clumping
+  src: pza
+  quote: which occurs in clumps

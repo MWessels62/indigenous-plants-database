@@ -1,0 +1,19 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: mauve sage; mauve stachys
+  src: pza
+  quote: mauve sage, mauve stachys
+flowering_months:
+  value: Jan, Feb, Mar, Apr, Nov, Dec
+  src: pza
+  quote: in summer, from November to April
+flowering_count:
+  value: 6
+  src: pza
+  quote: in summer, from November to April
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: It needs well-drained and composted soil

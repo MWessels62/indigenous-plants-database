@@ -1,0 +1,189 @@
+id: ''
+botanical_name: Euphorbia sekukuniensis
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/euphorbia-sekukuniensis
+- https://treesa.org/euphorbia-sekukuniensis/
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 5 (not Zone 4, Highveld). Not found in the
+  Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Birds ''Insects'' derived: “Flowers of Euphorbia sekukuniensis attract butterflies, bees and other
+  insects Fertilized…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “The toxic principles
+  in the latex of euphorbias are diterpenoid esters that cause increased salivation, vomiting, and rarely
+  diarrhoea”.'
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- pet_toxicity
+- water
+values:
+  botanical_name: Euphorbia sekukuniensis
+  synonyms: ''
+  family: Euphorbiaceae
+  common_en: Sekhukhune candelabra-tree; Sekhukhune euphorbia
+  common_af: sekhukhunenaboom
+  common_other: Unknown
+  plant_type: Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Clay, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 7.0
+  spread_min: 2.0
+  spread_max: 2.5
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: Yellow
+  flowering_months: Aug
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Mildly toxic
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euphorbia sekukuniensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Euphorbiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Sekhukhune candelabra-tree, Sekhukhune euphorbia (Eng.); sekhukhunenaboom (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The Sekhukhune euphorbia occurs in the Savanna Biome, Central Bushveld Bioregion and Grassland
+      Biome, Mesic Highveld Grassland Bioregion.
+  - src: pza
+    basis: derived
+    quote: The Sekhukhune euphorbia occurs in the Savanna Biome, Central Bushveld Bioregion and Grassland
+      Biome, Mesic Highveld Grassland Bioregion.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Euphorbia sekukuniensis grows slowly and thrives in hot climates and is also resistant to light
+      frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: in shallow norite soils, on rocky outcrops
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Euphorbia sekukuniensis is a small, spiny, succulent tree that grows up to 7 m tall, with a
+      single main stem marked with 7 to 10 vertical lines and scars from …
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: It has a candelabra-like crown of branchlets that spreads up to 2.0 to 2.5 m.
+  spread_max:
+  - *id004
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Euphorbia sekukuniensis grows slowly and thrives in hot climates and is also resistant to light
+      frost.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: This species grows very well in full-sun positions, in rocky areas such as rock gardens.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: in late winter to early spring (August)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Flowers of Euphorbia sekukuniensis attract butterflies, bees and other insects Fertilized flowers
+      form capsules.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: The toxic principles in the latex of euphorbias are diterpenoid esters that cause increased
+      salivation, vomiting, and rarely diarrhoea
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Euphorbia sekukuniensis is a small, spiny, succulent tree that grows up to 7 m tall, with a
+      single main stem marked with 7 to 10 vertical lines and scars from …
+  - src: treesa
+    basis: stated
+    quote: Young branches have paired spines.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: in late winter to early spring (August)
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

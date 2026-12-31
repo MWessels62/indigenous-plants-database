@@ -1,0 +1,159 @@
+id: ''
+botanical_name: Kniphofia coddiana
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/kniphofia-coddiana
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1 (not Zone 4, Highveld). Not found in the
+  Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “This species requires plenty of water during the growing season (spring and summer)
+  if th…”.'
+- 'Leaf habit: PZA says it is evergreen in its subtropical home but dies down in cold winters; Semi-deciduous
+  is entered.'
+- 'Origin (PZA): it grows wild only near the coast at 70–300 m, so protect it in very cold spots.'
+derived_fields:
+- water
+values:
+  botanical_name: Kniphofia coddiana
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Codd’s poker
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Semi-deciduous
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery, Pond edge
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jun, Jul, Aug, Sep, Oct
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kniphofia coddiana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asphodelaceae'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Codd’s poker (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: surviving freezing temperatures by dying down in winter
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: In its subtropical habitat, Kniphofia coddiana is evergreen, but it is frost hardy in South
+      Africa, surviving freezing temperatures by dying down in winter and…
+  water:
+  - src: pza
+    basis: derived
+    quote: This species requires plenty of water during the growing season (spring and summer) if they
+      are to thrive and flower well.
+  soil:
+  - src: pza
+    basis: stated
+    quote: It grows best in moist, but well-drained soil
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Kniphofia coddiana is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and border…
+  - src: pza
+    basis: stated
+    quote: Kniphofia coddiana is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and border…
+  - src: pza
+    basis: stated
+    quote: Also suitable for containers.
+  - src: pza
+    basis: stated
+    quote: Kniphofia coddiana is ideally suited to permanently or seasonally wet grassy areas, around
+      ponds or water features, as well as rockeries, mixed beds and border…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: from June to August until October
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Nectar-feeding birds, such as sunbirds, also feed from Kniphofia flowers and play a role in
+      pollination.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: grows 400-600 mm in height
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grows 400-600 mm in height
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: from June to August until October
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

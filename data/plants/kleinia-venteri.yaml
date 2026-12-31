@@ -1,0 +1,172 @@
+id: ''
+botanical_name: Kleinia venteri
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/kleinia-venteri
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Frost (PZA): it is called “frost hardy”, although its bushveld habitat has only light frost.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Kleinia venteri
+  synonyms: ''
+  family: Asteraceae
+  common_en: Venter’s kleinia
+  common_af: uitlopertjie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Deciduous
+  provinces: Limpopo
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.07
+  spread_min: 0.03
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Yellow
+  flowering_months: Jul
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kleinia venteri
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Venter’s kleinia (Eng.); uitlopertjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Kleinia venteri is a stoloniferous, winter-deciduous, succulent geophyte, forming a subterranean
+      network of white, succulent stems (stolons) about 13–19 mm in …
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Limpopo'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Plants grow in Polokwane Plateau Bushveld in an open grassy Acacia caffra and A. tortilis savanna,
+      at an altitude of about 1 300–1 500 m above sea level.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: They are frost hardy.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: Drought resistant
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a well-drained place such as a rockery
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: An unusual, cryptic, stoloniferous succulent up to 70 mm high, with flat, oblong, rolled back,
+      succulent leaves and inconspicuous flowers in winter.
+  height_max:
+  - *id003
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: The aerial branches are ascending, 30–120 mm long and 3–11 mm in diameter, articulated where
+      the side shoots join, green and covered with a pale powdery bloom.
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: The aerial branches are ascending, 30–120 mm long
+  shape:
+  - src: pza
+    basis: stated
+    quote: ascending to ascending spreading
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Alternatively plant stolons shallowly, directly into the soil, in a well-drained place such
+      as a rockery.
+  - src: pza
+    basis: stated
+    quote: Kleinia venteri stolons of a container grown plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is in mid-winter (July).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The whitish tubular flowers within the flower head suggest pollination by an insect.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Flowering is in mid-winter (July).
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

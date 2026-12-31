@@ -1,0 +1,5 @@
+# Batch 20: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Loamy, Adaptable
+  src: pza
+  quote: The species grow best in well-drained soils.

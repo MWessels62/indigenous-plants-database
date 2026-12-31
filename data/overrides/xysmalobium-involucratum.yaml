@@ -1,0 +1,21 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_min:
+  value: 0.15
+  src: pza
+  quote: which are 150-360 mm high
+height_max:
+  value: 0.36
+  src: pza
+  quote: which are 150-360 mm high
+flowering_months:
+  value: Jan, Feb, Sep, Oct, Nov, Dec
+  src: pza
+  quote: The flowering time is between September and February.
+flowering_count:
+  value: 6
+  src: pza
+  quote: The flowering time is between September and February.
+notes:
+- 'Growing (PZA): its roots need shade from other plants or mulch; it “will die if grown in a bare bed”.'

@@ -1,0 +1,168 @@
+id: ''
+botanical_name: Parinari capensis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/parinari-capensis-subsp-capensis
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “The dwarf suffrutex, which is normally less than 200 mm tall, has a fascinating growth
+  pa…”.'
+- 'Frost: PZA says it “has a low tolerance for frost”, although it also lists it for the Highveld zone.'
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Parinari capensis
+  synonyms: ''
+  family: Chrysobalanaceae
+  common_en: dwarf mobola-plum; sand apple
+  common_af: sandappeltjie; bosappeltjie; gruisappeltjie; grysappeltjie; witappeltjie
+  common_other: mobolo-oa-fatsi (Sotho); mmola (Tswana); molahatshe (Tswana); murunda (Venda)
+  plant_type: Shrub, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Tender
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream
+  flowering_months: Sep, Oct
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Parinari capensis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Chrysobalanaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dwarf mobola-plum, sand apple (Eng.); sandappeltjie, bosappeltjie, gruisappeltjie,
+      grysappeltjie, witappeltjie (Afr.); murunda (Tshivenda), mobol…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: a large evergreen tree of southern and tropical Africa
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Parinari capensis subsp. capensis is indigenous to the eastern and southern regions of Africa,
+      where it thrives in a variety of habitats, including grassland, …
+  - src: pza
+    basis: derived
+    quote: Parinari capensis subsp. capensis is indigenous to the eastern and southern regions of Africa,
+      where it thrives in a variety of habitats, including grassland, …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: retaining soil moisture through regular watering and mulching is essential
+  soil:
+  - src: pza
+    basis: stated
+    quote: providing well-drained soil with good moisture retention
+  shape:
+  - src: pza
+    basis: derived
+    quote: The dwarf suffrutex, which is normally less than 200 mm tall, has a fascinating growth pattern,
+      generating dense carpets by the spread of a vast underground st…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: in the months of September and October
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Bees, birds, mammals, and insects, eagerly feed on the pollen and nectar in the flowers, and
+      on the fruits of this species, and while doing so, pollinate the f…
+  maintenance:
+  - src: pza
+    basis: stated
+    quote: Regular pruning may be necessary to shape the tree
+  height_max:
+  - src: pza
+    basis: stated
+    quote: normally less than 200 mm tall
+  frost:
+  - src: pza
+    basis: stated
+    quote: This species has a low tolerance for frost
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: in the months of September and October
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

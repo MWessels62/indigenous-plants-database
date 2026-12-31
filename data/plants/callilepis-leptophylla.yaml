@@ -1,0 +1,154 @@
+id: ''
+botanical_name: Callilepis leptophylla
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/callilepis-leptophylla
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Callilepis leptophylla can be planted in the garden in a sunny position in well-drained
+  s…”.'
+- 'Birds ''Insects'' derived: “Its beautiful flowerheads attract insects and bees for pollination.”.'
+- 'Toxicity mentioned (not dog-specific): “The rootstock is toxic if eaten.”.'
+- 'Strong warning: PZA says the rootstock “is toxic if eaten”; keep it away from children and digging
+  dogs.'
+derived_fields:
+- biomes
+- birds
+- water
+values:
+  botanical_name: Callilepis leptophylla
+  synonyms: ''
+  family: Asteraceae
+  common_en: wild daisy
+  common_af: bergbitterbossie
+  common_other: imphila (Siswati)
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: White, Cream, Purple
+  flowering_months: Jan, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Callilepis leptophylla
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild daisy (Eng.); bergbitterbossie (Afr.); imphila (siSwati)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Callilepis plants are deciduous, dying back in the winter months and resprouting in the spring.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows amongst the grasses in grassland and in open woodland, often on rocky slopes.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Callilepis leptophylla can be planted in the garden in a sunny position in well-drained soil,
+      with moderate water in spring and summer .
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a sunny position in well-drained soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Callilepis leptophylla is an aromatic perennial herb that grows up to 600 mm high.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is well suited to grassland gardens and rockeries.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Black, Purple, White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in spring and early summer (September to January), starting early in the season
+      when not many other perennials are in flower.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Its beautiful flowerheads attract insects and bees for pollination.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The rootstock is toxic if eaten.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

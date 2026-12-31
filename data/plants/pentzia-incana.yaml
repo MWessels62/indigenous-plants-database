@@ -1,0 +1,168 @@
+id: ''
+botanical_name: Pentzia incana
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/pentzia-incana
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “This is a fast-growing, water-wise plant that can be enhanced with proper pruning
+  when ne…”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Pentzia incana
+  synonyms: ''
+  family: Asteraceae
+  common_en: anchor karoo bush; common karoo bush; good karoo; sheep karoo; sheep bush; sweet karoo
+  common_af: alsbossie; alsbos; ankerkaroo; bewerasie; gansie; gansogiebos; goedkaroo; goeie-karoo; grootkaroo;
+    karoobos; karoobossie; karoo; kleingansie; kortbeenkaroo; skaapbos; skaapbossie; skaapkaroo; soetkaroo;
+    vaalkaroo; vleikaroo; witkaroobos
+  common_other: mohantsoana (Sotho)
+  plant_type: Shrub, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, North West, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Fynbos, Succulent Karoo, Nama-Karoo
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Yellow
+  flowering_months: Apr, May, Jun, Jul, Aug, Sep
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pentzia incana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: anchor karoo bush, common karoo bush, good karoo, sheep karoo, sheep bush, sweet
+      karoo (Eng.); alsbossie, alsbos, ankerkaroo, bewerasie, gansie, …'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, North West, Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In South Africa it is found in different biomes and vegetation-types which include Succulent
+      Karoo, Nama Karoo, Fynbos and Renosterveld.
+  - src: pza
+    basis: derived
+    quote: In South Africa it is found in different biomes and vegetation-types which include Succulent
+      Karoo, Nama Karoo, Fynbos and Renosterveld.
+  - src: pza
+    basis: derived
+    quote: In South Africa it is found in different biomes and vegetation-types which include Succulent
+      Karoo, Nama Karoo, Fynbos and Renosterveld.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This is a frost-tolerant species.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This is a fast-growing, water-wise plant that can be enhanced with proper pruning when necessary.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: An aromatic, densely-branched shrublet reaching between 300 and 600 mm in height.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This is a fast-growing, water-wise plant that can be enhanced with proper pruning when necessary.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is a good groundcover or filler in the garden and shows potential as a small hedge.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is mainly in winter (June), but sporadic from autumn to spring (April to September).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Sunbirds and/or rodents also visit it in search of food and nectar.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

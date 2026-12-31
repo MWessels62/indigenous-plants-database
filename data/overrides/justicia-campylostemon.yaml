@@ -1,0 +1,27 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+height_max:
+  value: 3.0
+  src: pza
+  quote: multi-branched shrub up to 3 m
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Dec
+  src: pza
+  quote: from summer until late autumn (Dec.-May)
+flowering_count:
+  value: 6
+  src: pza
+  quote: from summer until late autumn (Dec.-May)
+sun:
+  value: Full sun, Partial shade, Shade
+  src: pza
+  quote: It will also tolerate and thrive in full sun.
+water:
+  value: Medium
+  src: pza
+  quote: will really look its best with regular watering
+garden_uses:
+  value: Container
+  src: pza
+  quote: It does well in containers.

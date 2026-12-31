@@ -1,0 +1,22 @@
+# Batch 20: corrections made after reading each value against its source.
+height_max:
+  value: 1.2
+  src: pza
+  quote: perennial reaching 1.2 m in height
+plant_type:
+  value: Grass, Perennial
+  src: pza
+  quote: is a rhizomatous (with horizontal stems below ground) perennial
+  note: 'Plant type: a grass-like sedge for shallow water or wet soil.'
+flowering_months:
+  value: Jan, Feb, Mar, Oct, Nov, Dec
+  src: pza
+  quote: during summer (October-March)
+flowering_count:
+  value: 6
+  src: pza
+  quote: during summer (October-March)
+flower_colour:
+  value: Brown
+  src: pza
+  quote: with golden brown, ovoid spikelets

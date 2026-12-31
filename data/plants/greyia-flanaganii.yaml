@@ -1,0 +1,149 @@
+id: ''
+botanical_name: Greyia flanaganii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/greyia-flanaganii
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Greyia flanaganii
+  synonyms: ''
+  family: Melianthaceae
+  common_en: Kei bottlebrush
+  common_af: Kei baakhout
+  common_other: uSinga lwamaxhegokazi (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Red
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Greyia flanaganii
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Melianthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Kei bottlebrush (E), Kei baakhout (A), uSinga lwamaxhegokazi (X).'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This is a stunning shrub or small, much-branched, evergreen tree that grows up to 3 m in height.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This plant is very frost tolerant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: In cultivation, established plants will thrive in any soil type.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This is a stunning shrub or small, much-branched, evergreen tree that grows up to 3 m in height.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Greyia flanaganii is relatively slow-growing, and is propagated from cuttings and seed.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Greyia flanaganii has showy, bright red, bell-shaped flowers in lax, few-flowered, downward-pointing
+      racemes during spring (from August to October).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: as well as pollinators like sunbirds
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

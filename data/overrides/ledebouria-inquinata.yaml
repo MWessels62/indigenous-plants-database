@@ -1,0 +1,31 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Water needs derived
+flowering_months:
+  value: Oct, Nov
+  src: pza
+  quote: October to November in South Africa
+flowering_count:
+  value: 2
+  src: pza
+  quote: October to November in South Africa
+frost:
+  value: Moderate
+  src: pza
+  quote: which may include severe frost in some areas
+  note: 'Frost: derived; PZA says the dormant bulbs sit through winters with severe frost in some areas, and must be kept completely dry in winter.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: provided the soil is well drained
+water:
+  value: Medium
+  src: pza
+  quote: Watering should be done liberally in summer and withheld completely in winter
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: the entire genus should be regarded as being poisonous as a precaution
+notes:
+- Poisoning (PZA) refers to the whole genus, as a precaution.

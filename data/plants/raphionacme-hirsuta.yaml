@@ -1,0 +1,168 @@
+id: ''
+botanical_name: Raphionacme hirsuta
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/raphionacme-hirsuta
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Minimal watering is recommended when growing R. hirsuta , and keep it dry during
+  its wint…”.'
+- 'Birds ''Insects'' derived: “The bright purple flowers of R. hirsuta attract ants, bees and small insects.”.'
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- water
+values:
+  botanical_name: Raphionacme hirsuta
+  synonyms: ''
+  family: Apocynaceae
+  common_en: false gentian; khadi-root
+  common_af: khadiwortel; khadi
+  common_other: umathangane (Zulu); umathanjana (Zulu); kherenchane (Sotho); intsema (Xhosa)
+  plant_type: Bulb, Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: 0.05
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Purple, Blue, Green
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Raphionacme hirsuta
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apocynaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: false gentian, khadi-root (Eng.); khadiwortel, khadi (Afr.); kherenchane (SSo.);
+      intsema (Xho.); umathangane, umathanjana (Zul.)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Raphionacme hirsuta is usually found on rocky and hilly areas in open grassland and savanna,
+      in the South African Provinces of Gauteng, Free State, Mpumalanga,…
+  - src: pza
+    basis: derived
+    quote: Raphionacme hirsuta is usually found on rocky and hilly areas in open grassland and savanna,
+      in the South African Provinces of Gauteng, Free State, Mpumalanga,…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Minimal watering is recommended when growing R. hirsuta , and keep it dry during its winter
+      dormant period, to prevent rotting of the tuber.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Grow it in a sunny spot, in well-drained soil.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A fairly small, much-branched, perennial plant, 50–200 mm tall, with herbaceous, finely hairy
+      stems containing a milky sap, and a large, tuberous rootstock.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: A good plant for a grassland garden and an interesting container plant for collectors.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Green, Purple, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: in spring to early summer (Aug.–Dec.)
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The bright purple flowers of R. hirsuta attract ants, bees and small insects.
+  birds:
+  - src: pza
+    basis: derived
+    quote: The bright purple flowers of R. hirsuta attract ants, bees and small insects.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: in spring to early summer (Aug.–Dec.)
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It usually goes dormant during the winter season
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

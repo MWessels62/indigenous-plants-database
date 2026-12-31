@@ -1,0 +1,190 @@
+id: ''
+botanical_name: Euryops chrysanthemoides
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/euryops-chrysanthemoides
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Birds ''Insects'' derived: “The bright yellow flowers attract many pollen- and nectar-feeding insects
+  as well as butt…”.'
+- 'Maintenance derived: “To keep it neat and to stimulate new growth and therefore more flowers, prune
+  hard in lat…”.'
+- 'Frost: PZA says frost hardy in South Africa, but it may not survive outdoors where winters are colder
+  than about -1 to -7 °C.'
+- Flowering peaks from March to September (PZA).
+derived_fields:
+- biomes
+- birds
+- maintenance
+values:
+  botanical_name: Euryops chrysanthemoides
+  synonyms: ''
+  family: Asteraceae
+  common_en: golden daisy bush; daisy bush; resin bush
+  common_af: geelmadeliefiebos; geelmargriet; harpuisbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Border, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Seed, Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euryops chrysanthemoides
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: golden daisy bush, daisy bush, resin bush (Eng.), geelmadeliefiebos, geelmargriet,
+      harpuisbos (Afr.) (= Gamolepis chrysanthemoides DC.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Euryops chrysanthemoides is an attractive, easy-to-grow, evergreen flowering shrub with dense,
+      bright green foliage and golden yellow daisy flowers.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is usually found on forest edges, in riverine bush and in ravines, as well as in coastal
+      scrub, grassland and disturbed areas.
+  - src: pza
+    basis: derived
+    quote: It is usually found on forest edges, in riverine bush and in ravines, as well as in coastal
+      scrub, grassland and disturbed areas.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A compact, densely branched, leafy, evergreen shrub, 0.5 to 2 m in height.
+  height_max:
+  - *id003
+  hedge:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Plant Euryops chrysanthemoides as a specimen shrub in groups of three or five, or use it to
+      form an informal low hedge, e.g. around a building where you don't …
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Plant Euryops chrysanthemoides as a specimen shrub in groups of three or five, or use it to
+      form an informal low hedge, e.g. around a building where you don't …
+  - src: pza
+    basis: stated
+    quote: Its attractive dense foliage and bright flowers and its free-flowering nature have made Euryops
+      chrysanthemoides a popular pot plant in Europe, Japan and Ameri…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: but flowers are usually found on the bush throughout the year
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The bright yellow flowers attract many pollen- and nectar-feeding insects as well as butterflies,
+      and seed-eating birds eat the seeds.
+  - src: pza
+    basis: stated
+    quote: The bright yellow flowers attract many pollen- and nectar-feeding insects as well as butterflies,
+      and seed-eating birds eat the seeds.
+  - src: pza
+    basis: derived
+    quote: The bright yellow flowers attract many pollen- and nectar-feeding insects as well as butterflies,
+      and seed-eating birds eat the seeds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: To keep it neat and to stimulate new growth and therefore more flowers, prune hard in late
+      winter-spring after its peak flowering period.
+  frost:
+  - src: pza
+    basis: stated
+    quote: In South Africa it can be considered frost hardy
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: but flowers are usually found on the bush throughout the year
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

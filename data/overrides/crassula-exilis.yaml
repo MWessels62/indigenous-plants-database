@@ -1,0 +1,10 @@
+# Batch 20: corrections made after reading each value against its source.
+height_max:
+  value: 0.1
+  src: pza
+  quote: dense inflorescence which can be up to 100 mm high
+  note: Height is that of the flower heads.
+shape:
+  value: Mat-forming
+  src: pza
+  quote: grows naturally as a dense mat

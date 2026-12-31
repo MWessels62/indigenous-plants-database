@@ -1,0 +1,9 @@
+# Batch 20: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: thrives in sun or semi-shade
+shape:
+  value: Spreading
+  src: pza
+  quote: A small attractive spreading perennial

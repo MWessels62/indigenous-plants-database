@@ -1,0 +1,29 @@
+# Batch 20: corrections made after reading each value against its source.
+common_en:
+  value: montane pineapple flower
+  src: pza
+  quote: montane pineapple flower
+height_min:
+  value: 0.3
+  src: pza
+  quote: The flower stalk stands between 300–400 mm high
+height_max:
+  value: 0.4
+  src: pza
+  quote: The flower stalk stands between 300–400 mm high
+  note: Height is that of the flower stalk.
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: Since they go dormant in winter
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: the golden rule is to plant them in well-drained soils
+water:
+  value: Medium
+  src: pza
+  quote: they just need adequate moisture
+notes:
+- Protected by law (PZA); buy only nursery-raised plants.
+- 'Cold (PZA): winter dormancy “enables it to survive the cold conditions”; frost itself is not mentioned, so Frost stays Unknown.'

@@ -1,0 +1,20 @@
+# Batch 20: corrections made after reading each value against its source.
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: flowering all year but mostly during spring and early summer
+flowering_count:
+  value: 12
+  src: pza
+  quote: flowering all year but mostly during spring and early summer
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: They tolerate light shade, but flower better in full sun.
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: Use a well drained sandy soil medium.
+notes:
+- Flowering peaks from September to December (PZA).
+- 'Climate (PZA): it does “not favour humid climates with hot wet summers”.'

@@ -1,0 +1,155 @@
+id: ''
+botanical_name: Ledebouria inquinata
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ledebouria-inquinata
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Frost: derived; PZA says the dormant bulbs sit through winters with severe frost in some areas, and
+  must be kept completely dry in winter.'
+- Poisoning (PZA) refers to the whole genus, as a precaution.
+derived_fields:
+- biomes
+- flowering_months
+- water
+values:
+  botanical_name: Ledebouria inquinata
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: wild African hyacinth
+  common_af: Unknown
+  common_other: icubudwana (Zulu); bokhoe (Sotho); inqwebebane (Xhosa); ubuhlungu (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Pink, Purple, Green
+  flowering_months: Oct, Nov
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria inquinata
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild African hyacinth (Eng.); bokhoe (Sesotho.); icubudwana (isiZulu.); inqwebebane,
+      ubuhlungu (isiXhosa.)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Small to medium (usually solitary), deciduous, bulbous plant, with tapering leaves that are
+      usually broad at the base, which then taper to a drawn-out leaf ape…
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Northern
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species occurs mostly in moist and arid savanna and grassland.
+  - src: pza
+    basis: derived
+    quote: The species occurs mostly in moist and arid savanna and grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: Watering should be done liberally in summer and withheld completely in winter
+  soil:
+  - src: pza
+    basis: stated
+    quote: provided the soil is well drained
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Plants are best utilised in groups planted in a rockery or succulent garden, amongst or around
+      the base of taller architectural plants, which will not cause si…
+  - src: pza
+    basis: stated
+    quote: In containers they are best planted in clay pots, in a well-drained loam with one third compost
+      or cattle manure mixture and placed in a full sun position.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: October to November in South Africa
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: October to November in South Africa
+  frost:
+  - src: pza
+    basis: stated
+    quote: which may include severe frost in some areas
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: the entire genus should be regarded as being poisonous as a precaution
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

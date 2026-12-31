@@ -1,0 +1,36 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Water needs derived
+common_en:
+  value: teucrium-leaved sagebush
+  src: pza
+  quote: teucrium-leaved sagebush
+height_min:
+  value: 0.15
+  src: pza
+  quote: 150 to 300 mm high
+height_max:
+  value: 0.3
+  src: pza
+  quote: 150 to 300 mm high
+flowering_months:
+  value: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Flowering begins in spring (September) and ends in autumn (April).
+flowering_count:
+  value: 8
+  src: pza
+  quote: Flowering begins in spring (September) and ends in autumn (April).
+water:
+  value: High
+  src: pza
+  quote: It should be watered up to three times a week.
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: does best in a well-drained, sandy, well-composted soil
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: The greyish annual stems are hairy and slender

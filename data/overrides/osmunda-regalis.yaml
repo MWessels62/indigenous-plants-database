@@ -1,0 +1,14 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Unknown
+  src: pza
+  quote: above the outer spreading, sterile fronds
+water:
+  value: High
+  src: pza
+  quote: if it receives plenty of moisture and will thrive in wet, boggy soils
+notes:
+- 'Fern: it has no flowers.'
+- 'Cold (PZA): it “requires a cold winter”; frost itself is not mentioned, so Frost stays Unknown.'

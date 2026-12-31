@@ -1,0 +1,39 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- 'Frost: PZA contradicts'
+height_max:
+  value: 2.0
+  src: pza
+  quote: up to 2 m long, climbing in trees, shrubs and grasses
+  note: Height is the stem length.
+flowering_months:
+  value: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  src: pza
+  quote: flowers from October to April, but mainly in January
+flowering_count:
+  value: 7
+  src: pza
+  quote: flowers from October to April, but mainly in January
+shape:
+  value: Climbing
+  src: pza
+  quote: climbing in trees, shrubs and grasses
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: Stems annual
+sun:
+  value: Full sun, Shade
+  src: pza
+  quote: It thrives in shady spots but can also grow in full sun.
+soil:
+  value: Well-drained, Sandy, Loamy, Rocky
+  src: pza
+  quote: also well-drained, sandy quartzite and stony soil
+frost:
+  value: Moderate
+  src: pza
+  quote: At least the underground parts are frost hardy.
+  note: 'Frost: PZA says only that the underground parts are frost hardy, so Moderate is entered.'
+notes:
+- 'Strong warning (PZA): “reported to be poisonous”, with one fatal human case after use as a medicine.'

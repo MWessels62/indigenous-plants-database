@@ -1,0 +1,164 @@
+id: ''
+botanical_name: Diascia vigilis
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/diascia-vigilis
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 3, Zone 5 (not Zone 4, Highveld).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Frost (PZA): its hardiness is “variable and seems to be area specific”, so Frost stays Unknown.'
+derived_fields:
+- biomes
+- drought
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Diascia vigilis
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: twinspurs
+  common_af: horingkies
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Semi-deciduous
+  provinces: Free State, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Pink
+  flowering_months: Jan, Feb, Mar, Apr, May, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diascia vigilis
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Scrophulariaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: twinspurs (Eng.); horingkies (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Diascia vigilis is a fast-growing, semi-deciduous, erect to semi-prostrate stoloniferous herbaceous
+      perennial.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Free State, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: D. vigilis may be found along the borders of mountain streams in the shelter of large rocks
+      and on damp banks at forest margins.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: stated
+    quote: it is fairly drought tolerant too
+  water:
+  - src: pza
+    basis: stated
+    quote: thrives with adequate watering
+  soil:
+  - src: pza
+    basis: stated
+    quote: and requires good drainage
+  shape:
+  - src: pza
+    basis: stated
+    quote: forming a mat of light green leaves
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Diascia vigilis is a fast-growing, semi-deciduous, erect to semi-prostrate stoloniferous herbaceous
+      perennial.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: D. vigilis is a fantastic addition to border plantings and pots and complements or softens
+      strong structural plants such as Eucomis autumnalis .
+  - src: pza
+    basis: stated
+    quote: Diascia species and their cultivars are still very popular as a summer ornamental herbaceous
+      plant in hanging baskets, pots, rockeries and flowerbeds.
+  - src: pza
+    basis: stated
+    quote: Diascia species and their cultivars are still very popular as a summer ornamental herbaceous
+      plant in hanging baskets, pots, rockeries and flowerbeds.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: abundantly in late spring through summer and in favourable conditions into autumn
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: These glands are oil-bearing cells called elaiophores and the oil attracts pollinators.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: The mature plants reach up to 300 mm high
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: abundantly in late spring through summer and in favourable conditions into autumn
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

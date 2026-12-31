@@ -1,0 +1,12 @@
+# Batch 20: corrections made after reading each value against its source.
+plant_type:
+  value: Perennial
+  src: pza
+  quote: fast-growing, perennial water plant
+  note: 'Plant type: a floating-leaved water plant for ponds about 30–40 cm deep.'
+soil:
+  value: Wet / marshy
+  src: pza
+  quote: may be planted in the soil at the bottom of a pond
+notes:
+- 'Spreads (PZA): in a pond it “will naturally spread on its own”.'

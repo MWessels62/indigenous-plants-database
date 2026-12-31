@@ -1,0 +1,7 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Birds
+birds:
+  value: Nectar, Insects
+  src: pza
+  quote: as well as pollinators like sunbirds

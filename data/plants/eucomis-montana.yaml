@@ -1,0 +1,148 @@
+id: ''
+botanical_name: Eucomis montana
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/eucomis-montana
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Height is that of the flower stalk.
+- Protected by law (PZA); buy only nursery-raised plants.
+- 'Cold (PZA): winter dormancy “enables it to survive the cold conditions”; frost itself is not mentioned,
+  so Frost stays Unknown.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Eucomis montana
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: montane pineapple flower
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Mpumalanga
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Groundcover, Container, Rockery
+  flower_colour: White, Purple, Green
+  flowering_months: Feb
+  flowering_count: 1
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eucomis montana
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Hyacinthaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Since they go dormant in winter
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In South Africa it is only found in the Mpumalanga Province, where it grows in rocky montane
+      grassland, on damp grassy slopes in colonies.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: the golden rule is to plant them in well-drained soils
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This Eucomis can also be used as a border plant or planted en masse , adding a different look
+      to the garden.
+  - src: pza
+    basis: stated
+    quote: E. montana can be planted in pockets in rockeries in semi-shade or full sun.
+  - src: pza
+    basis: stated
+    quote: For container cultivation, bulbs grow well in deep, 250 mm diameter pots.
+  - src: pza
+    basis: stated
+    quote: Remember to plant it amongst a flat groundcover so that the flowerbed does not look empty in
+      winter, when it goes dormant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Purple, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: montane pineapple flower
+  height_min:
+  - src: pza
+    basis: stated
+    quote: The flower stalk stands between 300–400 mm high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: The flower stalk stands between 300–400 mm high
+  water:
+  - src: pza
+    basis: stated
+    quote: they just need adequate moisture
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

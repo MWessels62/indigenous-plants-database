@@ -1,0 +1,149 @@
+id: ''
+botanical_name: Euryops annae
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/euryops-annae
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “It can be planted in a water-wise garden, does well in the fynbos garden and
+  is equally a…”.'
+- 'Shape derived: “Euryops annae is a small, much-branched shrub, 0.2-1.5 m tall, with a dense, rounded
+  habi…”.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Euryops annae
+  synonyms: ''
+  family: Asteraceae
+  common_en: small euryops; qoqolosi bush
+  common_af: kleinbitterharpuisbos; bitterharpuisbos
+  common_other: sehlakoana se senyenyane (Sotho); sehalahala sa qoqolosi (Sotho)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Free State, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Euryops annae
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: small euryops, qoqolosi bush (Eng.); kleinbitterharpuisbos, bitterharpuisbos
+      (Afr.); sehlakoana se senyenyane, sehalahala sa qoqolosi (Sesotho/So…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It can be planted in a water-wise garden, does well in the fynbos garden and is equally at
+      home in the average suburban garden.
+  soil:
+  - src: pza
+    basis: stated
+    quote: It needs well-drained soil and a sunny situation.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Euryops annae is a small, much-branched shrub, 0.2-1.5 m tall, with a dense, rounded habit.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Euryops annae is a small, much-branched shrub, 0.2-1.5 m tall, with a dense, rounded habit.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Euryops annae is not yet well known in horticulture, but shows great potential as a quick-growing
+      herbaceous shrub.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be planted as a low shrubby border along the edge of a path or flower bed, in groups
+      to provide a splash of yellow, or in containers.
+  - src: pza
+    basis: stated
+    quote: It can be planted as a low shrubby border along the edge of a path or flower bed, in groups
+      to provide a splash of yellow, or in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flower heads are borne on short stalks, 5-25 mm long, in the leaf axils towards the branch
+      ends, and are not the large, showy, conventional daisies that on…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

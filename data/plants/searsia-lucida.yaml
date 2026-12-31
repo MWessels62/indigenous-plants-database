@@ -1,0 +1,199 @@
+id: ''
+botanical_name: Searsia lucida
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/searsia-lucida
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Suitable for water-wise gardening and can also survive frost.”.'
+- 'Maintenance derived: “Fast-growing, low maintenance shrub that does best in the full sun.”.'
+derived_fields:
+- biomes
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Searsia lucida
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: glossy crowberry; glossy currant; glossy wild currant
+  common_af: blinktaaibos; slaptaaibos
+  common_other: inhlokoshiyane (Zulu); intlokolotshane-ebomvu (Xhosa); umchane (Xhosa); amapozi (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: 4.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia lucida
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Anacardiaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: glossy crowberry, glossy currant, glossy wild currant (Eng.); blinktaaibos,
+      slaptaaibos (Afr.); intlokolotshane-ebomvu, umchane, amapozi (isiXhos…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Searsia lucida is a densely branched, evergreen shrub, 2–3 m tall or occasionally a small tree,
+      up to 5 m tall; erect branches can have a spread of up to 4 m.
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Searsia lucida is found in scrub forest or on forest margins from sea level to 2 000 m in altitude,
+      from the West Coast all the way round, through to Mozambiqu…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Suitable for water-wise gardening and can also survive frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Suitable for water-wise gardening and can also survive frost.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Searsia lucida is a densely branched, evergreen shrub, 2–3 m tall or occasionally a small tree,
+      up to 5 m tall; erect branches can have a spread of up to 4 m.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Searsia lucida is a densely branched, evergreen shrub, 2–3 m tall or occasionally a small tree,
+      up to 5 m tall; erect branches can have a spread of up to 4 m.
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: stated
+    quote: erect branches can have a spread of up to 4 m
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Fast-growing, low maintenance shrub that does best in the full sun.
+  hedge:
+  - &id005
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id006
+    src: pza
+    basis: stated
+    quote: Evergreen and fast growing, it can be used for informal hedging and screening.
+  hedge_type:
+  - *id005
+  - *id006
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Small, creamy white flowers are borne in sprays up to 50 mm long which originate from the leaf
+      axils from August to February.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: A versatile shrub or small tree, with attractive shiny leaves and creamy white flowers, which
+      are followed by green fruits that ripen to red-brown and are reli…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Fast-growing, low maintenance shrub that does best in the full sun.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

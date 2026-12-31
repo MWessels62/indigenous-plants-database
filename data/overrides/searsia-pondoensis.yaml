@@ -1,0 +1,9 @@
+# Batch 20: corrections made after reading each value against its source.
+frost:
+  value: Hardy
+  src: pza
+  quote: This shrub is resistant to drought and frost
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: should be grown in full sun in a well-drained soil

@@ -1,0 +1,22 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Nov, Dec
+  src: pza
+  quote: the flowers are bright yellow during late spring and summer
+flowering_count:
+  value: 4
+  src: pza
+  quote: the flowers are bright yellow during late spring and summer
+frost:
+  value: Hardy
+  src: pza
+  quote: Temperature is very low in winter, and often with snow
+  note: 'Frost: derived; PZA calls it cold-tolerant and says it grows where winters are very cold, often with snow.'
+garden_uses:
+  value: Container, Rockery, Groundcover
+  src: pza
+  quote: Grow as a ground cover on steep embankments or rockeries
+notes:
+- 'Growing (PZA): it needs cold winters to flower and is best in high-altitude, cold grassland gardens.'

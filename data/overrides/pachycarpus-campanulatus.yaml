@@ -1,0 +1,9 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Unknown
+  src: pza
+  quote: spreading and reaching the rim of the corolla
+notes:
+- 'Availability (PZA): “not known to be cultivated, nor available from nurseries”.'

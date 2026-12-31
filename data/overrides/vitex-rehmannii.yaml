@@ -1,0 +1,19 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Nov, Dec
+  src: pza
+  quote: The tree flowers in summer, between November and January.
+flowering_count:
+  value: 3
+  src: pza
+  quote: The tree flowers in summer, between November and January.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: can be grown in sun or semi-shade
+soil:
+  value: Sandy, Loamy, Rocky
+  src: pza
+  quote: in rocky, sandy soils

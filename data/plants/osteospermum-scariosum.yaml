@@ -1,0 +1,148 @@
+id: ''
+botanical_name: Osteospermum scariosum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/osteospermum-scariosum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Osteospermum scariosum
+  synonyms: ''
+  family: Asteraceae
+  common_en: sheep bush; sheep boneseed
+  common_af: skaapbos; bietou; sagtebietou
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Grassland, Savanna, Fynbos, Succulent Karoo, Nama-Karoo
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay, Rocky, Moist, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Osteospermum scariosum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sheep bush, sheep boneseed (Eng.); skaapbos, bietou, sagtebietou (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, North West, Northern
+      Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Osteospermum scariosum occupies a large range of rainfall regimes, summer-arid, winter-arid,
+      all-year, mesic, and semi-arid, on various soil types, it occurs m…
+  - src: pza
+    basis: derived
+    quote: Osteospermum scariosum occupies a large range of rainfall regimes, summer-arid, winter-arid,
+      all-year, mesic, and semi-arid, on various soil types, it occurs m…
+  - src: pza
+    basis: derived
+    quote: Osteospermum scariosum occupies a large range of rainfall regimes, summer-arid, winter-arid,
+      all-year, mesic, and semi-arid, on various soil types, it occurs m…
+  - src: pza
+    basis: derived
+    quote: Osteospermum scariosum occupies a large range of rainfall regimes, summer-arid, winter-arid,
+      all-year, mesic, and semi-arid, on various soil types, it occurs m…
+  - src: pza
+    basis: derived
+    quote: Osteospermum scariosum occupies a large range of rainfall regimes, summer-arid, winter-arid,
+      all-year, mesic, and semi-arid, on various soil types, it occurs m…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: prefers well-drained, evenly moist soil
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Black, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The main flowering period is in spring and summer and typically extends from September to March.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: A perennial herb or dwarf shrub to 300 mm
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: one to several erect or ascending annual stems
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

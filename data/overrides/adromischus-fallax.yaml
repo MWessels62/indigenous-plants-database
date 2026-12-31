@@ -1,0 +1,14 @@
+# Batch 20: corrections made after reading each value against its source.
+height_max:
+  value: 0.3
+  src: pza
+  quote: The inflorescence consists of a thyrse, 100–300 mm tall
+  note: Height is that of the flower stalk.
+shape:
+  value: Clumping
+  src: pza
+  quote: forming loose clusters
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Grow in a sandy loam soil which drains well.

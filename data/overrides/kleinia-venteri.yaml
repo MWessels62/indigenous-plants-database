@@ -1,0 +1,31 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+- Water needs derived
+shape:
+  value: Unknown
+  src: pza
+  quote: ascending to ascending spreading
+flowering_months:
+  value: Jul
+  src: pza
+  quote: Flowering is in mid-winter (July).
+flowering_count:
+  value: 1
+  src: pza
+  quote: Flowering is in mid-winter (July).
+spread_max:
+  value: Unknown
+  src: pza
+  quote: The aerial branches are ascending, 30–120 mm long
+water:
+  value: Low
+  src: pza
+  quote: Drought resistant
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: in a well-drained place such as a rockery
+notes:
+- 'Frost (PZA): it is called “frost hardy”, although its bushveld habitat has only light frost.'

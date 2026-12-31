@@ -1,0 +1,5 @@
+# Batch 20: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: the soil must be well drained in order to prevent overwatering

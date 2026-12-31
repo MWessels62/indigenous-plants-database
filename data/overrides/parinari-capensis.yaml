@@ -1,0 +1,38 @@
+# Batch 20: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Water needs derived
+- Maintenance derived
+height_max:
+  value: 0.2
+  src: pza
+  quote: normally less than 200 mm tall
+frost:
+  value: Tender
+  src: pza
+  quote: This species has a low tolerance for frost
+  note: 'Frost: PZA says it “has a low tolerance for frost”, although it also lists it for the Highveld zone.'
+leaf_habit:
+  value: Unknown
+  src: pza
+  quote: a large evergreen tree of southern and tropical Africa
+flowering_months:
+  value: Sep, Oct
+  src: pza
+  quote: in the months of September and October
+flowering_count:
+  value: 2
+  src: pza
+  quote: in the months of September and October
+water:
+  value: Medium
+  src: pza
+  quote: retaining soil moisture through regular watering and mulching is essential
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: providing well-drained soil with good moisture retention
+maintenance:
+  value: Unknown
+  src: pza
+  quote: Regular pruning may be necessary to shape the tree

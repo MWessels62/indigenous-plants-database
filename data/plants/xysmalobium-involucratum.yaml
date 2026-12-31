@@ -1,0 +1,130 @@
+id: ''
+botanical_name: Xysmalobium involucratum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/xysmalobium-involucratum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Growing (PZA): its roots need shade from other plants or mulch; it “will die if grown in a bare bed”.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Xysmalobium involucratum
+  synonyms: ''
+  family: Apocynaceae
+  common_en: scented xysmalobium
+  common_af: hongersnoodwortel; hongersnoodbossie; melkbossie
+  common_other: udambisomkhulu (Zulu); udelunina (Zulu)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.36
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Cream, Yellow, Green, Brown
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Xysmalobium involucratum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Apocynaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: scented xysmalobium (Eng.); hongersnoodwortel, hongersnoodbossie, melkbossie
+      (Afr.); udambisomkhulu, udelunina (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, North West,
+      Northern Cape, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species is common and widespread in grasslands of the southern African region only.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Green, Cream, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering time is between September and February.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: A number of different, mostly small or medium-sized, insects have been observed visiting flowers.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: which are 150-360 mm high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: which are 150-360 mm high
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: The flowering time is between September and February.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

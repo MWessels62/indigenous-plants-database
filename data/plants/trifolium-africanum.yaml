@@ -1,0 +1,154 @@
+id: ''
+botanical_name: Trifolium africanum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/trifolium-africanum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Birds ''Insects'' derived: “Trifolium africanum have colourful flowers that attract insects to assist
+  in pollination.”.'
+- 'Maintenance derived: “It requires very little maintenance, can be watered twice a week in summer and
+  once in wi…”.'
+derived_fields:
+- biomes
+- birds
+- maintenance
+values:
+  botanical_name: Trifolium africanum
+  synonyms: ''
+  family: Fabaceae
+  common_en: erasmus clover; wild clover
+  common_af: wildeklawer
+  common_other: mmusapelo (Sotho); moroko (Sotho); musapelo (Sotho); mokopshwe (Sotho); mootsapelo (Sotho);
+    moqoiqoi (Sotho); moqophi (Sotho)
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.25
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Red, Purple
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Trifolium africanum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Fabaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: erasmus clover, wild clover (Eng.); wildeklawer (Afr.); mmusapelo, moroko, musapelo,
+      mokopshwe, mootsapelo, moqoiqoi, moqophi, (Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The genus Trifolium has a cosmopolitan distribution, occurring from western Africa, to southern
+      America and to the Mediterranean in the north, where it is rest…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is a frost hardy plant.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A perennial plant 0.10–0.25 m tall and densely covered with hairs.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Red'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering time of Trifolium africanum is in summer (November–March).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Trifolium africanum have colourful flowers that attract insects to assist in pollination.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It requires very little maintenance, can be watered twice a week in summer and once in winter.
+  water:
+  - src: pza
+    basis: stated
+    quote: can be watered twice a week in summer and once in winter
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

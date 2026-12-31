@@ -1,0 +1,15 @@
+# Batch 20: corrections made after reading each value against its source.
+common_en:
+  value: rounded-leaf sagebush; round-leaved pink plume
+  src: pza
+  quote: rounded-leaf sagebush, round-leaved pink plume
+water:
+  value: Medium
+  src: pza
+  quote: although soil should not dry out
+soil:
+  value: Well-drained, Sandy, Loamy, Clay, Adaptable
+  src: pza
+  quote: It needs a well-drained soil
+notes:
+- 'Cold (PZA): its home is subtropical and “never experiences low temperatures”, although PZA also lists it for the Highveld zone; frost tolerance is not stated, so give it a sheltered spot.'

@@ -1,0 +1,142 @@
+id: ''
+botanical_name: Syncolostemon rotundifolius
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/syncolostemon-rotundifolius
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Maintenance derived: “The shrub must be pruned every second year in early spring to prevent it becoming
+  woody a…”.'
+- 'Cold (PZA): its home is subtropical and “never experiences low temperatures”, although PZA also lists
+  it for the Highveld zone; frost tolerance is not stated, so give it a sheltered spot.'
+derived_fields:
+- biomes
+- maintenance
+values:
+  botanical_name: Syncolostemon rotundifolius
+  synonyms: ''
+  family: Lamiaceae
+  common_en: rounded-leaf sagebush; round-leaved pink plume
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Rockery
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Syncolostemon rotundifolius
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in the coastal grassland on rocky slopes, often near forest margins.
+  - src: pza
+    basis: derived
+    quote: It grows in the coastal grassland on rocky slopes, often near forest margins.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It needs a well-drained soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: The round-leaved pink plume with stems that are velvety white, forms an open bush up to 1.8
+      m tall.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Use this plant as a low to medium height filler shrub in perennial borders or as an accent
+      specimen on a rockery.
+  - src: pza
+    basis: stated
+    quote: Use this plant as a low to medium height filler shrub in perennial borders or as an accent
+      specimen on a rockery.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The delicate pink flowers appear from September to April in fairly dense, branched inflorescences.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: The shrub must be pruned every second year in early spring to prevent it becoming woody and
+      to encourage new growth.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: rounded-leaf sagebush, round-leaved pink plume
+  water:
+  - src: pza
+    basis: stated
+    quote: although soil should not dry out
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

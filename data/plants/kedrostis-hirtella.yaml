@@ -1,0 +1,156 @@
+id: ''
+botanical_name: Kedrostis hirtella
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/kedrostis-hirtella
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Toxicity mentioned (not dog-specific): “According to Watt & Breyer-Brandwijk (1962), K. hirtella is
+  reported to be poisonous and it is also mentioned…”.'
+- Height is the stem length.
+- 'Frost: PZA says only that the underground parts are frost hardy, so Moderate is entered.'
+- 'Strong warning (PZA): “reported to be poisonous”, with one fatal human case after use as a medicine.'
+derived_fields:
+- biomes
+- frost
+values:
+  botanical_name: Kedrostis hirtella
+  synonyms: ''
+  family: Cucurbitaceae
+  common_en: Unknown
+  common_af: bobbejaankomkommer
+  common_other: mogakangwaga (Tswana)
+  plant_type: Climber
+  leaf_habit: Deciduous
+  provinces: Gauteng, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Green
+  flowering_months: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Kedrostis hirtella
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Cucurbitaceae'
+  common_af:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bobbejaankomkommer (Afr.); mogakangwaga (Tswana)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Mpumalanga, North West, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The surrounding vegetation can be grassland, savanna, various kinds of woodland with several
+      species of Acacia , and also forest.
+  - src: pza
+    basis: derived
+    quote: The surrounding vegetation can be grassland, savanna, various kinds of woodland with several
+      species of Acacia , and also forest.
+  - src: pza
+    basis: derived
+    quote: The surrounding vegetation can be grassland, savanna, various kinds of woodland with several
+      species of Acacia , and also forest.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: It thrives in shady spots but can also grow in full sun.
+  frost:
+  - src: pza
+    basis: stated
+    quote: At least the underground parts are frost hardy.
+  soil:
+  - src: pza
+    basis: stated
+    quote: also well-drained, sandy quartzite and stony soil
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: This climber, with bright green velvety leaves, bears bright orange-red fruit that will attract
+      birds to your garden.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: According to Watt & Breyer-Brandwijk (1962), K. hirtella is reported to be poisonous and it
+      is also mentioned as a Ngamiland poison.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 2 m long, climbing in trees, shrubs and grasses
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: flowers from October to April, but mainly in January
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: flowers from October to April, but mainly in January
+  shape:
+  - src: pza
+    basis: stated
+    quote: climbing in trees, shrubs and grasses
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Stems annual
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,164 @@
+id: ''
+botanical_name: Eriocephalus racemosus
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/eriocephalus-racemosus
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  not found on the SANBI Red List; PlantZAfrica zones: Zone 1, Zone 2, Zone 3 (not Zone 4, Highveld).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “This is a very hardy plant and a plus for every garden as it ‘drinks’ very little
+  water.”.'
+- 'Shape derived: “Eriocephalus racemosus is a dense, erect shrub that can easily reach a height of 1.5
+  m, w…”.'
+- 'Birds ''Insects'' derived: “Eriocephalus racemosus is not only an ideal low screening plant but will
+  also attract ins…”.'
+- 'Maintenance derived: “Thin the bush out by regular pruning to allow for air circulation, to prevent
+  an environm…”.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Eriocephalus racemosus
+  synonyms: ''
+  family: Asteraceae
+  common_en: coast wild rosemary
+  common_af: strandveldkapok; kapkappie; strandkapokbos; kapokkie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: White
+  flowering_months: Jul, Aug
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Eriocephalus racemosus
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: coast wild rosemary (Eng.); strandveldkapok, kapkappie, strandkapokbos, kapokkie
+      (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The plant is frost hardy and drought tolerant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This is a very hardy plant and a plus for every garden as it ‘drinks’ very little water.
+  soil:
+  - src: pza
+    basis: stated
+    quote: the soil must be well drained in order to prevent overwatering
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Eriocephalus racemosus is a dense, erect shrub that can easily reach a height of 1.5 m, with
+      silver-hairy leaves which are linear and highly aromatic and dense…
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Eriocephalus racemosus is a dense, erect shrub that can easily reach a height of 1.5 m, with
+      silver-hairy leaves which are linear and highly aromatic and dense…
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers are white to a creamy colour and borne along branches, and appear in winter, from July
+      to early August.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Eriocephalus racemosus is not only an ideal low screening plant but will also attract insects,
+      and in turn the insects will encourage the birds to visit your g…
+  birds:
+  - src: pza
+    basis: derived
+    quote: Eriocephalus racemosus is not only an ideal low screening plant but will also attract insects,
+      and in turn the insects will encourage the birds to visit your g…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Thin the bush out by regular pruning to allow for air circulation, to prevent an environment
+      for fungal growth.
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

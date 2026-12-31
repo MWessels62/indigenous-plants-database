@@ -1,0 +1,162 @@
+id: ''
+botanical_name: Solanum giganteum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/solanum-giganteum
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Pet toxicity: genus named in Botha & Penrith (2009), passage not yet reviewed - left Unknown.'
+- 'Look-alike (PZA): it resembles the declared invasive weed Solanum mauritianum (bugweed), so check the
+  label when buying.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Solanum giganteum
+  synonyms: ''
+  family: Solanaceae
+  common_en: healing-leaf tree; giant bitter-apple; red bitter-apple; red bitter-berry; thorny bug-tree
+  common_af: geneesblaarboom; grootbitterappel; rooibitterbessie; doring-luisboom
+  common_other: Icuba lasendle (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade, Shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Clay, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Solanum giganteum
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Solanaceae'
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: healing-leaf tree, giant bitter-apple, red bitter-apple, red bitter-berry, thorny
+      bug-tree (Eng.); geneesblaarboom, grootbitterappel, rooibitterb…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Western
+      Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: 'Habitat: The healing-leaf tree usually grows in dense to partial shade in forest margins and
+      clearings, among trees and often on river banks and in other moist…'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: prefers humus rich, well-drained, brown or red, sandy or loamy soils, also stony soils
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Much-branched shrub or small tree up to 6 m high.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Seedlings grow rapidly and the plant should be fruiting in the second year.
+  hedge:
+  - &id004
+    src: pza
+    basis: stated
+    quote: This big shrub with its colourful, long-lasting berries and large leaves with silvery undersides,
+      makes an unusual hedge or background plant.
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: According to Nichols (2002), it can be used as a background plant in herbaceous borders; also
+      as part of a hedge where it can be the focal point behind the tan…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer, Autumn'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Larger birds such as louries, doves and bulbuls feed on the fruit, particularly in late winter
+      when food is in short supply.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Branchlets with white, woolly hairs and stout, straight prickles up to 5 mm long.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

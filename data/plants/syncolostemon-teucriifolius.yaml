@@ -1,0 +1,148 @@
+id: ''
+botanical_name: Syncolostemon teucriifolius
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/syncolostemon-teucriifolius
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+derived_fields:
+- biomes
+- flowering_months
+- water
+values:
+  botanical_name: Syncolostemon teucriifolius
+  synonyms: ''
+  family: Lamiaceae
+  common_en: teucrium-leaved sagebush
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial, Shrub
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: High
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Mar, Apr, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Syncolostemon teucriifolius
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Lamiaceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: Eastern Cape, KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in forests and grassland where there is an element of fynbos.
+  - src: pza
+    basis: derived
+    quote: It occurs in forests and grassland where there is an element of fynbos.
+  - src: pza
+    basis: derived
+    quote: It occurs in forests and grassland where there is an element of fynbos.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Plants will die back after severe frost but may recover quickly due to a woody rootstock which
+      will resprout.
+  water:
+  - src: pza
+    basis: stated
+    quote: It should be watered up to three times a week.
+  soil:
+  - src: pza
+    basis: stated
+    quote: does best in a well-drained, sandy, well-composted soil
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Used in landscaping, Syncolostemon teucriifolius is an attractive garden subject when used
+      as a potplant or as a low to medium height border plant, especially …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering begins in spring (September) and ends in autumn (April).
+  common_en:
+  - src: pza
+    basis: stated
+    quote: teucrium-leaved sagebush
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 150 to 300 mm high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 150 to 300 mm high
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Flowering begins in spring (September) and ends in autumn (April).
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The greyish annual stems are hairy and slender
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

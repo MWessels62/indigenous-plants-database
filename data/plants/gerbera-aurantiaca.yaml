@@ -1,0 +1,117 @@
+id: ''
+botanical_name: Gerbera aurantiaca
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/gerbera-aurantiaca
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Frost: derived; PZA says it grows where winters are very cold, often with snow in some places, but
+  not how much frost it tolerates.'
+- 'Growing (PZA): “notoriously difficult to grow in cultivation”.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Gerbera aurantiaca
+  synonyms: ''
+  family: Asteraceae
+  common_en: Hilton daisy
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Mpumalanga, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Orange, Red, Pink
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gerbera aurantiaca
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: G. aurantiaca is endemic to the mistbelt grassland region of KwaZulu-Natal and is currently
+      known from approximately 9 scattered populations from Helahela in t…
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: well-drained, shallow soils associated with doleritic formations
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering takes place in spring, from September to November, when the daisies form spectacular
+      masses in the grassland.
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Hilton daisy
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Plants typically die back during the dry winter months
+  frost:
+  - src: pza
+    basis: stated
+    quote: which experiences very cold winters, often with snow in some localities
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

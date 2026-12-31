@@ -1,0 +1,28 @@
+# Batch 20: corrections made after reading each value against its source.
+height_min:
+  value: 0.4
+  src: pza
+  quote: grows 400-600 mm in height
+height_max:
+  value: 0.6
+  src: pza
+  quote: grows 400-600 mm in height
+flowering_months:
+  value: Jun, Jul, Aug, Sep, Oct
+  src: pza
+  quote: from June to August until October
+flowering_count:
+  value: 5
+  src: pza
+  quote: from June to August until October
+leaf_habit:
+  value: Semi-deciduous
+  src: pza
+  quote: surviving freezing temperatures by dying down in winter
+  note: 'Leaf habit: PZA says it is evergreen in its subtropical home but dies down in cold winters; Semi-deciduous is entered.'
+soil:
+  value: Well-drained, Sandy, Loamy, Moist
+  src: pza
+  quote: It grows best in moist, but well-drained soil
+notes:
+- 'Origin (PZA): it grows wild only near the coast at 70–300 m, so protect it in very cold spots.'
