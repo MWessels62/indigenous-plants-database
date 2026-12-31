@@ -1,0 +1,36 @@
+# Batch 21: corrections made after reading each value against its source.
+height_max:
+  value: 0.15
+  src: pza
+  quote: grows up to 150 mm tall
+shape:
+  value: Mat-forming
+  src: pza
+  quote: creeping stems forming mats
+frost:
+  value: Tender
+  src: pza
+  quote: Freezing temperatures will kill the plant.
+drought:
+  value: Medium
+  src: pza
+  quote: needing moisture but also tolerant of drought
+soil:
+  value: Well-drained, Sandy, Loamy, Moist
+  src: pza
+  quote: well-drained, acidic, loose, porous soil medium
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: They bloom year round, mainly during summer, from September to April.
+flowering_count:
+  value: 12
+  src: pza
+  quote: They bloom year round, mainly during summer, from September to April.
+garden_uses:
+  value: Container, Rockery
+  src: pza
+  quote: It is perfect for small containers
+notes:
+- Flowering peaks from September to April (PZA).
+- 'Growing (PZA): in cold climates it is best grown as an indoor plant.'

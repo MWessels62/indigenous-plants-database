@@ -1,0 +1,172 @@
+id: P1022
+botanical_name: Diplorhynchus condylocarpon
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/diplorhynchus-condylocarpon
+- https://redlist.sanbi.org/species.php?species=998-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Shape derived: “It has a wide-spreading, sparse crown with long, slender, drooping branches and shiny,
+  op…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Although it is seldom found in gardens, the sweet jasmine-like scent of
+  the flowers attra…”.'
+- Red List assessment date 2005/06/30.
+- 'Frost: PZA says it grows wild in frost-free places and young plants must be sheltered from frost, though
+  it also suggests it for spots that are cold in winter; the lower value is used.'
+derived_fields:
+- birds
+- flowering_months
+- shape
+values:
+  botanical_name: Diplorhynchus condylocarpon
+  synonyms: ''
+  family: Apocynaceae
+  common_en: Rhodesian rubber tree; horn-pod tree; wild rubber
+  common_af: horingpeultjieboom; horingpeulbos; melkbos
+  common_other: mutowa (Shona); tsowa (Tsonga); ntsowa (Tswana); mulya (Tswana); muthowa (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Tender
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: 8.0
+  shape: Weeping
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Diplorhynchus condylocarpon
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APOCYNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Rhodesian rubber tree, horn-pod tree, wild rubber (Eng.); horingpeultjieboom,
+      horingpeulbos, melkbos (Afr.); mutowa (Shona); tsowa (Tsonga); ntso…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Diplorhynchus condylocarpon grows as a shrub or small, deciduous, multi-stemmed tree up to
+      8 m high, with grey-brown to blackish bark.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: on rocky slopes and in deep sandy soil in open woodland
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Diplorhynchus condylocarpon grows as a shrub or small, deciduous, multi-stemmed tree up to
+      8 m high, with grey-brown to blackish bark.
+  - &id004
+    src: pza
+    basis: stated
+    quote: This medium-sized tree grows to a height of 8 m, with the crown also spreading to 8 m.
+  height_max:
+  - *id003
+  - *id004
+  spread_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: This medium-sized tree grows to a height of 8 m, with the crown also spreading to 8 m.
+  spread_max:
+  - *id005
+  shape:
+  - src: pza
+    basis: derived
+    quote: It has a wide-spreading, sparse crown with long, slender, drooping branches and shiny, opposite
+      leaves.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The horn-pod tree has a moderate growth rate.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Although it is seldom found in gardens, the sweet jasmine-like scent of the flowers attracts
+      a variety of insects and birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It grows in warm, dry, frost-free situations
+  water:
+  - src: pza
+    basis: stated
+    quote: watered moderately
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga, North West'

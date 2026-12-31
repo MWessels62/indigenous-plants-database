@@ -1,0 +1,35 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+common_en:
+  value: blue African hyacinth
+  src: pza
+  quote: blue African hyacinth
+shape:
+  value: Unknown
+  src: pza
+  quote: mostly erect to spreading
+flowering_months:
+  value: Oct, Nov, Dec
+  src: pza
+  quote: in early summer (October to December)
+flowering_count:
+  value: 3
+  src: pza
+  quote: in early summer (October to December)
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: fine-grained, sandy soil with good drainage
+garden_uses:
+  value: Container
+  src: pza
+  quote: should be kept in a terracotta pot
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: The genus is also reported as being poisonous
+  note: 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'
+notes:
+- 'Growing (PZA): it is “not easily maintained in cultivation” and dislikes being repotted or moved.'

@@ -1,0 +1,13 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Nov, Dec
+  src: pza
+  quote: predominantly during late spring into summer
+flowering_count:
+  value: 4
+  src: pza
+  quote: predominantly during late spring into summer
+notes:
+- 'Strong warning (PZA): plant it “with caution in gardens where it may be ingested by small children or animals”; it is best known for poisoning livestock.'

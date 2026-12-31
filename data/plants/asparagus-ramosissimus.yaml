@@ -1,0 +1,178 @@
+id: P1008
+botanical_name: Asparagus ramosissimus
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/asparagus-ramosissimus
+- https://redlist.sanbi.org/species.php?species=728-85
+notes:
+- 'Water needs derived: “Drought tolerance High: It is relatively drought resistant and can also take
+  large amount…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- drought
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Asparagus ramosissimus
+  synonyms: ''
+  family: Asparagaceae
+  common_en: cascade asparagus
+  common_af: krulkransie
+  common_other: ibutha (Zulu); ibutha (Siswati); kgopa (Sotho); sesilatsane (Sotho)
+  plant_type: Groundcover
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy, Moist
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Weeping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Asparagus ramosissimus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPARAGACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: cascade asparagus (Eng.); krulkransie (Afr.); ibutha (Zulu and siSwati); kgopa,
+      sesilatsane (Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Asparagus ramosissimus is an evergreen perennial with abundant soft, light green foliage and
+      a cascading habit, suited to the shady garden or patio.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: derived
+    quote: It is relatively drought resistant and can also take large amounts of water.
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: It is relatively drought resistant and can also take large amounts
+      of water.'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It prefers a moist, well-drained, loamy soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Asparagus ramossisimus is a soft-textured, mounding or cascading shrub, 1.0–2.2 m high.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: mounding or cascading shrub
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This species looks good cascading over retaining walls and in rockeries, adding a leafy luxuriance
+      to the planting.
+  - src: pza
+    basis: stated
+    quote: It will thrive in dappled shade, or in partial to full shade, and is suitable for shady gardens,
+      as well as in containers and hanging baskets on shady patios a…
+  - src: pza
+    basis: stated
+    quote: It can be mass planted as a ground cover.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in summer
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers are probably pollinated by insects.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The red-orange berries are eaten, and the seeds dispersed by birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: can tolerate cold temperatures to -7ºC
+  thorns:
+  - src: pza
+    basis: stated
+    quote: no spines
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: It flowers in summer
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'

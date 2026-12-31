@@ -1,0 +1,145 @@
+id: P1047
+botanical_name: Rotheca louwalbertsii
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/rotheca-louwalbertsii
+- https://redlist.sanbi.org/species.php?species=7980-6
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Rotheca louwalbertsii is a perennial herb with many erect, unbranched or sparsely branche…”.'
+- Red List assessment date 2005/06/30.
+- 'Height: usually up to 0.5 m, rarely 0.8 m (PZA).'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Rotheca louwalbertsii
+  synonyms: ''
+  family: Lamiaceae
+  common_en: butterfly bush; tall wild violet; Louw Alberts' wild violet
+  common_af: langbeen skoenlapperbos; Louw Alberts-se-wilde viooltjie
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.8
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Purple
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rotheca louwalbertsii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: butterfly bush, tall wild violet, Louw Alberts'' wild violet (Eng.); langbeen
+      skoenlapperbos, Louw Alberts-se-wilde viooltjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found in valleys, kloofs, mountains, hillsides and koppies in grassland and open woodland
+      on sandy, stony or rocky soil.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: on sandy, stony or rocky soil
+  shape:
+  - src: pza
+    basis: derived
+    quote: Rotheca louwalbertsii is a perennial herb with many erect, unbranched or sparsely branched,
+      angular, annual stems arising from a woody, underground rootstock.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering has been recorded from October to March (May).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: usually up to 0.5 m, rarely up to 0.8 m tall
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: annual stems arising from a woody, underground rootstock
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

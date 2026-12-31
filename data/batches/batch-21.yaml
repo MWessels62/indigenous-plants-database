@@ -1,4 +1,6 @@
 # Batch 21. Approved by the owner 2026-12-31.
+# Plumbago zeylanica was on the approved list but is left out (W23): the Red List and PlantZAfrica
+# both call it a naturalised exotic, so it is not native to South Africa. 59 plants remain.
 # Source of names: PlantZAfrica's own list of plants recorded in Gauteng (461 plants, 24 pages,
 # downloaded 2026-12-31 with the owner's approval), minus plants already in the database.
 # Native status, names and all values are checked at fetch time (S08, W23). Names may still
@@ -30,7 +32,6 @@ species:
   - {name: Lycium horridum, synonyms: [], redlist: null}
   - {name: Mimusops obovata, synonyms: [], redlist: null}
   - {name: Osteospermum moniliferum, synonyms: [], redlist: null, subspecies_pages: true}
-  - {name: Plumbago zeylanica, synonyms: [], redlist: null}
   - {name: Pouzolzia mixta, synonyms: [], redlist: null}
   - {name: Rotheca louwalbertsii, synonyms: [], redlist: null}
   - {name: Vepris reflexa, synonyms: [], redlist: null}
@@ -39,7 +40,7 @@ species:
   - {name: Barleria dinteri, synonyms: [], redlist: null}
   - {name: Barleria lancifolia, synonyms: [], redlist: null}
   - {name: Barleria virgula, synonyms: [], redlist: null}
-  - {name: Coleus kirkii, synonyms: [], redlist: null}
+  - {name: Coleus kirkii, synonyms: [Pycnostachys reticulata], redlist: null}
   - {name: Aeollanthus buchnerianus, synonyms: [], redlist: null}
   # Climbers
   - {name: Abrus laevigatus, synonyms: [], redlist: null}
@@ -47,16 +48,16 @@ species:
   - {name: Secamone alpini, synonyms: [], redlist: null}
   - {name: Trochomeria macrocarpa, synonyms: [], redlist: null}
   - {name: Tylosema esculentum, synonyms: [], redlist: null}
-  - {name: Hylodesmum repandum, synonyms: [], redlist: null}
+  - {name: Hylodesmum repandum, synonyms: [Desmodium repandum], redlist: null}
   # Bulbs
   - {name: Crinum lugardiae, synonyms: [], redlist: null}
-  - {name: Drimiopsis burkei, synonyms: [], redlist: null}
+  - {name: Drimiopsis burkei, synonyms: [Ledebouria burkei], redlist: null, subspecies_pages: true}
   - {name: Hypoxis colchicifolia, synonyms: [], redlist: null}
   - {name: Ledebouria asperifolia, synonyms: [], redlist: null}
   - {name: Ledebouria glauca, synonyms: [], redlist: null}
   - {name: Ledebouria luteola, synonyms: [], redlist: null}
   - {name: Ledebouria minima, synonyms: [], redlist: null}
-  - {name: Ledebouria ovatifolia, synonyms: [], redlist: null, pza_page: Ledebouria ovatifolia subsp. ovatifolia}
+  - {name: Ledebouria ovatifolia, synonyms: [], redlist: null, pza_page: Ledebouria ovatifolia subsp. ovatifolia, subspecies_pages: true}
   - {name: Ledebouria papillata, synonyms: [], redlist: null}
   # Perennials, annuals and groundcovers
   - {name: Aeollanthus rehmannii, synonyms: [], redlist: null}

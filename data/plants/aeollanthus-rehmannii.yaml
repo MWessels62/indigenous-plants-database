@@ -1,0 +1,149 @@
+id: P1002
+botanical_name: Aeollanthus rehmannii
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/aeollanthus-rehmannii
+- https://redlist.sanbi.org/species.php?species=1709-9
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Aeollanthus rehmannii
+  synonyms: ''
+  family: Lamiaceae
+  common_en: wavyleaf rocksage
+  common_af: klipsalie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aeollanthus rehmannii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wavyleaf rocksage (Eng.), klipsalie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: Regular watering is necessary
+  soil:
+  - src: pza
+    basis: stated
+    quote: Plants require well-drained soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Aeollanthus rehmannii is an aromatic, semi-succulent subshrub or perennial herb 200 to 500
+      mm tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: numerous erect or ascending to spreading stems
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Because of its eye-catching look, it is also planted as a garden ornamental and is well suited
+      to rockeries.
+  - src: pza
+    basis: stated
+    quote: Move the plant indoors or to a warm spot before frost arrives if it is grown in a container.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is during summer, from August or December to May.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: it cannot withstand freezing temperatures
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

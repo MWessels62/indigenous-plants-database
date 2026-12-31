@@ -1,0 +1,14 @@
+# Batch 21: corrections made after reading each value against its source.
+common_en:
+  value: rough-leaved African hyacinth
+  src: pza
+  quote: rough-leaved African hyacinth
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: well-drained, organic-rich, loam soil, with some rough sand added
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: The genus is also reported as being poisonous
+  note: 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'

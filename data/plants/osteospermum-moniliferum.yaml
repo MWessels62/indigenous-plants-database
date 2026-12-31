@@ -1,0 +1,204 @@
+id: P1043
+botanical_name: Osteospermum moniliferum
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/osteospermum-moniliferum
+- https://redlist.sanbi.org/genus.php?genus=3193
+- https://redlist.sanbi.org/species.php?species=3193-186
+- https://redlist.sanbi.org/species.php?species=3193-mmon
+- https://redlist.sanbi.org/species.php?species=3193-184
+- https://redlist.sanbi.org/species.php?species=3193-185
+- https://redlist.sanbi.org/species.php?species=3193-187
+notes:
+- 'Provinces: Red List pages of all 5 subspecies/varieties combined; in Gauteng: subsp. canescens.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Osteospermum moniliferum is a fast growing semi-succulent, spreading shrub to 2 m tall.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: assessed only below species level; all listed taxa share this status (5 taxa).'
+- Main flowering is late autumn and winter, but it may flower throughout the year (PZA).
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Osteospermum moniliferum
+  synonyms: ''
+  family: Asteraceae
+  common_en: bietou; boneseed; tickberry; brother berry; bush-tickberry
+  common_af: boetabessie; bosluisbessie; bokbessie; weskusbietou; skilpadkos
+  common_other: inkupheyana (Zulu); itholonja (Zulu); motlempe (Sotho); ntloyalekxwaba (Sotho)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Grassland, Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Groundcover, Screen
+  flower_colour: Yellow
+  flowering_months: Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Osteospermum moniliferum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bietou, boneseed, tickberry, brother berry, bush-tickberry (Eng.) bietou, boetabessie,
+      bosluisbessie, bokbessie, weskusbietou, skilpadkos (Afr.),…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. canescens: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. moniliferum: Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. pisiferum: Eastern Cape, Northern Cape, Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. rotundatum: Eastern Cape, KwaZulu-Natal, Western Cape'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. septentrionale: Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in fynbos, strandveld, grassland, subtropical coast, and margins of afro-temperate
+      forest- and grassland vegetation.
+  - src: pza
+    basis: derived
+    quote: It occurs in fynbos, strandveld, grassland, subtropical coast, and margins of afro-temperate
+      forest- and grassland vegetation.
+  - src: pza
+    basis: derived
+    quote: It occurs in fynbos, strandveld, grassland, subtropical coast, and margins of afro-temperate
+      forest- and grassland vegetation.
+  highveld_native:
+  - *id002
+  - *id003
+  - *id004
+  - *id005
+  - *id006
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Osteospermum moniliferum is a fast growing semi-succulent, spreading shrub to 2 m tall.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: A fast growing shrub with bright yellow daisies in autumn and winter followed by edible berries;
+      a useful pioneer, screening plant and popular with birds and b…
+  hedge:
+  - &id007
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id007
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - src: pza
+    basis: stated
+    quote: The grey bietou ( Osteospermum incanum = Chrysanthemoides incana ), ia a closely related shrubby
+      ground cover bearing grey leaves and similar flowers and fruit…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Autumn, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Osteospermum moniliferum L. subsp. canescens (DC.) J.C.Manning & Goldblatt:
+      Least Concern; Osteospermum moniliferum L. subsp. moniliferum: Least Concern; Osteospermum moniliferum
+      L. subsp. pisiferum (L.) J.C.Manning & Goldblatt: Least Concern; Osteospermum moniliferum L. subsp.
+      rotundatum (DC.) J.C.Manning & Goldblatt: Least Concern; Osteospermum moniliferum L. subsp. septentrionale
+      (T.Norl.) J.C.Manning & Goldblatt: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: spreading shrub to 2 m tall
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Western
+      Cape, Northern Cape, Limpopo'

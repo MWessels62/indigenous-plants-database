@@ -1,0 +1,130 @@
+id: P1006
+botanical_name: Argyrolobium rupestre
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/argyrolobium-rupestre-subsp-rupestre
+- https://redlist.sanbi.org/species.php?species=283-45
+notes:
+- Biomes derived from habitat wording.
+- 'Conservation: Red List status is for Argyrolobium rupestre (E.Mey.) Walp. subsp. rupestre. Red List
+  assessment date 2005/06/30.'
+- Height is the stem length; the plant is low and may look like a groundcover.
+derived_fields:
+- biomes
+values:
+  botanical_name: Argyrolobium rupestre
+  synonyms: ''
+  family: Fabaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: ''
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Argyrolobium rupestre
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In South Africa it usually grows in grassland, among rocks, and is common in highlands.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Argyrolobium rupestre is a low-growing perennial, with a woody taproot, with stems up to 400
+      mm long, that may look like a ground cover at times.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers in spring to late summer (September to February).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Flowers of Argyrolobium rupestre are probably pollinated by bees, as those of other species
+      of Argyrolobium are known to be.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: none
+  height_max:
+  - src: pza
+    basis: stated
+    quote: with stems up to 400 mm long
+  water:
+  - src: pza
+    basis: stated
+    quote: Plants require full sunlight and moderate water.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

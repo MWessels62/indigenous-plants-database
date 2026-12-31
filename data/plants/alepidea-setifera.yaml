@@ -1,0 +1,181 @@
+id: P1004
+botanical_name: Alepidea setifera
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/alepidea-setifera
+- https://redlist.sanbi.org/species.php?species=2116-40
+notes:
+- 'Shape derived: “It is low-growing, aromatic, and usually occurs alone or in small clumps.”.'
+- 'Birds ''Insects'' derived: “Alepidea setifera is a little-known indigenous herb with bristly-edged
+  leaves and finely …”.'
+- 'Maintenance derived: “Part of the medicinally important genus Alepidea in the carrot family (Apiaceae),
+  this ha…”.'
+- Red List assessment date 2023/09/28.
+- 'Frost (PZA): it tolerates light frost to about -2 °C, and young plants benefit from protection.'
+derived_fields:
+- birds
+- maintenance
+- shape
+values:
+  botanical_name: Alepidea setifera
+  synonyms: ''
+  family: Apiaceae
+  common_en: bristlestalk ministar
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb, Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal
+  biomes: Grassland, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Unknown
+  soil: Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Cream, Pink
+  flowering_months: Jan, Feb, Mar
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Alepidea setifera
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: bristlestalk ministar (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Alepidea setifera is a small, evergreen, herbaceous perennial growing 300–600 mm tall.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Forest, Grassland'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The species tolerates light frost (to about –2°C), though young plants benefit from protection.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: open rocky slopes and plateaus
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Alepidea setifera is a small, evergreen, herbaceous perennial growing 300–600 mm tall.
+  - &id003
+    src: pza
+    basis: stated
+    quote: Alepidea setifera is a small, evergreen, herbaceous perennial geophyte that grows 300–600 mm
+      tall.
+  height_max:
+  - *id002
+  - *id003
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: The basal leaves form a loose rosette, usually 3–6 per plant, and vary in shape from round
+      or oval to spoon-shaped or lance-shaped, up to 100 mm long and 50 mm…
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: small underground rhizome, 5–10 mm wide
+  shape:
+  - src: pza
+    basis: derived
+    quote: It is low-growing, aromatic, and usually occurs alone or in small clumps.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In cultivation, it adapts well to indigenous gardens, wetland edges, understory plantings,
+      and containers, especially when grown among rocks.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are white to cream, often flushed with pink or purple after pollination, and appear
+      in late summer, from January to March.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Alepidea setifera is a little-known indigenous herb with bristly-edged leaves and finely hairy
+      flowering stems, producing delicate white to cream flower cluste…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Part of the medicinally important genus Alepidea in the carrot family (Apiaceae), this hardy,
+      low-maintenance plant thrives in grasslands, rocky slopes, and al…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

@@ -1,0 +1,21 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+flowering_months:
+  value: Jan, Feb, Mar, Oct, Nov, Dec
+  src: pza
+  quote: normally from October to March
+flowering_count:
+  value: 6
+  src: pza
+  quote: normally from October to March
+shape:
+  value: Spreading
+  src: pza
+  quote: often with prostrate stems
+soil:
+  value: Well-drained, Sandy, Loamy, Rocky
+  src: pza
+  quote: prefers well-drained, sandy, rocky, or gravelly soil
+notes:
+- 'Height: PZA says up to 600 mm, but elsewhere that stems are usually less than 2 m tall; 0.6 m is entered.'

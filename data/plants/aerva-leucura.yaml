@@ -1,0 +1,124 @@
+id: P1003
+botanical_name: Aerva leucura
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/aerva-leucura
+- https://redlist.sanbi.org/species.php?species=1738-6
+notes:
+- Red List assessment date 2005/06/30.
+derived_fields: []
+values:
+  botanical_name: Aerva leucura
+  synonyms: ''
+  family: Amaranthaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Uzaduhlana (Ndebele)
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: White, Cream
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aerva leucura
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AMARANTHACEAE
+  common_other:
+  - src: pza
+    basis: stated
+    quote: 'Common names: aambeibossie'
+  - src: redlist
+    basis: stated
+    quote: Common Names Uzaduhlana (nd)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It will do best in a well drained, loamy soil.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is not the size of the flowers, but rather the reliable show Aerva leucura gives in the
+      herbaceous border from summer to autumn, that makes this a worthwhil…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Plants flower from summer to autumn (November- April).
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grow to almost 1 metre
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: goes dormant during the cold winter months
+  water:
+  - src: pza
+    basis: stated
+    quote: requires full sun and water during the summer
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

@@ -1,0 +1,174 @@
+id: P1024
+botanical_name: Erica cerinthoides
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/erica-cerinthoides
+- https://redlist.sanbi.org/species.php?species=1820-4028
+notes:
+- Red List assessment date 2015/06/12.
+- 'Height: PZA says over 1.5 m if never burnt; pruning after flowering keeps it compact.'
+- 'Soil (PZA): it needs acidic soil, ideally pH 5.5 to 6.7.'
+derived_fields: []
+values:
+  botanical_name: Erica cerinthoides
+  synonyms: ''
+  family: Ericaceae
+  common_en: Fire Heath
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Fynbos
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Orange, Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 12
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Erica cerinthoides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ERICACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: fire erica, fire heath, red hairy heath, rooihaartjie, klipheide'
+  - src: redlist
+    basis: stated
+    quote: Common Names Fire Heath (e)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Hawequas Sandstone Fynbos, Grahamstown Grassland Thicket, Breede Shale Fynbos,
+      Cape Winelands Shale Fynbos, Elgin Shale Fynbos, Greyton Shale Fynbos, Montagu Shale Fynbos, Garden
+      Route Shale Fynbos, Agulhas Limestone Fynbos, De Hoop Limestone Fynbos, Canca Limestone Fynbos,
+      Swartruggens Quartzite Fynbos, Matjiesfontein Quartzite Fynbos, Breede Quartzite Fynbos, Matjiesfontein
+      Shale Fynbos, South Langeberg Sandstone Fynbos, South Rooiberg Sandstone Fynbos, North Rooiberg
+      Sandstone Fynbos, Tsitsikamma Sandstone Fynbos, Graafwater Sandstone Fynbos, South Outeniqua Sandstone
+      Fynbos, Grootrivier Quartzite Fynbos, Potberg Sandstone Fynbos, Suurberg Quartzite Fynbos, North
+      Langeberg Sandstone Fynbos, South Sonderend Sandstone Fynbos, North Sonderend Sandstone Fynbos,
+      Overberg Sandstone Fynbos, Kogelberg Sandstone Fynbos, Peninsula Shale Fynbos, North Outeniqua Sandstone
+      Fynbos, Atlantis Sand Fynbos, Hartenbos Dune Thicket, Hamburg Dune Thicket, KwaZulu-Natal Coastal
+      Belt Grassland, Pondoland-Ugu Sandstone Coastal Sourveld, Transkei Coastal Belt, Northern Inland
+      Shale Band Vegetation, Western Coastal Shale Band Vegetation, Central Inland Shale Band Vegetation,
+      Central Coastal Shale Band Vegetation, Eastern Inland Shale Band Vegetation, Eastern Coastal Shale
+      Band Vegetation, Swellendam Silcrete Fynbos, Knysna Sand Fynbos, Swartberg Shale Fynbos, Elim Ferricrete
+      Fynbos, Suurberg Shale Fynbos, Kouebokkeveld Shale Fynbos, Garden Route Granite Fynbos, Robertson
+      Granite Fynbos, Peninsula Granite Fynbos, Leipoldtville Sand Fynbos, Potberg Ferricrete Fynbos,
+      Hopefield Sand Fynbos, Albertinia Sand Fynbos, Breede Sand Fynbos, Agulhas Sand Fynbos, Hangklip
+      Sand Fynbos, Cape Flats Sand Fynbos, North Kammanassie Sandstone Fynbos, Boland Granite Fynbos,
+      Eastern Free State Sandy Grassland, Besemkaree Koppies Shrubland, Zastron Moist Grassland, Eastern
+      Highveld Grassland, Wakkerstroom Montane Grassland, Paulpietersburg Moist Grassland, KaNgwane Montane
+      Grassland, Barberton Montane Grassland, Sekhukhune Montane Grassland, Senqu Montane Shrubland, Northern
+      Escarpment Dolomite Grassland, Northern Escarpment Quartzite Sourveld, Northern Escarpment Afromontane
+      Fynbos, Soutpansberg Summit Sourveld, North Swartberg Sandstone Fynbos, Southern KwaZulu-Natal Moist
+      Grassland, Mooi River Highland Grassland, Northern KwaZulu-Natal Moist Grassland, Low Escarpment
+      Moist Grassland, Moist Coast Hinterland Grassland, Dry Coast Hinterland Grassland, Steenkampsberg
+      Montane Grassland, East Griqualand Grassland, Long Tom Pass Montane Grassland, Drakensberg Foothill
+      Moist Grassland, Northern Zululand Mistbelt Grassland, Soweto Highveld Grassland, Northern Free
+      State Shrubland, Basotho Montane Shrubland, Western Lesotho Basalt Shrubland, Bedford Dry Grassland,
+      Western Altimontane Sandstone Fynbos, Aliwal North Dry Grassland, South Hex Sandstone Fynbos, North
+      Hex Sandstone Fynbos, Piketberg Sandstone Fynbos, Winterhoek Sandstone Fynbos, Swartland Silcrete
+      Renosterveld, Swartberg Altimontane Sandstone Fynbos, Ruens Silcrete Renosterveld, Olifants Sandstone
+      Fynbos, Algoa Sandstone Fynbos, Kouga Grassy Sandstone Fynbos, Kouga Sandstone Fynbos, South Kammanassie
+      Sandstone Fynbos, Midlands Mistbelt Grassland, Cederberg Sandstone Fynbos, Amathole Montane Grassland,
+      South Swartberg Sandstone Fynbos, Lesotho Highland Basalt Grassland, uKhahlamba Basalt Grassland,
+      Drakensberg-Amathole Afromontane Fynbos, Northern Drakensberg Highland Grassland, Peninsula Sandstone
+      Fynbos, Drakensberg Afroalpine Heathland, Karoo Escarpment Grassland, Groot Brak Dune Strandveld,
+      Blombos Strandveld, Overberg Dune Strandveld, Cape Flats Dune Strandveld, Langebaan Dune Strandveld,
+      Saldanha Flats Strandveld, Southern Drakensberg Highland Grassland'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Erica cerinthoides is not hardy to severe frost, but should resprout if damaged by frost.
+  soil:
+  - src: pza
+    basis: stated
+    quote: They require well drained acidic soils
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: They are suitable for flat beds, or rockeries and do very well in containers where they can
+      be kept compact and well shaped by pruning after flowering.
+  - src: pza
+    basis: stated
+    quote: They are suitable for flat beds, or rockeries and do very well in containers where they can
+      be kept compact and well shaped by pruning after flowering.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, White, Orange'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grow over 1.5m tall if they are not burnt
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: will stimulate flowering at any time of the year
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: will stimulate flowering at any time of the year
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'

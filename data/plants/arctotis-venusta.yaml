@@ -1,0 +1,138 @@
+id: P1005
+botanical_name: Arctotis venusta
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/arctotis-venusta
+- https://redlist.sanbi.org/species.php?species=3195-119
+notes:
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Life cycle (PZA): an annual; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+derived_fields:
+- flowering_months
+values:
+  botanical_name: Arctotis venusta
+  synonyms: ''
+  family: Asteraceae
+  common_en: Karoo marigold
+  common_af: Karoo gousblom
+  common_other: Lehaha-la-tsela (Sotho)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Arctotis venusta
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Karoo marigold (Eng.); Karoo gousblom (Afr.)'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Free State Daisy (e), Gousblom (a), Lehaha-la-tsela (ss), Witgousblom (a)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: sandy, rocky soils along roadsides
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Lush plants can easily grow up to 500 mm high, forming soft, round bushes.
+  height_max:
+  - *id004
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: A fast-growing summer annual, Arctotis venusta has a number of upright, branching stems and
+      a strong taproot.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer, Autumn'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  shape:
+  - src: pza
+    basis: stated
+    quote: forming soft, round bushes
+  water:
+  - src: pza
+    basis: stated
+    quote: regular watering is important for best results
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Limpopo, Mpumalanga, Northern
+      Cape, North West, Western Cape'

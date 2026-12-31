@@ -1,0 +1,20 @@
+# Batch 21: corrections made after reading each value against its source.
+height_max:
+  value: 1.5
+  src: pza
+  quote: grow over 1.5m tall if they are not burnt
+  note: 'Height: PZA says over 1.5 m if never burnt; pruning after flowering keeps it compact.'
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: will stimulate flowering at any time of the year
+flowering_count:
+  value: 12
+  src: pza
+  quote: will stimulate flowering at any time of the year
+soil:
+  value: Well-drained, Clay
+  src: pza
+  quote: They require well drained acidic soils
+notes:
+- 'Soil (PZA): it needs acidic soil, ideally pH 5.5 to 6.7.'

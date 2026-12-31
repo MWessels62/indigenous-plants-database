@@ -1,0 +1,132 @@
+id: P1054
+botanical_name: Trichodesma physaloides
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/trichodesma-physaloides
+- https://redlist.sanbi.org/species.php?species=1488-7
+notes:
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+- 'Growing (PZA): it is not generally cultivated, because it flowers poorly unless the plant is burnt.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Trichodesma physaloides
+  synonyms: ''
+  family: Boraginaceae
+  common_en: chocolate bells
+  common_af: Slangkop
+  common_other: Unknown
+  plant_type: Perennial, Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Purple, Brown
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Trichodesma physaloides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BORAGINACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Chocolate Bells
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Chocolate Bells'
+  - src: redlist
+    basis: stated
+    quote: Common Names Bells Of St Mary's (e), Chocolate Bells (e), Slangkop (a)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species inhabits grassland, woodland, open mixed bushveld, hill slopes, disturbed areas,
+      roadsides, waste places; sandy loam, clay, loam or rocky soils and…
+  - src: pza
+    basis: derived
+    quote: The species inhabits grassland, woodland, open mixed bushveld, hill slopes, disturbed areas,
+      roadsides, waste places; sandy loam, clay, loam or rocky soils and…
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: sandy loam, clay, loam or rocky soils and gravel
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Purple, White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers are borne between August and November.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 0.5 m tall
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Flowers are borne between August and November.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

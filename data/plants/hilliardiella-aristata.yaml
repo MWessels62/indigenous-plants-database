@@ -1,0 +1,171 @@
+id: P1028
+botanical_name: Hilliardiella aristata
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/hilliardiella-aristata
+- https://redlist.sanbi.org/species.php?species=15257-1
+notes:
+- 'Shape derived: “An upright herbaceous perennial covered in silvery silky hairs.”.'
+- 'Maintenance derived: “If not cut down by frost, prune hard in winter and it will shoot strongly again
+  in the sp…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+values:
+  botanical_name: Hilliardiella aristata
+  synonyms: ''
+  family: Asteraceae
+  common_en: silver vernonia
+  common_af: Unknown
+  common_other: ihlambihloshana (Zulu); isibhaha sasenkangala (Zulu); umlahlankosi-omhlophe (Zulu); ileleva
+    (Zulu)
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: Medium
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Purple
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hilliardiella aristata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: silver vernonia (Eng.), ihlambihloshana, isibhaha sasenkangala, umlahlankosi-omhlophe,
+      ileleva (Zul.)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is dormant during winter and is frost hardy but in very cold climates it should be protected
+      with a generous mulch of straw or hessian.
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: Hilliardiella aristata is seen growing in clumps, sometimes in colonies, among rocks and on
+      open grassy slopes from 5 up to 2200 m, widespread in the Eastern C…
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: from 5 up to 2200 m
+  shape:
+  - src: pza
+    basis: derived
+    quote: An upright herbaceous perennial covered in silvery silky hairs.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Plant the silver vernonia in clumps in the herbaceous border, in the rockery or in containers.
+  - src: pza
+    basis: stated
+    quote: Plant the silver vernonia in clumps in the herbaceous border, in the rockery or in containers.
+  - src: pza
+    basis: stated
+    quote: Plant the silver vernonia in clumps in the herbaceous border, in the rockery or in containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: (Aug-Dec) in its natural habitat
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: If not cut down by frost, prune hard in winter and it will shoot strongly again in the spring
+      or early summer.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: growing 0.1 - 1.5 m tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: growing 0.1 - 1.5 m tall
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is dormant during winter
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: (Aug-Dec) in its natural habitat
+  soil:
+  - src: pza
+    basis: stated
+    quote: requires fertile well-drained soil
+  water:
+  - src: pza
+    basis: stated
+    quote: plenty of water in summer
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

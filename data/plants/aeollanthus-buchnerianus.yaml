@@ -1,0 +1,168 @@
+id: P1001
+botanical_name: Aeollanthus buchnerianus
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/aeollanthus-buchnerianus
+- https://redlist.sanbi.org/species.php?species=1709-1
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Maintenance derived: “It requires regular pruning every now and then as it can spread rapidly and get
+  out of co…”.'
+- Red List assessment date 2017/10/06.
+- 'Light (PZA): best in semi-shade; it does not want full sun all day.'
+- 'Spreads (PZA): it “can spread rapidly and get out of control” if not watched.'
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Aeollanthus buchnerianus
+  synonyms: ''
+  family: Lamiaceae
+  common_en: crevice sage; Buchner’s rock sage; radiant rocksage
+  common_af: klipsalie; klipskeusalie
+  common_other: thokoloane (Sotho); thokolwane (Sotho)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Clay, Rocky
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Pink, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aeollanthus buchnerianus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: crevice sage, Buchner’s rock sage, radiant rocksage (Eng.), klipsalie, klipskeusalie
+      (Afr.), thokoloane, thokolwane (Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: KaNgwane Montane Grassland, Long Tom Pass Montane Grassland, Steenkampsberg
+      Montane Grassland, Eastern Free State Clay Grassland, Waterberg-Magaliesberg Summit Sourveld, Soutpansberg
+      Summit Sourveld, Strydpoort Summit Sourveld, Northern Escarpment Afromontane Fynbos, Drakensberg-Amathole
+      Afromontane Fynbos, Sekhukhune Montane Grassland, Frankfort Highveld Grassland, Paulpietersburg
+      Moist Grassland, Wakkerstroom Montane Grassland, Amersfoort Highveld Clay Grassland, Eastern Highveld
+      Grassland, Rand Highveld Grassland, Egoli Granite Grassland, Lesotho Highland Basalt Grassland,
+      uKhahlamba Basalt Grassland, Northern Escarpment Quartzite Sourveld, Gauteng Shale Mountain Bushveld,
+      Gold Reef Mountain Bushveld, Marikana Thornveld, Sekhukhune Mountain Bushveld, Poung Dolomite Mountain
+      Bushveld, Mamabolo Mountain Bushveld, Soutpansberg Mountain Bushveld, Waterberg Mountain Bushveld,
+      Loskop Mountain Bushveld, Eastern Free State Sandy Grassland, Andesite Mountain Bushveld, Basotho
+      Montane Shrubland, Northern KwaZulu-Natal Moist Grassland, Low Escarpment Moist Grassland, Mabela
+      Sandy Grassland, Southern KwaZulu-Natal Moist Grassland, Drakensberg Foothill Moist Grassland, Tsakane
+      Clay Grassland, Soweto Highveld Grassland, Swaziland Sour Bushveld, Central Sandy Bushveld'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: it tolerates a bit of full sun but not for the entire day
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It grows in various types of soils such as clay, loam, rocky and sandy soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Aeollanthus buchnerianus is a soft semi-succulent herbaceous shrub that is 150–500 mm tall,
+      with upright (erect) or spreading stems that are greyish green and …
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: with upright (erect) or spreading stems
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: mostly during summer and throughout autumn
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It requires regular pruning every now and then as it can spread rapidly and get out of control
+      if it not monitored.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It doesn’t do well in cold and frosty conditions.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: mostly during summer and throughout autumn
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

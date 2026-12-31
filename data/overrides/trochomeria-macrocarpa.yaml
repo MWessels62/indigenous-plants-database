@@ -1,0 +1,25 @@
+# Batch 21: corrections made after reading each value against its source.
+height_max:
+  value: 1.5
+  src: pza
+  quote: up to 1.5 m long
+  note: Height is the length of the trailing or climbing stems.
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: The stems are herbaceous, annual
+frost:
+  value: Tender
+  src: pza
+  quote: should do well in an area with little or no frost
+  note: 'Frost: PZA suggests an area with “little or no frost”; the lower value is used.'
+shape:
+  value: Climbing
+  src: pza
+  quote: prostrate or climbing
+soil:
+  value: Well-drained, Sandy, Loamy, Rocky, Moist
+  src: pza
+  quote: well-drained or moist, sandy, loamy and/or rocky soils
+notes:
+- 'Poisoning (PZA): it “is not known to be toxic in any part”, but its ripe fruit can be confused with the highly toxic fruit of Adenia digitata.'

@@ -1,0 +1,31 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+frost:
+  value: Tender
+  src: pza
+  quote: It doesn’t do well in cold and frosty conditions.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: it tolerates a bit of full sun but not for the entire day
+shape:
+  value: Unknown
+  src: pza
+  quote: with upright (erect) or spreading stems
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Dec
+  src: pza
+  quote: mostly during summer and throughout autumn
+flowering_count:
+  value: 6
+  src: pza
+  quote: mostly during summer and throughout autumn
+soil:
+  value: Well-drained, Sandy, Loamy, Clay, Rocky
+  src: pza
+  quote: It grows in various types of soils such as clay, loam, rocky and sandy soil
+notes:
+- 'Light (PZA): best in semi-shade; it does not want full sun all day.'
+- 'Spreads (PZA): it “can spread rapidly and get out of control” if not watched.'

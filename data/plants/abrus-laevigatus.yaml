@@ -1,0 +1,143 @@
+id: P1000
+botanical_name: Abrus laevigatus
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/abrus-laevigatus
+- https://redlist.sanbi.org/species.php?species=226-1
+notes:
+- 'Shape derived: “Abrus laevigatus is a shrub, with slender, wide-climbing, woody branches, sparsely
+  covere…”.'
+- Red List assessment date 2005/06/30.
+- Height is the length of the climbing stems.
+- 'Poison caution: the closely related Abrus precatorius is listed among plants poisonous to dogs and
+  cats (Botha & Penrith 2009). Nothing was found on this species itself, so Pet toxicity stays Unknown;
+  treat the seeds as poisonous until checked.'
+- 'Look-alike (PZA): the pods of A. precatorius are in clusters, those of A. laevigatus single, longer
+  and narrower.'
+derived_fields:
+- shape
+values:
+  botanical_name: Abrus laevigatus
+  synonyms: ''
+  family: Fabaceae
+  common_en: luckybean creeper
+  common_af: minnaarsboontjie; minnie-minnies
+  common_other: umphitsi (Zulu)
+  plant_type: Climber, Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Abrus laevigatus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: luckybean creeper (Eng.); minnaarsboontjie, minnie-minnies (Afr.); umphitsi
+      (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Abrus laevigatus is a shrub, with slender, wide-climbing, woody branches, sparsely covered
+      in yellow hairs, up to 6 m long.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is in summer, from September to May.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 6 m long
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

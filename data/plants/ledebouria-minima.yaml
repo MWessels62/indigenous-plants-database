@@ -1,0 +1,145 @@
+id: P1037
+botanical_name: Ledebouria minima
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ledebouria-minima
+- https://redlist.sanbi.org/species.php?species=3800-56
+notes:
+- Red List assessment date 2016/07/22.
+- 'Frost: derived; PZA says it withstands very cold winters while dormant in completely dry soil.'
+- 'Drought: PZA tags it drought resistant, but it grows wild in moist soil and pots must stay moist in
+  the growing season; the lower value is used.'
+- 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'
+derived_fields:
+- water
+values:
+  botanical_name: Ledebouria minima
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: dwarf African hyacinth
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos, Succulent Karoo, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Loamy, Clay, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Pink, Purple
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria minima
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Solitary to densely gregarious , deciduous, bulbous plant; bulbs small, pear-shaped to spherical,
+      with dead bulb scales membranous and not persistent.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Grassland, Indian Ocean Coastal Belt, Savanna, Succulent
+      Karoo'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: stated
+    quote: usually locally abundant, where it occurs in moist soil in grassland
+  water:
+  - src: pza
+    basis: stated
+    quote: need to be kept moist throughout the growing season
+  soil:
+  - src: pza
+    basis: stated
+    quote: well-drained, organic-rich, loam soil
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The dwarf African hyacinth is easily cultivated in the garden and is well suited to containers,
+      due to its small size.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering takes place in spring and early summer (August to November), although flowers can
+      be found sporadically until February.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: dwarf African hyacinth
+  frost:
+  - src: pza
+    basis: stated
+    quote: can withstand very cold temperatures in winter
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: The genus is also reported as being poisonous
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

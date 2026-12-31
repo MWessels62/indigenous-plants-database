@@ -1,0 +1,22 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+butterfly_host:
+  value: Y
+  src: pza
+  quote: Several swallowtail butterflies (Papilio inidae) breed on V. reflexa
+butterfly_species:
+  value: Swallowtail butterflies (several species)
+  src: pza
+  quote: Several swallowtail butterflies (Papilio inidae) breed on V. reflexa
+drought:
+  value: Medium
+  src: pza
+  quote: it is not suitable for very dry areas
+  note: 'Drought: PZA says drought tolerant in its natural habitat but not suitable for very dry areas; the lower value is used.'
+water:
+  value: Medium
+  src: pza
+  quote: it is not suitable for very dry areas
+notes:
+- 'Habitat (PZA): it grows wild only up to about 800 m, far lower than Joburg, and Frost is Unknown, so try it in a sheltered spot first.'

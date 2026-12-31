@@ -1,0 +1,19 @@
+# Batch 21: corrections made after reading each value against its source.
+height_max:
+  value: 10.0
+  src: pza
+  quote: can grow up to 10 m by climbing up into tall trees
+drought:
+  value: Medium
+  src: pza
+  quote: it will tolerate periods of drought
+water:
+  value: Medium
+  src: pza
+  quote: Moderate water can be given all year.
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: best grown in full sun and well-drained, composted soil
+notes:
+- 'Frost (PZA): its habitats are “mostly frost-free”, but tolerance is not stated, so Frost stays Unknown.'

@@ -1,0 +1,137 @@
+id: P1012
+botanical_name: Berula repanda
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/berula-repanda
+- https://redlist.sanbi.org/species.php?species=2123-8
+notes:
+- Water needs derived from PZA plant type 'Aquatic'.
+- Red List assessment date 2017/09/19.
+derived_fields:
+- water
+values:
+  botanical_name: Berula repanda
+  synonyms: ''
+  family: Apiaceae
+  common_en: water parsnip
+  common_af: Tandpynwortel
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Wet / marshy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge
+  flower_colour: Cream, Yellow, Green
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Berula repanda
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Water parsnip
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Water parsnip'
+  - src: redlist
+    basis: stated
+    quote: Common Names Tandpynwortel (a), Water Parsnip (e)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Berula repanda is an evergreen, rhizomatous perennial that grows up to 1.5 m tall.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Savanna'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: stated
+    quote: will tolerate full sun or semi-shade
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Plant Type: Aquatic'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Berula repanda is an evergreen, rhizomatous perennial that grows up to 1.5 m tall.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Berula repanda is a luxuriantly foliaged plant, ideal for a garden pond or wet patch, and it
+      is in full flower now.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Cream, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers predominantly from January to April during the warm summer months (Hiern 1896; Townsend
+      1989).
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  soil:
+  - src: pza
+    basis: stated
+    quote: a very wet position preferably along the banks of a pond
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

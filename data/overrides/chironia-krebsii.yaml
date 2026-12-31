@@ -1,0 +1,17 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Toxicity mentioned
+flower_colour:
+  value: Pink, Red, White
+  src: pza
+  quote: magenta to rose-pink, red, or rarely white
+shape:
+  value: Upright
+  src: pza
+  quote: The stem is erect and sparsely branched.
+pet_toxicity:
+  value: Unknown
+  src: pza
+  quote: C. baccifera is said to be poisonous
+notes:
+- 'Poisoning (PZA): a different species, Chironia baccifera, is said to poison sheep; nothing is said against C. krebsii.'

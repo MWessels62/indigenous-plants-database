@@ -1,0 +1,13 @@
+# Batch 21: corrections made after reading each value against its source.
+common_en:
+  value: water parsnip
+  src: pza
+  quote: Water parsnip
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: will tolerate full sun or semi-shade
+soil:
+  value: Wet / marshy
+  src: pza
+  quote: a very wet position preferably along the banks of a pond

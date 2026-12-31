@@ -1,0 +1,171 @@
+id: P1051
+botanical_name: Senna italica
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/senna-italica-subsp-arachoides
+- https://redlist.sanbi.org/species.php?species=388-5
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “arachoides plants are best used in the garden as a hardy, water-wise groundcover
+  or low-g…”.'
+- 'Maintenance derived: “It is an excellent choice for xeriscaping and sustainable, low-maintenance, or
+  wild-style…”.'
+- 'Conservation: Red List status is for Senna italica Mill. subsp. arachoides (Burch.) Lock. Red List
+  assessment date 2005/06/30.'
+- 'Height: PZA says up to 600 mm, but elsewhere that stems are usually less than 2 m tall; 0.6 m is entered.'
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+- water
+values:
+  botanical_name: Senna italica
+  synonyms: ''
+  family: Fabaceae
+  common_en: eland’s pea; wild senna
+  common_af: elandsertjie; wilde-ertjie; swartstorm; kalwerbossie
+  common_other: impengu (Zulu); morotela tshosi (Northern Sotho)
+  plant_type: Perennial, Shrub
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senna italica
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: eland’s pea, wild senna (Eng.); morotela tshosi (Sepedi); elandsertjie, wilde-ertjie,
+      swartstorm, kalwerbossie (Afr.); impengu (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: arachoides is a deciduous, perennial herb or small shrub growing up to 600 mm tall, often with
+      prostrate stems.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Senna italica subsp. arachoides thrives in dry, open woodland, scrubland, and savanna.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: arachoides plants are best used in the garden as a hardy, water-wise groundcover or low-growing
+      shrub in sunny, dry, or sandy areas.
+  soil:
+  - src: pza
+    basis: stated
+    quote: prefers well-drained, sandy, rocky, or gravelly soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: arachoides is a deciduous, perennial herb or small shrub growing up to 600 mm tall, often with
+      prostrate stems.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: arachoides plants are best used in the garden as a hardy, water-wise groundcover or low-growing
+      shrub in sunny, dry, or sandy areas.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: normally from October to March
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Senna species are pollinated by a variety of bees, especially large female carpenter bees.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It is an excellent choice for xeriscaping and sustainable, low-maintenance, or wild-style gardening
+      in southern African regions.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: normally from October to March
+  shape:
+  - src: pza
+    basis: stated
+    quote: often with prostrate stems
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

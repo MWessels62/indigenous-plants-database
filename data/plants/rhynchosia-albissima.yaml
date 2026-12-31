@@ -1,0 +1,125 @@
+id: P1046
+botanical_name: Rhynchosia albissima
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/rhynchosia-albissima
+- https://redlist.sanbi.org/species.php?species=370-3
+notes:
+- Biomes derived from habitat wording.
+- 'Shape derived: “Rhynchosia albissima is a robust, erect subshrub or woody herbaceous perennial, 0.3–3
+  m h…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- shape
+values:
+  botanical_name: Rhynchosia albissima
+  synonyms: ''
+  family: Fabaceae
+  common_en: silver snoutbean
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 3.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Orange
+  flowering_months: Jan, Feb, Mar, Apr, May, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 10
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Rhynchosia albissima
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in grasslands, woodlands, near streams, gulleys and ditches and prefers black, loamy-clay
+      soils.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Rhynchosia albissima is a robust, erect subshrub or woody herbaceous perennial, 0.3–3 m high.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Rhynchosia albissima is a robust, erect subshrub or woody herbaceous perennial, 0.3–3 m high.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is from early spring, through summer to autumn (August-May).
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: silver snoutbean
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

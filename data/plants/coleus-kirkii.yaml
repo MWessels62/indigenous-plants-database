@@ -1,0 +1,172 @@
+id: P1016
+botanical_name: Coleus kirkii
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/coleus-kirkii
+- https://redlist.sanbi.org/species.php?species=1669-5
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Coleus kirkii is a robust, upright-growing, herbaceous shrub that reaches a height
+  of 1.5…”.'
+- 'Maintenance derived: “It can be pruned hard after flowering and it will resprout strongly in the spring.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- maintenance
+- shape
+values:
+  botanical_name: Coleus kirkii
+  synonyms: Pycnostachys reticulata
+  family: Lamiaceae
+  common_en: prickly sage; blue soldier sage
+  common_af: stekelsalie
+  common_other: umvuthuza (Zulu); uhlalawane (Zulu)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 1.5
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Purple, Blue
+  flowering_months: Mar, Apr
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Marsh Commodore butterfly
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Coleus kirkii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Pycnostachys reticulata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: prickly sage, blue soldier sage (Eng.); stekelsalie (Afr.); umvuthuza, uhlalawane
+      (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in moist, swampy places and in grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: in full sun or part shade with ample water
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Although it is frost tender, it should be able to survive short cold snaps but not prolonged
+      exposure to freezing temperatures.
+  soil:
+  - src: pza
+    basis: stated
+    quote: not that fussy about soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Coleus kirkii is a robust, upright-growing, herbaceous shrub that reaches a height of 1.5 to
+      2 m.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Coleus kirkii is a robust, upright-growing, herbaceous shrub that reaches a height of 1.5 to
+      2 m.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: A beautiful perennial with two-tone, spiky, pale blue and mauve flowerheads in late summer
+      to autumn; a good choice for the mixed border if you live in a frost…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, Purple, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time at Kirstenbosch is late-summer to autumn (March-April).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  butterfly_host:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Coleus kirkii is a larval food plant for the Marsh Commodore butterfly, Precis ceryne and the
+      flowers are visited by bees and butterflies at Kirstenbosch NBG.
+  butterfly_species:
+  - *id004
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It can be pruned hard after flowering and it will resprout strongly in the spring.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  drought:
+  - src: pza
+    basis: stated
+    quote: can withstand periods of drought
+  water:
+  - src: pza
+    basis: stated
+    quote: with ample water
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

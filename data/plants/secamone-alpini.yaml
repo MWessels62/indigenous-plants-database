@@ -1,0 +1,181 @@
+id: P1049
+botanical_name: Secamone alpini
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/secamone-alpini
+- https://redlist.sanbi.org/species.php?species=2641-2
+notes:
+- 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
+  it as native to Gauteng and no source checked says it does well on the Highveld. Available information:
+  Red List distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Western Cape (Gauteng
+  not included); PlantZAfrica zones: Zone 1, Zone 2, Zone 5 (not Zone 4, Highveld). Not found in the Gauteng
+  nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List used; also listed by other sources: Gauteng (PZA).'
+- 'Shape derived: “Secamone alpini is a slender climber or scrambling or scandent shrub that can grow
+  up to …”.'
+- Red List assessment date 2020/03/04.
+- 'Frost (PZA): its habitats are “mostly frost-free”, but tolerance is not stated, so Frost stays Unknown.'
+derived_fields:
+- shape
+values:
+  botanical_name: Secamone alpini
+  synonyms: ''
+  family: Apocynaceae
+  common_en: monkey rope; russet secamone
+  common_af: bobbejaantou; bostou
+  common_other: inyazangoma (Zulu); iyeza lentloko (Xhosa); ityholo (Xhosa)
+  plant_type: Climber
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Medium
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Cream, Green
+  flowering_months: Jan, Feb, Mar, Apr, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Secamone alpini
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APOCYNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: monkey rope, russet secamone (Eng.), bobbejaantou, bostou (Afr.), iyeza lentloko,
+      ityholo (isiXhosa), inyazangoma (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, North West, Western
+      Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Scarp Forest, Southern Afrotemperate Forest, Northern Mistbelt Forest, South
+      Langeberg Sandstone Fynbos, Moist Coast Hinterland Grassland, Woodbush Granite Grassland, Northern
+      Coastal Forest, Southern Coastal Forest, South Eastern Coastal Thornveld, Southern Mistbelt Forest,
+      Cederberg Sandstone Fynbos, Midlands Mistbelt Grassland, Tsitsikamma Sandstone Fynbos, Kogelberg
+      Sandstone Fynbos, Transkei Coastal Belt, Pondoland-Ugu Sandstone Coastal Sourveld, KwaZulu-Natal
+      Coastal Belt Grassland, Cape Seashore Vegetation, Kasouga Dune Thicket, Goukamma Dune Thicket, Fish
+      Valley Thicket, Buffels Mesic Thicket, Kouga Grassy Sandstone Fynbos, Legogote Sour Bushveld, Soutpansberg
+      Mountain Bushveld, Granite Lowveld, Gold Reef Mountain Bushveld, Northern Afrotemperate Forest,
+      Tzaneen Sour Bushveld, Bhisho Thornveld, Bethelsdorp Bontveld, Western Coastal Shale Band Vegetation,
+      Central Coastal Shale Band Vegetation, Swellendam Silcrete Fynbos, Knysna Sand Fynbos, Southern
+      Cape Dune Fynbos, Leipoldtville Sand Fynbos, Boland Granite Fynbos, Peninsula Granite Fynbos, Garden
+      Route Granite Fynbos, Suurberg Shale Fynbos, Thukela Valley Bushveld, De Hoop Limestone Fynbos,
+      KwaZulu-Natal Coastal Belt Thornveld, Canca Limestone Fynbos, Suurberg Quartzite Fynbos, Bokkeveld
+      Sandstone Fynbos, Baviaans Valley Thicket, Overberg Sandstone Fynbos, North Langeberg Sandstone
+      Fynbos, Zululand Lowveld, South Outeniqua Sandstone Fynbos, Graafwater Sandstone Fynbos, Northern
+      Zululand Sourveld, Albany Valley Thicket, North Kammanassie Sandstone Fynbos, Garden Route Shale
+      Fynbos, Hamburg Dune Thicket, Escarpment Mesic Thicket, Fish Arid Thicket, Fish Mesic Thicket, Eastern
+      Valley Bushveld, KwaZulu-Natal Sandstone Sourveld, Gouritz Valley Thicket, Grahamstown Grassland
+      Thicket, Hartenbos Dune Thicket, KwaZulu-Natal Hinterland Thornveld, Mons Ruber Fynbos Thicket,
+      Nanaga Savanna Thicket, Northern Inland Shale Band Vegetation, Vanstadens Forest Thicket, Breede
+      Alluvium Fynbos, St Francis Dune Thicket, Fynbos Riparian Vegetation, Cape Lowland Alluvial Vegetation,
+      Albany Alluvial Vegetation, Thukela Thornveld, Subtropical Seashore Vegetation, Subtropical Dune
+      Thicket, Maputaland Coastal Belt, Maputaland Wooded Grassland, Makatini Clay Thicket, Buffels Valley
+      Thicket, Elands Forest Thicket, Umtiza Forest Thicket, Tsomo Grassland, Paulpietersburg Moist Grassland,
+      KaNgwane Montane Grassland, Barberton Montane Grassland, Lydenburg Thornveld, Northern Escarpment
+      Quartzite Sourveld, Poung Dolomite Mountain Bushveld, Wolkberg Dolomite Grassland, Soutpansberg
+      Summit Sourveld, Waterberg-Magaliesberg Summit Sourveld, Long Tom Pass Montane Grassland, Northern
+      Zululand Mistbelt Grassland, Drakensberg Foothill Moist Grassland, South Kammanassie Sandstone Fynbos,
+      Mthatha Moist Grassland, uKhahlamba Basalt Grassland, Queenstown Thornveld, Tarkastad Montane Shrubland,
+      Mamabolo Mountain Bushveld, Low Escarpment Moist Grassland, Northern KwaZulu-Natal Moist Grassland,
+      Mooi River Highland Grassland, Polokwane Plateau Bushveld, Gauteng Shale Mountain Bushveld, Andesite
+      Mountain Bushveld, Loskop Mountain Bushveld, Waterberg Mountain Bushveld, Makhado Sweet Bushveld,
+      East Griqualand Grassland, Ironwood Dry Forest, Algoa Sandstone Fynbos, Olifants Sandstone Fynbos,
+      Nardouw Sandstone Fynbos, Western Maputaland Clay Bushveld, South Hex Sandstone Fynbos, Peninsula
+      Sandstone Fynbos, Swamp Forest, Swaziland Sour Bushveld, Albany Mesic Thicket, Kaalrug Mountain
+      Bushveld, Moot Plains Bushveld, Sekhukhune Mountain Bushveld, Wakkerstroom Montane Grassland, Sand
+      Forest, Rand Highveld Grassland, Swartland Granite Renosterveld, Nieuwoudtville Shale Renosterveld,
+      Breede Shale Renosterveld, Swartland Shale Renosterveld, Lambert''s Bay Strandveld, Saldanha Flats
+      Strandveld, Langebaan Dune Strandveld, Cape Flats Dune Strandveld, Blombos Strandveld, Groot Brak
+      Dune Strandveld, Amathole Montane Grassland, Northern Drakensberg Highland Grassland, Kouga Sandstone
+      Fynbos, Ohrigstad Mountain Bushveld'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: best grown in full sun and well-drained, composted soil
+  shape:
+  - src: pza
+    basis: derived
+    quote: Secamone alpini is a slender climber or scrambling or scandent shrub that can grow up to 10
+      m by climbing up into tall trees.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In a container, Secamone alpini grows best in well-draining soil, which also helps prevent
+      root rot – a common problem caused by overwatering.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs in summer, from October to April.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: can grow up to 10 m by climbing up into tall trees
+  drought:
+  - src: pza
+    basis: stated
+    quote: it will tolerate periods of drought
+  water:
+  - src: pza
+    basis: stated
+    quote: Moderate water can be given all year.
+inclusion:
+  qualifies: true
+  basis: unproven
+  evidence: []

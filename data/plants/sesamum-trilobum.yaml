@@ -1,0 +1,164 @@
+id: P1052
+botanical_name: Sesamum trilobum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/sesamum-trilobum
+- https://redlist.sanbi.org/species.php?species=3393-6
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “The wild foxglove can survive with very little water, but to grow tall and lush,
+  they nee…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+- 'Life cycle (PZA): an annual; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Sesamum trilobum
+  synonyms: Ceratotheca triloba
+  family: Pedaliaceae
+  common_en: wild foxglove; African foxglove; false foxglove
+  common_af: vingerhoedblom; wildevingerhoedjie
+  common_other: udonqa (Zulu); undoncalwabathwa (Zulu); udonqabathwa (Zulu); udongalwezithutha (Zulu);
+    inkunzane enkulu (Ndebele); ludvonca (Siswati); udonqa (Siswati)
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: 2.0
+  height_min: 1.5
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Mar, Apr, May, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Sesamum trilobum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Ceratotheca triloba
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PEDALIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: wild foxglove, African foxglove, false foxglove (Eng.); vingerhoedblom, wildevingerhoedjie
+      (Afr.); ludvonca, udonqa (SiSwati); udonqa, undoncalwa…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It grows in grassland, often in disturbed places.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: The wild foxglove can survive with very little water, but to grow tall and lush, they need
+      plenty of water throughout the summer.
+  soil:
+  - src: pza
+    basis: stated
+    quote: prefer rich, well-drained soils
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: In the garden, with regular watering, they grow 1.5-2 m tall.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: In the garden, with regular watering, they grow 1.5-2 m tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: Some plants become quite bushy while others remain single-stemmed.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: When conditions are favourable, it germinates, grow fast, flowers and sets seed in a short
+      period of time, and survives unfavourable conditions as seed.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer, Autumn'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

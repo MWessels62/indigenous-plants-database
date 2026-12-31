@@ -1,0 +1,175 @@
+id: P1027
+botanical_name: Hemarthria altissima
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/hemarthria-altissima
+- https://redlist.sanbi.org/species.php?species=1180-1
+notes:
+- Red List assessment date 2020/02/20.
+derived_fields: []
+values:
+  botanical_name: Hemarthria altissima
+  synonyms: ''
+  family: Poaceae
+  common_en: red vlei grass; Batavian quick grass; red swamp grass; swamp couch
+  common_af: Bataviese kweek; perdegras; perdekweek; rooikweek; rooivleigras
+  common_other: marotlo-a-mafebelu (Sotho); mohlokxorima (Sotho); namele (Sotho); tajoe (Sotho)
+  plant_type: Grass
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape, Northern Cape
+  biomes: Grassland, Savanna, Forest, Fynbos
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Sandy, Loamy, Clay, Wet / marshy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Green
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hemarthria altissima
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: red vlei grass, Batavian quick grass, red swamp grass, swamp couch (Eng.); Bataviese
+      kweek, perdegras, perdekweek, rooikweek, rooivleigras (Afr.)…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Grass'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern KwaZulu-Natal Moist Grassland, Vaal-Vet Sandy Grassland, Eastern
+      Free State Clay Grassland, Frankfort Highveld Grassland, Basotho Montane Shrubland, East Griqualand
+      Grassland, Central Free State Grassland, Western Maputaland Clay Bushveld, Eastern Free State Sandy
+      Grassland, Drakensberg Foothill Moist Grassland, Maputaland Coastal Belt, Income Sandy Grassland,
+      Subtropical Alluvial Vegetation, Highveld Alluvial Vegetation, Mooi River Highland Grassland, Paulpietersburg
+      Moist Grassland, Eastern Highveld Grassland, Steenkampsberg Montane Grassland, Soweto Highveld Grassland,
+      Tsakane Clay Grassland, Southern KwaZulu-Natal Moist Grassland, Rand Highveld Grassland, Mabela
+      Sandy Grassland, Mthatha Moist Grassland, Tsomo Grassland, KwaZulu-Natal Highland Thornveld, Midlands
+      Mistbelt Grassland, Northern Zululand Mistbelt Grassland, Swamp Forest, Hamburg Dune Thicket, Lower
+      Gariep Alluvial Vegetation, Bushmanland Vloere, Maputaland Wooded Grassland, KwaZulu-Natal Coastal
+      Belt Grassland, Breede Alluvium Fynbos, Cape Flats Sand Fynbos, Elim Ferricrete Fynbos, South Eastern
+      Coastal Thornveld, Lowveld Riverine Forest, Sekhukhune Montane Grassland, Amathole Montane Grassland,
+      Northern Drakensberg Highland Grassland, Carletonville Dolomite Grassland, Aliwal North Dry Grassland,
+      Xhariep Karroid Grassland, Wakkerstroom Montane Grassland, Lower Gariep Broken Veld, KaNgwane Montane
+      Grassland, Boland Granite Fynbos, Zululand Lowveld, Soutpansberg Mountain Bushveld, Moot Plains
+      Bushveld, Tembe Sandy Bushveld, Kimberley Thornveld, Granite Lowveld, Sekhukhune Plains Bushveld,
+      Northern Zululand Sourveld, Makhado Sweet Bushveld, Amersfoort Highveld Clay Grassland, Andesite
+      Mountain Bushveld, Muzi Palm Veld and Wooded Grassland, Dwaalboom Thornveld, Albertinia Sand Fynbos,
+      Breede Sand Fynbos, Peninsula Granite Fynbos, Suurberg Shale Fynbos, Agulhas Sand Fynbos, Peninsula
+      Shale Fynbos, Tzaneen Sour Bushveld, Gabbro Grassy Bushveld, Cape Winelands Shale Fynbos, Hopefield
+      Sand Fynbos, Suurberg Quartzite Fynbos, Legogote Sour Bushveld, South Langeberg Sandstone Fynbos,
+      North Outeniqua Sandstone Fynbos, South Outeniqua Sandstone Fynbos, South Swartberg Sandstone Fynbos,
+      Algoa Sandstone Fynbos, Peninsula Sandstone Fynbos, Kango Conglomerate Fynbos, Maputaland Pallid
+      Sandy Bushveld, Breede Alluvium Renosterveld, Agulhas Limestone Fynbos, KwaZulu-Natal Hinterland
+      Thornveld, Albany Valley Thicket, Buffels Mesic Thicket, Buffels Valley Thicket, Grahamstown Grassland
+      Thicket, Mons Ruber Fynbos Thicket, Motherwell Karroid Thicket, Sundays Mesic Thicket, Sundays Valley
+      Thicket, Bhisho Thornveld, Fynbos Riparian Vegetation, Cape Lowland Alluvial Vegetation, Lourensford
+      Alluvium Fynbos, Upper Gariep Alluvial Vegetation, Leipoldtville Sand Fynbos, Albany Alluvial Vegetation,
+      Thukela Thornveld, Lowveld Rugged Mopaneveld, Tsende Mopaneveld, Mopane Basalt Shrubland, Limpopo
+      Ridge Bushveld, Pondoland-Ugu Sandstone Coastal Sourveld, KwaZulu-Natal Coastal Belt Thornveld,
+      Overberg Dune Strandveld, Swartland Alluvium Fynbos, Kango Limestone Renosterveld, Swellendam Silcrete
+      Fynbos, Eastern Valley Bushveld, Springbokvlakte Thornveld, Langkloof Shale Renosterveld, Ghaap
+      Plateau Vaalbosveld, Schmidtsdrif Thornveld, Lydenburg Thornveld, Woodbush Granite Grassland, Schweizer-Reneke
+      Bushveld, Gold Reef Mountain Bushveld, Marikana Thornveld, Sekhukhune Mountain Bushveld, Limpopo
+      Sweet Bushveld, Kuruman Thornveld, Waterberg Mountain Bushveld, Makuleke Sandy Bushveld, Loskop
+      Thornveld, Queenstown Thornveld, Tarkastad Montane Shrubland, Dry Coast Hinterland Grassland, Ithala
+      Quartzite Sourveld, Moist Coast Hinterland Grassland, Low Escarpment Moist Grassland, Central Sandy
+      Bushveld, Gauteng Shale Mountain Bushveld, Robertson Karoo, Eastern Little Karoo, Roodeberg Bushveld,
+      Western Highveld Sandy Grassland, Eastern Ruens Shale Renosterveld, Mossel Bay Shale Renosterveld,
+      Uniondale Shale Renosterveld, Saldanha Flats Strandveld, Northern Upper Karoo, Southern Drakensberg
+      Highland Grassland, Lesotho Highland Basalt Grassland, Karoo Escarpment Grassland, Makatini Clay
+      Thicket, Vredefort Dome Granite Grassland, Kuruman Vaalbosveld, Klerksdorp Thornveld, Vanrhynsdorp
+      Shale Renosterveld, Western Maputaland Sandy Bushveld, Southern Lebombo Bushveld, Besemkaree Koppies
+      Shrubland, Bloemfontein Dry Grassland, Swaziland Sour Bushveld, Winburg Grassy Shrubland, Western
+      Free State Clay Grassland, Zastron Moist Grassland, Egoli Granite Grassland, Pretoriuskop Sour Bushveld,
+      Albany Mesic Thicket, Vaal Reefs Dolomite Sinkhole Woodland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: grows in wet or damp places such as vleis
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 300–1 500 mm high
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 300–1 500 mm high
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Hemarthria altissima flowers during summer, from October to June.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  shape:
+  - src: pza
+    basis: stated
+    quote: mat-forming; rhizomes and stolons present
+  water:
+  - src: pza
+    basis: stated
+    quote: grows in wet or damp places such as vleis
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West, Western Cape'

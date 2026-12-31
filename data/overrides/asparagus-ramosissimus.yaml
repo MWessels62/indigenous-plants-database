@@ -1,0 +1,28 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+frost:
+  value: Hardy
+  src: pza
+  quote: can tolerate cold temperatures to -7ºC
+soil:
+  value: Well-drained, Loamy, Moist
+  src: pza
+  quote: It prefers a moist, well-drained, loamy soil
+shape:
+  value: Weeping
+  src: pza
+  quote: mounding or cascading shrub
+thorns:
+  value: N
+  src: pza
+  quote: no spines
+flowering_months:
+  value: Jan, Feb, Dec
+  src: pza
+  quote: It flowers in summer
+flowering_count:
+  value: 3
+  src: pza
+  quote: It flowers in summer

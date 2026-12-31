@@ -1,0 +1,24 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+leaf_habit:
+  value: Semi-deciduous
+  src: pza
+  quote: exhibits characteristics of both deciduous and evergreen shrubs
+growth_rate:
+  value: Slow
+  src: pza
+  quote: relatively slow to moderate grower
+  note: 'Growth: PZA says slow to moderate; the lower value is used.'
+soil:
+  value: Well-drained, Sandy, Loamy, Clay, Adaptable
+  src: pza
+  quote: It prefers well-drained soil, however it can tolerate poor soil conditions
+flowering_months:
+  value: Jan, Feb, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Flowering usually occurs in spring and summer
+flowering_count:
+  value: 6
+  src: pza
+  quote: Flowering usually occurs in spring and summer

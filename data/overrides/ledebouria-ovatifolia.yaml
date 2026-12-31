@@ -1,0 +1,14 @@
+# Batch 21: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Loamy, Clay
+  src: pza
+  quote: organic-rich, loam soil with good drainage
+water:
+  value: Medium
+  src: pza
+  quote: heavy downpours between each period of almost drying out in summer
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: cited as being toxic to sheep
+  note: 'Toxicity mentioned (not dog-specific): PZA says it is cited as toxic to sheep and contains compounds that act like foxglove (heart glycosides).'

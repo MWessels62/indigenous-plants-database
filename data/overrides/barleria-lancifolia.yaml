@@ -1,0 +1,17 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+common_other:
+  value: ''
+  src: pza
+  quote: No common name recorded.
+thorns:
+  value: N
+  src: pza
+  quote: an unarmed
+shape:
+  value: Rounded
+  src: pza
+  quote: unarmed 'bushy' perennial herb
+notes:
+- 'Height: PZA prints “up to 50 mm high”, which is very low for a bushy plant and may be a misprint.'

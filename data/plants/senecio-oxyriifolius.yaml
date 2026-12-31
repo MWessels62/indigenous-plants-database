@@ -1,0 +1,199 @@
+id: P1050
+botanical_name: Senecio oxyriifolius
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/senecio-oxyriifolius
+- https://redlist.sanbi.org/species.php?species=3152-316
+notes:
+- 'Water needs derived: “An unusual succulent herb with ornamental nasturtium-like leaves that is a rewarding,
+  low…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Senecio oxyrifolius flowers attract insects, such as bees.”.'
+- 'Maintenance derived: “An unusual succulent herb with ornamental nasturtium-like leaves that is a rewarding,
+  low…”.'
+- Red List assessment date 2020/03/03.
+derived_fields:
+- birds
+- flowering_months
+- maintenance
+- water
+values:
+  botanical_name: Senecio oxyriifolius
+  synonyms: ''
+  family: Asteraceae
+  common_en: false nasturtium
+  common_af: kappertjieblaar
+  common_other: idumbe (Zulu); idumbe lasendhle (Zulu); ihlula (Zulu)
+  plant_type: Perennial, Succulent
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio oxyriifolius
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: false nasturtium (Eng.); kappertjieblaar (Afr.); idumbe, idumbe lasendhle, ihlula
+      (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Drakensberg Foothill Moist Grassland, KwaZulu-Natal Coastal Belt Grassland,
+      Pondoland-Ugu Sandstone Coastal Sourveld, uKhahlamba Basalt Grassland, Carletonville Dolomite Grassland,
+      Egoli Granite Grassland, KaNgwane Montane Grassland, Northern Escarpment Quartzite Sourveld, Long
+      Tom Pass Montane Grassland, Soweto Highveld Grassland, Tsakane Clay Grassland, Moist Coast Hinterland
+      Grassland, Mooi River Highland Grassland, Midlands Mistbelt Grassland, Andesite Mountain Bushveld,
+      KwaZulu-Natal Sandstone Sourveld, Gold Reef Mountain Bushveld, Sekhukhune Montane Grassland, Barberton
+      Montane Grassland, Steenkampsberg Montane Grassland, Wakkerstroom Montane Grassland, Rand Highveld
+      Grassland, East Griqualand Grassland, Northern Escarpment Dolomite Grassland, Northern Drakensberg
+      Highland Grassland, Woodbush Granite Grassland, Southern Drakensberg Highland Grassland, Dry Coast
+      Hinterland Grassland, Northern KwaZulu-Natal Moist Grassland, Amathole Montane Grassland, KwaZulu-Natal
+      Coastal Belt Thornveld, Sekhukhune Mountain Bushveld, Drakensberg Afroalpine Heathland, KwaZulu-Natal
+      Hinterland Thornveld, Eastern Highveld Grassland, Lydenburg Thornveld, Leolo Summit Sourveld, Nanaga
+      Savanna Thicket, Sundays Valley Thicket, Zululand Lowveld, Bhisho Thornveld, Paulpietersburg Moist
+      Grassland, Amersfoort Highveld Clay Grassland, Transkei Coastal Belt, Thukela Valley Bushveld, Kouga
+      Grassy Sandstone Fynbos, Eastern Valley Bushveld, Mthatha Moist Grassland, Mamabolo Mountain Bushveld,
+      Polokwane Plateau Bushveld, Soutpansberg Mountain Bushveld, Waterberg Mountain Bushveld, Loskop
+      Mountain Bushveld, Gauteng Shale Mountain Bushveld, Norite Koppies Bushveld, KwaZulu-Natal Highland
+      Thornveld, Barberton Serpentine Sourveld, Tarkastad Montane Shrubland, Wolkberg Dolomite Grassland,
+      Tsomo Grassland, Northern Zululand Sourveld, Southern KwaZulu-Natal Moist Grassland, South Eastern
+      Coastal Thornveld, Swaziland Sour Bushveld, Grahamstown Grassland Thicket, Southern Lebombo Bushveld,
+      Lebombo Summit Sourveld, Waterberg-Magaliesberg Summit Sourveld, Sekhukhune Plains Bushveld, Soutpansberg
+      Summit Sourveld, Northern Zululand Mistbelt Grassland, Queenstown Thornveld'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: An unusual succulent herb with ornamental nasturtium-like leaves that is a rewarding, low maintenance
+      and water-wise garden plant or container plant for full s…
+  soil:
+  - src: pza
+    basis: stated
+    quote: in a sunny position with well-drained soil
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Senecio oxyriifolius is a fleshy, perennial herb, 0.3–1 m high, with a creeping tuberous rhizome.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is drought tolerant and water-wise, requiring little care, and suitable for arid gardens
+      and rockeries.
+  - src: pza
+    basis: stated
+    quote: An unusual succulent herb with ornamental nasturtium-like leaves that is a rewarding, low maintenance
+      and water-wise garden plant or container plant for full s…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer, Autumn'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Senecio oxyrifolius flowers attract insects, such as bees.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: An unusual succulent herb with ornamental nasturtium-like leaves that is a rewarding, low maintenance
+      and water-wise garden plant or container plant for full s…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It is moderately frost hardy
+  shape:
+  - src: pza
+    basis: stated
+    quote: Stem is erect
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

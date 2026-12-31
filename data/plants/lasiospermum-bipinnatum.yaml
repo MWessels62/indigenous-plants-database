@@ -1,0 +1,161 @@
+id: P1033
+botanical_name: Lasiospermum bipinnatum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/lasiospermum-bipinnatum
+- https://redlist.sanbi.org/species.php?species=3124-1
+notes:
+- 'Shape derived: “Lasiospermum bipinnatum is an erect to ascending, much branched perennial herb that
+  grows…”.'
+- 'Maintenance derived: “T he plants should also be severely pruned during autumn or winter to maintain
+  their aest…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+- 'Strong warning (PZA): plant it “with caution in gardens where it may be ingested by small children
+  or animals”; it is best known for poisoning livestock.'
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+values:
+  botanical_name: Lasiospermum bipinnatum
+  synonyms: ''
+  family: Asteraceae
+  common_en: cocoonhead
+  common_af: ganskweek; gansbossie
+  common_other: Manku (Sotho); Isifikane (Xhosa)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, North West, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: White
+  flowering_months: Jan, Feb, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lasiospermum bipinnatum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: ganskweek, gansbossie (Afr.); cocoonhead (Eng.)'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Gansbossie (a), Gansieskweek (a), Ganskweek (a), Isifikane (x), Manku (ss)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Northern Cape, North West, Western
+      Cape'
+  highveld_native:
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Lasiospermum bipinnatum is an erect to ascending, much branched perennial herb that grows up
+      to about 0.6m high.
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Lasiospermum bipinnatum is an erect to ascending, much branched perennial herb that grows up
+      to about 0.6m high.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In larger gardens , L.bipinnatum makes for an excellent border plant and in smaller gardens
+      it is well suited to mixed plantings.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: predominantly during late spring into summer
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: T he plants should also be severely pruned during autumn or winter to maintain their aesthetic
+      shape and to remain floriferous.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: predominantly during late spring into summer
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Northern Cape, North West, Western
+      Cape'

@@ -1,0 +1,172 @@
+id: P1029
+botanical_name: Hylodesmum repandum
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/hylodesmum-repandum
+- https://redlist.sanbi.org/species.php?species=274-20
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Hylodesmum repandum is a perennial herb or slender shrub with a woody base, climbing,
+  scr…”.'
+- 'Birds ''Insects'' derived: “The brightly coloured, conspicuous flowers attract different pollinating
+  insects, such as…”.'
+- 'Maintenance derived: “In late winter, prune overlapping branches almost to the ground, or cut back
+  for shaping …”.'
+- Red List assessment date 2005/06/30.
+- 'Spreads (PZA): space plants at least 1 m apart, as it tends to overgrow other plants.'
+- Its ripe pods are sticky (PZA).
+derived_fields:
+- biomes
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Hylodesmum repandum
+  synonyms: Desmodium repandum
+  family: Fabaceae
+  common_en: orange tick-trefoil; orange tick-clover; hitchhikers; beggar lice
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Forest
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Orange, Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Jun, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hylodesmum repandum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Desmodium repandum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: orange tick-trefoil, orange tick-clover, hitchhikers, beggar lice (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Hylodesmum repandum is widely distributed in the warm summer-rainfall regions of southern Africa,
+      and is often one of the dominant components of shaded places …
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Sow seeds in well-drained soil
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Hylodesmum repandum is a perennial herb or slender shrub with a woody base, climbing, scrambling,
+      or forming dense undergrowth, 0.5–1.0 m tall.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Hylodesmum repandum is a perennial herb or slender shrub with a woody base, climbing, scrambling,
+      or forming dense undergrowth, 0.5–1.0 m tall.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from midsummer to midwinter (from December to June).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The brightly coloured, conspicuous flowers attract different pollinating insects, such as honey-bees,
+      butterflies, carpenter bees and flies, which pollinate th…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: In late winter, prune overlapping branches almost to the ground, or cut back for shaping at
+      least every 2–3 years and expect it to re-sprout in mid-summer to a…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West, Western Cape'

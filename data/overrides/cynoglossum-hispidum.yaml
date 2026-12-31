@@ -1,0 +1,15 @@
+# Batch 21: corrections made after reading each value against its source.
+flower_colour:
+  value: Purple, Red
+  src: pza
+  quote: purplish red and small
+flowering_months:
+  value: Jan, Feb, Mar, Oct, Nov, Dec
+  src: pza
+  quote: The species flowers from October to March.
+flowering_count:
+  value: 6
+  src: pza
+  quote: The species flowers from October to March.
+notes:
+- 'Lifespan (PZA): a biennial or perennial. Its seeds have hooked hairs that can cling to clothing and fur.'

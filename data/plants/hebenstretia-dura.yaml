@@ -1,0 +1,156 @@
+id: P1025
+botanical_name: Hebenstretia dura
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/hebenstretia-dura
+- https://redlist.sanbi.org/species.php?species=1094-15
+notes:
+- 'Shape derived: “This narrow-leaved perennial forms bushy clumpsup to about 0.6 m high, branching from
+  the…”.'
+- 'Maintenance derived: “Plants can be pruned back lightly to encourage new growth,and usually need to
+  be replaced…”.'
+- Red List assessment date 2005/06/30.
+- 'Lifespan (PZA): plants usually need replacing every 2 to 3 years.'
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+values:
+  botanical_name: Hebenstretia dura
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: cat's tail; slugwort
+  common_af: katstert; slugwort; slakblom
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hebenstretia dura
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SCROPHULARIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Cat's tail, katstert (Afr.), slugwort
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Cat''s tail, katstert (Afr.), slugwort, slakblom (Afr.)'
+  - src: redlist
+    basis: stated
+    quote: Common Names Eastern Shrubby Slugwort (e)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: This narrow-leaved perennial forms bushy clumpsup to about 0.6 m high, branching from the ground
+      with many strong upright stems.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: This narrow-leaved perennial forms bushy clumpsup to about 0.6 m high, branching from the ground
+      with many strong upright stems.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Planted in pots and planters they fill out to make a lovely show, waving their white flowering
+      stems.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: starts in early summer (November) and continues until late autumn (April)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Plants can be pruned back lightly to encourage new growth,and usually need to be replaced every
+      2-3 years when they start to become untidy.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: starts in early summer (November) and continues until late autumn (April)
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

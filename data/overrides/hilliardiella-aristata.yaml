@@ -1,0 +1,36 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+- Size in gardens/Highveld (PZA)
+spread_max:
+  value: Unknown
+  src: pza
+  quote: from 5 up to 2200 m
+height_min:
+  value: 0.1
+  src: pza
+  quote: growing 0.1 - 1.5 m tall
+height_max:
+  value: 1.5
+  src: pza
+  quote: growing 0.1 - 1.5 m tall
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: It is dormant during winter
+flowering_months:
+  value: Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: (Aug-Dec) in its natural habitat
+flowering_count:
+  value: 5
+  src: pza
+  quote: (Aug-Dec) in its natural habitat
+soil:
+  value: Well-drained
+  src: pza
+  quote: requires fertile well-drained soil
+water:
+  value: Medium
+  src: pza
+  quote: plenty of water in summer

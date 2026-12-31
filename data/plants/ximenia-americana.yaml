@@ -1,0 +1,175 @@
+id: P1058
+botanical_name: Ximenia americana
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ximenia-americana-var-microphylla
+- https://redlist.sanbi.org/species.php?species=3816-2
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: Red List status is for Ximenia americana L. var. microphylla Welw. ex Oliv. Red List
+  assessment date 2005/06/30.'
+- 'Growing (PZA): it is semi-parasitic and grows better in the ground, where its roots can reach other
+  plants.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Ximenia americana
+  synonyms: ''
+  family: Olacaceae
+  common_en: small blue sourplum
+  common_af: kleinblousuurpruim
+  common_other: ukolotshane (Zulu); umtunduluka-omncane (Zulu); umkholotshwana (Zulu); morotologa (N So);
+    motshidi (N So); hwele (N So); mosidi-wa-serotologane (N So); holotshani (Nde); umtfundvuluka (Siswati);
+    umthunduluka (Siswati); ntsengele (Tso); morotologana (Tswana); mutanzwa (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Medium
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Green
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Unknown
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ximenia americana
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family OLACACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: small blue sourplum (Eng.); kleinblousuurpruim (Afr.); ukolotshane, umtunduluka-omncane,
+      umkholotshwana (Zul.);umtfundvuluka, umthunduluka (Swa.)…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: This species is distributed in the Savanna Biome.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: The growth rate is moderate, up to 0.5 m per year; it is drought resistant, requires full sun,
+      and it can withstand moderate frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: stated
+    quote: much-branched, spreading, spiny shrub
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  butterfly_host:
+  - &id003
+    src: pza
+    basis: stated
+    quote: The larvae of various butterflies feed on leaves of this shrub.
+  butterfly_species:
+  - *id003
+  birds:
+  - src: pza
+    basis: stated
+    quote: The brightly coloured drupe fruit is prolific in early summer, attracting birds, like barbets,
+      bulbuls and starlings.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: A spiny shrub of African savannas that bears brightly coloured, edible fruits, and has a long
+      history of medicinal value for traditional healers and western cu…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 6 m in its natural habitat
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The growth rate is moderate, up to 0.5 m per year
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

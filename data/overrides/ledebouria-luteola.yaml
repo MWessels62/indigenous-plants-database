@@ -1,0 +1,28 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: highveld African hyacinth
+  src: pza
+  quote: highveld African hyacinth
+flowering_months:
+  value: Aug, Sep
+  src: pza
+  quote: August–September in South Africa
+flowering_count:
+  value: 2
+  src: pza
+  quote: August–September in South Africa
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: organic rich, loam soil with good drainage
+water:
+  value: Medium
+  src: pza
+  quote: with adequate watering in summer
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: The genus is also reported as being poisonous
+  note: 'Toxicity mentioned (not dog-specific): “The genus is also reported as being poisonous” (PZA).'

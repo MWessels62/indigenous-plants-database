@@ -1,0 +1,17 @@
+# Batch 21: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: grow to almost 1 metre
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: goes dormant during the cold winter months
+water:
+  value: Medium
+  src: pza
+  quote: requires full sun and water during the summer
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: It will do best in a well drained, loamy soil.

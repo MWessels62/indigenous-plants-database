@@ -1,0 +1,11 @@
+# Batch 21: corrections made after reading each value against its source.
+spread_max:
+  value: Unknown
+  src: pza
+  quote: small underground rhizome, 5–10 mm wide
+soil:
+  value: Sandy, Loamy, Rocky
+  src: pza
+  quote: open rocky slopes and plateaus
+notes:
+- 'Frost (PZA): it tolerates light frost to about -2 °C, and young plants benefit from protection.'

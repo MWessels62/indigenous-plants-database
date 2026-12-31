@@ -1,0 +1,176 @@
+id: P1021
+botanical_name: Dioscorea sylvatica
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/dioscorea-sylvatica
+- https://redlist.sanbi.org/species.php?species=1777-4002
+notes:
+- Biomes partly derived from habitat wording.
+- 'Water needs derived: “It needs regular watering during the growing season and no watering when the
+  tuber is dor…”.'
+- 'Shape derived: “A slender, twining, herbaceous vine with an annual stem that grows from an enormous,
+  tube…”.'
+- Red List assessment date 2022/07/21.
+- Height is the length of the climbing stems.
+- 'Light (PZA): it prefers light shade, with the tuber in full shade.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants and never dig one up from the veld.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Dioscorea sylvatica
+  synonyms: ''
+  family: Dioscoreaceae
+  common_en: forest elephant’s foot; forest tortoise plant; elephant’s foot yam; wild yam
+  common_af: olifantsvoet; skilpadknol
+  common_other: ufudu (Zulu); ingwevu (Zulu); intane (Zulu); lwehlathi (Zulu); nakaa (Xhosa); usikolipati
+    (Xhosa)
+  plant_type: Climber
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Albany Thicket
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: White, Cream, Green
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dioscorea sylvatica
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family DIOSCOREACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest elephant’s foot, forest tortoise plant, elephant’s foot yam, wild yam
+      (Eng.); olifantsvoet, skilpadknol (Afr.); nakaa, usikolipati (isiXho…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The leaves are deciduous, alternate, heart-shaped, narrowing with a long point to the apex.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Mistbelt Forest, Northern Escarpment Dolomite Grassland, Leolo Summit
+      Sourveld, KaNgwane Montane Grassland, Wakkerstroom Montane Grassland, Rand Highveld Grassland, Northern
+      Drakensberg Highland Grassland, Fish Valley Thicket, Scarp Forest, Long Tom Pass Montane Grassland,
+      Southern Mistbelt Forest, Northern Afrotemperate Forest, Algoa Sandstone Fynbos, Pondoland-Ugu Sandstone
+      Coastal Sourveld, Maputaland Coastal Belt, Albany Alluvial Vegetation, Sundays Mesic Thicket, Northern
+      Coastal Forest, Soutpansberg Mountain Bushveld, KwaZulu-Natal Sandstone Sourveld, Thukela Thornveld,
+      Tzaneen Sour Bushveld, Granite Lowveld, Western Maputaland Clay Bushveld, Malelane Mountain Bushveld,
+      Pretoriuskop Sour Bushveld, Soutpansberg Summit Sourveld, Polokwane Plateau Bushveld, Steenkampsberg
+      Montane Grassland, Springbokvlakte Thornveld, Northern KwaZulu-Natal Moist Grassland, Ithala Quartzite
+      Sourveld, Tsakane Clay Grassland, Soweto Highveld Grassland, Eastern Free State Sandy Grassland,
+      Eastern Valley Bushveld, Sekhukhune Plains Bushveld'
+  - src: pza
+    basis: derived
+    quote: It grows predominantly in moister bushveld areas, forest margin, bracken or ericoid scrub,
+      Albany thicket, fynbos, grassland, savanna, coastal bush and wooded …
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: It needs regular watering during the growing season and no watering when the tuber is dormant.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Grow the plant in well-drained, humus-rich soil.
+  shape:
+  - src: pza
+    basis: derived
+    quote: A slender, twining, herbaceous vine with an annual stem that grows from an enormous, tuberous
+      rootstock, and is thus often referred to as a caudiciform plant.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Dioscorea sylvatica , commonly known by the name of wild yam, is a slow-growing, caudiciform
+      plant that has an interesting structure which gives it great visua…
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: Dioscorea sylvatica can be used as an unusual decorative container plant and is suitable for
+      dry, well-drained gardens.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are small, yellowish green or yellowish cream and are produced in spikes up to
+      140 mm long in summer (November to April).
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: can grow up to 4 to 5 m long in a growing season
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Western Cape'

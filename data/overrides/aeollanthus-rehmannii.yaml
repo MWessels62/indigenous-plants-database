@@ -1,0 +1,20 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Water needs derived
+frost:
+  value: Tender
+  src: pza
+  quote: it cannot withstand freezing temperatures
+shape:
+  value: Unknown
+  src: pza
+  quote: numerous erect or ascending to spreading stems
+water:
+  value: Medium
+  src: pza
+  quote: Regular watering is necessary
+soil:
+  value: Well-drained, Sandy, Loamy, Adaptable
+  src: pza
+  quote: Plants require well-drained soil

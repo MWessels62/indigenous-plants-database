@@ -1,0 +1,13 @@
+# Batch 21: corrections made after reading each value against its source.
+frost:
+  value: Moderate
+  src: pza
+  quote: It is moderately frost hardy
+shape:
+  value: Upright
+  src: pza
+  quote: Stem is erect
+soil:
+  value: Well-drained, Sandy, Loamy, Rocky
+  src: pza
+  quote: in a sunny position with well-drained soil

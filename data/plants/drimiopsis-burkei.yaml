@@ -1,0 +1,176 @@
+id: P1023
+botanical_name: Drimiopsis burkei
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/drimiopsis-burkei
+- https://redlist.sanbi.org/genus.php?genus=3800
+- https://redlist.sanbi.org/species.php?species=3800-34
+- https://redlist.sanbi.org/species.php?species=3800-35
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. burkei.'
+- Biomes partly derived from habitat wording (Grassland).
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: Red List subspecies differ – Ledebouria burkei (Baker) J.C.Manning & Goldblatt subsp.
+  burkei: Least Concern; Ledebouria burkei (Baker) J.C.Manning & Goldblatt subsp. stolonissima (U.Müll.-Doblies
+  & D.Müll.-Doblies) J.C.Manning & Goldblatt: Critically Rare.'
+- 'Frost: derived; PZA says the dormant bulbs withstand cold winters if the soil is kept completely dry.'
+- 'Toxicity mentioned (not dog-specific): PZA says the whole genus should be regarded as poisonous, as
+  a precaution.'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Drimiopsis burkei
+  synonyms: Ledebouria burkei
+  family: Hyacinthaceae
+  common_en: brown African hyacinth
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: 0.03
+  height_max: 0.1
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Red, Brown
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Drimiopsis burkei
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Ledebouria burkei
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: brown African hyacinth (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Dwarf deciduous bulbous plants 30 to 100 mm high, usually occurring as solitary individuals
+      or in small groups of a few plants.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'subsp. burkei: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. stolonissima: Limpopo'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Ohrigstad Mountain Bushveld'
+  - src: pza
+    basis: derived
+    quote: It is mostly found on the Highveld in grassland but also occurs in savanna.
+  highveld_native:
+  - *id001
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: humus-rich loam soil or a well-drained potting medium
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Dwarf deciduous bulbous plants 30 to 100 mm high, usually occurring as solitary individuals
+      or in small groups of a few plants.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: appressed to the soil or variously spreading
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The brown African hyacinth is easily cultivated, they are ideally suited to containers due
+      to their small size.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Red, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: the entire genus should be regarded as being poisonous as a precaution
+  frost:
+  - src: pza
+    basis: stated
+    quote: Plants can withstand cold temperatures in winter
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

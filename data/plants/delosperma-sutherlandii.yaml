@@ -1,0 +1,158 @@
+id: P1020
+botanical_name: Delosperma sutherlandii
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/delosperma-sutherlandii
+- https://redlist.sanbi.org/species.php?species=137-160
+notes:
+- 'Provinces: Red List used; also listed by other sources: Free State (PZA).'
+- 'Water needs derived: “It is drought resistant, thrives with minimal water, and is eco-friendly, making
+  it a top…”.'
+- 'Shape derived: “Delosperma sutherlandii is a mat-forming, evergreen perennial with small fleshy, dark-gre…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “Delosperma sutherlandii can survive drought and require little care.”.'
+- Red List assessment date 2006/02/23.
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Delosperma sutherlandii
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Sutherland’s ice plant; fire sheepfig
+  common_af: Sutherland-se-vygie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Delosperma sutherlandii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AIZOACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Sutherland’s ice plant, fire sheepfig (Eng.); Sutherland-se-vygie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Delosperma sutherlandii is a mat-forming, evergreen perennial with small fleshy, dark-green
+      leaves.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is drought resistant, thrives with minimal water, and is eco-friendly, making it a top-tier
+      choice for water-wise gardening.
+  soil:
+  - src: pza
+    basis: stated
+    quote: well-drained loamy or sandy soil
+  shape:
+  - src: pza
+    basis: derived
+    quote: Delosperma sutherlandii is a mat-forming, evergreen perennial with small fleshy, dark-green
+      leaves.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be planted in coastal gardens, gravel gardens, beside patios and in containers, in rock
+      gardens, on banks and slopes.
+  - src: pza
+    basis: stated
+    quote: It can be planted in coastal gardens, gravel gardens, beside patios and in containers, in rock
+      gardens, on banks and slopes.
+  - src: pza
+    basis: stated
+    quote: It is a ground cover plant that stabilizes soil on slopes and controls soil erosion by its
+      dense spreading growth habit.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Delosperma sutherlandii can survive drought and require little care.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: several annual main branches to 200 mm high
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Mpumalanga'

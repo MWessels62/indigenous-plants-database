@@ -1,0 +1,17 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 6.0
+  src: pza
+  quote: up to 6 m in its natural habitat
+growth_rate:
+  value: Medium
+  src: pza
+  quote: The growth rate is moderate, up to 0.5 m per year
+shape:
+  value: Spreading
+  src: pza
+  quote: much-branched, spreading, spiny shrub
+notes:
+- 'Growing (PZA): it is semi-parasitic and grows better in the ground, where its roots can reach other plants.'

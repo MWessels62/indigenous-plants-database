@@ -1,0 +1,14 @@
+# Batch 21: corrections made after reading each value against its source.
+common_other:
+  value: ''
+  src: pza
+  quote: none
+height_max:
+  value: 0.4
+  src: pza
+  quote: with stems up to 400 mm long
+  note: Height is the stem length; the plant is low and may look like a groundcover.
+water:
+  value: Medium
+  src: pza
+  quote: Plants require full sunlight and moderate water.

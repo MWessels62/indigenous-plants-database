@@ -1,0 +1,178 @@
+id: P1019
+botanical_name: Delosperma leendertziae
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/delosperma-leendertziae
+- https://redlist.sanbi.org/species.php?species=137-96
+notes:
+- 'Water needs derived: “It can be used in waterwise and succulent gardens because of its tolerance for
+  drought an…”.'
+- 'Birds ''Insects'' derived: “The relatively small bright yellow, shallow bowl-shaped flowers attract
+  pollinators such …”.'
+- 'Maintenance derived: “Delosperma is a genus of perennial plants that require very little maintenance
+  and have h…”.'
+- Red List assessment date 2005/10/04.
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'
+derived_fields:
+- birds
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Delosperma leendertziae
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Gauteng rock vygie; Gauteng sheepfig
+  common_af: klipvygie; rotsvygie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Gauteng, North West
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.15
+  spread_min: 0.5
+  spread_max: 0.6
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Rockery
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Delosperma leendertziae
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AIZOACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Gauteng rock vygie, Gauteng sheepfig (Eng), klipvygie, rotsvygie (Afr).'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Delosperma leendertziae is a compact evergreen succulent groundcover.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Gold Reef Mountain Bushveld, Dwarsberg-Swartruggens Mountain Bushveld, Loskop
+      Mountain Bushveld, Andesite Mountain Bushveld, Gauteng Shale Mountain Bushveld'
+  - src: redlist
+    basis: stated
+    quote: Steep, south-facing slopes of quartzite in mountain grassland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It can be used in waterwise and succulent gardens because of its tolerance for drought and
+      low maintenance.
+  soil:
+  - src: pza
+    basis: stated
+    quote: They thrive in well drained soils
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This plant grows up to 150 mm in height and 500-600 mm wide, forming bundled branches that
+      are somehow erect.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: This plant grows up to 150 mm in height and 500-600 mm wide, forming bundled branches that
+      are somehow erect.
+  spread_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: stated
+    quote: bundled branches that are somehow erect
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is therefore frequently used as ground cover in rock gardens and can also be used on rock
+      walls in landscaping.
+  - src: pza
+    basis: stated
+    quote: This species is a stunning groundcover that can be showcased in rocky succulent gardens.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The plant flowers in spring and summer, from September to May.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The relatively small bright yellow, shallow bowl-shaped flowers attract pollinators such as
+      bees and other pollinating insects.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Delosperma is a genus of perennial plants that require very little maintenance and have huge
+      garden potential because of their ability to survive in hot condit…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, North West'

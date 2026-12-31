@@ -1,0 +1,23 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- 'Height: sources differ'
+height_min:
+  value: 0.3
+  src: pza
+  quote: 300–1 500 mm high
+height_max:
+  value: 1.5
+  src: pza
+  quote: 300–1 500 mm high
+shape:
+  value: Mat-forming
+  src: pza
+  quote: mat-forming; rhizomes and stolons present
+soil:
+  value: Sandy, Loamy, Clay, Wet / marshy, Adaptable
+  src: pza
+  quote: grows in wet or damp places such as vleis
+water:
+  value: High
+  src: pza
+  quote: grows in wet or damp places such as vleis

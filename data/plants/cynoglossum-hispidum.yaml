@@ -1,0 +1,122 @@
+id: P1018
+botanical_name: Cynoglossum hispidum
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/cynoglossum-hispidum
+- https://redlist.sanbi.org/species.php?species=1501-8
+notes:
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+- 'Lifespan (PZA): a biennial or perennial. Its seeds have hooked hairs that can cling to clothing and
+  fur.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Cynoglossum hispidum
+  synonyms: ''
+  family: Boraginaceae
+  common_en: hound's tongue
+  common_af: beestongblaar; knoppiesklitsbossie; ossetongblaar
+  common_other: bohomenyana (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western
+    Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Unknown
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Purple, Red
+  flowering_months: Jan, Feb, Mar, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cynoglossum hispidum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family BORAGINACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: hound''s tongue (Eng.); beestongblaar, knoppiesklitsbossie, ossetongblaar (Afr.);
+      bohomenyana (Southern Sotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The species occurs in open grassland, in slightly shaded areas, grassy slopes, woodland, marshes
+      ( vleis ) and disturbed places, like road verges and abandoned…
+  highveld_native:
+  - *id002
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Cynoglossum hispidum is a biennial or perennial herb, 0.3-0.6 m high.
+  height_max:
+  - *id003
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: purplish red and small
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The species flowers from October to March.
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: The species flowers from October to March.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West, Western Cape'

@@ -1,0 +1,22 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Toxicity mentioned
+shape:
+  value: Unknown
+  src: pza
+  quote: appressed to the soil or variously spreading
+frost:
+  value: Moderate
+  src: pza
+  quote: Plants can withstand cold temperatures in winter
+  note: 'Frost: derived; PZA says the dormant bulbs withstand cold winters if the soil is kept completely dry.'
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: humus-rich loam soil or a well-drained potting medium
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: the entire genus should be regarded as being poisonous as a precaution
+  note: 'Toxicity mentioned (not dog-specific): PZA says the whole genus should be regarded as poisonous, as a precaution.'

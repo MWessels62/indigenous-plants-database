@@ -1,0 +1,165 @@
+id: P1030
+botanical_name: Hyperacanthus amoenus
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/hyperacanthus-amoenus
+- https://redlist.sanbi.org/species.php?species=1479-1
+notes:
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+values:
+  botanical_name: Hyperacanthus amoenus
+  synonyms: ''
+  family: Rubiaceae
+  common_en: Thorny gardenia
+  common_af: Doringkatjiepiering
+  common_other: isibhembedu (Zulu); umbambangwe (Zulu); umthembezwana (Zulu); Bembethu (Sotho); Murombe
+    (Venda); isende (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Forest
+  highveld_native: Y
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Medium
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: White
+  flowering_months: Jan, Feb, Mar, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hyperacanthus amoenus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Thorny gardenia (Eng.); Doringkatjiepiering (Afr.); Murombe (Tshivenda); Bembethu
+      (Sesotho); isibhembedu, umbambangwe, umthembezwana (isiZulu); i…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Its preferred habitat is bushveld, forest and woodland.
+  - src: pza
+    basis: derived
+    quote: Its preferred habitat is bushveld, forest and woodland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Hyperavanthus amoenus is a slow-growing shrub or tree that can withstand winter drought.
+  hedge:
+  - &id003
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is from November to March.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits are delicious and often eaten by people, birds and animals, which then distribute
+      the seed.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Leaves develop below spines, are simple, clustered and arranged in whorls of five with smooth
+      margins.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: range in height from 1-8m depending on climatic conditions
+  height_max:
+  - src: pza
+    basis: stated
+    quote: range in height from 1-8m depending on climatic conditions
+  drought:
+  - src: pza
+    basis: stated
+    quote: can withstand winter drought
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
+      West'

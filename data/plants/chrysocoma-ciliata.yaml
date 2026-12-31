@@ -1,0 +1,155 @@
+id: P1015
+botanical_name: Chrysocoma ciliata
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/chrysocoma-ciliata
+- https://redlist.sanbi.org/species.php?species=3214-5
+notes:
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Chrysocoma ciliata
+  synonyms: ''
+  family: Asteraceae
+  common_en: bitter bush; bitter cowcud
+  common_af: bitterbos
+  common_other: sehalahala (Sotho)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Gauteng, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Western Cape, Northern
+    Cape
+  biomes: Fynbos, Succulent Karoo, Nama-Karoo
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy, Rocky
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Jan, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chrysocoma ciliata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bitter bush, bitter cowcud (Eng.); bitterbos (Afr.); sehalahala (Sesotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Chrysocoma ciliata is a densely leaved, evergreen, dwarf shrub which grows up to 600 mm tall,
+      with narrow or needle-shaped, hairless leaves, 2–14 mm long.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern
+      Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In the Fynbos, Succulent Karoo and Nama Karoo Biomes, it grows on rocky slopes and stony flats,
+      usually in gravel soils.
+  - src: pza
+    basis: derived
+    quote: In the Fynbos, Succulent Karoo and Nama Karoo Biomes, it grows on rocky slopes and stony flats,
+      usually in gravel soils.
+  - src: pza
+    basis: derived
+    quote: In the Fynbos, Succulent Karoo and Nama Karoo Biomes, it grows on rocky slopes and stony flats,
+      usually in gravel soils.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It also does well in areas with salty winds and can tolerate frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It requires full sun and a well-drained soil.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Chrysocoma ciliata is a densely leaved, evergreen, dwarf shrub which grows up to 600 mm tall,
+      with narrow or needle-shaped, hairless leaves, 2–14 mm long.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers throughout spring up until midsummer (September to January).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Mpumalanga, Northern
+      Cape, North West, Western Cape'

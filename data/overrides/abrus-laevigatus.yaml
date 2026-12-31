@@ -1,0 +1,11 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- 'Pet toxicity: genus named'
+height_max:
+  value: 6.0
+  src: pza
+  quote: up to 6 m long
+  note: Height is the length of the climbing stems.
+notes:
+- 'Poison caution: the closely related Abrus precatorius is listed among plants poisonous to dogs and cats (Botha & Penrith 2009). Nothing was found on this species itself, so Pet toxicity stays Unknown; treat the seeds as poisonous until checked.'
+- 'Look-alike (PZA): the pods of A. precatorius are in clusters, those of A. laevigatus single, longer and narrower.'

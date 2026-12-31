@@ -1,0 +1,145 @@
+id: P1055
+botanical_name: Trochomeria macrocarpa
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/trochomeria-macrocarpa
+- https://redlist.sanbi.org/species.php?species=1922-3
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- 'Conservation: Red List status is for Trochomeria macrocarpa (Sond.) Hook.f. subsp. macrocarpa. Red
+  List assessment date 2005/06/30.'
+- Height is the length of the trailing or climbing stems.
+- 'Frost: PZA suggests an area with “little or no frost”; the lower value is used.'
+- 'Poisoning (PZA): it “is not known to be toxic in any part”, but its ripe fruit can be confused with
+  the highly toxic fruit of Adenia digitata.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Trochomeria macrocarpa
+  synonyms: ''
+  family: Cucurbitaceae
+  common_en: Unknown
+  common_af: bobbejaankomkommer
+  common_other: Unknown
+  plant_type: Climber
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, KwaZulu-Natal
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Partial shade, Shade
+  frost: Tender
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy, Rocky, Moist
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Green
+  flowering_months: Jan, Feb, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Trochomeria macrocarpa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CUCURBITACEAE
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: bobbejaankomkommer (Afr.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is associated with sweet and sour bushveld (with thorn trees, Combretum , Spirostachys among
+      others), savanna and grassland vegetation.
+  - src: pza
+    basis: derived
+    quote: It is associated with sweet and sour bushveld (with thorn trees, Combretum , Spirostachys among
+      others), savanna and grassland vegetation.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: well-drained or moist, sandy, loamy and/or rocky soils
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Based on the information on specimen labels in the National Herbarium (PRE), the flowering
+      time is from August to February, mainly in October after the first s…
+  birds:
+  - src: pza
+    basis: stated
+    quote: The bright red, juicy fruits of this climber will attract birds to your garden.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to 1.5 m long
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The stems are herbaceous, annual
+  frost:
+  - src: pza
+    basis: stated
+    quote: should do well in an area with little or no frost
+  shape:
+  - src: pza
+    basis: stated
+    quote: prostrate or climbing
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North West'

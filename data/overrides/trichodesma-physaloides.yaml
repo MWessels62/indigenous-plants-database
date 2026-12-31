@@ -1,0 +1,25 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: chocolate bells
+  src: pza
+  quote: Chocolate Bells
+height_max:
+  value: 0.5
+  src: pza
+  quote: up to 0.5 m tall
+flowering_months:
+  value: Aug, Sep, Oct, Nov
+  src: pza
+  quote: Flowers are borne between August and November.
+flowering_count:
+  value: 4
+  src: pza
+  quote: Flowers are borne between August and November.
+soil:
+  value: Sandy, Loamy, Clay, Rocky
+  src: pza
+  quote: sandy loam, clay, loam or rocky soils and gravel
+notes:
+- 'Growing (PZA): it is not generally cultivated, because it flowers poorly unless the plant is burnt.'

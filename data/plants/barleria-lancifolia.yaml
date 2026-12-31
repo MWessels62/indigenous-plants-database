@@ -1,0 +1,162 @@
+id: P1010
+botanical_name: Barleria lancifolia
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/barleria-lancifolia
+- https://redlist.sanbi.org/species.php?species=3909-4001
+notes:
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Birds ''Insects'' derived: “Barleria lancifolia is pollinated by insects and attracts various species
+  of butterflies.”.'
+- Red List assessment date 2023/08/18.
+- 'Height: PZA prints “up to 50 mm high”, which is very low for a bushy plant and may be a misprint.'
+derived_fields:
+- birds
+- shape
+- water
+values:
+  botanical_name: Barleria lancifolia
+  synonyms: ''
+  family: Acanthaceae
+  common_en: Butterfly Barleria
+  common_af: Unknown
+  common_other: ''
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Northern Cape
+  biomes: Grassland, Savanna, Nama-Karoo
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.05
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Purple
+  flowering_months: Feb, Mar, Apr, May, Jun
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Barleria lancifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: No common name recorded.'
+  - src: redlist
+    basis: stated
+    quote: Common Names Butterfly Barleria (e)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Grassland, Nama Karoo, Savanna'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It can withstand drought and mild frost.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Barleria lancifolia is an unarmed 'bushy' perennial herb up to 50 mm high.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: stated
+    quote: unarmed 'bushy' perennial herb
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is from February to June.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Barleria lancifolia is pollinated by insects and attracts various species of butterflies.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  common_other:
+  - src: pza
+    basis: stated
+    quote: No common name recorded.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: an unarmed
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern
+      Cape, North West'

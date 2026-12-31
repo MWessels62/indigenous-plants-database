@@ -1,0 +1,14 @@
+# Batch 21: corrections made after reading each value against its source.
+frost:
+  value: Tender
+  src: pza
+  quote: It grows in warm, dry, frost-free situations
+  note: 'Frost: PZA says it grows wild in frost-free places and young plants must be sheltered from frost, though it also suggests it for spots that are cold in winter; the lower value is used.'
+soil:
+  value: Sandy, Rocky
+  src: pza
+  quote: on rocky slopes and in deep sandy soil in open woodland
+water:
+  value: Medium
+  src: pza
+  quote: watered moderately

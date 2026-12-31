@@ -1,0 +1,145 @@
+id: P1038
+botanical_name: Ledebouria ovatifolia
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/ledebouria-ovatifolia-subsp-ovatifolia
+- https://redlist.sanbi.org/genus.php?genus=3800
+- https://redlist.sanbi.org/species.php?species=3800-ovao
+- https://redlist.sanbi.org/species.php?species=3800-ovas
+notes:
+- 'Provinces: Red List pages of both subspecies/varieties combined; in Gauteng: subsp. ovatifolia.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: Red List subspecies differ – Ledebouria ovatifolia (Baker) Jessop subsp. ovatifolia:
+  Least Concern; Ledebouria ovatifolia (Baker) Jessop subsp. scabrida N.R.Crouch & T.J.Edwards: Vulnerable.'
+- 'Toxicity mentioned (not dog-specific): PZA says it is cited as toxic to sheep and contains compounds
+  that act like foxglove (heart glycosides).'
+derived_fields:
+- flowering_months
+values:
+  botanical_name: Ledebouria ovatifolia
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: flat-leaved African hyacinth
+  common_af: Unknown
+  common_other: icubudwana (Zulu); untanganazibomvu (Xhosa)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Pink
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria ovatifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: flat-leaved African hyacinth (Eng.); icubudwana (isiZulu); untanganazibomvu
+      (isiXhosa)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Deciduous bulbous plant usually occurring singularly, but often abundant where they occur.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. ovatifolia: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. scabrida: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Thukela Thornveld, Mooi River Highland Grassland'
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: organic-rich, loam soil with good drainage
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In the garden they can be used in grassland (meadow) gardens or in succulent rockeries at the
+      base of aloes or other succulent plants.
+  - src: pza
+    basis: stated
+    quote: They are also very well suited to be grown in containers, and can make an attractive feature
+      when planted amongst some interesting rocks.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  water:
+  - src: pza
+    basis: stated
+    quote: heavy downpours between each period of almost drying out in summer
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: cited as being toxic to sheep
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      North West'

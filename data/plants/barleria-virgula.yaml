@@ -1,0 +1,150 @@
+id: P1011
+botanical_name: Barleria virgula
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/barleria-virgula
+- https://redlist.sanbi.org/species.php?species=3909-86
+notes:
+- 'Water needs derived: “It tolerates mild frost and is a water-wise plant.”.'
+- 'Birds ''Insects'' derived: “Barleria virgula is pollinated by insects and attracts various species
+  of butterflies.”.'
+- Red List assessment date 2023/08/18.
+- 'Thorns: the spiny parts are the bracts and calyx around the flowers, not the stems.'
+derived_fields:
+- birds
+- water
+values:
+  botanical_name: Barleria virgula
+  synonyms: ''
+  family: Acanthaceae
+  common_en: sand bush violet
+  common_af: sandbosviooltjie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga
+  biomes: Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Purple
+  flowering_months: Feb, Mar, Apr, May, Jun
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Barleria virgula
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sand bush violet (Eng.); sandbosviooltjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Savanna'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It tolerates mild frost and is a water-wise plant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It tolerates mild frost and is a water-wise plant.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Barleria virgula is a slender shrublet up to 300 mm high.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Yellow, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Plants flower in late summer, autumn and winter, from February to June, during which time flowers
+      appear sporadically.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Barleria virgula is pollinated by insects and attracts various species of butterflies.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Each flower is subtended by modified leaves called calyx lobes .The calyx lobes are elliptic;
+      margins spiny, toothed and apex ends in a sharp point.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, Mpumalanga'

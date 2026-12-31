@@ -1,0 +1,161 @@
+id: P1057
+botanical_name: Vepris reflexa
+confidence: Medium
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/vepris-reflexa
+- https://redlist.sanbi.org/species.php?species=3367-3
+notes:
+- 'Shape derived: “The trunk consists of stiff, erect branches and smooth, grey bark with fine cracks.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Drought: PZA says drought tolerant in its natural habitat but not suitable for very dry areas; the
+  lower value is used.'
+- 'Habitat (PZA): it grows wild only up to about 800 m, far lower than Joburg, and Frost is Unknown, so
+  try it in a sheltered spot first.'
+derived_fields:
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Vepris reflexa
+  synonyms: ''
+  family: Rutaceae
+  common_en: bushveld white-ironwood
+  common_af: bosveldwitysterhout
+  common_other: umozane (Zulu)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Medium
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Cream
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Swallowtail butterflies (several species)
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Vepris reflexa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUTACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bushveld white-ironwood (Eng.); bosveldwitysterhout (Afr.); umozane (isiZulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Vepris reflexa is a glossy-leafed, evergreen tree with aromatic, apple-green foliage, which
+      gives off a lemony scent when crushed.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  water:
+  - src: pza
+    basis: stated
+    quote: it is not suitable for very dry areas
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Vepris reflexa is a small tree up to 2–6 m tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: The trunk consists of stiff, erect branches and smooth, grey bark with fine cracks.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Vepris reflexa is suitable for growing in a small garden and it takes well to pruning and shaping,
+      and can make a great container plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The leaves of Vepris reflexa are generally browsed by elephant, and the fruits are eaten by
+      birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: Several swallowtail butterflies (Papilio inidae) breed on V. reflexa
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: Several swallowtail butterflies (Papilio inidae) breed on V. reflexa
+  drought:
+  - src: pza
+    basis: stated
+    quote: it is not suitable for very dry areas
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

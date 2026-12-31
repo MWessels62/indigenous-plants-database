@@ -1,0 +1,26 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+height_max:
+  value: 0.1
+  src: pza
+  quote: up to about 100 mm long
+  note: Height is the length of the stems.
+spread_max:
+  value: 1.0
+  src: pza
+  quote: form mats up to 1 m in diameter
+shape:
+  value: Mat-forming
+  src: pza
+  quote: form mats up to 1 m in diameter
+water:
+  value: Medium
+  src: pza
+  quote: requires moderate watering through the growing season
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: prefer a well-drained, sandy medium
+notes:
+- 'Winter care (PZA): keep it dry in cold weather, as it rots easily; 5 °C is no problem, but frost is not mentioned, so Frost stays Unknown.'

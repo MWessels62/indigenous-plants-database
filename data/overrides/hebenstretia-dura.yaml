@@ -1,0 +1,17 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+common_en:
+  value: cat's tail; slugwort
+  src: pza
+  quote: Cat's tail, katstert (Afr.), slugwort
+flowering_months:
+  value: Jan, Feb, Mar, Apr, Nov, Dec
+  src: pza
+  quote: starts in early summer (November) and continues until late autumn (April)
+flowering_count:
+  value: 6
+  src: pza
+  quote: starts in early summer (November) and continues until late autumn (April)
+notes:
+- 'Lifespan (PZA): plants usually need replacing every 2 to 3 years.'

@@ -1,0 +1,15 @@
+# Batch 21: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Unknown
+  src: pza
+  quote: The pedicels are light green, erect
+water:
+  value: Medium
+  src: pza
+  quote: Water heavily in summer at well-spaced intervals
+garden_uses:
+  value: Container
+  src: pza
+  quote: does well in a pot, as well as in the ground

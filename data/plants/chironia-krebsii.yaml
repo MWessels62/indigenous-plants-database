@@ -1,0 +1,165 @@
+id: P1014
+botanical_name: Chironia krebsii
+confidence: Low
+last_updated: '2026-12-31'
+source_urls:
+- https://pza.sanbi.org/chironia-krebsii
+- https://redlist.sanbi.org/species.php?species=1891-11
+notes:
+- 'Water needs derived: “Chironia krebsii in full sun, in fertile, well-drained soil and water well, particularly
+  …”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2020/02/18.
+- 'Poisoning (PZA): a different species, Chironia baccifera, is said to poison sheep; nothing is said
+  against C. krebsii.'
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Chironia krebsii
+  synonyms: ''
+  family: Gentianaceae
+  common_en: Kreb’s chironia
+  common_af: Unknown
+  common_other: umanqunduswazi (Zulu); umbangwangwa (Zulu); khomoeasephatla (Sotho); mamorolane (Sotho);
+    mosia (Sotho)
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy, Wet / marshy
+  garden_height_max: Unknown
+  height_min: 0.4
+  height_max: 0.7
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge
+  flower_colour: Pink, Red, White
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Chironia krebsii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GENTIANACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Kreb’s chironia (Eng.); khomoeasephatla, mamorolane, mosia (Sesotho); umanqunduswazi,
+      umbangwangwa (isiZulu)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Lesotho Highland Basalt Grassland, Northern Escarpment Dolomite Grassland,
+      Sekhukhune Montane Grassland, Barberton Montane Grassland, KaNgwane Montane Grassland, Paulpietersburg
+      Moist Grassland, Wakkerstroom Montane Grassland, Eastern Highveld Grassland, Rand Highveld Grassland,
+      KwaZulu-Natal Coastal Belt Grassland, Western Lesotho Basalt Shrubland, Woodbush Granite Grassland,
+      uKhahlamba Basalt Grassland, Drakensberg-Amathole Afromontane Fynbos, Northern Drakensberg Highland
+      Grassland, Southern Drakensberg Highland Grassland, Amathole Mistbelt Grassland, Drakensberg Afroalpine
+      Heathland, Amathole Montane Grassland, Pondoland-Ugu Sandstone Coastal Sourveld, Central Free State
+      Grassland, Mthatha Moist Grassland, Tzaneen Sour Bushveld, Northern Zululand Sourveld, Midlands
+      Mistbelt Grassland, Mooi River Highland Grassland, Northern KwaZulu-Natal Moist Grassland, Low Escarpment
+      Moist Grassland, Moist Coast Hinterland Grassland, Ithala Quartzite Sourveld, Northern Escarpment
+      Quartzite Sourveld, Tsomo Grassland, Northern Escarpment Afromontane Fynbos, East Griqualand Grassland,
+      Southern KwaZulu-Natal Moist Grassland, Drakensberg Foothill Moist Grassland, Northern Zululand
+      Mistbelt Grassland, Soweto Highveld Grassland, Basotho Montane Shrubland, Long Tom Pass Montane
+      Grassland, Steenkampsberg Montane Grassland, Legogote Sour Bushveld, Tarkastad Montane Shrubland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  water:
+  - src: pza
+    basis: derived
+    quote: Chironia krebsii in full sun, in fertile, well-drained soil and water well, particularly in
+      spring and summer.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Its natural habitat is marshy soil, usually at high altitudes.
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A herbaceous perennial, 400–700 mm high, with a rhizome that is creeping at times.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is also well suited to permanently damp, seepage areas or beside a stream or pond.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: magenta to rose-pink, red, or rarely white
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: This species has beautiful, bright pink flowers that are very attractive to bees, but this,
+      and all species of Chironia , are pollinated by carpenter bees, Xyl…
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: C. baccifera is said to be poisonous
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  shape:
+  - src: pza
+    basis: stated
+    quote: The stem is erect and sparsely branched.
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
