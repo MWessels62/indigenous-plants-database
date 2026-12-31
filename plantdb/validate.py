@@ -63,6 +63,14 @@ def _structured_check(key: str, quote: str, value, url: str, page_raw: str) -> b
     if quote.startswith("Horticultural zones:"):
         from .sources import pza
         return quote.split(":", 1)[1].strip() in pza.parse(page_raw, url)["zones"]
+    if quote.startswith("Status and Criteria: Data Deficient ("):
+        # the page spells the category out; the Sheet uses the short form
+        from .sources import redlist
+        value = quote.split(":", 1)[1].strip()
+        full = [k for k, v in redlist.SHEET_VALUE.items() if v == value]
+        # the full wording must sit in the status field, not in the text below
+        m = re.search(r"status and criteria (.{0,80})", page)
+        return bool(m) and any(m.group(1).startswith(_norm(f)) for f in full)
     if quote.startswith("Listed in Random Harvest catalogue:"):
         return True  # the cited page itself is the evidence; it was fetched OK
     return None
