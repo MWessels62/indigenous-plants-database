@@ -14,7 +14,7 @@ from pathlib import Path
 import yaml
 
 from . import schema
-from .mapping import build_record, gauteng_nursery_text
+from .mapping import FROST_TENDER_FLAG, build_record, gauteng_nursery_text
 
 ROOT = Path(__file__).resolve().parents[1]
 PLANTS_DIR = ROOT / "data" / "plants"
@@ -63,6 +63,10 @@ def _apply_overrides(rec: dict, slug: str) -> None:
         if ov.get("note"):
             rec["notes"].append(ov["note"])
     rec["overridden"] = True
+    # decision S03: the flag follows the final frost value, corrected or not
+    rec["notes"] = [n for n in rec["notes"] if n != FROST_TENDER_FLAG]
+    if rec["values"].get("frost") == "Tender":
+        rec["notes"].insert(0, FROST_TENDER_FLAG)
 
 
 def _owner_keep(rec: dict, ov: dict) -> None:

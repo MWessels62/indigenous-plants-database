@@ -17,6 +17,7 @@ import re
 from dataclasses import dataclass, field
 
 from . import schema
+from .mapping import FROST_TENDER_FLAG
 from .records import load_all
 from .sources.http import _cache_path
 
@@ -182,6 +183,11 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
         want = schema.UNKNOWN if fm in (schema.UNKNOWN, None, "") else len(fm.split(schema.MULTI_SEP))
         if fc != want:
             r.errors.append(f"{name}: Flowering months (count) is {fc!r}, expected {want!r}")
+        # 3c. Decision S03: Tender plants, and only those, carry the flag
+        flagged = FROST_TENDER_FLAG in rec["notes"]
+        if flagged != (vals.get("frost") == "Tender"):
+            r.errors.append(f"{name}: Frost is {vals.get('frost')} but the frost-tender flag is "
+                            + ("present" if flagged else "missing"))
         # 4. Sources
         if not rec.get("source_urls"):
             r.errors.append(f"{name}: no Source URL")
