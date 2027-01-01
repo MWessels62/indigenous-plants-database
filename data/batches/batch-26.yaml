@@ -1,0 +1,21 @@
+# Batch 26. Approved by the owner 2027-01-01 from the 25 plants held back in batches 21 and 22.
+# Left out by the same decision (14):
+#   not native (W23): Portulaca oleracea (naturalised exotic per PlantZAfrica)
+#   weeds or a nuisance: Commelina benghalensis, Cyathula uncinulata, Helichrysum argyrosphaerum,
+#     Sesamum senecioides, Setaria verticillata
+#   too poisonous for gardens per PlantZAfrica: Drimia sanguinea
+#   hardly ever grown, or very hard to grow: Brachycorythis conica, Disa nivea, Holothrix randii,
+#     Orthanthera jasminiflora, Pachycarpus natalensis, Protea cryophila, Stenostelma umbelliferum
+batch: batch-26
+species:
+  - {name: Citrullus lanatus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Cotula coronopifolia, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos cupidus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos cycadifolius, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos eugene-maraisii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos laevifolius, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos lanatus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos middelburgensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Lagenaria siceraria, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Satyrium coriifolium, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Seriphium plumosum, synonyms: [], redlist: null, subspecies_pages: true}

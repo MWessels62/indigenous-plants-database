@@ -1,0 +1,160 @@
+id: P1305
+botanical_name: Lagenaria siceraria
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/lagenaria-siceraria
+- https://redlist.sanbi.org/species.php?species=1939-3
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- Biomes derived from habitat wording.
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Bitter fruits are not eaten and considered poisonous.”.'
+- 'Highveld native: sources conflict. The Red List includes Gauteng, but PZA says most, if not all, South
+  African records are probably from cultivated plants or garden escapes; the cautious value N is used.
+  PZA does call the species indigenous to Africa.'
+- 'Life cycle (PZA): an annual; Plant type shows its climbing habit.'
+- 'Frost: PZA says to grow it in frost-free areas, so in Joburg grow it only in summer, after the last
+  frost.'
+- 'Growing (PZA): stems reach 5 m, and a climbing plant may need support for its fruit.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Lagenaria siceraria
+  synonyms: ''
+  family: Cucurbitaceae
+  common_en: bottle gourd; calabash
+  common_af: kalbas
+  common_other: iselwa (Zulu); moraka (Northern Sotho); segwana (Tswana); iselwa (Xhosa)
+  plant_type: Climber
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, North West
+  biomes: Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: White, Cream
+  flowering_months: Apr, May
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Lagenaria siceraria
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CUCURBITACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: bottle gourd, calabash (Eng.); kalbas (Afr.); moraka (North Sotho); segwana
+      (Tswana); iselwa (Xhosa, Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, North West'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is common in riverine thickets, but also in woodland and savanna with Acacia , Colophospermum
+      mopane , Faidherbia albida and Phragmites.
+  highveld_native:
+  - src: pza
+    basis: stated
+    quote: Most, if not all of these collections probably are from cultivated plants
+  sun:
+  - src: pza
+    basis: stated
+    quote: some shade, good rainfall or enough water
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: either as a prostrate ground cover or as a climber
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: cream or white with darker veins
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: flowers mainly in April and May
+  birds:
+  - src: pza
+    basis: stated
+    quote: In the Americas hummingbirds are also attracted
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Bitter fruits are not eaten and considered poisonous.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: Stems prostrate or climbing
+  frost:
+  - src: pza
+    basis: stated
+    quote: The calabash can be grown from seed in frost-free areas
+  water:
+  - src: pza
+    basis: stated
+    quote: some shade, good rainfall or enough water
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: flowers mainly in April and May
+  shape:
+  - src: pza
+    basis: stated
+    quote: either as a prostrate ground cover or as a climber
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: are pollinated at night by hawk-moths
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Limpopo, North West'

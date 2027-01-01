@@ -1,0 +1,32 @@
+# Batch 26: corrections made after reading each value against its source.
+highveld_native:
+  value: N
+  src: pza
+  quote: The species is also naturalized in isolated populations in Gauteng
+  note: 'Highveld native: sources conflict. The Red List includes Gauteng, but PZA says the plant is only “naturalized in isolated populations in Gauteng” (native to the Eastern, Northern and Western Cape); the cautious value N is used. Either way, it grows wild in Gauteng.'
+plant_type:
+  value: Perennial
+  src: pza
+  quote: is a perennial or annual herb
+  note: 'Life cycle (PZA): perennial or annual.'
+height_max:
+  value: 0.3
+  src: pza
+  quote: can reach a maximum height of 300 mm
+shape:
+  value: Clumping
+  src: pza
+  quote: grows in clumps on the margins
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: They grow in full sun but can tolerate partial shade
+water:
+  value: High
+  src: pza
+  quote: prefers moist soil
+  note: 'Water needs derived: prefers moist or waterlogged soil beside ponds (PZA).'
+garden_uses:
+  value: Pond edge, Feature
+  src: pza
+  quote: as a feature next to a pond or water feature

@@ -1,0 +1,20 @@
+# Batch 26: corrections made after reading each value against its source.
+height_min:
+  value: 1.0
+  src: pza
+  quote: with stems usually about 1,5 -2,5m long
+height_max:
+  value: 2.5
+  src: pza
+  quote: with stems usually about 1,5 -2,5m long
+  note: 'Height: PZA gives 1–1.5 m in one place and stems of 1.5–2.5 m in another; widest range used.'
+thorns:
+  value: N
+  src: treesa
+  quote: Lowermost leaflets are not reduced to prickles
+notes:
+- 'Growing (PZA): “very difficult to transplant; plants die easily or take a long time to recover”.'
+- 'Flowers: cycads bear cones, not flowers, so Flower colour and Flowering months stay Unknown.'
+- 'Toxicity for dogs: the survey quoted was in Australia and covered other cycads, not this species.'
+- 'Permit: PlantZAfrica (Encephalartos middelburgensis page) says everyone who has a cycad must have a permit; ask the Gauteng nature conservation authority before buying. Source: https://pza.sanbi.org/encephalartos-middelburgensis'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'

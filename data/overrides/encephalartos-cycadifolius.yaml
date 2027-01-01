@@ -1,0 +1,28 @@
+# Batch 26: corrections made after reading each value against its source.
+common_en:
+  value: Bedford cycad; Winterberg cycad; bread palm
+  src: pza
+  quote: Bedford cycad
+height_min:
+  value: 1.0
+  src: pza
+  quote: with a stem of 1.0-1.5 x up to 0.25 m
+height_max:
+  value: 1.5
+  src: pza
+  quote: with a stem of 1.0-1.5 x up to 0.25 m
+  note: Height is that of the stem; the leaves add 0.6–1 m (PZA).
+sun:
+  value: Full sun
+  src: pza
+  quote: It occurs on mountainsides among rocks in full sun
+  note: Sun derived from habitat wording (PZA).
+thorns:
+  value: N
+  src: pza
+  quote: The leaflets have no thorns
+notes:
+- 'Growing (PZA): adult plants move badly; they can die or take long to recover after transplanting.'
+- 'Flowers: cycads bear cones, not flowers, so Flower colour and Flowering months stay Unknown.'
+- 'Toxicity for dogs: the survey quoted was in Australia and covered other cycads, not this species.'
+- 'Permit: PlantZAfrica (Encephalartos middelburgensis page) says everyone who has a cycad must have a permit; ask the Gauteng nature conservation authority before buying. Source: https://pza.sanbi.org/encephalartos-middelburgensis'

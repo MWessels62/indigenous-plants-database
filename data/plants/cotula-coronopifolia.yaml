@@ -1,0 +1,145 @@
+id: P1298
+botanical_name: Cotula coronopifolia
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/cotula-coronopifolia
+- https://redlist.sanbi.org/species.php?species=3162-10
+notes:
+- Red List assessment date 2013/09/16.
+- 'Highveld native: sources conflict. The Red List includes Gauteng, but PZA says the plant is only “naturalized
+  in isolated populations in Gauteng” (native to the Eastern, Northern and Western Cape); the cautious
+  value N is used. Either way, it grows wild in Gauteng.'
+- 'Life cycle (PZA): perennial or annual.'
+- 'Water needs derived: prefers moist or waterlogged soil beside ponds (PZA).'
+derived_fields: []
+values:
+  botanical_name: Cotula coronopifolia
+  synonyms: ''
+  family: Asteraceae
+  common_en: water buttons; button weeds; brass buttons
+  common_af: gansgras; eendekos
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Gauteng, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Fynbos, Succulent Karoo, Nama-Karoo, Albany Thicket
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Sandy, Loamy, Moist, Wet / marshy, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge, Feature
+  flower_colour: Yellow
+  flowering_months: May, Jun, Jul, Aug, Sep, Oct
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cotula coronopifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: water buttons, button weeds, brass buttons (Eng.); gansgras, eendekos (Afr.).'
+  common_af:
+  - *id001
+  provinces:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Grassland, Nama Karoo, Succulent Karoo'
+  highveld_native:
+  - src: pza
+    basis: stated
+    quote: The species is also naturalized in isolated populations in Gauteng
+  sun:
+  - src: pza
+    basis: stated
+    quote: They grow in full sun but can tolerate partial shade
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: C. coronopifolia can tolerate a wide range of soils, but prefers moist soil, where large clusters
+      of the species will develop.
+  - src: pza
+    basis: stated
+    quote: C. coronopifolia grows in clumps on the margins of freshwater or saline pools, smaller individuals
+      have been known to occur in waterlogged soils.
+  - src: pza
+    basis: stated
+    quote: C. coronopifolia can tolerate a wide range of soils, but prefers moist soil, where large clusters
+      of the species will develop.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: as a feature next to a pond or water feature
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is mainly May to October (late autumn to spring).
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: is a perennial or annual herb
+  height_max:
+  - src: pza
+    basis: stated
+    quote: can reach a maximum height of 300 mm
+  shape:
+  - src: pza
+    basis: stated
+    quote: grows in clumps on the margins
+  water:
+  - src: pza
+    basis: stated
+    quote: prefers moist soil
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, Northern Cape, Western Cape'

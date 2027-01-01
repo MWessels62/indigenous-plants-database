@@ -1,0 +1,170 @@
+id: P1303
+botanical_name: Encephalartos lanatus
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/encephalartos-lanatus
+- https://redlist.sanbi.org/species.php?species=823-25
+- https://treesa.org/encephalartos-lanatus/
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Twelve of 28
+  species have been shown to be toxic and all should be regarded as potentially dangerous”. Severity:
+  “a 5-year survey indicated that cycad poisoning is relatively common in dogs”. The paper adds: “Any
+  part of the plant can be toxic but the seeds appear to be the most toxic part”.'
+- Red List assessment date 2020/05/13.
+- 'Toxicity mentioned (not dog-specific): “Because cycad seeds are toxic to humans one should use gloves
+  when handling or cleaning them.”.'
+- 'Height: PZA gives 1–1.5 m in one place and stems of 1.5–2.5 m in another; widest range used.'
+- 'Growing (PZA): “very difficult to transplant; plants die easily or take a long time to recover”.'
+- 'Flowers: cycads bear cones, not flowers, so Flower colour and Flowering months stay Unknown.'
+- 'Toxicity for dogs: the survey quoted was in Australia and covered other cycads, not this species.'
+- 'Permit: PlantZAfrica (Encephalartos middelburgensis page) says everyone who has a cycad must have a
+  permit; ask the Gauteng nature conservation authority before buying. Source: https://pza.sanbi.org/encephalartos-middelburgensis'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- pet_toxicity
+- water
+values:
+  botanical_name: Encephalartos lanatus
+  synonyms: ''
+  family: Zamiaceae
+  common_en: Woolly cycad
+  common_af: Broodboom; Olifantsrivier-broodboom
+  common_other: Mofaka (Northern Sotho)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Gauteng, Mpumalanga
+  biomes: Grassland, Savanna
+  highveld_native: Y
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Unknown
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: N
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Encephalartos lanatus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ZAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Woolly cycad (Eng.)'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Broodboom (a), Cycad (e), Mofaka (ns), Olifants River Cycad (e), Olifantsrivier-broodboom
+      (a)
+  common_af:
+  - *id001
+  - *id002
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Loskop Mountain Bushveld, Rand Highveld Grassland'
+  highveld_native:
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: E. lanatus is frost-hardy, fire-adapted and drought-resistant.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: with stems usually about 1,5 -2,5m long
+  height_max:
+  - src: pza
+    basis: stated
+    quote: with stems usually about 1,5 -2,5m long
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: E. lanatus is a small, slow-growing tree with stems usually about 1,5 -2,5m long and 25–30
+      cm in diameter.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Twelve of 28 species have been shown to be toxic and all should be regarded as potentially
+      dangerous
+  - src: botha2009
+    basis: derived
+    quote: a 5-year survey indicated that cycad poisoning is relatively common in dogs
+  - src: botha2009
+    basis: derived
+    quote: Any part of the plant can be toxic but the seeds appear to be the most toxic part
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: Lowermost leaflets are not reduced to prickles
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Gauteng, Mpumalanga'

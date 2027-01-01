@@ -841,6 +841,20 @@ DECISIONS: list[Decision] = [
              "High to Medium confidence.",
              "Water needs; Frost; Height; Spread", "Owner – review",
              "Agreed", "2026-12-31"),
+    Decision("W40", "Scope",
+             "Of the 25 plants held back from earlier batches, 11 were added "
+             "(batch 26) and 14 are left out. Left out as weeds or nuisance "
+             "plants: Commelina benghalensis, Cyathula uncinulata, Helichrysum "
+             "argyrosphaerum, Sesamum senecioides, Setaria verticillata. Not "
+             "native: Portulaca oleracea. Too poisonous: Drimia sanguinea. "
+             "Hardly grown or very hard to grow: Brachycorythis conica, Disa "
+             "nivea, Holothrix randii, Orthanthera jasminiflora, Pachycarpus "
+             "natalensis, Protea cryophila, Stenostelma umbelliferum.",
+             "The owner saw the list of 25 with a reason for each and agreed "
+             "to the recommendation.",
+             "Six of the 11 are cycads. Their Notes say a permit is needed to "
+             "have one, and they are marked Toxic for dogs under rule Q04.",
+             "All", "Owner – review", "Agreed", "2027-01-01"),
 
     # Setup and process ------------------------------------------------------
     Decision("T01", "Setup",

@@ -1,0 +1,56 @@
+# Batch 26: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+highveld_native:
+  value: N
+  src: pza
+  quote: Most, if not all of these collections probably are from cultivated plants
+  note: 'Highveld native: sources conflict. The Red List includes Gauteng, but PZA says most, if not all, South African records are probably from cultivated plants or garden escapes; the cautious value N is used. PZA does call the species indigenous to Africa.'
+plant_type:
+  value: Climber
+  src: pza
+  quote: Stems prostrate or climbing
+  note: 'Life cycle (PZA): an annual; Plant type shows its climbing habit.'
+frost:
+  value: Tender
+  src: pza
+  quote: The calabash can be grown from seed in frost-free areas
+  note: 'Frost: PZA says to grow it in frost-free areas, so in Joburg grow it only in summer, after the last frost.'
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: some shade, good rainfall or enough water
+water:
+  value: Medium
+  src: pza
+  quote: some shade, good rainfall or enough water
+flower_colour:
+  value: White, Cream
+  src: pza
+  quote: cream or white with darker veins
+flowering_months:
+  value: Apr, May
+  src: pza
+  quote: flowers mainly in April and May
+flowering_count:
+  value: 2
+  src: pza
+  quote: flowers mainly in April and May
+garden_uses:
+  value: Groundcover
+  src: pza
+  quote: either as a prostrate ground cover or as a climber
+shape:
+  value: Climbing
+  src: pza
+  quote: either as a prostrate ground cover or as a climber
+birds:
+  value: Unknown
+  src: pza
+  quote: In the Americas hummingbirds are also attracted
+pollinators:
+  value: Y
+  src: pza
+  quote: are pollinated at night by hawk-moths
+notes:
+- 'Growing (PZA): stems reach 5 m, and a climbing plant may need support for its fruit.'

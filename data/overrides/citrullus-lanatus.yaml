@@ -1,0 +1,26 @@
+# Batch 26: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+plant_type:
+  value: Climber
+  src: pza
+  quote: is a prostrate or climbing annual
+  note: 'Life cycle (PZA): an annual; Plant type shows its climbing habit.'
+garden_uses:
+  value: Unknown
+  src: pza
+  quote: The hollowed fruit can be used as a container
+flower_colour:
+  value: White, Yellow
+  src: pza
+  quote: white to pale or bright yellow inside
+flowering_months:
+  value: Jan, Feb, Mar, Apr
+  src: pza
+  quote: mostly from January to April
+flowering_count:
+  value: 4
+  src: pza
+  quote: mostly from January to April
+notes:
+- 'Growing (PZA): needs a large garden in a fairly dry area, with space for stems up to 3 m long; the wild forms are not sold commercially.'

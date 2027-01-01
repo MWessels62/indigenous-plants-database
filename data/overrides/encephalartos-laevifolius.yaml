@@ -1,0 +1,48 @@
+# Batch 26: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+- Flowering months derived
+- Birds
+height_min:
+  value: 3.0
+  src: pza
+  quote: often reaching 3 to 4 metres in height
+height_max:
+  value: 4.0
+  src: pza
+  quote: often reaching 3 to 4 metres in height
+  note: Height is that of the stem (PZA).
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: survives well in full sun or light shade
+soil:
+  value: Well-drained, Loamy, Adaptable
+  src: pza
+  quote: tolerates any soil type, provided the soil is well drained and aerated
+water:
+  value: Medium
+  src: pza
+  quote: Like all cycad species, it prefers moderate watering
+  note: 'Water: PZA says it prefers moderate watering but also that cycads need a minimum of water; the more demanding value, Medium, is used.'
+thorns:
+  value: N
+  src: pza
+  quote: At the base, the leaflets are reduced in size, and spineless
+flowering_months:
+  value: Unknown
+  src: pza
+  quote: The cones are produced in May
+flowering_count:
+  value: Unknown
+  src: pza
+  quote: The cones are produced in May
+birds:
+  value: Seed
+  src: pza
+  quote: desirable food to a range of animals such as monkeys, birds
+notes:
+- 'Flowers: cycads bear cones, not flowers, so Flower colour and Flowering months stay Unknown.'
+- 'Toxicity for dogs: the survey quoted was in Australia and covered other cycads, not this species.'
+- 'Permit: PlantZAfrica (Encephalartos middelburgensis page) says everyone who has a cycad must have a permit; ask the Gauteng nature conservation authority before buying. Source: https://pza.sanbi.org/encephalartos-middelburgensis'
+- 'Conservation: Critically Endangered, so buy only nursery-raised plants.'

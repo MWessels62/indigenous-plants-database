@@ -104,8 +104,15 @@ genera:
     first_mention: Digitalis purpurea and D. lanata (foxglove) are woody flowering perennials that bear
       clusters of purple or white flowers that are sometimes cultivated in gardens.
   Encephalartos:
-    reviewed: false
-    first_mention: Liver Cycads • Encephalartos spp., Cycas revoluta, Macrozamia spp., Zamia spp.
+    reviewed: true
+    value: Toxic
+    quote: Twelve of 28 species have been shown to be toxic and all should be regarded as potentially
+      dangerous
+    severity_quote: a 5-year survey indicated that cycad poisoning is relatively common in dogs
+    caveat_quote: Any part of the plant can be toxic but the seeds appear to be the most toxic part
+    reviewer_note: Named to genus. The "relatively common in dogs" finding is an Australian survey, and the
+      paper also describes fatal poisoning of two dogs by Zamia floridana, a related cycad, so Toxic
+      under Q04 (a).
   Erythrophleum:
     reviewed: false
     first_mention: • Erythrophleum lasianthum Swazi ordeal tree The Swazi ordeal tree (Fig. 10) is a medium

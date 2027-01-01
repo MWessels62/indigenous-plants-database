@@ -1,0 +1,30 @@
+# Batch 26: corrections made after reading each value against its source.
+drop_notes:
+- Birds
+- 'Spread: sources differ'
+height_max:
+  value: 4.0
+  src: pza
+  quote: The stem can usually grow up to about 4m long
+  note: Height is that of the stem (PZA).
+spread_min:
+  value: Unknown
+  src: pza
+  quote: 200-450 mm long and 60-100mm long in diameter
+spread_max:
+  value: Unknown
+  src: pza
+  quote: 300-500mm long and 160-200mm in diameter
+shape:
+  value: Upright
+  src: pza
+  quote: with an erect, aerial stem
+birds:
+  value: Seed
+  src: pza
+  quote: desirable food for a range of animals such as monkeys, birds
+notes:
+- 'Flowers: cycads bear cones, not flowers, so Flower colour and Flowering months stay Unknown.'
+- 'Toxicity for dogs: the survey quoted was in Australia and covered other cycads, not this species.'
+- 'Permit: PlantZAfrica (Encephalartos middelburgensis page) says everyone who has a cycad must have a permit; ask the Gauteng nature conservation authority before buying. Source: https://pza.sanbi.org/encephalartos-middelburgensis'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

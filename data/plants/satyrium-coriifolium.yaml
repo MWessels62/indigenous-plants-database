@@ -1,0 +1,140 @@
+id: P1306
+botanical_name: Satyrium coriifolium
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/satyrium-coriifolium
+- https://redlist.sanbi.org/species.php?species=2836-11
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2005/06/30.
+- 'Growing (PZA): best in large pots. Water mainly in winter or early summer, then keep it nearly dry
+  from December to about May, so shelter the pot from Joburg’s summer rain.'
+- 'Cold (PZA): likes cool winters of 5–10 °C; frost itself is not mentioned, so Frost stays Unknown.'
+- 'Protected by law: it is illegal to dig up wild plants (PZA); buy only nursery-raised plants.'
+derived_fields: []
+values:
+  botanical_name: Satyrium coriifolium
+  synonyms: ''
+  family: Orchidaceae
+  common_en: golden satyr orchid
+  common_af: ewwa-trewwa; goue-trewwa; ouma-trewwa; rooi-trewwa
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Eastern Cape, Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Yellow, Orange
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Satyrium coriifolium
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ORCHIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: golden satyr orchid (Eng.); ewwa-trewwa, goue-trewwa, ouma-trewwa, rooi-trewwa
+      (Afr.)'
+  common_af:
+  - *id001
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: In fact, growing deciduous terrestrial orchids is sometimes considered an interesting challenge
+      for the advanced grower.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Peninsula Sandstone Fynbos, Overberg Sandstone Fynbos, Kogelberg Sandstone
+      Fynbos, Elgin Shale Fynbos, Boland Granite Fynbos, Elim Ferricrete Fynbos, Cape Flats Sand Fynbos'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: Plants can be shaded to about 30 or 50%
+  soil:
+  - src: pza
+    basis: stated
+    quote: Good drainage is always essential
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: In order to control growing conditions more easily, Satyrium coriifolium is best grown in large
+      pots, rather than garden beds.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The main flowering time of the species is from August through to November, depending on the
+      available moisture in the habitat of the plants.
+  birds:
+  - src: pza
+    basis: stated
+    quote: It is hardly surprising that the bright flowers of this species attract sunbirds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: have large underground tubers
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Stems are mostly 25 to 50 cm tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: Stems are mostly 25 to 50 cm tall
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

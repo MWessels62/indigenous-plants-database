@@ -1,0 +1,30 @@
+# Batch 26: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: with a height and spread of about a metre
+spread_max:
+  value: 1.0
+  src: pza
+  quote: with a height and spread of about a metre
+shape:
+  value: Spreading
+  src: pza
+  quote: appears to be a sprawling, much-branched, grey shrub
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: Plant in full sun in well-drained soil
+garden_uses:
+  value: Border, Groundcover, Feature
+  src: pza
+  quote: as an edging plant, bedding plant or groundcover
+flower_colour:
+  value: Purple, Brown
+  src: pza
+  quote: Pale brown bracts surround the purple disc florets
+notes:
+- 'Spreads (PZA): one form “proliferates in disturbed or overgrazed areas” in the north of the country (bankrupt bush); keep it out of veld and open land.'
+- 'Growing (PZA): keep fairly dry in summer.'
+- 'Flowering (PZA): mainly April–June, but also in spring.'
+- 'Cold: frost itself is not mentioned by PZA, so Frost stays Unknown.'

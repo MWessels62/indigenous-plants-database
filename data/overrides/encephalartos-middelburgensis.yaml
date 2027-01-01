@@ -1,0 +1,26 @@
+# Batch 26: corrections made after reading each value against its source.
+height_max:
+  value: 7.0
+  src: pza
+  quote: the stem grows up to 7m tall
+shape:
+  value: Clumping
+  src: pza
+  quote: growing in clumps of up to twelve stems
+flower_colour:
+  value: Unknown
+  src: pza
+  quote: is characterised by inconspicuous, long and slender cataphylls
+birds:
+  value: Seed
+  src: pza
+  quote: desirable food for a range of animals such as monkeys, birds
+pollinators:
+  value: Y
+  src: pza
+  quote: are pollinated by insects and wind in the wild
+notes:
+- 'Flowers: cycads bear cones, not flowers, so Flower colour and Flowering months stay Unknown.'
+- 'Toxicity for dogs: the survey quoted was in Australia and covered other cycads, not this species.'
+- 'Permit: PlantZAfrica (Encephalartos middelburgensis page) says everyone who has a cycad must have a permit; ask the Gauteng nature conservation authority before buying. Source: https://pza.sanbi.org/encephalartos-middelburgensis'
+- 'Conservation: Critically Endangered, so buy only nursery-raised plants.'

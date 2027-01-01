@@ -1,0 +1,25 @@
+# Batch 26: corrections made after reading each value against its source.
+plant_type:
+  value: Bulb
+  src: pza
+  quote: have large underground tubers
+height_min:
+  value: 0.25
+  src: pza
+  quote: Stems are mostly 25 to 50 cm tall
+height_max:
+  value: 0.5
+  src: pza
+  quote: Stems are mostly 25 to 50 cm tall
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: Plants can be shaded to about 30 or 50%
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: Good drainage is always essential
+notes:
+- 'Growing (PZA): best in large pots. Water mainly in winter or early summer, then keep it nearly dry from December to about May, so shelter the pot from Joburg’s summer rain.'
+- 'Cold (PZA): likes cool winters of 5–10 °C; frost itself is not mentioned, so Frost stays Unknown.'
+- 'Protected by law: it is illegal to dig up wild plants (PZA); buy only nursery-raised plants.'

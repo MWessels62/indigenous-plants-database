@@ -1,0 +1,147 @@
+id: P1297
+botanical_name: Citrullus lanatus
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/citrullus-lanatus
+- https://redlist.sanbi.org/species.php?species=1913-2
+notes:
+- 'Shape derived: “Citrullus lanatus is a prostrate or climbing annual with several herbaceous, rather
+  firm …”.'
+- Red List assessment date 2021/10/25.
+- 'Toxicity mentioned (not dog-specific): “…there is a form with small fruit and a knobbly rind which
+  is poisonous to sheep.”.'
+- 'Life cycle (PZA): an annual; Plant type shows its climbing habit.'
+- 'Growing (PZA): needs a large garden in a fairly dry area, with space for stems up to 3 m long; the
+  wild forms are not sold commercially.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Citrullus lanatus
+  synonyms: ''
+  family: Cucurbitaceae
+  common_en: tsamma melon; wild watermelon
+  common_af: bitterboela; bitterwaatlemoen; karkoer
+  common_other: t'sama (Khoisan); makataan (Tswana)
+  plant_type: Climber
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, North West, Free State, KwaZulu-Natal, Eastern Cape, Northern
+    Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow
+  flowering_months: Jan, Feb, Mar, Apr
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Citrullus lanatus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CUCURBITACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: tsamma melon, wild watermelon (Eng.); bitterboela, bitterwaatlemoen, karkoer
+      (Afr.); t''sama (Khoisan); makataan (Tswana)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos, Savanna'
+  - src: redlist
+    basis: stated
+    quote: It occurs on sandy soils, in grassland and bushland, often found along water courses.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Citrullus lanatus is a prostrate or climbing annual with several herbaceous, rather firm and
+      stout stems up to 3 m long; the young parts are densely woolly wit…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The hollowed fruit can be used as a container
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: white to pale or bright yellow inside
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: mostly from January to April
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Apparently wild animals, cattle and sheep do eat the bitter fruit; however, there is a form
+      with small fruit and a knobbly rind which is poisonous to sheep.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: is a prostrate or climbing annual
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: mostly from January to April
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga,
+      Northern Cape, North West'

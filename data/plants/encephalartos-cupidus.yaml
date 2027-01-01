@@ -1,0 +1,198 @@
+id: P1299
+botanical_name: Encephalartos cupidus
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/encephalartos-cupidus
+- https://redlist.sanbi.org/species.php?species=823-8
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Grassland).
+- 'Water needs derived: “Drought tolerance High: E. cupidus survives very well in deep soil, full sunlight
+  and is …”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Twelve of 28
+  species have been shown to be toxic and all should be regarded as potentially dangerous”. Severity:
+  “a 5-year survey indicated that cycad poisoning is relatively common in dogs”. The paper adds: “Any
+  part of the plant can be toxic but the seeds appear to be the most toxic part”.'
+- 'Maintenance derived: “Encephalartos cupidus can be used as a decorative container plant, a focal point
+  in the g…”.'
+- Red List assessment date 2020/05/07.
+- 'Height (PZA): the stem is mostly underground (to 150 mm); the leaves are 0.5–1 m long, so Height stays
+  Unknown.'
+- 'Flowers: cycads bear cones, not flowers, so Flower colour and Flowering months stay Unknown.'
+- 'Toxicity for dogs: the survey quoted was in Australia and covered other cycads, not this species.'
+- 'Permit: PlantZAfrica (Encephalartos middelburgensis page) says everyone who has a cycad must have a
+  permit; ask the Gauteng nature conservation authority before buying. Source: https://pza.sanbi.org/encephalartos-middelburgensis'
+- 'Conservation: Critically Endangered, so buy only nursery-raised plants.'
+derived_fields:
+- biomes
+- birds
+- drought
+- maintenance
+- pet_toxicity
+- water
+values:
+  botanical_name: Encephalartos cupidus
+  synonyms: ''
+  family: Zamiaceae
+  common_en: Blyde River Cycad
+  common_af: Unknown
+  common_other: siJekwane (Siswati)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga
+  biomes: Grassland, Savanna, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Unknown
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Seed
+  pet_toxicity: Toxic
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Critically Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Encephalartos cupidus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ZAMIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Blyde River cycad'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: Common Names Blyde River Cycad (e), siJekwane (sw)
+  common_other:
+  - *id001
+  - *id002
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: is a dwarf cycad with a subterranean stem
+  provinces:
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Ohrigstad Mountain Bushveld, Northern Escarpment Quartzite Sourveld'
+  - src: redlist
+    basis: stated
+    quote: It grows in open grassy situations on steep to precipitous rocky slopes or cliffs. Plants are
+      also sometimes found along seepage areas bordering gallery forest…
+  - src: pza
+    basis: derived
+    quote: Encephalartos cupidus occurs within a restricted area of the Mpumalanga Drakensberg escarpment
+      area, between the Blyde and Steelpoort Rivers in Mpumalanga, on …
+  highveld_native:
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Encephalartos cupidus is a very attractive, desirable, frost-hardy, dwarf, multi-stemmed cycad
+      with its usually subterranean stem and blue green leaves, suitab…
+  - src: pza
+    basis: mapped
+    quote: The plant is a frost-hardy and drought-tolerant.
+  - src: pza
+    basis: mapped
+    quote: It is a drought-tolerant, frost-hardy, and does well in the full sun.
+  drought:
+  - src: pza
+    basis: derived
+    quote: E. cupidus survives very well in deep soil, full sunlight and is drought-tolerant.
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: E. cupidus survives very well in deep soil, full sunlight and is drought-tolerant.'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: Encephalartos cupidus can be used as a decorative container plant, a focal point in the garden,
+      or can also be very effective used in group planting as its suc…
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Cycad cones release a distinctive odour at maturity to attract insects for pollination purposes.
+  birds:
+  - src: pza
+    basis: stated
+    quote: desirable food for a range of animals such as monkeys, birds
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Twelve of 28 species have been shown to be toxic and all should be regarded as potentially
+      dangerous
+  - src: botha2009
+    basis: derived
+    quote: a 5-year survey indicated that cycad poisoning is relatively common in dogs
+  - src: botha2009
+    basis: derived
+    quote: Any part of the plant can be toxic but the seeds appear to be the most toxic part
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Basal leaflets decrease in size to a series of spines.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Encephalartos cupidus can be used as a decorative container plant, a focal point in the garden,
+      or can also be very effective used in group planting as its suc…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Critically Endangered'
+  shape:
+  - src: pza
+    basis: stated
+    quote: normally produces many suckers of 10–15 per stem
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
