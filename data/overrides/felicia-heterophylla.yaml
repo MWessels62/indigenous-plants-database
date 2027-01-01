@@ -1,0 +1,19 @@
+# Batch 24: corrections made after reading each value against its source.
+height_max:
+  value: 0.3
+  src: pza
+  quote: is an annual herb of 0.3 x 0.3 m
+spread_max:
+  value: 0.3
+  src: pza
+  quote: is an annual herb of 0.3 x 0.3 m
+water:
+  value: Medium
+  src: pza
+  quote: and needs moderate water
+notes:
+- 'Life cycle (PZA): an annual herb; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: The plants prefer light, well-drained

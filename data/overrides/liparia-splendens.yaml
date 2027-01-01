@@ -1,0 +1,28 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+- Flowering months derived
+water:
+  value: High
+  src: pza
+  quote: It needs ample water during autumn-winter-spring
+height_max:
+  value: 1.0
+  src: pza
+  quote: usually about 1 m tall
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: It was identified as a caterpillar of unusual habit
+flowering_months:
+  value: Jan, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: From autumn until summer (May-Jan)
+flowering_count:
+  value: 9
+  src: pza
+  quote: From autumn until summer (May-Jan)
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: It likes well-drained

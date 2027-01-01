@@ -1,0 +1,162 @@
+id: P1182
+botanical_name: Faurea galpinii
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/faurea-galpinii
+- https://redlist.sanbi.org/species.php?species=796-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Faurea galpinii is easy to grow and requires no special treatment, but prefers
+  regular wa…”.'
+- Red List assessment date 2019/04/12.
+derived_fields:
+- water
+values:
+  botanical_name: Faurea galpinii
+  synonyms: ''
+  family: Proteaceae
+  common_en: forest beechwood; escarpment beechwood; bush-beech; forest-beech
+  common_af: bosboekenhout; platorandboekenhout; rooiboekenhout
+  common_other: monengenenge (Northern Sotho); mohlakô (Northern Sotho); sisefo (Siswati); muṱango (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Medium
+  soil: Loamy
+  garden_height_max: 4.0
+  height_min: Unknown
+  height_max: 10.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Green
+  flowering_months: Jan, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nesting
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Rare
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Faurea galpinii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: forest beechwood, escarpment beechwood, bush-beech, forest-beech (Eng.); bosboekenhout,
+      platorandboekenhout, rooiboekenhout (Afr.); sisefo (siSwa…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The forest beechwood is a small, evergreen tree which can at times occur as a shrub.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Long Tom Pass Montane Grassland, Steenkampsberg Montane Grassland, Northern
+      Escarpment Quartzite Sourveld, Barberton Montane Grassland, Scarp Forest, Northern Mistbelt Forest,
+      Northern Afrotemperate Forest'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This species is frost resistant once established.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Faurea galpinii is easy to grow and requires no special treatment, but prefers regular watering,
+      although they can withstand long dry periods, especially in wi…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This plant is either a shrub or small tree, growing up to 10 m tall.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering times are during the summer months of October through to January.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The hairy seeds are used by birds for lining their nests.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: usually only reaching 3–4 m high
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: grows very fast following the seedling stage
+  nursery:
+  - src: pza
+    basis: stated
+    quote: This species is very rarely seen in gardens or made available in nurseries
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

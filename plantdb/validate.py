@@ -18,7 +18,7 @@ from dataclasses import dataclass, field
 
 from . import schema
 from .mapping import FROST_TENDER_FLAG
-from .records import load_all
+from .records import FACTS_DIR, load_all
 from .sources.http import _cache_path
 
 
@@ -126,6 +126,17 @@ def _in_subspecies_pages(quote: str, urls: list[str], key: str) -> bool:
     return bool(items) and all(any(i in t for t in texts) for i in items)
 
 
+EXOTIC = re.compile(r"\b(?:is|are) (?:an? )?(?:naturali[sz]ed exotic|introduced weed|alien (?:plant|weed)|"
+                    r"exotic (?:plant|weed|species))", re.I)
+
+
+def _exotic_wording(name: str) -> str:
+    """Wording in the saved source facts that calls this plant non-native, if any."""
+    path = FACTS_DIR / ("-".join(name.lower().replace(".", "").split()) + ".json")
+    m = EXOTIC.search(path.read_text()) if path.exists() else None
+    return m.group(0) if m else ""
+
+
 def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
     r = Report()
     recs = load_all()
@@ -188,6 +199,11 @@ def run_checks(spot_n: int = 5, seed: int | None = None) -> Report:
         if flagged != (vals.get("frost") == "Tender"):
             r.errors.append(f"{name}: Frost is {vals.get('frost')} but the frost-tender flag is "
                             + ("present" if flagged else "missing"))
+        # 3d. Decision W23: a source that calls the plant an exotic needs an answer in Notes
+        exotic = _exotic_wording(name)
+        if exotic and not any(n.startswith("Origin:") for n in rec["notes"]):
+            r.errors.append(f"{name}: a source says it is not native ({exotic}); leave it out (W23) "
+                            "or explain under 'Origin:' in Notes")
         # 4. Sources
         if not rec.get("source_urls"):
             r.errors.append(f"{name}: no Source URL")

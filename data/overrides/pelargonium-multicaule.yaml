@@ -1,0 +1,35 @@
+# Batch 25: corrections made after reading each value against its source.
+plant_type:
+  value: Perennial, Groundcover
+  src: pza
+  quote: is a well branched decumbent herbaceous perennial
+height_max:
+  value: 0.3
+  src: pza
+  quote: 0.30 m high and 1 m in diameter
+shape:
+  value: Spreading
+  src: pza
+  quote: because of the trailing growth habit
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: dies back at the end of the growing season
+flowering_months:
+  value: Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: This species flowers throughout the year
+flowering_count:
+  value: 12
+  src: pza
+  quote: This species flowers throughout the year
+garden_uses:
+  value: Groundcover, Container
+  src: pza
+  quote: ideal for hanging baskets as well as a good ground cover
+notes:
+- 'Flowering (PZA): all year, with a peak in October–December.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: is mostly found growing in mountainous habitats with well-drained

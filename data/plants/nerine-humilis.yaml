@@ -1,0 +1,157 @@
+id: P1240
+botanical_name: Nerine humilis
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/nerine-humilis
+- https://redlist.sanbi.org/species.php?species=2078-18
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2004/07/20.
+- 'Growing (PZA): keep it dry in summer, its rest period, so grow it in a pot away from Joburg’s summer
+  rain.'
+derived_fields:
+- water
+values:
+  botanical_name: Nerine humilis
+  synonyms: ''
+  family: Amaryllidaceae
+  common_en: dwarf nerine
+  common_af: seeroogblom; berglelie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.35
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Pink
+  flowering_months: Apr, May, Jun
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nerine humilis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AMARYLLIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dwarf nerine (Eng.); seeroogblom, berglelie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Dwarf nerines are deciduous bulbs, 150-350 mm tall, with four to six leaves that can be dry
+      or green at flowering and are strap-shaped, spreading and prostrate…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: grown in sunny or partially shaded areas
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Nerine humilis and N. sarniensis are particularly effective when planted in large groups in
+      rockery pockets.
+  - src: pza
+    basis: stated
+    quote: They are easily cultivated, and are ideally suited for container cultivation, making them very
+      popular worldwide.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The 1-8 flowers are carried in a loose umbel, and appear in autumn, from April to June; they
+      vary from white to deep rose-pink, with darker pink central keels.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: Dwarf nerines are deciduous bulbs, 150-350 mm tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: Dwarf nerines are deciduous bulbs, 150-350 mm tall
+  frost:
+  - src: pza
+    basis: stated
+    quote: where frost occurs plants are best grown in pots where they can be kept indoors
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

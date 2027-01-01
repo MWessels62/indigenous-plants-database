@@ -1,11 +1,13 @@
 id: P0350
 botanical_name: Dianthus basuticus
 confidence: Medium
-last_updated: '2026-12-31'
+last_updated: '2027-01-01'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/825/Plant/Dianthus-basuticus
 - https://redlist.sanbi.org/genus.php?genus=3958
 - https://redlist.sanbi.org/species.php?species=3958-4003
+- https://redlist.sanbi.org/species.php?species=3958-2
+- https://redlist.sanbi.org/species.php?species=3958-3
 - https://redlist.sanbi.org/species.php?species=3958-4
 notes:
 - 'Highveld suitability: NOT YET PROVEN – kept at the owner''s request; the SANBI Red List does not confirm
@@ -108,8 +110,16 @@ evidence:
   - &id004
     src: redlist
     basis: stated
-    quote: 'subsp. fourcadei: Eastern Cape, Western Cape'
+    quote: 'subsp. basuticus: '
   - &id005
+    src: redlist
+    basis: stated
+    quote: 'subsp. basuticus: '
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'subsp. fourcadei: Eastern Cape, Western Cape'
+  - &id007
     src: rh
     basis: stated
     quote: 'Distribution: KwaZulu Natal, Lesotho Biome:Grassland Natural Habitat: Grassland and rocky
@@ -123,6 +133,8 @@ evidence:
   - *id003
   - *id004
   - *id005
+  - *id006
+  - *id007
   sun:
   - src: rh
     basis: mapped
@@ -146,12 +158,12 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id006
+  - &id008
     src: rh
     basis: stated
     quote: 'Size: Up to 25cm'
   height_max:
-  - *id006
+  - *id008
   shape:
   - src: rh
     basis: derived

@@ -1,0 +1,145 @@
+id: P1222
+botanical_name: Leucospermum truncatulum
+confidence: High
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/leucospermum-truncatulum
+- https://redlist.sanbi.org/species.php?species=795-71
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2020/06/24.
+- 'Growing (PZA): also suits summer-rainfall gardens if the soil drains well, is not alkaline and the
+  site is not still and humid.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'
+derived_fields: []
+values:
+  botanical_name: Leucospermum truncatulum
+  synonyms: ''
+  family: Proteaceae
+  common_en: oval-leaf pincushion; buxifolium; buxi
+  common_af: patrysbos; kleinkopspeldekussing
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Yellow, Orange, Pink
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Leucospermum truncatulum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: oval-leaf pincushion, buxifolium, buxi (Eng.); patrysbos, kleinkopspeldekussing
+      (Afr.) (= L. buxifolium R.Br.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Overberg Sandstone Fynbos, Kogelberg Sandstone Fynbos, Elim Ferricrete Fynbos,
+      Agulhas Sand Fynbos, Hangklip Sand Fynbos'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Leucospermum truncatulum in a sunny position in well-drained
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Leucospermum truncatulum is relatively fast-growing, flowering in its third year from seed.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is also suitable for Mediterranean gardens, and the shrubbery, rockery, slopes and terraces
+      in non-fynbos gardens, and summer-rainfall gardens, provided the…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Leucospermum truncatulum flowers during winter, spring and early summer (August to December).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: with stiffly erect stems to 2 m high
+  shape:
+  - src: pza
+    basis: stated
+    quote: with stiffly erect stems to 2 m high
+  water:
+  - src: pza
+    basis: stated
+    quote: performs best with a good weekly watering throughout the year
+  drought:
+  - src: pza
+    basis: stated
+    quote: will tolerate summer drought
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

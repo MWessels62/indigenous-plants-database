@@ -1,0 +1,154 @@
+id: P1230
+botanical_name: Maytenus oleoides
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/maytenus-oleoides
+- https://redlist.sanbi.org/species.php?species=1878-13
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2018/11/08.
+- 'Flowering (PZA): mainly August–November; garden plants at Kirstenbosch also flowered in May–June.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Maytenus oleoides
+  synonyms: ''
+  family: Celastraceae
+  common_en: mountain maytenus
+  common_af: klipkershout
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Forest, Fynbos, Succulent Karoo
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 4.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream
+  flowering_months: May, Jun, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Maytenus oleoides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CELASTRACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mountain maytenus ( Eng. ); klipkershout (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos, Succulent Karoo'
+  - src: pza
+    basis: derived
+    quote: It grows on rocky slopes and on the edges of forests from Namaqualand through Gifberg and the
+      Cederberg to the Cape Peninsula and eastwards to the Groot Winter…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Maytenus oleoides is a shrub or small stocky tree about 4-6 m high.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: stated
+    quote: a deep green, dense, rounded crown
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: mainly during spring (Aug.-Nov.)
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: mainly during spring (Aug.-Nov.)
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

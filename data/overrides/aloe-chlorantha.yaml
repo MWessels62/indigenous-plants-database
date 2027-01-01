@@ -1,0 +1,14 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: with a short erect stem up to 100 cm tall
+  note: 'Height: the stem reaches about 1 m; the flower stem can reach 1.6 m (PZA).'
+frost:
+  value: Moderate
+  src: pza
+  quote: Average winter temperature is 10ºC with heavy frost
+  note: 'Frost: derived; PZA says it grows wild where winters bring heavy frost.'
+notes:
+- 'Growing (PZA): outside its dry habitat, in high-rainfall areas, it is best in containers in a greenhouse.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'

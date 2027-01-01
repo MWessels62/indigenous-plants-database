@@ -1,0 +1,189 @@
+id: P1257
+botanical_name: Phylica ericoides
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/phylica-ericoides
+- https://redlist.sanbi.org/genus.php?genus=4057
+- https://redlist.sanbi.org/species.php?species=4057-68
+- https://redlist.sanbi.org/species.php?species=4057-69
+- https://redlist.sanbi.org/species.php?species=4057-70
+- https://redlist.sanbi.org/species.php?species=4057-71
+- https://redlist.sanbi.org/species.php?species=4057-75
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of all 5 subspecies/varieties combined; none in Gauteng.'
+- 'Water needs derived: “Phylica ericoides is a tough but decorative little shrub with dark green foliage
+  and mass…”.'
+- 'Shape derived: “Phylica ericoides is a much-branched, compact, bushy evergreen shrub usually reaching
+  0.6…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “Phylica ericoides is a rewarding and easy plant in the garden and is particularly
+  suited …”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (5 taxa).'
+- 'Cold (PZA): should survive relatively cold conditions and may be hardy to zone 9 (-7 to -1°C); frost
+  itself is not mentioned, so Frost stays Unknown.'
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Phylica ericoides
+  synonyms: ''
+  family: Rhamnaceae
+  common_en: heath phylica; ericoid phylica
+  common_af: hardebos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 0.6
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: 0.6
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Phylica ericoides
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RHAMNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: heath phylica, ericoid phylica ( Eng. ); hardebos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Phylica ericoides is a much-branched, compact, bushy evergreen shrub usually reaching 0.6 m
+      with equal spread but older bushes left to their own devices can re…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. ericoides: Eastern Cape, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. montana: Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'var. muirii: Western Cape'
+  - &id005
+    src: redlist
+    basis: stated
+    quote: 'var. pauciflora: Western Cape'
+  - &id006
+    src: redlist
+    basis: stated
+    quote: 'var. zeyheri: Western Cape'
+  highveld_native:
+  - *id002
+  - *id003
+  - *id004
+  - *id005
+  - *id006
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Phylica ericoides is a tough but decorative little shrub with dark green foliage and masses
+      of showy white flower heads during autumn-winter, perfect for water…
+  soil:
+  - src: pza
+    basis: stated
+    quote: Grow it in a sunny position in well-drained
+  shape:
+  - src: pza
+    basis: derived
+    quote: Phylica ericoides is a much-branched, compact, bushy evergreen shrub usually reaching 0.6 m
+      with equal spread but older bushes left to their own devices can re…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer, Autumn, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Phylica ericoides is a rewarding and easy plant in the garden and is particularly suited to
+      gardens on the sandy coastal areas in the Western and Eastern Cape …
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Phylica ericoides L. var. ericoides: Least Concern; Phylica ericoides L. var.
+      montana Pillans: Least Concern; Phylica ericoides L. var. muirii Pillans: Least Concern; Phylica
+      ericoides L. var. pauciflora Pillans: Least Concern; Phylica ericoides L. var. zeyheri Pillans:
+      Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: older bushes left to their own devices can reach 1 m
+  height_max:
+  - src: pza
+    basis: stated
+    quote: older bushes left to their own devices can reach 1 m
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: usually reaching 0.6 m with equal spread
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,150 @@
+id: P1173
+botanical_name: Drosanthemum bicolor
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/drosanthemum-bicolor
+- https://redlist.sanbi.org/species.php?species=170-15
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “These plants are hardy, water-wise and require low maintenance — a gardener''s
+  dream come …”.'
+- 'Shape derived: “Drosanthemum bicolor is an erect small shrub, 1 m high, with a shallow root system.”.'
+- 'Maintenance derived: “These plants are hardy, water-wise and require low maintenance — a gardener''s
+  dream come …”.'
+- Red List assessment date 2008/10/03.
+- 'Cold: PZA calls it hardy but does not mention frost, so Frost stays Unknown.'
+derived_fields:
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Drosanthemum bicolor
+  synonyms: ''
+  family: Aizoaceae
+  common_en: Unknown
+  common_af: tweekleurporseleinbos
+  common_other: Unknown
+  plant_type: Perennial, Succulent
+  leaf_habit: Unknown
+  provinces: Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Yellow, Red
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Data Deficient (DDT)
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Drosanthemum bicolor
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AIZOACEAE
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: tweekleurporseleinbos (Afr.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: These plants are hardy, water-wise and require low maintenance — a gardener's dream come true.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Drosanthemum bicolor is an erect small shrub, 1 m high, with a shallow root system.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Use in a rockery with other low-growing succulent plants.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The daisy-like flowers are yellow with red tips borne in spring (September-November).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Bees possibly pollinate the brightly coloured flowers.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: These plants are hardy, water-wise and require low maintenance — a gardener's dream come true.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Data Deficient (DDT)'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: is an erect small shrub, 1 m high
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

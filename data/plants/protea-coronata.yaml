@@ -1,0 +1,178 @@
+id: P1260
+botanical_name: Protea coronata
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/protea-coronata
+- https://redlist.sanbi.org/species.php?species=799-28
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Forest).
+- 'Water needs derived: “Water well throughout the year but particularly in autumn-winter-spring.”.'
+- 'Shape derived: “Protea coronata is an upright, rather untidy shrub, 2-3 m tall, becoming a sparsely
+  branc…”.'
+- Red List assessment date 2020/06/08.
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Protea coronata
+  synonyms: ''
+  family: Proteaceae
+  common_en: green protea; green sugarbush
+  common_af: groenhofiesuikerbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Green
+  flowering_months: Apr, May, Jun, Jul, Aug, Sep
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea coronata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: green protea, green sugarbush (Eng.); groenhofiesuikerbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Garden Route Shale Fynbos, Central Coastal Shale Band Vegetation, Eastern
+      Coastal Shale Band Vegetation, Swellendam Silcrete Fynbos, Elim Ferricrete Fynbos, Boland Granite
+      Fynbos, Peninsula Granite Fynbos, Garden Route Granite Fynbos, Peninsula Shale Fynbos, Cape Winelands
+      Shale Fynbos, Western Coastal Shale Band Vegetation, Greyton Shale Fynbos, Humansdorp Shale Renosterveld,
+      South Sonderend Sandstone Fynbos, South Langeberg Sandstone Fynbos, Potberg Sandstone Fynbos, South
+      Outeniqua Sandstone Fynbos, Tsitsikamma Sandstone Fynbos, Kouga Sandstone Fynbos, Kouga Grassy Sandstone
+      Fynbos, Peninsula Sandstone Fynbos, Loerie Conglomerate Fynbos, Mossel Bay Shale Renosterveld, Elgin
+      Shale Fynbos'
+  - src: pza
+    basis: derived
+    quote: It forms dense stands on the lower or middle slopes between 200 and 750 m, often in tall, moist
+      fynbos on forest margins or in damp, sheltered kloofs.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This species is tolerant of light frost and a winter minimum of -1° C (30° F), and is not suited
+      to very cold gardens.
+  water:
+  - src: pza
+    basis: derived
+    quote: Water well throughout the year but particularly in autumn-winter-spring.
+  soil:
+  - src: pza
+    basis: stated
+    quote: heavy clay soils, provided they are acidic (pH7) and well
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Protea coronata is an upright, rather untidy shrub, 2-3 m tall, becoming a sparsely branched,
+      small tree up to 5 m high.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Protea coronata is an upright, rather untidy shrub, 2-3 m tall, becoming a sparsely branched,
+      small tree up to 5 m high.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is also fast-growing and relatively short-lived and is known to be a bit weedy, in that
+      it spreads onto fallow land and road verges adjacent to wild populat…
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering takes place from autumn until spring (April-September) peaking in late autumn and
+      winter (May-July).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Protea coronata is visited by the Cape sugarbird and sunbirds, and by many insects, including
+      the protea beetle.
+  birds:
+  - src: pza
+    basis: stated
+    quote: The birds feed on the nectar
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

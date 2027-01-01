@@ -601,7 +601,12 @@ DECISIONS: list[Decision] = [
              "out of the database, even if it was on an approved list.",
              "The database covers South African indigenous plants only.",
              "Ruttya fruticosa removed from batch 5: PlantZAfrica says it is "
-             "\"native to East Africa\", and it is not on the Red List.",
+             "\"native to East Africa\", and it is not on the Red List. Also left "
+             "out: Plumbago zeylanica (a naturalised exotic per the Red List and "
+             "PlantZAfrica) and Coleus tenuicaulis (native to Angola). Since "
+             "2027-01-01 the quality check scans every plant's sources for such "
+             "wording. Gomphocarpus physocarpus is kept for now because its sources "
+             "disagree (see its Notes).",
              "All", "Owner – review", "Agreed", "2026-12-29"),
     Decision("W24", "Field rules",
              "Batch 5 reading rules: \"not frost-hardy\" and \"needs protection "

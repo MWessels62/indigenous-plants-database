@@ -1,0 +1,146 @@
+id: P1221
+botanical_name: Leucospermum saxosum
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/leucospermum-saxosum
+- https://redlist.sanbi.org/species.php?species=795-63
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2020/07/05.
+- 'Growing (PZA): does very well in the Pretoria National Botanical Garden on sandy soil, watered only
+  in summer.'
+- 'Flowering (PZA): some flowers almost all year; the main season is shown.'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'
+derived_fields: []
+values:
+  botanical_name: Leucospermum saxosum
+  synonyms: ''
+  family: Proteaceae
+  common_en: Escarpment Pincushion
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: 1.5
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Orange
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Leucospermum saxosum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: escarpment pincushion'
+  - src: redlist
+    basis: stated
+    quote: Common Names Escarpment Pincushion (e)
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Northern Escarpment Afromontane Fynbos, Northern Escarpment Quartzite Sourveld'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Cuttings must be planted in well-drained
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: It is a multi-stemmed shrub that can grow up to 2 m in height under idea conditions with a
+      woody underground rootstock.
+  height_max:
+  - *id002
+  spread_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Please remember it can spread up to 1,5m in width.
+  spread_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Leucospermum saxosum has some flowers almost the whole year round, but the main flowering time
+      is September- December.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
+  frost:
+  - src: pza
+    basis: stated
+    quote: can tolerate a reasonable amount of frost
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

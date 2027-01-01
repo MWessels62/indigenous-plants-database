@@ -1,0 +1,17 @@
+# Batch 24: corrections made after reading each value against its source.
+height_max:
+  value: 3.0
+  src: pza
+  quote: upright-growing shoots that can reach up to 2 or 3 m in height
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: It does well in sun or semi-shade
+invasive_roots:
+  value: Low
+  src: pza
+  quote: It is not an aggressive rooter
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: It does well in sun or semi-shade, in well-drained

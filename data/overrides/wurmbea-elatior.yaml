@@ -1,0 +1,5 @@
+# Batch 25: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Loamy, Clay, Wet / marshy
+  src: pza
+  quote: Grow in well-drained

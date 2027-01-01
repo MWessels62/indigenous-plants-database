@@ -1,0 +1,168 @@
+id: P1249
+botanical_name: Pelargonium exhibens
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/pelargonium-exhibens
+- https://redlist.sanbi.org/species.php?species=1976-120
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Pelargonium exhibens is a sparsely branched, climbing, evergreen subshrub, growing
+  up to …”.'
+- Red List assessment date 2009/07/29.
+- 'Leaves: PZA lists it as deciduous and says it is dormant in winter, but its text also calls it evergreen;
+  Deciduous is used.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Pelargonium exhibens
+  synonyms: ''
+  family: Geraniaceae
+  common_en: exhibiting pelargonium
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Deciduous
+  provinces: Eastern Cape
+  biomes: Savanna, Nama-Karoo, Albany Thicket
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White, Red
+  flowering_months: Jan, Feb, Mar, Apr, May, Sep, Oct, Nov, Dec
+  flowering_count: 9
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium exhibens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: exhibiting pelargonium (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Leaf stalks can be up to 100 mm long, sparsely silky, deciduous with soft triangular stipules
+      that die back with the stalks or slightly earlier.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Nama Karoo'
+  - src: redlist
+    basis: stated
+    quote: Bushveld and succulent mountain scrub.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Pelargonium exhibens in a lightly shaded rockery or well-drained
+  shape:
+  - src: pza
+    basis: derived
+    quote: Pelargonium exhibens is a sparsely branched, climbing, evergreen subshrub, growing up to 300
+      mm in its natural habitat.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Pelargonium exhibens in a lightly shaded rockery or well-drained (sandy) garden beds, experiencing
+      sporadic rainfall, hot summers and dry, moderately frosty wi…
+  - src: pza
+    basis: stated
+    quote: Exhibiting pelargonium could make an attractive ornamental garden and container plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Pelargonium exhibens flowers from spring to autumn (September to May).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Pelargonium exhibens has bright orange pollen and attracts various pollinators such as bees,
+      moths and birds foraging for pollen and nectar.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: growing up to 300 mm in its natural habitat
+  frost:
+  - src: pza
+    basis: stated
+    quote: hot summers and dry, moderately frosty winters
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

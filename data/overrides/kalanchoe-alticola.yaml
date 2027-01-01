@@ -1,0 +1,19 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 0.25
+  src: pza
+  quote: small succulent shrublet that grows up to 250 mm
+shape:
+  value: Unknown
+  src: pza
+  quote: It has lobes that are 2–4 mm long, lance-shaped, spreading
+garden_uses:
+  value: Rockery, Container
+  src: pza
+  quote: is an ideal plant for rockery gardens and containers
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Grow mature plants in a well-drained

@@ -1,0 +1,26 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Water needs derived
+shape:
+  value: Unknown
+  src: pza
+  quote: is rounded and bears small rounded raised bumps
+garden_uses:
+  value: Container, Rockery
+  src: pza
+  quote: It is an ideal plant for rocky gardens and for small pots
+water:
+  value: Medium
+  src: pza
+  quote: In cultivation moderate watering is required
+pollinators:
+  value: Unknown
+  src: pza
+  quote: suggests that it is pollinated by insects
+common_en:
+  value: Siebert’s wild garlic
+  src: pza
+  quote: Siebert’s wild garlic
+notes:
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

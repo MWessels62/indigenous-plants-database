@@ -1,0 +1,8 @@
+# Batch 23: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: often up to 1 m
+notes:
+- 'Life cycle (PZA): a robust annual; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+- 'Cold (PZA): in summer-rainfall areas sow in early spring “once the danger of frost has passed”; frost tolerance is not stated.'

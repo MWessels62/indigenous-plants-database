@@ -1,7 +1,7 @@
 id: P0404
 botanical_name: Gomphocarpus physocarpus
 confidence: Medium
-last_updated: '2026-12-30'
+last_updated: '2027-01-01'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/819/Plant/Gomphocarpus-physocarpus
 - https://pza.sanbi.org/gomphocarpus-physocarpus
@@ -20,6 +20,9 @@ notes:
 - Red List assessment date 2012/05/16.
 - 'Toxicity mentioned (not dog-specific): “…but it is poisonous if ingested; so keep it away from small
   children and livestock.”.'
+- 'Origin: sources conflict. PlantZAfrica says “it is an introduced weed, native to tropical Africa”;
+  the Red List includes it in the South African flora (Least Concern, six provinces). Kept until the owner
+  decides.'
 derived_fields:
 - shape
 values:

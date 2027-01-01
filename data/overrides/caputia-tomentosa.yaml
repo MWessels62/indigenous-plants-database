@@ -1,0 +1,14 @@
+# Batch 23: corrections made after reading each value against its source.
+height_max:
+  value: 0.5
+  src: pza
+  quote: succulent shrublet about 500 mm high
+frost:
+  value: Moderate
+  src: pza
+  quote: can tolerate a fair degree of cold (-6ºC)
+  note: 'Frost: derived from PZA’s “fair degree of cold (-6ºC)”.'
+soil:
+  value: Well-drained, Sandy, Loamy, Adaptable
+  src: pza
+  quote: It will thrive in a variety of soils but does best in well-drained

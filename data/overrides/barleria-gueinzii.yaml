@@ -1,0 +1,11 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+thorns:
+  value: N
+  src: pza
+  quote: is an unarmed (without thorns) evergreen shrub
+water:
+  value: Medium
+  src: pza
+  quote: A moderate amount of water is required

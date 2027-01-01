@@ -1,0 +1,9 @@
+# Batch 25: corrections made after reading each value against its source.
+notes:
+- 'Cold (PZA): “Frost tolerance is not known, but it is likely to survive short periods of frost”; Frost stays Unknown.'
+- 'Growing (PZA): not suited to high humidity or rich, well-watered soil.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: Leucospermum vestitum prefers a dry, well-drained

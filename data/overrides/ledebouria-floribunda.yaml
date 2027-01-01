@@ -1,0 +1,7 @@
+# Batch 24: corrections made after reading each value against its source.
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: the entire genus should be regarded as being poisonous as a precaution
+notes:
+- 'Cold (PZA): withstands very cold winters if the soil is kept completely dry; frost itself is not mentioned, so Frost stays Unknown.'

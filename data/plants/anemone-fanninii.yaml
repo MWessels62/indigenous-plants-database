@@ -1,0 +1,140 @@
+id: P1138
+botanical_name: Anemone fanninii
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/anemone-fannini
+- https://redlist.sanbi.org/species.php?species=2010-5
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2024/01/26.
+- 'Cold (PZA): it comes from areas with cold dry winters and “probably requires cold winters to do well”;
+  frost itself is not mentioned, so Frost stays Unknown.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'
+derived_fields: []
+values:
+  botanical_name: Anemone fanninii
+  synonyms: Anemone fannini
+  family: Ranunculaceae
+  common_en: giant wild anemone
+  common_af: syblom; groot anemoon
+  common_other: umanzamnyama (Zulu)
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Anemone fanninii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Anemone fannini
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RANUNCULACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: giant wild anemone (Eng.); syblom, groot anemoon (Afr.); umanzamnyama (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Drakensberg Foothill Moist Grassland, Southern Drakensberg Highland Grassland,
+      Northern Drakensberg Highland Grassland, Drakensberg-Amathole Afromontane Fynbos, uKhahlamba Basalt
+      Grassland, Lesotho Highland Basalt Grassland, Drakensberg Afroalpine Heathland, Basotho Montane
+      Shrubland, Midlands Mistbelt Grassland, Southern KwaZulu-Natal Moist Grassland, East Griqualand
+      Grassland, Moist Coast Hinterland Grassland, Low Escarpment Moist Grassland, Northern KwaZulu-Natal
+      Moist Grassland, Mooi River Highland Grassland, Senqu Montane Shrubland'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Anemone fanninii is a perennial herb with a well-developed, woody rootstock, up to 1.2 m tall.
+  height_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: However, it is the lovely creamy-white, fragrant flowers, often tinged lilac or pink, appearing
+      from August to December, which make this species so striking.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: these plants die back during the winter months
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

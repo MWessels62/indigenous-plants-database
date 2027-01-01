@@ -1,0 +1,154 @@
+id: P1209
+botanical_name: Ledebouria floribunda
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/ledebouria-floribunda
+- https://redlist.sanbi.org/species.php?species=3800-4
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/09/15.
+- 'Cold (PZA): withstands very cold winters if the soil is kept completely dry; frost itself is not mentioned,
+  so Frost stays Unknown.'
+derived_fields:
+- biomes
+- flowering_months
+- water
+values:
+  botanical_name: Ledebouria floribunda
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: spotted African hyacinth
+  common_af: Unknown
+  common_other: isikholokotho (Zulu)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Pink, Purple, Green
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria floribunda
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: spotted African hyacinth (Eng.); isikholokotho (Zul.)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Usually solitary, deciduous, bulbous plant, usually with a large bulb up to 80 mm in diameter.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Ledebouria floribunda is recorded as preferring moist situations in grassland, montane forest
+      and forest margin habitats.
+  - src: pza
+    basis: derived
+    quote: Ledebouria floribunda is recorded as preferring moist situations in grassland, montane forest
+      and forest margin habitats.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The spotted African hyacinth is very easily cultivated in gardens and containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: the entire genus should be regarded as being poisonous as a precaution
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

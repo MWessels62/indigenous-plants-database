@@ -1,0 +1,152 @@
+id: P1155
+botanical_name: Cannomois grandis
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/cannomois-grandis
+- https://redlist.sanbi.org/species.php?species=2546-20
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Forest).
+- 'Water needs derived: “Be careful not to disturb the roots and water regularly, as summer drought is
+  generally t…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2012/10/15.
+derived_fields:
+- biomes
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Cannomois grandis
+  synonyms: ''
+  family: Restionaceae
+  common_en: giant river-reed; large bell reed; grand Cape-reed; rekoala; pokers
+  common_af: bergbamboes; besemriet; besemgoed; olifantsriet; perdehoef; assegaai
+  common_other: Unknown
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Western Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.5
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Rockery
+  flower_colour: Brown
+  flowering_months: Dec
+  flowering_count: 1
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cannomois grandis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RESTIONACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: giant river-reed, large bell reed, grand Cape-reed, rekoala, pokers (Eng.);
+      bergbamboes, besemriet, besemgoed, olifantsriet, perdehoef, assegaai …'
+  common_af:
+  - *id001
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos'
+  - src: pza
+    basis: derived
+    quote: It may be found in large stands on the Swartberg, isolated clumps or in bamboo-like stands
+      on the forest edges on the Langeberg.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  water:
+  - src: pza
+    basis: derived
+    quote: Be careful not to disturb the roots and water regularly, as summer drought is generally the
+      cause of losses.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Plant into well-drained
+  shape:
+  - src: pza
+    basis: stated
+    quote: rush- or bamboo-like, tufted restio
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: including open beds, rockeries and on slopes
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: up to between 2.5 and 5 m tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: up to between 2.5 and 5 m tall
+  frost:
+  - src: pza
+    basis: stated
+    quote: where there is little or no frost
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

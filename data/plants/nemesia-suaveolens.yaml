@@ -1,0 +1,144 @@
+id: P1238
+botanical_name: Nemesia suaveolens
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/nemesia-suaveolens
+- https://redlist.sanbi.org/species.php?species=1115-107
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2012/10/31.
+- 'Life cycle (PZA): an annual herb; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+- 'Flowering (PZA): can start as early as May.'
+- 'Cold (PZA): “In colder gardens choose a warm, well protected position”; frost tolerance itself is not
+  given, so Frost stays Unknown.'
+derived_fields:
+- shape
+values:
+  botanical_name: Nemesia suaveolens
+  synonyms: ''
+  family: Scrophulariaceae
+  common_en: fragrant nemesia
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Northern Cape
+  biomes: Succulent Karoo
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.32
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Yellow, Purple
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Nemesia suaveolens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SCROPHULARIACEAE
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Succulent Karoo'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: It is an annual herb up to 320 mm high, with one or a few stems.
+  height_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: stated
+    quote: while the outer corners are rounded
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: These plants would also look good scattered in groups in a rockery or as a border to a bed
+      of perennials.
+  - src: pza
+    basis: stated
+    quote: These plants would also look good scattered in groups in a rockery or as a border to a bed
+      of perennials.
+  - src: pza
+    basis: stated
+    quote: Plant them in a wide, shallow pot to make a brilliant feature on a sunny stoep.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Yellow, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: from July to September
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: is probably pollinated by insects
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: Keep on watering regularly but moderately
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: from July to September
+  common_en:
+  - src: pza
+    basis: stated
+    quote: fragrant nemesia
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,16 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+frost:
+  value: Moderate
+  src: pza
+  quote: Fully grown trees are fairly drought resistant and can withstand several degrees of frost.
+  note: 'Frost: PZA says grown trees take several degrees of frost, but “do not respond well to excessively cold conditions” and are unlikely to flower where frost is severe.'
+water:
+  value: Unknown
+  src: pza
+  quote: It can tolerate quite moist soils as it often grows on the banks of rivers and streams.
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: The seeds are also fed on by developing larvae of many winged beetles

@@ -1,0 +1,9 @@
+# Batch 23: corrections made after reading each value against its source.
+leaf_habit:
+  value: Unknown
+  src: pza
+  quote: different forest types ranging from evergreen and semi-deciduous to riverine
+water:
+  value: Medium
+  src: pza
+  quote: requires a moderate amount of water

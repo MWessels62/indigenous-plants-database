@@ -1,0 +1,11 @@
+# Batch 24: corrections made after reading each value against its source.
+spread_max:
+  value: Unknown
+  src: pza
+  quote: up to seven rosettes up to 200 mm in diameter
+frost:
+  value: Tender
+  src: pza
+  quote: In areas where frost is experienced, it is best grown as a container subject in a greenhouse
+notes:
+- 'Conservation: Rare, so buy only nursery-raised plants.'

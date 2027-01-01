@@ -1,0 +1,25 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Unknown
+  src: pza
+  quote: The bottom 3 tepals are upright
+height_min:
+  value: 0.3
+  src: pza
+  quote: to a length of about 300–600 mm
+height_max:
+  value: 0.6
+  src: pza
+  quote: to a length of about 300–600 mm
+flowering_months:
+  value: Jan, Dec
+  src: pza
+  quote: to bloom from December to January
+flowering_count:
+  value: 2
+  src: pza
+  quote: to bloom from December to January
+notes:
+- 'Conservation: Critically Rare, so buy only nursery-raised plants.'

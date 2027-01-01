@@ -1,0 +1,34 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+- Flowering months derived
+- 'Height: sources'
+frost:
+  value: Moderate
+  src: pza
+  quote: from mild winter temperatures to snow and frost near mountain tops
+  note: 'Frost: derived; PZA says it grows wild from mild areas up to mountain tops with snow and frost.'
+height_min:
+  value: 0.75
+  src: pza
+  quote: In its natural conditions it grows to a height of 0.75 to 2 m.
+height_max:
+  value: 2.0
+  src: pza
+  quote: In its natural conditions it grows to a height of 0.75 to 2 m.
+shape:
+  value: Unknown
+  src: pza
+  quote: It is a tall, erect and vigorous shrub up to 2.5 m high.
+growth_rate:
+  value: Unknown
+  src: pza
+  quote: The cuttings grow fast and are ready to be planted out after a year.
+flowering_months:
+  value: May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: Its long flowering season (May - Dec)
+flowering_count:
+  value: 8
+  src: pza
+  quote: Its long flowering season (May - Dec)

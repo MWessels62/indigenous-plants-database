@@ -1,0 +1,5 @@
+# Batch 25: corrections made after reading each value against its source.
+soil:
+  value: Well-drained
+  src: pza
+  quote: Mix well until you have a very well-drained

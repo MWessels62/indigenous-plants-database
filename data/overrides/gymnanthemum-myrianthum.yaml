@@ -1,0 +1,16 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+water:
+  value: Medium
+  src: pza
+  quote: it grows well with moderate to low watering in summer
+  note: 'Water: PZA says moderate to low once established; the more demanding value, Medium, is used.'
+butterfly_host:
+  value: Y
+  src: pza
+  quote: Charaxes butterflies breed on them
+butterfly_species:
+  value: Charaxes species
+  src: pza
+  quote: Charaxes butterflies breed on them

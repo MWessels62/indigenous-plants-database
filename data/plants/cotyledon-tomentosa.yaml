@@ -1,0 +1,177 @@
+id: P1161
+botanical_name: Cotyledon tomentosa
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/cotyledon-tomentosa-subsp-ladismithiensis
+- https://redlist.sanbi.org/genus.php?genus=3834
+- https://redlist.sanbi.org/species.php?species=3834-77
+- https://redlist.sanbi.org/species.php?species=3834-78
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- 'Water needs derived: “It occurs in rock outcrops, shallow soil and is drought and light frost tolerant,
+  suitabl…”.'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “Kalanchoe,
+  Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.”. Severity: “Toxicity is generally high,
+  with small amounts of plants ingested being able to induce severe illness.”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'
+derived_fields:
+- pet_toxicity
+- water
+values:
+  botanical_name: Cotyledon tomentosa
+  synonyms: ''
+  family: Crassulaceae
+  common_en: Ladismith bear’s paw
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub, Succulent
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Orange, Red
+  flowering_months: Jun, Jul, Aug, Sep
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cotyledon tomentosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CRASSULACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Cotyledon tomentosa subsp. ladismithiensis is an evergreen, perennial, succulent shrub, growing
+      up to 1 m in height, including the inflorescence.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'subsp. ladismithiensis: Western Cape'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. tomentosa: Eastern Cape, Western Cape'
+  highveld_native:
+  - *id001
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: in full sun, but can also grow in semi-shaded areas
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It occurs in rock outcrops, shallow soil and is drought and light frost tolerant, suitable
+      for rockeries and water-wise gardens.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It occurs in rock outcrops, shallow soil and is drought and light frost tolerant, suitable
+      for rockeries and water-wise gardens.
+  soil:
+  - src: pza
+    basis: stated
+    quote: It grows well in well-drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Cotyledon tomentosa subsp. ladismithiensis is an evergreen, perennial, succulent shrub, growing
+      up to 1 m in height, including the inflorescence.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It occurs in rock outcrops, shallow soil and is drought and light frost tolerant, suitable
+      for rockeries and water-wise gardens.
+  - src: pza
+    basis: stated
+    quote: Cotyledon tomentosa subsp. ladismithiensis is easily grown in rockeries, water-wise gardens
+      and containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering from winter to spring (June to September).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Cotyledon tomentosa subsp. is pollinated by bees and birds that feed on the nectar.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Cotyledon tomentosa subsp. is pollinated by bees and birds that feed on the nectar.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: Kalanchoe, Cotyledon and Tylecodon spp. (plakkies) contain bufadienolides.
+  - src: botha2009
+    basis: derived
+    quote: Toxicity is generally high, with small amounts of plants ingested being able to induce severe
+      illness.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Cotyledon tomentosa Harv. subsp. ladismithiensis (Poelln.) Toelken: Endangered;
+      Cotyledon tomentosa Harv. subsp. tomentosa: Endangered'
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Ladismith bear’s paw
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

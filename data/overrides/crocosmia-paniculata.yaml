@@ -1,0 +1,14 @@
+# Batch 25: corrections made after reading each value against its source.
+frost:
+  value: Moderate
+  src: pza
+  quote: but is unlikely to withstand freezing
+  note: 'Frost: PZA says both “frost tolerant in winter when dormant” and “unlikely to withstand freezing”; the lower value is used. In cold areas mulch the soil or lift the corms.'
+birds:
+  value: Nectar
+  src: pza
+  quote: sunbirds, which forage for nectar
+water:
+  value: Medium
+  src: pza
+  quote: with moisture during the summer growing season

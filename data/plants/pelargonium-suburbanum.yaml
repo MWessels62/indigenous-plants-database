@@ -1,0 +1,166 @@
+id: P1254
+botanical_name: Pelargonium suburbanum
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/pelargonium-suburbanum-subsp-suburbanum
+- https://redlist.sanbi.org/genus.php?genus=1976
+- https://redlist.sanbi.org/species.php?species=1976-316
+- https://redlist.sanbi.org/species.php?species=1976-317
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- 'Shape derived: “Pelargonium suburbanum subsp. suburbanum is a sprawling, mat forming herbaceous shrublet
+  …”.'
+- 'Conservation: Red List subspecies differ – Pelargonium suburbanum Clifford ex C.Boucher subsp. bipinnatifidum
+  (Harv.) C.Boucher: Least Concern; Pelargonium suburbanum Clifford ex C.Boucher subsp. suburbanum: Vulnerable.'
+- 'Flowering (PZA): late June to January, with a peak in October–December.'
+derived_fields:
+- shape
+values:
+  botanical_name: Pelargonium suburbanum
+  synonyms: ''
+  family: Geraniaceae
+  common_en: dune pelargonium
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Unknown
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Mat-forming
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium suburbanum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: dune pelargonium (Eng.) wildemalva'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'subsp. bipinnatifidum: Western Cape'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. suburbanum: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Algoa Sandstone Fynbos, Kouga Grassy Sandstone Fynbos, Tsitsikamma Sandstone
+      Fynbos, Southern Cape Dune Fynbos, St Francis Dune Thicket, Kasouga Dune Thicket'
+  highveld_native:
+  - *id001
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Pelargoniums like plenty of light, a well-drained
+  shape:
+  - src: pza
+    basis: derived
+    quote: Pelargonium suburbanum subsp. suburbanum is a sprawling, mat forming herbaceous shrublet to
+      300 mm, with dark green leaves and large dark pink to purple flower…
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Pelargonium suburbanum subsp. suburbanum is a fast growing, showy, long flowering plant, an
+      outstanding plant for rockeries, walls and steep slopes, an excelle…
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: A groundcover with showy magenta flowers in spring and early summer, ideal for sandy banks,
+      rockeries and hanging baskets.
+  - src: pza
+    basis: stated
+    quote: It is also suitable for hanging baskets, window boxes or tubs.
+  - src: pza
+    basis: stated
+    quote: A groundcover with showy magenta flowers in spring and early summer, ideal for sandy banks,
+      rockeries and hanging baskets.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: the end of June to well into January
+  height_max:
+  - src: pza
+    basis: stated
+    quote: herbaceous shrublet to 300 mm
+  frost:
+  - src: pza
+    basis: stated
+    quote: Pelargoniums are tender to frost
+  water:
+  - src: pza
+    basis: stated
+    quote: only water when dry and under-watering is preferable to over-watering
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: the end of June to well into January
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

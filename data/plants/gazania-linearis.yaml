@@ -1,0 +1,198 @@
+id: P1191
+botanical_name: Gazania linearis
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/gazania-linearis
+- https://redlist.sanbi.org/genus.php?genus=3080
+- https://redlist.sanbi.org/species.php?species=3080-28
+- https://redlist.sanbi.org/species.php?species=3080-29
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It’s also a great choice for rock gardens, as it is a waterwise plant that can
+  handle dry…”.'
+- 'Shape derived: “Gazania linearis is a small, clump forming perennial herb, growing 100–300 mm tall.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “This drought-resistant plant thrives in sunny, well-drained areas, making it
+  an excellent…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Gazania linearis
+  synonyms: ''
+  family: Asteraceae
+  common_en: narrow-leaved treasure flower; tufted gazania; bensli
+  common_af: botterblom; gansblom; gousblom
+  common_other: isiphepane (Zulu); ububendle (Zulu); ubuendle (Zulu); ubendle (Xhosa); uhlubi (Xhosa)
+  plant_type: Perennial, Groundcover
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Fynbos, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.1
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gazania linearis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: narrow-leaved treasure flower, tufted gazania, bensli (Eng.) botterblom, gansblom,
+      gousblom (Afr.); ubendle, uhlubi (isiXhosa); isiphepane, ubube…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'var. linearis: Eastern Cape, KwaZulu-Natal, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'var. ovalis: Eastern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Gazania linearis grows in disturbed grasslands and various vegetation types, including Sub-Escarpment
+      Grassland, Albany Thicket, Eastern Fynbos-Renosterveld, S…
+  - src: pza
+    basis: derived
+    quote: Gazania linearis grows in disturbed grasslands and various vegetation types, including Sub-Escarpment
+      Grassland, Albany Thicket, Eastern Fynbos-Renosterveld, S…
+  - src: pza
+    basis: derived
+    quote: Gazania linearis grows in disturbed grasslands and various vegetation types, including Sub-Escarpment
+      Grassland, Albany Thicket, Eastern Fynbos-Renosterveld, S…
+  - src: pza
+    basis: derived
+    quote: Gazania linearis grows in disturbed grasslands and various vegetation types, including Sub-Escarpment
+      Grassland, Albany Thicket, Eastern Fynbos-Renosterveld, S…
+  - src: pza
+    basis: derived
+    quote: Gazania linearis grows in disturbed grasslands and various vegetation types, including Sub-Escarpment
+      Grassland, Albany Thicket, Eastern Fynbos-Renosterveld, S…
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Gazania linearis is frost-tolerant and can flourish in areas with low to moderate rainfall,
+      making it suitable for cultivation in well-drained soils that recei…
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It’s also a great choice for rock gardens, as it is a waterwise plant that can handle dry conditions,
+      and it also does well as a container plant or in hanging …
+  soil:
+  - src: pza
+    basis: stated
+    quote: This drought-resistant plant thrives in sunny, well-drained
+  height_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Gazania linearis is a small, clump forming perennial herb, growing 100–300 mm tall.
+  height_max:
+  - *id004
+  shape:
+  - src: pza
+    basis: derived
+    quote: Gazania linearis is a small, clump forming perennial herb, growing 100–300 mm tall.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This drought-resistant plant thrives in sunny, well-drained areas, making it an excellent choice
+      for low-maintenance flowerbeds like rockeries.
+  - src: pza
+    basis: stated
+    quote: It’s also a great choice for rock gardens, as it is a waterwise plant that can handle dry conditions,
+      and it also does well as a container plant or in hanging …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: This drought-resistant plant thrives in sunny, well-drained areas, making it an excellent choice
+      for low-maintenance flowerbeds like rockeries.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Gazania linearis (Thunb.) Druce var. linearis: Least Concern; Gazania linearis
+      (Thunb.) Druce var. ovalis (Harv.) Roessler: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

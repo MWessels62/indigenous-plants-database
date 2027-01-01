@@ -1,0 +1,130 @@
+id: P1282
+botanical_name: Streptocarpus confusus
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/streptocarpus-confusus
+- https://redlist.sanbi.org/genus.php?genus=3652
+- https://redlist.sanbi.org/species.php?species=3652-8
+- https://redlist.sanbi.org/species.php?species=3652-9
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- Biomes partly derived from habitat wording (Forest).
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: Red List subspecies differ – Streptocarpus confusus Hilliard subsp. confusus: Least Concern;
+  Streptocarpus confusus Hilliard subsp. lebomboensis Hilliard & B.L.Burtt: Data Deficient (DDD).'
+- 'Life cycle (PZA): it flowers once and then dies; the Plant type list has no such option, so Plant type
+  stays Unknown.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Streptocarpus confusus
+  synonyms: ''
+  family: Gesneriaceae
+  common_en: Cape primrose
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: 0.3
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow, Purple
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Streptocarpus confusus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GESNERIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Cape primrose (Eng.)'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'subsp. confusus: KwaZulu-Natal, Limpopo, Mpumalanga'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. lebomboensis: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Lebombo Summit Sourveld, Southern Lebombo Bushveld'
+  - src: pza
+    basis: derived
+    quote: It is found in forests, on the walls of kloofs or rocky banks.
+  highveld_native:
+  - *id001
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  soil:
+  - src: pza
+    basis: stated
+    quote: the soil should be well-drained and not constantly watered
+  spread_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Streptocarpus confusus is a monocarpic (flowers once, then dies), unifoliate plant, that grows
+      up to 300 mm wide and reaches a similar height.
+  spread_max:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: grows up to 300 mm wide and reaches a similar height
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

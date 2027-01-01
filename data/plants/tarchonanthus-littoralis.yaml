@@ -1,0 +1,171 @@
+id: P1287
+botanical_name: Tarchonanthus littoralis
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/tarchonanthus-littoralis
+- https://redlist.sanbi.org/species.php?species=3210-19
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “It is water-wise and can be planted in dry areas or in gardens that are not irrigated.”.'
+- 'Shape derived: “Tarchonanthus littoralis is a large, dense, bushy shrub or small, shapely tree, 1-8
+  m tal…”.'
+- Red List assessment date 2018/11/07.
+- 'Toxicity (PZA): the wood is only “said to be poisonous” and to cause septic sores on the skin; nothing
+  about eating it, so Pet toxicity stays Unknown.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Tarchonanthus littoralis
+  synonyms: ''
+  family: Asteraceae
+  common_en: coastal camphor bush
+  common_af: kuskanferbos
+  common_other: igqeba-elimhlophe (Zulu); isidulu-sehlathi (Zulu); isiduli selindle (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Fynbos, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Cream
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tarchonanthus littoralis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: coastal camphor bush ( Eng. ); kuskanferbos (Afr.); isiduli selindle (Xhosa);
+      igqeba-elimhlophe, isidulu-sehlathi (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: For a small evergreen tree that will thrive in windy, coastal conditions, through drought,
+      and in nutrient-poor, sandy soil, look no further than Tarchonanthus…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Indian Ocean Coastal Belt'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is water-wise and can be planted in dry areas or in gardens that are not irrigated.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Plant in well-drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Tarchonanthus littoralis is a large, dense, bushy shrub or small, shapely tree, 1-8 m tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tarchonanthus littoralis is a large, dense, bushy shrub or small, shapely tree, 1-8 m tall.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Tarchonanthus littoralis is a quick-growing, small, dense tree.
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Peak flowering time is during mid to late summer (December-March).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  pet_toxicity:
+  - src: pza
+    basis: stated
+    quote: The wood is said to be poisonous and capable of causing a septic sore on the skin
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

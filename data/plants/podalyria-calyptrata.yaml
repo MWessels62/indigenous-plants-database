@@ -1,0 +1,179 @@
+id: P1258
+botanical_name: Podalyria calyptrata
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/podalyria-calyptrata
+- https://redlist.sanbi.org/species.php?species=446-14
+notes:
+- 'Highveld suitability (PZA): “Although Podalyria calyptrata comes from a frost-free climate, it does
+  tolerate frost; it is considered to be frost hardy on the Highveld and should survive ou…”.'
+- Biomes partly derived from habitat wording (Forest).
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Podalyria calyptrata flowers are very attractive to many insects, particularly
+  carpenter …”.'
+- Red List assessment date 2020/11/26.
+derived_fields:
+- biomes
+- birds
+- drought
+- flowering_months
+- water
+values:
+  botanical_name: Podalyria calyptrata
+  synonyms: ''
+  family: Fabaceae
+  common_en: sweetpea bush; large pink keurtjie; water blossom-pea
+  common_af: keur; keurtjie; keurblom; ertjiebos; waterkeurtjie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Border, Feature, Container
+  flower_colour: Pink, Purple
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Podalyria calyptrata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: sweetpea bush, large pink keurtjie, water blossom-pea (Eng.); keur, keurtjie,
+      keurblom, ertjiebos, waterkeurtjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Greyton Shale Fynbos, Swartland Alluvium Fynbos, Cape Flats Sand Fynbos, Hangklip
+      Sand Fynbos, Breede Sand Fynbos, Elim Ferricrete Fynbos, Potberg Ferricrete Fynbos, Boland Granite
+      Fynbos, Peninsula Granite Fynbos, Robertson Granite Fynbos, Peninsula Shale Fynbos, Breede Shale
+      Fynbos, Breede Alluvium Fynbos, Elgin Shale Fynbos, Peninsula Sandstone Fynbos, Hawequas Sandstone
+      Fynbos, Kogelberg Sandstone Fynbos, Overberg Sandstone Fynbos, North Sonderend Sandstone Fynbos,
+      South Sonderend Sandstone Fynbos, North Langeberg Sandstone Fynbos, South Langeberg Sandstone Fynbos,
+      Potberg Sandstone Fynbos, North Swartberg Sandstone Fynbos, South Swartberg Sandstone Fynbos, Western
+      Altimontane Sandstone Fynbos, South Hex Sandstone Fynbos, Cape Winelands Shale Fynbos'
+  - src: pza
+    basis: derived
+    quote: It is common on sandstone slopes in kloofs (ravines), on moist hillsides, in marshy places,
+      beside mountain streams and on forest margins.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: derived
+    quote: Podalyria calyptrata is wind-tolerant and drought tolerant, but it performs best in a well-watered
+      position.
+  water:
+  - src: pza
+    basis: stated
+    quote: in summer rainfall areas it must be watered well in autumn and winter
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Podalyria calyptrata is a sturdy, fast-growing, well-branched shrub of 2-3 m or a small tree
+      of 4-5 m.
+  hedge:
+  - src: pza
+    basis: stated
+    quote: Plant Podalyria calyptrata along a boundary to provide an informal hedge or screen.
+  hedge_type:
+  - src: pza
+    basis: stated
+    quote: to provide an informal hedge or screen
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It makes a handsome specimen plant
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Podalyria calyptrata flowers are very attractive to many insects, particularly carpenter bees,
+      and nectar-feeders like honey bees, butterflies and hoverflies.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: it is considered to be frost hardy on the Highveld
+  height_min:
+  - src: pza
+    basis: stated
+    quote: well-branched shrub of 2-3 m or a small tree of 4-5 m
+  height_max:
+  - src: pza
+    basis: stated
+    quote: well-branched shrub of 2-3 m or a small tree of 4-5 m
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: Although Podalyria calyptrata comes from a frost-free climate, it does tolerate frost; it is
+      considered to be frost hardy on the Highveld and should survive ou…

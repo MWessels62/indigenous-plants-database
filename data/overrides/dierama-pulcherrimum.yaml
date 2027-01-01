@@ -1,0 +1,10 @@
+# Batch 23: corrections made after reading each value against its source.
+height_max:
+  value: 1.8
+  src: pza
+  quote: with flowering stems up to 1.8 m tall
+  note: Height is that of the flowering stems.
+garden_uses:
+  value: Feature, Container, Rockery, Pond edge
+  src: pza
+  quote: not suited to hot, dry borders

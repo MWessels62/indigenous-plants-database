@@ -1,0 +1,133 @@
+id: P1252
+botanical_name: Pelargonium scabroide
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/pelargonium-scabroide
+- https://redlist.sanbi.org/species.php?species=1976-293
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Shape derived: “Pelargonium scabroide is a decumbent to erect branched shrub, 0.70 m high and 0.5 m
+  in di…”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+values:
+  botanical_name: Pelargonium scabroide
+  synonyms: ''
+  family: Geraniaceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.7
+  spread_min: Unknown
+  spread_max: 0.5
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: White
+  flowering_months: Jan, Feb, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium scabroide
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  spread_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Pelargonium scabroide is a decumbent to erect branched shrub, 0.70 m high and 0.5 m in diameter.
+  spread_max:
+  - *id002
+  shape:
+  - src: pza
+    basis: derived
+    quote: Pelargonium scabroide is a decumbent to erect branched shrub, 0.70 m high and 0.5 m in diameter.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: A fairly small pelargonium suited for small rockeries in partially shaded areas.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: This species flowers during the hot summer months and has been recorded in flower from November
+      to February.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 0.70 m high and 0.5 m in diameter
+  water:
+  - src: pza
+    basis: stated
+    quote: should also have a bit of moisture in the soil
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

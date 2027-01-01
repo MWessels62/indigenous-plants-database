@@ -1,0 +1,12 @@
+# Batch 24: corrections made after reading each value against its source.
+water:
+  value: Medium
+  src: pza
+  quote: The beds are watered regularly to keep the soil moist.
+notes:
+- 'Life cycle (PZA): an annual that lives about six months.'
+- 'Cold (PZA): should be frost hardy to zone 9, but where frost occurs sow after the last frost; Frost stays Unknown.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: The ursinias must be planted in full sun and in well-drained

@@ -1,0 +1,199 @@
+id: P1215
+botanical_name: Leucadendron salignum
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/leucadendron-salignum
+- https://redlist.sanbi.org/species.php?species=794-118
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2019/06/18.
+- 'Frost: derived; PZA says it grows wild from mild areas up to mountain tops with snow and frost.'
+derived_fields:
+- flowering_months
+- shape
+- water
+values:
+  botanical_name: Leucadendron salignum
+  synonyms: ''
+  family: Proteaceae
+  common_en: common sunshine conebush
+  common_af: geelbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.75
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Cream, Yellow, Orange, Red, Pink
+  flowering_months: May, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Leucadendron salignum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: common sunshine conebush (Eng.); geelbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Garden Route Shale Fynbos, North Sonderend Sandstone Fynbos, Garden Route
+      Granite Fynbos, Kouebokkeveld Shale Fynbos, Suurberg Shale Fynbos, Peninsula Shale Fynbos, Matjiesfontein
+      Shale Fynbos, Swartberg Shale Fynbos, Breede Shale Fynbos, Cape Winelands Shale Fynbos, Elgin Shale
+      Fynbos, Peninsula Granite Fynbos, Montagu Shale Fynbos, Boland Granite Fynbos, Agulhas Limestone
+      Fynbos, De Hoop Limestone Fynbos, Canca Limestone Fynbos, Swartruggens Quartzite Fynbos, Matjiesfontein
+      Quartzite Fynbos, Breede Quartzite Fynbos, Suurberg Quartzite Fynbos, Bokkeveld Sandstone Fynbos,
+      Hawequas Sandstone Fynbos, Kogelberg Sandstone Fynbos, Goukamma Dune Thicket, Greyton Shale Fynbos,
+      Knysna Sand Fynbos, Hartenbos Dune Thicket, Kasouga Dune Thicket, Kouebokkeveld Alluvium Fynbos,
+      Breede Alluvium Fynbos, Swartland Alluvium Fynbos, Northern Inland Shale Band Vegetation, Western
+      Coastal Shale Band Vegetation, Central Inland Shale Band Vegetation, Central Coastal Shale Band
+      Vegetation, Eastern Inland Shale Band Vegetation, Robertson Granite Fynbos, Swellendam Silcrete
+      Fynbos, South Sonderend Sandstone Fynbos, Southern Cape Dune Fynbos, Leipoldtville Sand Fynbos,
+      Hopefield Sand Fynbos, Atlantis Sand Fynbos, Cape Flats Sand Fynbos, Hangklip Sand Fynbos, Agulhas
+      Sand Fynbos, Breede Sand Fynbos, Albertinia Sand Fynbos, Elim Ferricrete Fynbos, Potberg Ferricrete
+      Fynbos, Eastern Coastal Shale Band Vegetation, Langkloof Shale Renosterveld, Overberg Sandstone
+      Fynbos, Ruens Silcrete Renosterveld, Swartland Granite Renosterveld, Kango Limestone Renosterveld,
+      Vanrhynsdorp Shale Renosterveld, Peninsula Shale Renosterveld, Western Ruens Shale Renosterveld,
+      Central Ruens Shale Renosterveld, Eastern Ruens Shale Renosterveld, Mossel Bay Shale Renosterveld,
+      Loerie Conglomerate Fynbos, Uniondale Shale Renosterveld, Kango Conglomerate Fynbos, Baviaanskloof
+      Shale Renosterveld, Humansdorp Shale Renosterveld, Nieuwoudtville Shale Renosterveld, Ceres Shale
+      Renosterveld, Matjiesfontein Shale Renosterveld, Montagu Shale Renosterveld, Breede Shale Renosterveld,
+      Swartland Shale Renosterveld, Saldanha Flats Strandveld, Blombos Strandveld, Groot Brak Dune Strandveld,
+      Swartberg Shale Renosterveld, South Kammanassie Sandstone Fynbos, North Langeberg Sandstone Fynbos,
+      South Langeberg Sandstone Fynbos, Potberg Sandstone Fynbos, North Outeniqua Sandstone Fynbos, South
+      Outeniqua Sandstone Fynbos, Graafwater Sandstone Fynbos, Tsitsikamma Sandstone Fynbos, North Rooiberg
+      Sandstone Fynbos, South Rooiberg Sandstone Fynbos, North Swartberg Sandstone Fynbos, Swartland Silcrete
+      Renosterveld, North Kammanassie Sandstone Fynbos, South Eastern Coastal Thornveld, Kouga Sandstone
+      Fynbos, Kouga Grassy Sandstone Fynbos, Algoa Sandstone Fynbos, Olifants Sandstone Fynbos, Nardouw
+      Sandstone Fynbos, Cederberg Sandstone Fynbos, Winterhoek Sandstone Fynbos, Piketberg Sandstone Fynbos,
+      North Hex Sandstone Fynbos, South Hex Sandstone Fynbos, Peninsula Sandstone Fynbos, South Swartberg
+      Sandstone Fynbos'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: stated
+    quote: from mild winter temperatures to snow and frost near mountain tops
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It occurs on a wide range of soil types, from sea level to an altitude of 2000 m and is quite
+      variable in leaf size as well as leaf- and bract colour.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: In its natural conditions it grows to a height of 0.75 to 2 m.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: In its natural conditions it grows to a height of 0.75 to 2 m.
+  shape:
+  - src: pza
+    basis: stated
+    quote: It is a tall, erect and vigorous shrub up to 2.5 m high.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The cuttings grow fast and are ready to be planted out after a year.
+  hedge:
+  - &id003
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink, Cream, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Its long flowering season (May - Dec)
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  flowering_count:
+  - src: pza
+    basis: stated
+    quote: Its long flowering season (May - Dec)
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

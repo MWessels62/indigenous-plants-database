@@ -1,0 +1,12 @@
+# Batch 25: corrections made after reading each value against its source.
+garden_uses:
+  value: Container
+  src: pza
+  quote: they are best maintained in containers
+notes:
+- 'Cold (PZA): withstands cold winters if the soil is kept completely dry and the bulbs are dormant; frost itself is not mentioned, so Frost stays Unknown.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+common_en:
+  value: striped African hyacinth
+  src: pza
+  quote: striped African hyacinth

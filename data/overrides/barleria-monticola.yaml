@@ -1,0 +1,5 @@
+# Batch 24: corrections made after reading each value against its source.
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: The leaves die back in the winter cold and shoot again in spring

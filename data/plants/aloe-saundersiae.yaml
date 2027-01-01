@@ -1,0 +1,144 @@
+id: P1134
+botanical_name: Aloe saundersiae
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/aloe-saundersiae
+- https://redlist.sanbi.org/species.php?species=2206-228
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Forest).
+- Red List assessment date 2018/10/08.
+- 'Conservation: Endangered, so buy only nursery-raised plants.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Aloe saundersiae
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Nkandla grass aloe; Saunders’ grass aloe; dwarf grass aloe
+  common_af: Nkandla-grasaalwyn
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Unknown
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Cream, Pink
+  flowering_months: Feb, Mar
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Endangered
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe saundersiae
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Nkandla grass aloe, Saunders’ grass aloe, dwarf grass aloe (Eng.); Nkandla-grasaalwyn
+      (Afr.).'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: KwaZulu-Natal Sandstone Sourveld, Midlands Mistbelt Grassland, Moist Coast
+      Hinterland Grassland'
+  - src: pza
+    basis: derived
+    quote: A flowering cluster of Aloe saundersiae in a rock crevice, near Nkandla Forest, growing with
+      Crassula perfoliata .
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Seeds germinate within three weeks, and plants are fast growing and can flower in their second
+      year.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Aloe saundersiae flowers in summer (February–March).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The growing season is from spring to autumn and the flowers pollinated by insects.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Endangered'
+  frost:
+  - src: pza
+    basis: stated
+    quote: Plants need protection in regions where frost is a problem.
+  water:
+  - src: pza
+    basis: stated
+    quote: must be kept moist and cool during the summer months
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

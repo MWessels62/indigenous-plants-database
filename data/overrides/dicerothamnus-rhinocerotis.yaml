@@ -1,0 +1,20 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+- Shape derived
+frost:
+  value: Hardy
+  src: pza
+  quote: It readily tolerates both frost and snow
+water:
+  value: Unknown
+  src: pza
+  quote: Once rooted, harden off for two weeks
+garden_uses:
+  value: Screen, Feature
+  src: pza
+  quote: plant into a suitable container with loamy clay
+shape:
+  value: Unknown
+  src: pza
+  quote: bear many thin, whip-like twigs

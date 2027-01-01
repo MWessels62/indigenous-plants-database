@@ -1,0 +1,171 @@
+id: P1265
+botanical_name: Protea scolymocephala
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/protea-scolymocephala
+- https://redlist.sanbi.org/species.php?species=799-131
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “It is an excellent low-maintenance plant for a water-wise garden in the Western
+  Cape , pa…”.'
+- 'Shape derived: “Protea scolymocephala is a small, neat, upright, well-branched shrub from a single
+  main s…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “It is an excellent low-maintenance plant for a water-wise garden in the Western
+  Cape , pa…”.'
+- Red List assessment date 2020/08/03.
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- flowering_months
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Protea scolymocephala
+  synonyms: ''
+  family: Proteaceae
+  common_en: thistle protea; thistle sugarbush; small green protea; scoly
+  common_af: kleingroenroos; witskollie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Adaptable
+  garden_height_max: Unknown
+  height_min: 0.5
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Feature
+  flower_colour: Cream, Pink, Green
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 7
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea scolymocephala
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: thistle protea, thistle sugarbush, small green protea, scoly ( Eng. ); kleingroenroos,
+      witskollie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Saldanha Flats Strandveld, Peninsula Sandstone Fynbos, Nardouw Sandstone Fynbos,
+      Graafwater Sandstone Fynbos, Bokkeveld Sandstone Fynbos, Hangklip Sand Fynbos, Cape Flats Sand Fynbos,
+      Atlantis Sand Fynbos, Hopefield Sand Fynbos, Leipoldtville Sand Fynbos, Lourensford Alluvium Fynbos'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is an excellent low-maintenance plant for a water-wise garden in the Western Cape , particularly
+      if you live on the sandy flats.
+  soil:
+  - src: pza
+    basis: stated
+    quote: an easy protea to grow, adapting to most soils but best in well-drained, acidic, sandy soils
+      in full
+  shape:
+  - src: pza
+    basis: derived
+    quote: Protea scolymocephala is a small, neat, upright, well-branched shrub from a single main stem,
+      0.5-1.5 m tall.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is quick-growing, flowering in its second year from seed and forming a dense, bushy, floriferous
+      shrub about a metre in diameter within four years.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: looks good as a single specimen or in small groups
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, Pink, Cream'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Winter'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It is an excellent low-maintenance plant for a water-wise garden in the Western Cape , particularly
+      if you live on the sandy flats.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: from a single main stem, 0.5-1.5 m tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: from a single main stem, 0.5-1.5 m tall
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: floriferous shrub about a metre in diameter within four years
+  frost:
+  - src: pza
+    basis: stated
+    quote: When established it will tolerate drought, wind, and frost.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

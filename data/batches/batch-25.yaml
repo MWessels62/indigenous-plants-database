@@ -2,6 +2,8 @@
 # Source of names: PlantZAfrica's own list of plants for horticultural Zone 4 (summer rainfall Karoo
 # and Highveld, frost in winter): 1,003 plants, 51 pages, downloaded 2026-12-31, minus plants already
 # in the database. Native status, names and all values are checked at fetch time (S08, W23).
+# Left out on checking (W23): Coleus tenuicaulis (native to Angola) and Plumbago zeylanica (a
+# naturalised exotic per the Red List and PlantZAfrica; also left out of batch 21).
 # pza_page: the name PlantZAfrica files the plant under, where it differs.
 batch: batch-25
 species:
@@ -27,20 +29,18 @@ species:
   - {name: Paranomus reflexus, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Liparia splendens, synonyms: [], redlist: null, pza_page: Liparia splendens subsp. splendens, subspecies_pages: true}
   - {name: Muraltia heisteria, synonyms: [], redlist: null, subspecies_pages: true}
-  - {name: Relhania speciosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Oedera speciosa, synonyms: [Relhania speciosa], redlist: null, pza_page: Relhania speciosa, subspecies_pages: true}
   - {name: Salvia garipensis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Salvia schlechteri, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Dissotis canescens, synonyms: [Argyrella canescens], redlist: null, subspecies_pages: true}
   - {name: Barleria irritans, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Barleria rigida, synonyms: [], redlist: null, pza_page: Barleria rigida var. rigida, subspecies_pages: true}
-  - {name: Plumbago zeylanica, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Linzia glabra, synonyms: [Vernonia glabra], redlist: null, subspecies_pages: true}
   - {name: Felicia elongata, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Senecio arenarius, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Senecio exuberans, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Nemesia suaveolens, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Nemesia leipoldtii, synonyms: [], redlist: null, subspecies_pages: true}
-  - {name: Coleus tenuicaulis, synonyms: [Plectranthus tenuicaulis], redlist: null, subspecies_pages: true}
   - {name: Equilabium laxiflorum, synonyms: [Plectranthus laxiflorus], redlist: null, subspecies_pages: true}
   - {name: Pelargonium acraeum, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Pelargonium articulatum, synonyms: [], redlist: null, subspecies_pages: true}
@@ -58,10 +58,10 @@ species:
   - {name: Gladiolus loteniensis, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Wurmbea elatior, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Freesia leichtlinii, synonyms: [Freesia alba], redlist: null, pza_page: Freesia leichtlinii subsp. alba, subspecies_pages: true}
-  - {name: Drimiopsis davidsoniae, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ledebouria davidsoniae, synonyms: [Drimiopsis davidsoniae], pza_page: Drimiopsis davidsoniae, redlist: null, subspecies_pages: true}
   - {name: Aloe challisii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Aloe pearsonii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Aloe chlorantha, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Haworthiopsis tessellata, synonyms: [Haworthia tessellata], redlist: null, subspecies_pages: true}
-  - {name: Alepidea macowanii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Alepidea macowanii, synonyms: [Alepidea macowani], redlist: null, subspecies_pages: true}
   - {name: Alepidea cordifolia, synonyms: [], redlist: null, subspecies_pages: true}

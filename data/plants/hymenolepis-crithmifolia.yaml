@@ -1,0 +1,162 @@
+id: P1203
+botanical_name: Hymenolepis crithmifolia
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/hymenolepis-crithmifolia
+- https://redlist.sanbi.org/species.php?species=3043-17
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Maintenance derived: “It may be lightly pruned after flowering to keep it neat.”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- maintenance
+values:
+  botanical_name: Hymenolepis crithmifolia
+  synonyms: ''
+  family: Asteraceae
+  common_en: coulter-bush
+  common_af: koulterbos; pôbos; pokbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.5
+  spread_min: Unknown
+  spread_max: 2.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Orange
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Hymenolepis crithmifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: coulter-bush (Eng.); koulterbos, pôbos, pokbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Hymenolepis crithmifolia is an evergreen, frost-hardy and wind-resistant plant.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Hymenolepis crithmifolia is an evergreen, frost-hardy and wind-resistant plant.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Hymenolepis crithmifolia is a soft shrub, up to 2.5 x 2 m, with finely divided, needle-like,
+      grey-green leaves.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Hymenolepis crithmifolia is a soft shrub, up to 2.5 x 2 m, with finely divided, needle-like,
+      grey-green leaves.
+  spread_max:
+  - *id004
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is fast-growing and perfect as a temporary filler in new gardens or to transform a dull
+      area into a bright, yellow spot.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Use it as a border next to pathways and in flower beds.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering time ranges from September to December (summer).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: It may be lightly pruned after flowering to keep it neat.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

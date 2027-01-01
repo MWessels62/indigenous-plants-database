@@ -1,0 +1,8 @@
+# Batch 25: corrections made after reading each value against its source.
+pollinators:
+  value: Unknown
+  src: pza
+  quote: It is likely that bees or beetles play a role
+notes:
+- 'Life cycle (PZA): an annual herb; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+- 'Cold (PZA): called a “hardy annual”; frost tolerance itself is not given, so Frost stays Unknown.'

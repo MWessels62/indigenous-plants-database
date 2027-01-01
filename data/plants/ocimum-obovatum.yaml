@@ -1,12 +1,14 @@
 id: P0464
 botanical_name: Ocimum obovatum
 confidence: Medium
-last_updated: '2026-12-31'
+last_updated: '2027-01-01'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/1454/Plant/Ocimum-obovatum
 - https://pza.sanbi.org/ocimum-obovatum
 - https://redlist.sanbi.org/genus.php?genus=1674
 - https://redlist.sanbi.org/species.php?species=1674-4004
+- https://redlist.sanbi.org/species.php?species=1674-46
+- https://redlist.sanbi.org/species.php?species=1674-49
 notes:
 - 'Provinces: Red List pages of 1 of 3 subspecies/varieties combined (the rest have no province list);
   in Gauteng: subsp. obovatum.'
@@ -102,6 +104,12 @@ evidence:
     basis: stated
     quote: 'subsp. obovatum: Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, North
       West'
+  - src: redlist
+    basis: stated
+    quote: 'subsp. obovatum: '
+  - src: redlist
+    basis: stated
+    quote: 'subsp. obovatum: '
   - src: rh
     basis: stated
     quote: 'Distribution: Gauteng, Mpumalanga, KwaZulu-Natal Midlands'

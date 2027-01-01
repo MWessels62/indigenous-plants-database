@@ -1,0 +1,11 @@
+# Batch 23: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: is an erect small shrub, 1 m high
+pollinators:
+  value: Unknown
+  src: pza
+  quote: Bees possibly pollinate the brightly coloured flowers.
+notes:
+- 'Cold: PZA calls it hardy but does not mention frost, so Frost stays Unknown.'

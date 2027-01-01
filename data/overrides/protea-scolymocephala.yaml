@@ -1,0 +1,27 @@
+# Batch 24: corrections made after reading each value against its source.
+height_min:
+  value: 0.5
+  src: pza
+  quote: from a single main stem, 0.5-1.5 m tall
+height_max:
+  value: 1.5
+  src: pza
+  quote: from a single main stem, 0.5-1.5 m tall
+spread_max:
+  value: 1.0
+  src: pza
+  quote: floriferous shrub about a metre in diameter within four years
+frost:
+  value: Hardy
+  src: pza
+  quote: When established it will tolerate drought, wind, and frost.
+garden_uses:
+  value: Border, Feature
+  src: pza
+  quote: looks good as a single specimen or in small groups
+soil:
+  value: Well-drained, Sandy, Adaptable
+  src: pza
+  quote: an easy protea to grow, adapting to most soils but best in well-drained, acidic, sandy soils in full
+notes:
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'

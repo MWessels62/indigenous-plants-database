@@ -1,0 +1,14 @@
+# Batch 24: corrections made after reading each value against its source.
+frost:
+  value: Tender
+  src: pza
+  quote: but is best protected from frost
+  note: 'Frost: PZA says it should survive in zone 9 (-7 to -1°C) but “is best protected from frost”; the lower value is used.'
+shape:
+  value: Upright
+  src: pza
+  quote: is an upright, densely leafy shrub
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: It does best in well-drained

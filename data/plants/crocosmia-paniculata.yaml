@@ -1,0 +1,157 @@
+id: P1163
+botanical_name: Crocosmia paniculata
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/crocosmia-paniculata
+- https://redlist.sanbi.org/species.php?species=1559-8
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Frost: PZA says both “frost tolerant in winter when dormant” and “unlikely to withstand freezing”;
+  the lower value is used. In cold areas mulch the soil or lift the corms.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Crocosmia paniculata
+  synonyms: ''
+  family: Iridaceae
+  common_en: zigzag crocosmia
+  common_af: waaierlelie
+  common_other: undwendwi (Zulu); umlunge (Zulu); khala-ea-bokone (Sotho); moloke (Sotho)
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Limpopo, Mpumalanga, Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Feature, Rockery
+  flower_colour: Orange, Red
+  flowering_months: Feb
+  flowering_count: 1
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crocosmia paniculata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: zigzag crocosmia (Eng.); waaierlelie (Afr.); khala-ea-bokone, moloke (Sesotho);
+      undwendwi, umlunge (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Crocosmia paniculata is a robust, deciduous geophyte with sculptural, zig-zag flower spikes
+      and attractive, pleated leaves that make it a strong accent plant f…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Restricted to the eastern escarpment of southern Africa, from central KwaZulu-Natal through
+      Lesotho and northeastern Free State to Mpumalanga and Swaziland, an…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: stated
+    quote: but is unlikely to withstand freezing
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Deciduous geophyte, 1.0–1.5 m tall.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: Crocosmia paniculata is a robust, deciduous geophyte with sculptural, zig-zag flower spikes
+      and attractive, pleated leaves that make it a strong accent plant f…
+  - src: pza
+    basis: stated
+    quote: Crocosmia paniculata is a robust, deciduous geophyte with sculptural, zig-zag flower spikes
+      and attractive, pleated leaves that make it a strong accent plant f…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer'
+  birds:
+  - src: pza
+    basis: stated
+    quote: sunbirds, which forage for nectar
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: with moisture during the summer growing season
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

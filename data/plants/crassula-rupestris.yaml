@@ -1,0 +1,154 @@
+id: P1162
+botanical_name: Crassula rupestris
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/crassula-rupestris
+- https://redlist.sanbi.org/genus.php?genus=3835
+- https://redlist.sanbi.org/species.php?species=3835-349
+- https://redlist.sanbi.org/species.php?species=3835-350
+- https://redlist.sanbi.org/species.php?species=3835-351
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Conservation: Red List subspecies differ – Crassula rupestris Thunb. subsp. commutata (Friedrich) Toelken:
+  Rare; Crassula rupestris Thunb. subsp. marnierana (H.E.Huber & H.Jacobsen) Toelken: Rare; Crassula rupestris
+  Thunb. subsp. rupestris: Least Concern.'
+derived_fields:
+- water
+values:
+  botanical_name: Crassula rupestris
+  synonyms: ''
+  family: Crassulaceae
+  common_en: kebab bush; concertina plant
+  common_af: sosatiebossie; sosaties; bergkraaltjies; konsertinabossie
+  common_other: Unknown
+  plant_type: Shrub, Succulent
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Fynbos, Succulent Karoo, Nama-Karoo, Albany Thicket, Desert
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Pink
+  flowering_months: Jun, Jul, Aug, Sep
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Crassula rupestris
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CRASSULACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: kebab bush, concertina plant (Eng.); sosatiebossie, sosaties, bergkraaltjies,
+      konsertinabossie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. commutata: Northern Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. marnierana: Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. rupestris: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Central Richtersveld Mountain Shrubland, Noms Mountain Desert, Western Little
+      Karoo, Oudshoorn Karroid Thicket, Albany Thicket, Fynbos, Nama Karoo, Succulent Karoo'
+  highveld_native:
+  - *id002
+  - *id003
+  - *id004
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: They are relatively frost tolerant, being able to survive temperatures of - 4°C.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The plants generally grow very slowly.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: strong enough to be planted in a pot
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowers are borne June to September.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

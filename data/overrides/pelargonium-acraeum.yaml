@@ -1,0 +1,12 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 2.0
+  src: pza
+  quote: up to 1 m, or occasionally 2 m high
+  note: 'Height: usually up to 1 m, occasionally 2 m (PZA).'
+notes:
+- 'Cold (PZA): “frost in winter is rare” where it grows wild; the plant’s own frost tolerance is not given, so Frost stays Unknown.'
+common_en:
+  value: horseshoe pelargonium
+  src: pza
+  quote: horseshoe pelargonium

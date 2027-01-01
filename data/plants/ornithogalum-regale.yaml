@@ -1,0 +1,139 @@
+id: P1243
+botanical_name: Ornithogalum regale
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/ornithogalum-regale
+- https://redlist.sanbi.org/species.php?species=3796-386
+- https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Pet toxicity derived from a genus-level mention (Botha & Penrith 2009, dogs and cats): “There are a
+  number of species that have been identified as toxic, with O. thyrsoides (Fig. 5) and O. saundersiae
+  particularly incriminated”. Severity: “0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal
+  to dogs within 4 days”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- pet_toxicity
+values:
+  botanical_name: Ornithogalum regale
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: Royal Berg Lily
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container, Rockery
+  flower_colour: Cream, Yellow
+  flowering_months: Jan, Feb
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Toxic
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ornithogalum regale
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Royal Berg Lily (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This is a summer-growing bulb with deciduous leaves.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: stated
+    quote: in rich, well-drained soil in full sun or semi-shade
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is also frost hardy, thus a perfect candidate for areas which experience bad frost.
+  soil:
+  - src: pza
+    basis: stated
+    quote: This species prefers well-drained
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: The Royal Berg Lily is suitable for a bulb garden, rock garden or a sunny mixed border and
+      containers.
+  - src: pza
+    basis: stated
+    quote: The Royal Berg Lily is suitable for a bulb garden, rock garden or a sunny mixed border and
+      containers.
+  - src: pza
+    basis: stated
+    quote: The Royal Berg Lily is suitable for a bulb garden, rock garden or a sunny mixed border and
+      containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in late midsummer, from January to February.
+  pet_toxicity:
+  - src: botha2009
+    basis: derived
+    quote: There are a number of species that have been identified as toxic, with O. thyrsoides (Fig.
+      5) and O. saundersiae particularly incriminated
+  - src: botha2009
+    basis: derived
+    quote: 0.5 g of dried, pulverised bulbs of O. saundersiae proved fatal to dogs within 4 days
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

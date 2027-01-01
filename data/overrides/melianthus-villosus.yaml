@@ -1,0 +1,20 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Birds
+frost:
+  value: Moderate
+  src: pza
+  quote: If burned or frosted, the stems will die back
+  note: 'Frost: stems die back when frosted, but the plant resprouts from its rootstock (PZA).'
+water:
+  value: High
+  src: pza
+  quote: composted, well-drained soil and ample water
+birds:
+  value: Nectar
+  src: pza
+  quote: especially nectarivores (such as sunbirds)
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Use a sterilised, well-drained

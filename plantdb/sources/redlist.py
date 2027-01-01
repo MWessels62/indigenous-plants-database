@@ -68,6 +68,8 @@ def genus_taxa(genus_page: str, name: str) -> list[dict]:
     out = []
     for i, line in enumerate(lines[:-1]):
         n = _norm(line)
+        if re.search(r" [x×] ", line):
+            continue  # a hybrid between two species is not the plant asked for
         if n.split()[:2] == want.split()[:2] and n.startswith(want) and lines[i + 1] in ABBREV:
             out.append({"label": line, "url": urls.get(n), "status": ABBREV[lines[i + 1]],
                         "infraspecific": bool(INFRA.search(line))})
@@ -256,7 +258,7 @@ def search_candidate(name: str, synonyms: list[str] | None = None) -> str | None
             items = [(u, re.sub(r"<[^>]+>|\s+", " ", htmllib.unescape(t)).strip())
                      for u, t in re.findall(r"<a href='(species\.php\?species=[^']+)'[^>]*>(.*?)</a>", page, re.S)]
             exact = [u for u, t in items if re.match(re.escape(" ".join(parts[:2])) + r"\b", t)
-                     and not INFRA.search(t)]
+                     and not INFRA.search(t) and not re.search(r" [x×] ", t)]
             if exact:
                 return BASE + exact[0]
             same_genus = [u for u, t in items if t.startswith(genus + " ")]

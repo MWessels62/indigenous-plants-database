@@ -1,0 +1,17 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Rounded
+  src: pza
+  quote: a deep green, dense, rounded crown
+flowering_months:
+  value: May, Jun, Aug, Sep, Oct, Nov
+  src: pza
+  quote: mainly during spring (Aug.-Nov.)
+flowering_count:
+  value: 6
+  src: pza
+  quote: mainly during spring (Aug.-Nov.)
+notes:
+- 'Flowering (PZA): mainly August–November; garden plants at Kirstenbosch also flowered in May–June.'

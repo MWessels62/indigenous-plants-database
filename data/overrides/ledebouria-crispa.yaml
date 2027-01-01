@@ -1,0 +1,15 @@
+# Batch 24: corrections made after reading each value against its source.
+pet_toxicity:
+  value: Poisonous – dogs not confirmed
+  src: pza
+  quote: The genus is also reported as being poisonous
+garden_uses:
+  value: Container
+  src: pza
+  quote: makes an attractive pot subject
+common_en:
+  value: Polokwane African hyacinth
+  src: pza
+  quote: Polokwane African hyacinth
+notes:
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

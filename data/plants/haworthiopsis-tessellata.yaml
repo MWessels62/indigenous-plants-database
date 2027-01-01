@@ -1,0 +1,169 @@
+id: P1198
+botanical_name: Haworthiopsis tessellata
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/haworthiopsis-tessellata
+- https://redlist.sanbi.org/species.php?species=15464-2
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Haworthiopsis tessellata is best suited to containers, but could be grown outdoors
+  in a s…”.'
+- Red List assessment date 2014/03/26.
+- 'Toxicity (PZA): Haworthiopsis plants are only “said to be non-toxic to animals and human beings”, so
+  Pet toxicity stays Unknown.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Haworthiopsis tessellata
+  synonyms: Haworthia tessellata
+  family: Asphodelaceae
+  common_en: veined haworthiopsis
+  common_af: venstertjie
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Evergreen
+  provinces: Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland
+  highveld_native: N
+  sun: Partial shade, Shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.15
+  spread_min: Unknown
+  spread_max: 0.1
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Cream
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Haworthiopsis tessellata
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Haworthia tessellata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: veined haworthiopsis (Eng.); venstertjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is a stemless, slow-growing, evergreen plant, with stoloniferous roots, that can grow up
+      to 150 mm high and 100 mm wide.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Upper Karoo Hardeveld, Bushmanland Inselberg Shrubland, Besemkaree Koppies
+      Shrubland, Namaqualand Klipkoppe Shrubland, Eastern Upper Karoo, Upper Gariep Alluvial Vegetation,
+      Southern Karoo Riviere, Karoo Escarpment Grassland, Xhariep Karroid Grassland, Bushmanland Arid
+      Grassland, Bushmanland Basin Shrubland, Western Upper Karoo, Northern Upper Karoo, Hantam Karoo,
+      Gamka Karoo, Olifantshoek Plains Thornveld, Escarpment Arid Thicket, Central Richtersveld Mountain
+      Shrubland, Bloemfontein Dry Grassland, Umdaus Mountains Succulent Shrubland, Aliwal North Dry Grassland,
+      Roggeveld Karoo, Tanqua Escarpment Shrubland, Koedoesberge-Moordenaars Karoo, Sundays Arid Thicket'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Haworthiopsis tessellata is best suited to containers, but could be grown outdoors in a semi-shaded
+      rockery or water-wise garden in arid regions that have low …
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  shape:
+  - src: pza
+    basis: stated
+    quote: The lower surface is usually slightly rounded
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is a stemless, slow-growing, evergreen plant, with stoloniferous roots, that can grow up
+      to 150 mm high and 100 mm wide.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Haworthiopsis tessellata is best suited to containers, but could be grown outdoors in a semi-shaded
+      rockery or water-wise garden in arid regions that have low …
+  - src: pza
+    basis: stated
+    quote: Haworthiopsis tessellata is best suited to containers, but could be grown outdoors in a semi-shaded
+      rockery or water-wise garden in arid regions that have low …
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Cream'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: can grow up to 150 mm high and 100 mm wide
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: can grow up to 150 mm high and 100 mm wide
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

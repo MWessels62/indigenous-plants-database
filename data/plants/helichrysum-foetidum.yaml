@@ -1,0 +1,151 @@
+id: P1199
+botanical_name: Helichrysum foetidum
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/helichrysum-foetidum
+- https://redlist.sanbi.org/species.php?species=3240-4005
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “This hardy, water-wise plant could enhance many gardens.”.'
+- Red List assessment date 2009/06/18.
+- 'Frost: PZA says it is adapted to resist frost but may be cut back by it; the lower value is used.'
+- 'Life cycle (PZA): a biennial (lives two years).'
+derived_fields:
+- water
+values:
+  botanical_name: Helichrysum foetidum
+  synonyms: ''
+  family: Asteraceae
+  common_en: stinking strawflower; stinking yellow everlasting
+  common_af: muishondblaar; geelsewejaartjie; vleisewejaartjie
+  common_other: isicwe (Zulu)
+  plant_type: Perennial, Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Grassland, Savanna, Forest, Fynbos, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Unknown
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow
+  flowering_months: Jan, Feb, Mar, Apr, May, Oct, Nov, Dec
+  flowering_count: 8
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Helichrysum foetidum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: stinking strawflower, stinking yellow everlasting (Eng.); muishondblaar, geelsewejaartjie,
+      vleisewejaartjie (Afr.); isicwe (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Forest, Fynbos, Grassland, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id002
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This hardy, water-wise plant could enhance many gardens.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: They grow rapidly, flower profusely in the first few years and produce large numbers of tiny
+      seeds.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: an example is the ground cover
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering time is from October to May.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: sparsely branched from the base, 0.3-1 m tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: sparsely branched from the base, 0.3-1 m tall
+  frost:
+  - src: pza
+    basis: stated
+    quote: If cut back by frost it will recover rapidly in spring.
+  soil:
+  - src: pza
+    basis: stated
+    quote: to resist both drought and frost and thrive in rocky, well-drained slopes in the mountains
+      or
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

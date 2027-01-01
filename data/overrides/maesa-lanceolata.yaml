@@ -1,0 +1,19 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_min:
+  value: 2.0
+  src: pza
+  quote: or a small tree with a single stem up to 9 m tall
+height_max:
+  value: 9.0
+  src: pza
+  quote: or a small tree with a single stem up to 9 m tall
+water:
+  value: High
+  src: pza
+  quote: it evidently needs a plentiful and constant supply of moisture
+shape:
+  value: Unknown
+  src: pza
+  quote: Maesa lanceolata is a very variable species

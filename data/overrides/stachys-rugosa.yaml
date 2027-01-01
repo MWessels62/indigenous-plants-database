@@ -1,0 +1,13 @@
+# Batch 24: corrections made after reading each value against its source.
+drought:
+  value: Medium
+  src: pza
+  quote: It is water wise, but not fully drought tolerant
+maintenance:
+  value: Medium
+  src: pza
+  quote: plants can be pruned back to retain shape
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: Stachys rugosa prefers a well-drained

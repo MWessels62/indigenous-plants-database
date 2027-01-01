@@ -1,0 +1,19 @@
+# Batch 24: corrections made after reading each value against its source.
+height_min:
+  value: 0.6
+  src: pza
+  quote: older bushes left to their own devices can reach 1 m
+height_max:
+  value: 1.0
+  src: pza
+  quote: older bushes left to their own devices can reach 1 m
+spread_max:
+  value: 0.6
+  src: pza
+  quote: usually reaching 0.6 m with equal spread
+notes:
+- 'Cold (PZA): should survive relatively cold conditions and may be hardy to zone 9 (-7 to -1°C); frost itself is not mentioned, so Frost stays Unknown.'
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: Grow it in a sunny position in well-drained

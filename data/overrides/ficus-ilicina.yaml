@@ -1,0 +1,11 @@
+# Batch 24: corrections made after reading each value against its source.
+height_max:
+  value: 5.0
+  src: pza
+  quote: sometimes small trees about 4 or 5 m tall
+garden_uses:
+  value: Rockery, Screen
+  src: pza
+  quote: ideal for rocky gardens
+notes:
+- 'Roots (PZA): “wandering roots” creep far over rock, walls and even concrete ceilings; damage is not mentioned, so Invasive roots stays Unknown.'

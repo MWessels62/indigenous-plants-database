@@ -1,0 +1,173 @@
+id: P1194
+botanical_name: Grewia hexamita
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/grewia-hexamita
+- https://redlist.sanbi.org/species.php?species=933-16
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils,
+  from c…”.'
+- Red List assessment date 2005/06/30.
+- 'Growth (PZA): “1 m or more in height per year” at first, then slower; PZA gives no overall rate, so
+  Growth rate stays Unknown.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Grewia hexamita
+  synonyms: ''
+  family: Malvaceae
+  common_en: giant raisin
+  common_af: reuserosyntjie; blinkblaarrosyntjie
+  common_other: umlalampunzi (Zulu); imdliwampunzi (Zulu); umsiphane (Siswati); nsihana (Tsonga); guguna
+    (Tsonga); nsihani (Tsonga); sipane (Tsonga); mukunukunu (Venda)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Yellow
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Grewia hexamita
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: giant raisin (Eng.); reuserosyntjie, blinkblaarrosyntjie (Afr.); umsiphane (Swazi);
+      nsihana, guguna, nsihani, sipane (Tsonga); mukunukunu (Venda)…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Grewia hexamita occurs naturally in open grasslands and in sparse, dry woodlands.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  - src: pza
+    basis: mapped
+    quote: They do not require much water and are frost-hardy.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: It is a frost-resistant, hardy shrub or small tree that is adaptable to all soils, from clay
+      to sand, and does not require much water.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering time is September-December.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Wild animals such as warthogs, antelopes and baboons, as well as birds, eat the fruits.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: multi-stemmed shrub or small tree, 5 m high
+  hedge:
+  - src: pza
+    basis: stated
+    quote: This species makes a good screen for the garden
+  hedge_type:
+  - src: pza
+    basis: stated
+    quote: This species makes a good screen for the garden
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This species makes a good screen for the garden
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

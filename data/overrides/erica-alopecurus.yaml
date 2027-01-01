@@ -1,0 +1,11 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Rounded
+  src: pza
+  quote: is a low, rounded, clustered and erect shrub
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: but like most species of Erica they grow best in well-drained soils, and if grown in heavy

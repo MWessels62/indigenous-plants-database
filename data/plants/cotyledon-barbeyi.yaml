@@ -1,12 +1,13 @@
 id: P0323
 botanical_name: Cotyledon barbeyi
 confidence: Medium
-last_updated: '2026-12-31'
+last_updated: '2027-01-01'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/537/Plant/Cotyledon-barbeyi
 - https://pza.sanbi.org/cotyledon-barbeyi
 - https://redlist.sanbi.org/genus.php?genus=3834
 - https://redlist.sanbi.org/species.php?species=3834-2
+- https://redlist.sanbi.org/species.php?species=3834-208
 - https://journals.jsava.aosis.co.za/index.php/jsava/article/download/173/159
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
@@ -15,9 +16,7 @@ notes:
   Red List distribution: KwaZulu-Natal, Limpopo, Mpumalanga, North West (Gauteng not included); PlantZAfrica
   zones: Zone 5 (not Zone 4, Highveld). Sold in Gauteng: listed in Random Harvest''s catalogue (Gauteng
   indigenous nursery).'
-- 'Provinces: Red List pages of 1 of 2 subspecies/varieties combined (the rest have no province list);
-  none in Gauteng.'
-- Biomes derived from habitat wording.
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
 - 'Frost: sources differ (RH → Hardy; PZA → Tender); conservative value Tender used.'
 - 'Water needs derived: “It is also a good plant for low maintenance and waterwise gardening as it can
   withstand a…”.'
@@ -33,7 +32,6 @@ notes:
   Concern; Cotyledon barbeyi Schweinf. ex Baker var. soutpansbergensis Van Jaarsv. & A.E.van Wyk: Critically
   Rare.'
 derived_fields:
-- biomes
 - birds
 - maintenance
 - pet_toxicity
@@ -113,23 +111,16 @@ evidence:
     basis: stated
     quote: 'var. barbeyi: KwaZulu-Natal, Limpopo, Mpumalanga, North West'
   - &id004
-    src: rh
+    src: redlist
     basis: stated
-    quote: 'Distribution: Limpopo, Mpumalanga, KwaZulu Natal Habitat:Bushveld, Rocky Outcrops, Scrub,
-      Woodland'
-  - &id005
-    src: pza
-    basis: stated
-    quote: 'SA Distribution: KwaZulu-Natal, Limpopo, Mpumalanga, North West'
+    quote: 'var. soutpansbergensis: Limpopo'
   biomes:
-  - src: pza
-    basis: derived
-    quote: It is naturally distributed in woodland and scrub in the Northern province and Mpumalanga in
-      bushveld and rocky outcrops.
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Soutpansberg Mountain Bushveld'
   highveld_native:
   - *id003
   - *id004
-  - *id005
   sun:
   - src: rh
     basis: mapped
@@ -167,18 +158,18 @@ evidence:
     basis: mapped
     quote: 'Soil: Well-drained'
   height_min:
-  - &id006
+  - &id005
     src: rh
     basis: stated
     quote: 'Size: 1m'
-  - &id007
+  - &id006
     src: pza
     basis: stated
     quote: Cotyledon barbeyi is a robust, much branched, perennial, succulent herb that grows to a height
       of 1-2m.
   height_max:
+  - *id005
   - *id006
-  - *id007
   growth_rate:
   - src: rh
     basis: mapped

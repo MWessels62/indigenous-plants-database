@@ -1,0 +1,16 @@
+# Batch 24: corrections made after reading each value against its source.
+butterfly_host:
+  value: Unknown
+  src: pza
+  quote: Although not observed in Vaccinium exul
+frost:
+  value: Moderate
+  src: pza
+  quote: frost and snow are further important determinants of this vegetation type
+  note: 'Frost: derived; PZA says it grows wild where winters bring frost and snow.'
+soil:
+  value: Loamy
+  src: pza
+  quote: shallow soils with a low clay content and low pH
+notes:
+- 'Soil (PZA): needs acid soil (pH 3.5–4.5) with little clay.'

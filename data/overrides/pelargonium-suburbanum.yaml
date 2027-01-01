@@ -1,0 +1,27 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 0.3
+  src: pza
+  quote: herbaceous shrublet to 300 mm
+frost:
+  value: Tender
+  src: pza
+  quote: Pelargoniums are tender to frost
+water:
+  value: Low
+  src: pza
+  quote: only water when dry and under-watering is preferable to over-watering
+flowering_months:
+  value: Jan, Jun, Jul, Aug, Sep, Oct, Nov, Dec
+  src: pza
+  quote: the end of June to well into January
+flowering_count:
+  value: 8
+  src: pza
+  quote: the end of June to well into January
+notes:
+- 'Flowering (PZA): late June to January, with a peak in October–December.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Pelargoniums like plenty of light, a well-drained

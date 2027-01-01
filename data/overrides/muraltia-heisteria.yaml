@@ -1,0 +1,10 @@
+# Batch 25: corrections made after reading each value against its source.
+height_min:
+  value: 0.2
+  src: pza
+  quote: 0.2-1 m high, occasionally up to 2 m
+height_max:
+  value: 2.0
+  src: pza
+  quote: 0.2-1 m high, occasionally up to 2 m
+  note: 'Height: usually 0.2–1 m, occasionally 2 m (PZA).'

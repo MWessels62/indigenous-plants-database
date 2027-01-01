@@ -1,0 +1,172 @@
+id: P1200
+botanical_name: Helichrysum sutherlandii
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/helichrysum-sutherlandii
+- https://redlist.sanbi.org/species.php?species=3240-417
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Maintenance derived: “These plants thrive in full sun, requiring little maintenance.”.'
+- Red List assessment date 2005/06/30.
+- 'Water: PZA calls it water-wise but also says it needs moderate water; Medium is used.'
+derived_fields:
+- maintenance
+- water
+values:
+  botanical_name: Helichrysum sutherlandii
+  synonyms: ''
+  family: Asteraceae
+  common_en: Sutherland’s everlasting
+  common_af: Unknown
+  common_other: molepelle (Sotho); ntlo-ea mokhobane (Sotho); senkotoana (Sotho)
+  plant_type: Shrub, Groundcover
+  leaf_habit: Unknown
+  provinces: Mpumalanga, Free State, KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: 0.6
+  shape: Clumping
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Container, Rockery
+  flower_colour: White, Yellow, Brown
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Helichrysum sutherlandii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Sutherland’s everlasting (Eng.); molepelle, ntlo-ea mokhobane, senkotoana (Sesotho)'
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, KwaZulu-Natal, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: They are semi-hardy to frost, need moderate water and well-drained, sandy soil.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: need moderate water and well-drained, sandy soil
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Helichrysum sutherlandii is a well-branched shrublet that grows in clumps, fully developing
+      to a height of 400 mm with a 600 mm spread.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: They are ideal for a raised bed, rockery or mixed shrubbery and can also be used as a groundcover
+      and are suitable for containers.
+  - src: pza
+    basis: stated
+    quote: They are ideal for a raised bed, rockery or mixed shrubbery and can also be used as a groundcover
+      and are suitable for containers.
+  - src: pza
+    basis: stated
+    quote: They are ideal for a raised bed, rockery or mixed shrubbery and can also be used as a groundcover
+      and are suitable for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering period is in late summer, autumn and early winter, from February to July.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: These plants thrive in full sun, requiring little maintenance.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: height of 400 mm with a 600 mm spread
+  shape:
+  - src: pza
+    basis: stated
+    quote: a well-branched shrublet that grows in clumps
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,159 @@
+id: P1235
+botanical_name: Muraltia heisteria
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/muraltia-heisteria
+- https://redlist.sanbi.org/species.php?species=3612-71
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Being a fynbos plant adapted to nutrient-poor, acidic soils, strong wind, high
+  temperatur…”.'
+- 'Shape derived: “Muraltia heisteria is a loosely upright, rigid, prickly shrub or sub-shrub, 0.2-1 m
+  high,…”.'
+- Red List assessment date 2005/06/30.
+- 'Height: usually 0.2–1 m, occasionally 2 m (PZA).'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Muraltia heisteria
+  synonyms: ''
+  family: Polygalaceae
+  common_en: spiky purple gorse
+  common_af: kastybos; persblommetjie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.2
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Informal
+  garden_uses: Unknown
+  flower_colour: White, Purple
+  flowering_months: Jul, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Muraltia heisteria
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family POLYGALACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: spiky purple gorse (Eng.); kastybos, persblommetjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Being a fynbos plant adapted to nutrient-poor, acidic soils, strong wind, high temperatures
+      and summer drought, this species is perfect for fynbos and water-wi…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: 0.2-1 m high, occasionally up to 2 m
+  height_max:
+  - src: pza
+    basis: stated
+    quote: 0.2-1 m high, occasionally up to 2 m
+  shape:
+  - src: pza
+    basis: derived
+    quote: Muraltia heisteria is a loosely upright, rigid, prickly shrub or sub-shrub, 0.2-1 m high, occasionally
+      up to 2 m.
+  hedge:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Try it as a low informal hedge, where its prickly nature could be put to use, or use it to
+      bring a splash of bright purple into the garden.
+  hedge_type:
+  - *id003
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Masses of small, 7-12 mm long, purple and white flowers are scattered amongst the leaves, mainly
+      during winter-spring-summer (July to December) but also at oth…
+  thorns:
+  - src: pza
+    basis: stated
+    quote: Muraltia heisteria is a loosely upright, rigid, prickly shrub or sub-shrub, 0.2-1 m high, occasionally
+      up to 2 m.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

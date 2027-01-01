@@ -1,0 +1,20 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- 'Frost: PZA contradicts'
+frost:
+  value: Hardy
+  src: pza
+  quote: withstands frost and temperatures down to -7ºC
+  note: 'Frost: withstands frost down to -7°C; light frost only tints the leaves (PZA).'
+height_max:
+  value: 0.5
+  src: pza
+  quote: the height remains under 500 mm
+shape:
+  value: Spreading
+  src: pza
+  quote: is a low-growing, sprawling shrub
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: Sandstone-derived soils, on sunny, north-facing, dry, well-drained

@@ -1,0 +1,13 @@
+# Batch 25: corrections made after reading each value against its source.
+frost:
+  value: Moderate
+  src: pza
+  quote: can tolerate a reasonable amount of frost
+notes:
+- 'Growing (PZA): does very well in the Pretoria National Botanical Garden on sandy soil, watered only in summer.'
+- 'Flowering (PZA): some flowers almost all year; the main season is shown.'
+- 'Conservation: Endangered, so buy only nursery-raised plants.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Cuttings must be planted in well-drained

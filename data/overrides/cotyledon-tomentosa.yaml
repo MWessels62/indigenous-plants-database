@@ -1,0 +1,15 @@
+# Batch 24: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: in full sun, but can also grow in semi-shaded areas
+common_en:
+  value: Ladismith bear’s paw
+  src: pza
+  quote: Ladismith bear’s paw
+soil:
+  value: Well-drained, Clay
+  src: pza
+  quote: It grows well in well-drained
+notes:
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

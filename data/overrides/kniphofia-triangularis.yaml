@@ -1,0 +1,14 @@
+# Batch 23: corrections made after reading each value against its source.
+spread_min:
+  value: Unknown
+  src: pza
+  quote: approximately 280-600 mm long and 1-6 mm wide
+spread_max:
+  value: Unknown
+  src: pza
+  quote: approximately 280-600 mm long and 1-6 mm wide
+frost:
+  value: Moderate
+  src: pza
+  quote: especially in the colder regions, such as the Free State where frost occurs
+  note: 'Frost: derived; PZA advises a mulch in the first year where frost occurs.'

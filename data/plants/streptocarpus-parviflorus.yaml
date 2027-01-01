@@ -1,0 +1,133 @@
+id: P1285
+botanical_name: Streptocarpus parviflorus
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/streptocarpus-parviflorus
+- https://redlist.sanbi.org/genus.php?genus=3652
+- https://redlist.sanbi.org/species.php?species=3652-53
+- https://redlist.sanbi.org/species.php?species=3652-54
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “During the warm summers when they are actively growing, the plants need regular
+  watering,…”.'
+- 'Conservation: assessed only below species level; all listed taxa share this status (2 taxa).'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Streptocarpus parviflorus
+  synonyms: ''
+  family: Gesneriaceae
+  common_en: Cape primrose; wild gloxinia
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga
+  biomes: Forest
+  highveld_native: N
+  sun: Shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Mar, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Streptocarpus parviflorus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GESNERIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Cape primrose, wild gloxinia (Engl.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'subsp. parviflorus: Limpopo, Mpumalanga'
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. soutpansbergensis: Limpopo'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Streptocarpus parviflorus occurs naturally in forests, growing epiphytically on soil banks
+      or on rocks faces in the Limpopo and Mpumalanga Provinces.
+  highveld_native:
+  - *id001
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  water:
+  - src: pza
+    basis: derived
+    quote: During the warm summers when they are actively growing, the plants need regular watering, but
+      note that most streptocarpus ‘rest’ in winter, and this slight do…
+  soil:
+  - src: pza
+    basis: stated
+    quote: A variety of mediums can be used as long as they are well drained
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This is a stemless, soft herbaceous, pot plant, with clusters of white, tubular flowers showing
+      pretty violet streaks in a pale yellow throat.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is December to March.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Streptocarpus parviflorus Hook.f. subsp. parviflorus: Least Concern; Streptocarpus
+      parviflorus Hook.f. subsp. soutpansbergensis Weigend & T.J.Edwards: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

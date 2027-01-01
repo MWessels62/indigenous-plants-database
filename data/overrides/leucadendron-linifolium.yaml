@@ -1,0 +1,9 @@
+# Batch 25: corrections made after reading each value against its source.
+soil:
+  value: Well-drained, Sandy, Wet / marshy
+  src: pza
+  quote: It needs a sunny position, with well-drained
+notes:
+- 'Cold (PZA): “not hardy to prolonged freezing temperatures”, but should survive outdoors in zone 9 (-7 to -1°C); frost itself is not mentioned, so Frost stays Unknown.'
+- 'Soil (PZA): avoid heavy clay soils.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'

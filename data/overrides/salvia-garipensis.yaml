@@ -1,0 +1,7 @@
+# Batch 25: corrections made after reading each value against its source.
+notes:
+- 'Cold (PZA): called a “hardy sage”; frost itself is not mentioned, so Frost stays Unknown.'
+soil:
+  value: Well-drained, Sandy
+  src: pza
+  quote: It occurs at altitudes of 630-2200 m on well-drained

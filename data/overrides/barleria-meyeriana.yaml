@@ -1,0 +1,7 @@
+# Batch 24: corrections made after reading each value against its source.
+thorns:
+  value: N
+  src: pza
+  quote: is an unarmed (without thorns) straggling herb
+notes:
+- 'Height: PZA says “up to 50 mm high”, which looks like a slip, so height stays Unknown.'

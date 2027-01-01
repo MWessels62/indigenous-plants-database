@@ -1,0 +1,9 @@
+# Batch 24: corrections made after reading each value against its source.
+height_max:
+  value: 4.0
+  src: pza
+  quote: growing to about 4 m high
+shape:
+  value: Rounded
+  src: pza
+  quote: This compact rounded shrub or small tree

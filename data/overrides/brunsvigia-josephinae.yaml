@@ -1,0 +1,12 @@
+# Batch 23: corrections made after reading each value against its source.
+height_max:
+  value: 0.65
+  src: pza
+  quote: The plants including the inflorescence grow to about 0.65 m in height.
+frost:
+  value: Moderate
+  src: pza
+  quote: able to withstand seasonal droughts and very low temperatures in the winter
+  note: 'Frost: derived; PZA says the bulbs withstand “very low temperatures in the winter” but does not mention frost.'
+notes:
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'

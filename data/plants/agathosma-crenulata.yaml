@@ -1,0 +1,159 @@
+id: P1120
+botanical_name: Agathosma crenulata
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/agathosma-crenulata
+- https://redlist.sanbi.org/species.php?species=3359-47
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Shape derived: “It forms a charming garden shrub with a rounded shape and grows to a height of 1.5
+  to 2.5…”.'
+- Red List assessment date 2016/06/28.
+- 'Toxicity mentioned (not dog-specific): “A. crenulata is less desirable owing to high levels of pulegone,
+  a compound considered to be toxic.”.'
+derived_fields:
+- shape
+values:
+  botanical_name: Agathosma crenulata
+  synonyms: ''
+  family: Rutaceae
+  common_en: buchu; long-leaf buchu
+  common_af: boegoe; langblaar boegoe; regteboegoe; anysboegoe
+  common_other: ibuchu (Xhosa)
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Medium
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 1.5
+  height_max: 2.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White
+  flowering_months: Jun, Jul, Aug, Sep, Oct, Nov
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Agathosma crenulata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUTACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: buchu, long-leaf buchu (Eng.); boegoe, langblaar boegoe, regteboegoe, anysboegoe
+      (Afr.); buchu (Khoi); ibuchu (Xhosa)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This evergreen shrub with aromatic leaves is used medicinally.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: It forms a charming garden shrub with a rounded shape and grows to a height of 1.5 to 2.5 m.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: It forms a charming garden shrub with a rounded shape and grows to a height of 1.5 to 2.5 m.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can also be used as a container plant placed in a sunny spot on your stoep or patio.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are star-shaped, white to pale pink in colour and flowers bloom from June to November.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: A. crenulata is less desirable owing to high levels of pulegone, a compound considered to be
+      toxic.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: will withstand a fair amount of frost
+  drought:
+  - src: pza
+    basis: stated
+    quote: they will survive long periods of drought
+  water:
+  - src: pza
+    basis: stated
+    quote: Plants require good watering in winter and moderate watering in summer.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

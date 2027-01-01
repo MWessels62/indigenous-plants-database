@@ -1,0 +1,131 @@
+id: P1253
+botanical_name: Pelargonium scabrum
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/pelargonium-scabrum
+- https://redlist.sanbi.org/species.php?species=1976-294
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “This water-wise, attractive and fragrant shrub makes an interesting garden subject
+  and is…”.'
+- 'Shape derived: “Pelargonium scabrum is an erect, branched shrub, up to 1.2 m, with rough, hairy, 3-lobed
+  …”.'
+- Red List assessment date 2005/06/30.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Pelargonium scabrum
+  synonyms: ''
+  family: Geraniaceae
+  common_en: rough-leaved pelargonium; three-pointed pelargonium
+  common_af: hoenderbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Purple
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pelargonium scabrum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GERANIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rough-leaved pelargonium, three-pointed pelargonium (Eng.); hoenderbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: This water-wise, attractive and fragrant shrub makes an interesting garden subject and is ideal
+      for those sunny and slightly drier spots in the garden.
+  soil:
+  - src: pza
+    basis: stated
+    quote: winter rainfall region of southern Africa in full sun and well-drained sandy
+  shape:
+  - src: pza
+    basis: derived
+    quote: Pelargonium scabrum is an erect, branched shrub, up to 1.2 m, with rough, hairy, 3-lobed leaves.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Clusters of white to pink flowers up to 20 mm in diameter are borne from August to January
+      (late winter to summer).
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: is an erect, branched shrub, up to 1.2 m
+  sun:
+  - src: pza
+    basis: stated
+    quote: ideal for those sunny and slightly drier spots in the garden
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

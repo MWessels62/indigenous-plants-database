@@ -1,0 +1,15 @@
+# Batch 25: corrections made after reading each value against its source.
+leaf_habit:
+  value: Deciduous
+  src: pza
+  quote: all above-ground parts are withered and dry
+garden_uses:
+  value: Unknown
+  src: pza
+  quote: Once potted into individual pots
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: cordifolia must be planted in a sunny position, in a well-drained and composted loam
+notes:
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

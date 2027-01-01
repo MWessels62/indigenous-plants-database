@@ -1,0 +1,160 @@
+id: P1229
+botanical_name: Maesa lanceolata
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/maesa-lanceolata
+- https://redlist.sanbi.org/species.php?species=2567-3
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “Although the fruits of this tree are poisonous to humans and
+  other mammals, they are eaten by birds.”.'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Maesa lanceolata
+  synonyms: ''
+  family: Maesaceae
+  common_en: false assegai
+  common_af: valsassegaai
+  common_other: umalunguzalazikhakhona (Zulu); inhlavubele (Zulu); umaguqu (Zulu); isidenda (Zulu); ubhoqobhoqo
+    (Zulu); ligucu (Siswati); umbohlobohlo (Siswati); muunguri (Venda); intendekwane (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: High
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 9.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Pond edge
+  flower_colour: White
+  flowering_months: Dec
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Maesa lanceolata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MAESACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: false assegai ( Eng. ); valsassegaai (Afr.); umalunguzalazikhakhona, inhlavubele,
+      umaguqu, isidenda, ubhoqobhoqo (Zulu); intendekwane (Xhosa); li…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: As we saw false assegai thriving in several localities the next day, we deduce that it can
+      withstand at least moderate frost, but as it is usually a waterside …
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: or a small tree with a single stem up to 9 m tall
+  height_max:
+  - src: pza
+    basis: stated
+    quote: or a small tree with a single stem up to 9 m tall
+  shape:
+  - src: pza
+    basis: stated
+    quote: Maesa lanceolata is a very variable species
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Gardeners with a stream or pond to work with are fortunate in that they have the ideal place
+      to grow this tree .
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The white, sweetly scented flowers are typical of those which are pollinated by night-flying
+      insects such as moths.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Unlike riverside willows, for which it would serve as a direct replacement, it is not invasive,
+      and the berries will attract birds to the garden (but probably …
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Although the fruits of this tree are poisonous to humans and other mammals, they are eaten
+      by birds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: it evidently needs a plentiful and constant supply of moisture
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,165 @@
+id: P1146
+botanical_name: Barleria rigida
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/barleria-rigida-var-rigida
+- https://redlist.sanbi.org/species.php?species=3909-71
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Barleria rigida var. rigida is frost tolerant, does not need a lot of water and
+  prefers t…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Barleria rigida var. rigida is pollinated by insects and attracts various
+  species of butt…”.'
+- Red List assessment date 2006/01/19.
+- 'Leaves (PZA): the tip “ends in a spine” and the margins may be spiny; separate thorns are not described,
+  so Thorns stays Unknown.'
+derived_fields:
+- biomes
+- birds
+- flowering_months
+- water
+values:
+  botanical_name: Barleria rigida
+  synonyms: ''
+  family: Acanthaceae
+  common_en: scorpion thistle
+  common_af: skerpioendissel
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Free State, Northern Cape
+  biomes: Desert
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: White, Pink, Purple, Blue
+  flowering_months: Feb
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Barleria rigida
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: scorpion thistle (Eng.); skerpioendissel (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, Northern Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Barleria rigida var. rigida is found growing mainly in the upper Karoo and also in parts of
+      the Gariep Desert and Kalahari Karroid shrubland, in deep or shallo…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Barleria rigida var. rigida is frost tolerant, does not need a lot of water and prefers to
+      grow in full sun.
+  - src: pza
+    basis: mapped
+    quote: It flowers in the late summer, tolerates frost and droughts.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Barleria rigida var. rigida is frost tolerant, does not need a lot of water and prefers to
+      grow in full sun.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A much-branched shrublet, up to 300 mm high.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This species is fast growing, grows well in full sun and does not need a lot of water.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is the ideal plant to plant on the hot, western sides of your garden or to plant between
+      your aloes on a rockery.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, White, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Barleria rigida var. rigida is pollinated by insects and attracts various species of butterflies.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

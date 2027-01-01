@@ -21,7 +21,7 @@ species:
   - {name: Pelargonium acetosum, synonyms: [], redlist: null}
   - {name: Pelargonium betulinum, synonyms: [], redlist: null}
   - {name: Pelargonium capitatum, synonyms: [], redlist: null}
-  - {name: Pelargonium cucullatum, synonyms: [], redlist: null}
+  - {name: Pelargonium cucullatum, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Pelargonium echinatum, synonyms: [], redlist: null}
   - {name: Pelargonium fulgidum, synonyms: [], redlist: null}
   - {name: Pelargonium gibbosum, synonyms: [], redlist: null}

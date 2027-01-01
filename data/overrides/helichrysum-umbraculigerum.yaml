@@ -1,0 +1,22 @@
+# Batch 23: corrections made after reading each value against its source.
+spread_min:
+  value: Unknown
+  src: pza
+  quote: vary from 30-100 mm in diameter
+spread_max:
+  value: 1.0
+  src: pza
+  quote: a spread of ± 1 m
+frost:
+  value: Moderate
+  src: pza
+  quote: The natural distribution implies a frost tolerant, summer rainfall plant.
+  note: 'Frost: derived; PZA infers frost tolerance from where it grows wild.'
+water:
+  value: Medium
+  src: pza
+  quote: with moderate watering in summer
+garden_uses:
+  value: Border
+  src: pza
+  quote: used in herbaceous borders as a background filler

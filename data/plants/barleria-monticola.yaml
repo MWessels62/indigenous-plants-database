@@ -1,0 +1,148 @@
+id: P1145
+botanical_name: Barleria monticola
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/barleria-monticola
+- https://redlist.sanbi.org/species.php?species=3909-52
+notes:
+- 'Highveld suitability (PZA): “Barleria monticola does well as a groundcover in sunny Highveld gardens.”.'
+- Biomes derived from habitat wording.
+- 'Birds ''Insects'' derived: “Barleria monticola is pollinated by insects and attracts various species
+  of butterflies.”.'
+- Red List assessment date 2006/01/19.
+derived_fields:
+- biomes
+- birds
+values:
+  botanical_name: Barleria monticola
+  synonyms: ''
+  family: Acanthaceae
+  common_en: mountain barleria
+  common_af: berg barleria
+  common_other: Unknown
+  plant_type: Perennial, Groundcover
+  leaf_habit: Deciduous
+  provinces: Free State, KwaZulu-Natal
+  biomes: Grassland
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: Purple
+  flowering_months: Aug, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Barleria monticola
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ACANTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: mountain barleria (Eng.); berg barleria (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Free State, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Plants grow in full sun in moist grasslands.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Plants can tolerate frost; they grow in loamy soils and flower well after fires.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A herb up to 450 mm high.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This is a lovely groundcover for a sunny spot in your garden, especially if you live in a frosty
+      area.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time from August to December.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Barleria monticola is pollinated by insects and attracts various species of butterflies.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The leaves die back in the winter cold and shoot again in spring
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: Barleria monticola does well as a groundcover in sunny Highveld gardens.

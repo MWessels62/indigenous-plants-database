@@ -1,0 +1,175 @@
+id: P1167
+botanical_name: Dimorphotheca cuneata
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/dimorphotheca-cuneata
+- https://redlist.sanbi.org/species.php?species=3320-10
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “It is drought-resistant and as such is ideal for water-wise gardens.”.'
+- 'Shape derived: “Dimorphotheca cuneata is an erect, hardy, bushy shrublet.”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “The plants are known to produce prussic acid and as such are
+  toxic to livestock, especially sheep.”.'
+- 'Height: about 1 m in the wild, up to 1.5 m in cultivation (PZA).'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Dimorphotheca cuneata
+  synonyms: ''
+  family: Asteraceae
+  common_en: rain flower; white bietou; Karoo bietou
+  common_af: reënblom; witbietou; karoobietou
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: North West, Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Fynbos, Succulent Karoo, Nama-Karoo
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: 1.5
+  height_min: Unknown
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Yellow, Orange, Pink
+  flowering_months: Sep, Oct
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Dimorphotheca cuneata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: rain flower, white bietou, Karoo bietou (Eng.); reënblom, witbietou, karoobietou
+      (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, North West, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Dimorphotheca cuneata is widely distributed in arid and semi-arid regions of the Fynbos, Succulent
+      Karoo, Nama Karoo and southern Grassland biomes.
+  - src: pza
+    basis: derived
+    quote: Dimorphotheca cuneata is widely distributed in arid and semi-arid regions of the Fynbos, Succulent
+      Karoo, Nama Karoo and southern Grassland biomes.
+  - src: pza
+    basis: derived
+    quote: Dimorphotheca cuneata is widely distributed in arid and semi-arid regions of the Fynbos, Succulent
+      Karoo, Nama Karoo and southern Grassland biomes.
+  - src: pza
+    basis: derived
+    quote: Dimorphotheca cuneata is widely distributed in arid and semi-arid regions of the Fynbos, Succulent
+      Karoo, Nama Karoo and southern Grassland biomes.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It is drought-resistant and as such is ideal for water-wise gardens.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Dimorphotheca cuneata flourishes in well-drained
+  height_min:
+  - src: pza
+    basis: stated
+    quote: The plant in its natural habitat may attain a height of 1 m.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: In cultivation it can grow as tall as 1.5 m.
+  shape:
+  - src: pza
+    basis: derived
+    quote: Dimorphotheca cuneata is an erect, hardy, bushy shrublet.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Under ideal conditions seedlings will grow rapidly.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: They can be cultivated in pots or planted in groups in the garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Dimorphotheca cuneata flowers from September to late October.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The plants are known to produce prussic acid and as such are toxic to livestock, especially
+      sheep.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: In cultivation it can grow as tall as 1.5 m.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

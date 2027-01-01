@@ -1,0 +1,19 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 0.3
+  src: pza
+  quote: forms loose mounds about 30 cm high
+shape:
+  value: Rounded
+  src: pza
+  quote: forms loose mounds about 30 cm high
+water:
+  value: Medium
+  src: pza
+  quote: well-composted soil and regular watering throughout the year
+common_en:
+  value: crane's bill
+  src: pza
+  quote: crane's bill

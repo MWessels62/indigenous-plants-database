@@ -1,0 +1,17 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 1.2
+  src: pza
+  quote: branching sparingly to about 1.2 m high
+shape:
+  value: Upright
+  src: pza
+  quote: tall, robust stems shoot stiff and upright
+garden_uses:
+  value: Border
+  src: pza
+  quote: mixed into an herbaceous border
+common_en:
+  value: wild heliotrope
+  src: pza
+  quote: wild heliotrope

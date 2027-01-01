@@ -1,0 +1,20 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+shape:
+  value: Unknown
+  src: pza
+  quote: Upper surface plane to rounded
+thorns:
+  value: Unknown
+  src: pza
+  quote: grows in the shade of spiny karoo shrubs
+frost:
+  value: Moderate
+  src: pza
+  quote: frost may be experienced, especially in the northern parts
+  note: 'Frost: derived; PZA says frost may occur where it grows wild, and suggests gardens where frost is not too severe.'
+soil:
+  value: Well-drained, Loamy
+  src: pza
+  quote: The soils are minerally rich and well drained

@@ -1,0 +1,9 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+water:
+  value: Medium
+  src: pza
+  quote: so will need supplementary watering in very dry periods
+notes:
+- 'Conservation: Rare, so buy only nursery-raised plants.'

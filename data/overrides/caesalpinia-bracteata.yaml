@@ -1,0 +1,12 @@
+# Batch 25: corrections made after reading each value against its source.
+height_min:
+  value: 1.0
+  src: pza
+  quote: Ascending multi-stemmed 1–2(3) m tall
+height_max:
+  value: 3.0
+  src: pza
+  quote: Ascending multi-stemmed 1–2(3) m tall
+  note: 'Height: usually 1–2 m, sometimes 3 m (PZA).'
+notes:
+- 'Cold (PZA): in its habitat “Winters are warm and frost a rarity”; the plant’s own frost tolerance is not given, so Frost stays Unknown.'

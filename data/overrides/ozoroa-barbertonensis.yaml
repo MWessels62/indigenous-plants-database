@@ -1,0 +1,20 @@
+# Batch 25: corrections made after reading each value against its source.
+frost:
+  value: Moderate
+  src: pza
+  quote: a fair amount of frost
+drought:
+  value: Medium
+  src: pza
+  quote: it can survive periods of drought
+hedge_type:
+  value: Screen
+  src: pza
+  quote: for small hedges or screening in a garden
+notes:
+- 'Water (PZA): needs good watering when young; no advice for established plants, so Water needs stays Unknown.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+common_en:
+  value: Barberton ozoroa
+  src: pza
+  quote: Barberton ozoroa

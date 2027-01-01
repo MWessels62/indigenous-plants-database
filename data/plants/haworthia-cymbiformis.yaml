@@ -1,0 +1,152 @@
+id: P1197
+botanical_name: Haworthia cymbiformis
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/haworthia-cymbiformis
+- https://redlist.sanbi.org/species.php?species=2215-4009
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2014/03/19.
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Haworthia cymbiformis
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: cathedral window haworthia
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent, Groundcover
+  leaf_habit: Evergreen
+  provinces: Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.15
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover
+  flower_colour: White
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Data Deficient (DDT)
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Haworthia cymbiformis
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Haworthia cymbiformis has rosettes of evergreen leaves.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: This plant cannot survive frost or low winter temperatures, however it can survive short droughts
+      as well as high temperatures.
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Harworthia cymbiformis is a succulent, ground covering plant which is relatively small in size,
+      with clusters reaching a height of 150 mm.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Harworthia cymbiformis is a succulent, ground covering plant which is relatively small in size,
+      with clusters reaching a height of 150 mm.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Data Deficient (DDT)'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: These plants are able to grow relatively fast
+  common_en:
+  - src: pza
+    basis: stated
+    quote: cathedral window haworthia
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

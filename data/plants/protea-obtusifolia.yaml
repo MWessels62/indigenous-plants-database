@@ -1,0 +1,192 @@
+id: P1263
+botanical_name: Protea obtusifolia
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/protea-obtusifolia
+- https://redlist.sanbi.org/species.php?species=799-99
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “Protea obtusifolia is a large upright, rounded shrub, 2-4 m tall with a spread of up
+  to 5…”.'
+- Red List assessment date 2020/06/03.
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Protea obtusifolia
+  synonyms: ''
+  family: Proteaceae
+  common_en: Bredasdorp protea; limestone protea; limestone sugarbush
+  common_af: Bredasdorpsuikerbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Sandy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: 5.0
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen
+  flower_colour: White, Red, Pink
+  flowering_months: Apr, May, Jun, Jul, Aug, Sep
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea obtusifolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Bredasdorp protea, limestone protea, limestone sugarbush (Eng.); Bredasdorpsuikerbos
+      (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is a relatively long-lived, large bushy evergreen shrub and does well as a screening or
+      informal hedge plant.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Overberg Dune Strandveld, Canca Limestone Fynbos, De Hoop Limestone Fynbos,
+      Agulhas Limestone Fynbos, Hartenbos Dune Thicket'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: stated
+    quote: Protea obtusifolia has shiny, richly coloured flower heads during winter, and it is one of
+      the few proteas that thrive in alkaline or acidic soils, making it o…
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Protea obtusifolia is a large upright, rounded shrub, 2-4 m tall with a spread of up to 5 m,
+      and a stout main trunk up to 600 mm in diameter.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Protea obtusifolia is a large upright, rounded shrub, 2-4 m tall with a spread of up to 5 m,
+      and a stout main trunk up to 600 mm in diameter.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Seedlings are slow-growing, and the first flowers can be expected in the third year.
+  hedge:
+  - &id004
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id005
+    src: pza
+    basis: stated
+    quote: It is a relatively long-lived, large bushy evergreen shrub and does well as a screening or
+      informal hedge plant.
+  hedge_type:
+  - *id004
+  - *id005
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering occurs from autumn until spring (April-September), peaking during midwinter (June-July).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flower heads are also visited by many insects, including the protea beetle, which comes
+      in search of pollen and nectar.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Sunbirds also feed on the nectar, but they do not effect pollination as they `cheat' by sticking
+      their beaks into the side of the flower heads straight to the …
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It requires protection from frost
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: 2-4 m tall with a spread of up to 5 m
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

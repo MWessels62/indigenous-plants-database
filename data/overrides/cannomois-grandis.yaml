@@ -1,0 +1,27 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_min:
+  value: 2.5
+  src: pza
+  quote: up to between 2.5 and 5 m tall
+height_max:
+  value: 5.0
+  src: pza
+  quote: up to between 2.5 and 5 m tall
+garden_uses:
+  value: Feature, Rockery
+  src: pza
+  quote: including open beds, rockeries and on slopes
+frost:
+  value: Tender
+  src: pza
+  quote: where there is little or no frost
+shape:
+  value: Clumping
+  src: pza
+  quote: rush- or bamboo-like, tufted restio
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Plant into well-drained

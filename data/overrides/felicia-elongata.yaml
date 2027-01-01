@@ -1,0 +1,19 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 0.3
+  src: pza
+  quote: flowering stems standing about 30 cm tall
+frost:
+  value: Tender
+  src: pza
+  quote: they are tender to frost
+flowering_months:
+  value: Aug, Sep, Oct
+  src: pza
+  quote: from late August to September, sometimes until October
+flowering_count:
+  value: 3
+  src: pza
+  quote: from late August to September, sometimes until October
+notes:
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'

@@ -1,0 +1,154 @@
+id: P1183
+botanical_name: Felicia echinata
+confidence: High
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/felicia-echinata
+- https://redlist.sanbi.org/species.php?species=3052-49
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2005/06/30.
+derived_fields: []
+values:
+  botanical_name: Felicia echinata
+  synonyms: ''
+  family: Asteraceae
+  common_en: dune daisy; prickly felicia
+  common_af: bloublommetjie
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Unknown
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.6
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Groundcover, Rockery
+  flower_colour: White, Yellow, Purple
+  flowering_months: Apr, May, Jun, Jul, Aug, Sep, Oct
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Felicia echinata
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: dune daisy, prickly felicia (Eng.), bloublommetjie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Felicia echinata is an evergreen, much branched perennial that grows to about 60 cm high.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Felicia echinata is an evergreen, much branched perennial that grows to about 60 cm high.
+  height_max:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It also looks good planted in rockeries and terraforce walls where the plants hang down and
+      soften the hard edges.
+  - src: pza
+    basis: stated
+    quote: In mass plantings it makes a good groundcover, but starts to look brown and leggy after about
+      4 years.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: In nature this felicia is frequently seen next to roads and on sandy dunes along the coast
+      of the eastern Cape from Mossel Bay to Port Alfred, where it flowers…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: This prickly protection is most probably to discourage animals and insects from taking a bite.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  frost:
+  - src: pza
+    basis: stated
+    quote: This plant can be considered tender to frost
+  water:
+  - src: pza
+    basis: stated
+    quote: is well suited to the waterwise garden
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,19 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 5.0
+  src: pza
+  quote: multi-stemmed shrub or small tree, 5 m high
+hedge:
+  value: Good
+  src: pza
+  quote: This species makes a good screen for the garden
+hedge_type:
+  value: Screen
+  src: pza
+  quote: This species makes a good screen for the garden
+garden_uses:
+  value: Screen
+  src: pza
+  quote: This species makes a good screen for the garden
+notes:
+- 'Growth (PZA): “1 m or more in height per year” at first, then slower; PZA gives no overall rate, so Growth rate stays Unknown.'

@@ -1,12 +1,14 @@
 id: P0635
 botanical_name: Gardenia volkensii
 confidence: Medium
-last_updated: '2026-12-31'
+last_updated: '2027-01-01'
 source_urls:
 - https://www.randomharvest.co.za/South-African-Indigenous-Plants/Show-Plant/PlantId/159/Plant/Gardenia-volkensii
 - https://pza.sanbi.org/gardenia-volkensii
 - https://redlist.sanbi.org/genus.php?genus=1412
 - https://redlist.sanbi.org/species.php?species=1412-19
+- https://redlist.sanbi.org/species.php?species=1412-20
+- https://redlist.sanbi.org/species.php?species=1412-21
 notes:
 - 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
 - 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
@@ -111,6 +113,12 @@ evidence:
   - src: redlist
     basis: stated
     quote: 'subsp. spatulifolia: Limpopo'
+  - src: redlist
+    basis: stated
+    quote: 'subsp. volkensii: '
+  - src: redlist
+    basis: stated
+    quote: 'subsp. volkensii: '
   - src: rh
     basis: stated
     quote: 'Distribution: Limpopo, North West, Gauteng, Mpumalanga, KwaZulu Natal'

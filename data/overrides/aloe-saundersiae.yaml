@@ -1,0 +1,11 @@
+# Batch 24: corrections made after reading each value against its source.
+frost:
+  value: Tender
+  src: pza
+  quote: Plants need protection in regions where frost is a problem.
+water:
+  value: Medium
+  src: pza
+  quote: must be kept moist and cool during the summer months
+notes:
+- 'Conservation: Endangered, so buy only nursery-raised plants.'

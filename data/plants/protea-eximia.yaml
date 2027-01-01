@@ -1,0 +1,167 @@
+id: P1261
+botanical_name: Protea eximia
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/protea-eximia
+- https://redlist.sanbi.org/species.php?species=799-40
+notes:
+- 'Highveld suitability (PZA): “It tolerates brief, light frosts and can therefore be grown successfully
+  in Highveld gardens and should survive outdoors in Zone 9 (-7 to -1°C / 20 to 30°F).”.'
+- 'Water needs derived: “Water well throughout the year but particularly during autumn-winter-spring.”.'
+- 'Shape derived: “Protea eximia is a large, upright shrub, 2-5 m tall with a single main trunk and a
+  rather…”.'
+- Red List assessment date 2019/05/27.
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Protea eximia
+  synonyms: ''
+  family: Proteaceae
+  common_en: broad-leaf sugarbush; duchess protea
+  common_af: breëblaarsuikerbos
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Adaptable
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 5.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: White, Pink, Purple
+  flowering_months: Aug, Sep, Oct
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea eximia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: broad-leaf sugarbush, duchess protea, (Eng.); breëblaarsuikerbos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: North Swartberg Sandstone Fynbos, Matjiesfontein Quartzite Fynbos, North Langeberg
+      Sandstone Fynbos, South Langeberg Sandstone Fynbos, North Outeniqua Sandstone Fynbos, South Outeniqua
+      Sandstone Fynbos, Tsitsikamma Sandstone Fynbos, Knysna Sand Fynbos, South Rooiberg Sandstone Fynbos,
+      Kango Conglomerate Fynbos, South Swartberg Sandstone Fynbos, North Kammanassie Sandstone Fynbos,
+      South Kammanassie Sandstone Fynbos, Kouga Sandstone Fynbos, Kouga Grassy Sandstone Fynbos, Algoa
+      Sandstone Fynbos, Swartberg Altimontane Sandstone Fynbos, North Rooiberg Sandstone Fynbos'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is found growing in many different habitats, from dense well-watered fynbos at low altitudes,
+      to sparse, arid fynbos on the high mountains where light frost…
+  - src: pza
+    basis: mapped
+    quote: Protea eximia is one of the easier proteas to cultivate as it tolerates quite a wide range
+      of soils and conditions, as well as wind and light frost.
+  water:
+  - src: pza
+    basis: derived
+    quote: Water well throughout the year but particularly during autumn-winter-spring.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Plant it in a sunny position, in well-drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Protea eximia is a large, upright shrub, 2-5 m tall with a single main trunk and a rather lanky,
+      sparsely branched growth habit.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Protea eximia is a large, upright shrub, 2-5 m tall with a single main trunk and a rather lanky,
+      sparsely branched growth habit.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Seedlings grow rapidly and the first flowers can be expected in their second or third year.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It can be grown in the shrubbery, towards the back of a mixed border, and produces a steady
+      supply of cut flowers during winter to early summer.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Pink'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is mainly during spring to early summer (August to October) but flower heads
+      are found on the bushes from midwinter until midsummer (June until …
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flower heads are also visited by many insects, including the protea beetle, which comes
+      in search of pollen and nectar.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Sunbirds also feed on the nectar, but they do not effect pollination as they 'cheat' by sticking
+      their beaks into the side of the flower heads straight to the …
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It tolerates brief, light frosts and can therefore be grown successfully in Highveld gardens
+      and should survive outdoors in Zone 9 (-7 to -1°C / 20 to 30°F).

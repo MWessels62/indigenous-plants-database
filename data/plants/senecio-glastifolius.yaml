@@ -1,0 +1,145 @@
+id: P1279
+botanical_name: Senecio glastifolius
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/senecio-glastifolius
+- https://redlist.sanbi.org/species.php?species=3152-169
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Shape derived: “It is an upright perennial growing about 1 m tall with a woody base and glossy green
+  foli…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2021/10/20.
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Senecio glastifolius
+  synonyms: ''
+  family: Asteraceae
+  common_en: large wild cineraria; holly-leaf senecio
+  common_af: waterdissel
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Yellow, Purple
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio glastifolius
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: large wild cineraria, holly-leaf senecio (Eng.); waterdissel (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Kouga Sandstone Fynbos, Tsitsikamma Sandstone Fynbos, South Outeniqua Sandstone
+      Fynbos, Goukamma Dune Thicket'
+  - src: redlist
+    basis: stated
+    quote: It occurs on forest margins, rocky hillsides, and on wet, disturbed areas.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  shape:
+  - src: pza
+    basis: derived
+    quote: It is an upright perennial growing about 1 m tall with a woody base and glossy green foliage
+      along the branched stems.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Yellow'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The edges of the lanceolate (lance-shaped) leaves are coarsely toothed and can be quite prickly.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: It is an upright perennial growing about 1 m tall
+  water:
+  - src: pza
+    basis: stated
+    quote: This water-loving habit has given it the common name waterdissel
+  maintenance:
+  - src: pza
+    basis: stated
+    quote: needs to be staked or pruned lightly while young
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

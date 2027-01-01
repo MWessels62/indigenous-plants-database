@@ -1,0 +1,174 @@
+id: P1289
+botanical_name: Tephrosia grandiflora
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/tephrosia-grandiflora
+- https://redlist.sanbi.org/species.php?species=398-57
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “Tephrosia grandiflora is an upright shrub with a woody base that can grows approximately
+  …”.'
+- 'Birds ''Insects'' derived: “The bright pink flowers of Tephrosia grandiflora are not only attractive
+  to people; they …”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity (PZA): used as a fish poison that leaves the fish edible; no pet information.'
+derived_fields:
+- biomes
+- birds
+- shape
+values:
+  botanical_name: Tephrosia grandiflora
+  synonyms: ''
+  family: Fabaceae
+  common_en: pink bush pea; grand hoary-pea; large pink tephrosia
+  common_af: rooiertjie
+  common_other: ihlozane (Zulu); iqwense (Zulu); udabane (Zulu)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.3
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: Pink, Purple
+  flowering_months: Unknown
+  flowering_count: Unknown
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Tephrosia grandiflora
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family FABACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: pink bush pea, grand hoary-pea, large pink tephrosia (Eng.), ihlozane, iqwense,
+      udabane (Zul.), rooiertjie (Afr.)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It occurs in several types of vegetation including scrub, forest margins, coastal forest, grassland
+      and closed woodland.
+  - src: pza
+    basis: derived
+    quote: It occurs in several types of vegetation including scrub, forest margins, coastal forest, grassland
+      and closed woodland.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It is especially suited to warm areas where the soil is well drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Tephrosia grandiflora is an upright shrub with a woody base that can grows approximately 0.3–1.5
+      m tall.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Tephrosia grandiflora is an upright shrub with a woody base that can grows approximately 0.3–1.5
+      m tall.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Tephrosia grandiflora is relatively fast growing under suitable conditions, although growth
+      rate can vary considerably depending on water, feeding, climate and…
+  hedge:
+  - src: pza
+    basis: stated
+    quote: Avoid using it as a formal clipped hedge
+  hedge_type:
+  - src: pza
+    basis: stated
+    quote: Avoid using it as a formal clipped hedge
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It works particularly well towards the middle of a mixed border, where shorter plants can be
+      planted in front of it.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: The bright pink flowers of Tephrosia grandiflora are not only attractive to people; they can
+      also be useful to insects.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: Once established, water moderately according to the local conditions
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,19 @@
+# Batch 24: corrections made after reading each value against its source.
+hedge:
+  value: Unknown
+  src: pza
+  quote: Avoid using it as a formal clipped hedge
+hedge_type:
+  value: Unknown
+  src: pza
+  quote: Avoid using it as a formal clipped hedge
+water:
+  value: Medium
+  src: pza
+  quote: Once established, water moderately according to the local conditions
+notes:
+- 'Toxicity (PZA): used as a fish poison that leaves the fish edible; no pet information.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: It is especially suited to warm areas where the soil is well drained

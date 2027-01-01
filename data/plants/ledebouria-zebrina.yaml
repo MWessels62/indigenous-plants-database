@@ -1,0 +1,144 @@
+id: P1212
+botanical_name: Ledebouria zebrina
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/ledebouria-zebrina
+- https://redlist.sanbi.org/species.php?species=3800-25
+notes:
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “The flowers attract a variety of insect visitors to pollinate them and
+  collect the sweet …”.'
+- Red List assessment date 2015/06/15.
+derived_fields:
+- birds
+- flowering_months
+values:
+  botanical_name: Ledebouria zebrina
+  synonyms: ''
+  family: Hyacinthaceae
+  common_en: giant false scilla; giant African hyacinth
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Unknown
+  provinces: Gauteng, Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Savanna, Forest
+  highveld_native: Y
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: White, Green
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria zebrina
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: KwaZulu-Natal Coastal Belt Grassland, Dry Coast Hinterland Grassland, Northern
+      Coastal Forest, Swaziland Sour Bushveld, Moist Coast Hinterland Grassland, Northern Mistbelt Forest,
+      Granite Lowveld, Legogote Sour Bushveld, KwaZulu-Natal Hinterland Thornveld, Pretoriuskop Sour Bushveld,
+      Maputaland Coastal Belt, Subtropical Alluvial Vegetation, Scarp Forest, Sand Forest, Northern Escarpment
+      Dolomite Grassland, Hamburg Dune Thicket, Pondoland-Ugu Sandstone Coastal Sourveld, Buffels Mesic
+      Thicket, Ohrigstad Mountain Bushveld, Eastern Valley Bushveld, Kaalrug Mountain Bushveld, Southern
+      Lebombo Bushveld, Tembe Sandy Bushveld, Zululand Lowveld, Crocodile Gorge Mountain Bushveld, Gabbro
+      Grassy Bushveld, Tzaneen Sour Bushveld, KwaZulu-Natal Sandstone Sourveld, Poung Dolomite Mountain
+      Bushveld'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: Plant in a well-drained
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: This species, along with other ledebourias , is easily grown from seed and relatively quick
+      growing; seedlings can reach full adult size in as little as three …
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Ledebouria zebrina can be used to good effect in a succulent rockery where it can be planted
+      between rocks or at the base of larger succulents such as aloes.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: The flowers attract a variety of insect visitors to pollinate them and collect the sweet nectar.
+  birds:
+  - src: pza
+    basis: derived
+    quote: The flowers attract a variety of insect visitors to pollinate them and collect the sweet nectar.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: once established can be watered sparingly
+  drought:
+  - src: pza
+    basis: stated
+    quote: allows the species to withstand prolonged drought
+  common_en:
+  - src: pza
+    basis: stated
+    quote: giant false scilla
+inclusion:
+  qualifies: true
+  basis: native
+  evidence:
+  - src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga'

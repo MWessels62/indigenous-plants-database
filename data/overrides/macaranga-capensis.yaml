@@ -1,0 +1,8 @@
+# Batch 25: corrections made after reading each value against its source.
+growth_rate:
+  value: Fast
+  src: pza
+  quote: It grows extremely fast, at least 1 m per year
+notes:
+- 'Roots (PZA): “Its roots make a mat, lining the stream bed”; damage to structures is not mentioned, so Invasive roots stays Unknown.'
+- 'Growing (PZA): prefers a warm climate with high summer rainfall.'

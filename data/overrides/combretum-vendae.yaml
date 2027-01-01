@@ -1,0 +1,12 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+water:
+  value: Medium
+  src: pza
+  quote: in a well-drained, sandy soil with moderate watering in summer
+  note: 'Water: PZA advises moderate watering in summer but calls it very water-wise once established; Medium is used.'
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: Combretum vendae in full sun, in a well-drained

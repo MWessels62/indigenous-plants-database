@@ -1,0 +1,17 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 0.15
+  src: pza
+  quote: can grow up to 150 mm high and 100 mm wide
+spread_max:
+  value: 0.1
+  src: pza
+  quote: can grow up to 150 mm high and 100 mm wide
+shape:
+  value: Unknown
+  src: pza
+  quote: The lower surface is usually slightly rounded
+notes:
+- 'Toxicity (PZA): Haworthiopsis plants are only “said to be non-toxic to animals and human beings”, so Pet toxicity stays Unknown.'

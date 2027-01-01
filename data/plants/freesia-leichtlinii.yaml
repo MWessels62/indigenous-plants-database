@@ -1,0 +1,171 @@
+id: P1187
+botanical_name: Freesia leichtlinii
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/freesia-leichtlinii-subsp-alba
+- https://redlist.sanbi.org/genus.php?genus=1543
+- https://redlist.sanbi.org/species.php?species=1543-34
+- https://redlist.sanbi.org/species.php?species=1543-37
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of both subspecies/varieties combined; none in Gauteng.'
+- Biomes partly derived from habitat wording (Forest).
+- 'Water needs derived: “If you wish to grow them in a permanent spot in the garden, choose a mole-proof
+  rockery o…”.'
+- 'Shape derived: “Several leaves are produced, they are usually inclined or nearly upright, and are sword-s…”.'
+- 'Conservation: Red List subspecies differ – Freesia leichtlinii Klatt subsp. alba (G.L.Mey.) J.C.Manning
+  & Goldblatt: Near Threatened; Freesia leichtlinii Klatt subsp. leichtlinii: Vulnerable.'
+derived_fields:
+- biomes
+- shape
+- water
+values:
+  botanical_name: Freesia leichtlinii
+  synonyms: Freesia alba
+  family: Iridaceae
+  common_en: coast white freesia; white freesia; wild freesia
+  common_af: ruikpypie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Western Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: Unknown
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: White
+  flowering_months: Jul, Aug, Sep, Oct
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Freesia leichtlinii
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Freesia alba
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family IRIDACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: coast white freesia, white freesia, wild freesia (Eng.); ruikpypie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Freesia leichtlinii subsp. alba is deciduous; growing in autumn to winter, flowering in spring
+      and dormant in summer.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. alba: Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. leichtlinii: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Groot Brak Dune Strandveld, Blombos Strandveld, Canca Limestone Fynbos, Knysna
+      Sand Fynbos, Cape Seashore Vegetation, Hartenbos Dune Thicket, Goukamma Dune Thicket, Overberg Dune
+      Strandveld, De Hoop Limestone Fynbos, Agulhas Limestone Fynbos'
+  - src: pza
+    basis: derived
+    quote: Freesia leichtlinii subsp. alba is a coastal species found growing in coarse sandy soils, derived
+      from sandstone or in limestone, usually in stony situations a…
+  highveld_native:
+  - *id002
+  - *id003
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Freesia leichtlinii subsp. alba is frost tender to half hardy (USDA zone 9) and thus needs
+      protection in very cold climates.
+  water:
+  - src: pza
+    basis: derived
+    quote: If you wish to grow them in a permanent spot in the garden, choose a mole-proof rockery or
+      sink a wire basket and plant them in the basket, and choose a spot t…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Several leaves are produced, they are usually inclined or nearly upright, and are sword-shaped,
+      tapering to a sharp point.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It makes a wonderful pot plant that can be enjoyed on a sunny patio, or sunk into the garden
+      during its growing season or just for spring and removed and store…
+  - src: pza
+    basis: stated
+    quote: It makes a wonderful pot plant that can be enjoyed on a sunny patio, or sunk into the garden
+      during its growing season or just for spring and removed and store…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowers are produced in a horizontally bent, 2-9-flowered spike from mid-winter until spring
+      (late July to early October).
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Freesia leichtlinii subsp. alba is mostly pollinated by solitary bees.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

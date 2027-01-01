@@ -1,0 +1,11 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Birds
+birds:
+  value: Nectar
+  src: pza
+  quote: The birds feed on the nectar
+soil:
+  value: Well-drained, Sandy, Loamy, Clay
+  src: pza
+  quote: heavy clay soils, provided they are acidic (pH7) and well

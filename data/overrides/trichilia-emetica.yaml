@@ -1,0 +1,17 @@
+# Batch 23: corrections made after reading each value against its source.
+common_en:
+  value: Natal mahogany
+  src: pza
+  quote: The Natal mahogany is an evergreen tree
+growth_rate:
+  value: Fast
+  src: pza
+  quote: Trichilia emetica is a fast grower
+water:
+  value: Medium
+  src: pza
+  quote: in soil with compost and moderate amounts of water
+drought:
+  value: Medium
+  src: pza
+  quote: It is able to tolerate moderate winter drought

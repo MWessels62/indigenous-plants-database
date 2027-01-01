@@ -1,0 +1,16 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 1.5
+  src: pza
+  quote: grows into a rounded shrub, about 1.5 m tall
+garden_uses:
+  value: Unknown
+  src: pza
+  quote: They are usually ready for planting into bags/containers after three to four months
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: It does best in well-drained
+notes:
+- 'Soil (PZA): heavy clay or waterlogged soil makes root rot more likely.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'

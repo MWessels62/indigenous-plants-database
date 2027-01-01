@@ -1,0 +1,16 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 0.3
+  src: pza
+  quote: growing up to 300 mm in its natural habitat
+frost:
+  value: Moderate
+  src: pza
+  quote: hot summers and dry, moderately frosty winters
+notes:
+- 'Leaves: PZA lists it as deciduous and says it is dormant in winter, but its text also calls it evergreen; Deciduous is used.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Pelargonium exhibens in a lightly shaded rockery or well-drained

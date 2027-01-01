@@ -1,0 +1,124 @@
+id: P1283
+botanical_name: Streptocarpus fanniniae
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/streptocarpus-fanniniae
+- https://redlist.sanbi.org/species.php?species=3652-23
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2005/10/03.
+derived_fields: []
+values:
+  botanical_name: Streptocarpus fanniniae
+  synonyms: ''
+  family: Gesneriaceae
+  common_en: Cape primrose
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Well-drained, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Purple, Blue
+  flowering_months: Jan, Feb, Mar, Apr, Nov, Dec
+  flowering_count: 6
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Streptocarpus fanniniae
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family GESNERIACEAE
+  common_en:
+  - src: pza
+    basis: stated
+    quote: 'Common names: Cape primrose (Eng.)'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  soil:
+  - src: pza
+    basis: stated
+    quote: It grows in wet habitats with well drained
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: The flowering shoots can grow up to 1 m tall.
+  height_max:
+  - *id002
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Streptocarpus fanniniae is a quick-growing plant.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Most of the Streptocarpus species make excellent pot plants and can also be planted in the
+      shady/damp areas of the garden.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue, White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The flowering period is from November to April.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  shape:
+  - src: pza
+    basis: stated
+    quote: is a perennial creeping plant
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

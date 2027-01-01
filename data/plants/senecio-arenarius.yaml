@@ -1,0 +1,134 @@
+id: P1275
+botanical_name: Senecio arenarius
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/senecio-arenarius
+- https://redlist.sanbi.org/species.php?species=3152-32
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2011/06/24.
+- 'Life cycle (PZA): an annual herb; the Plant type list has no “annual” option, so Plant type stays Unknown.'
+- 'Cold (PZA): called a “hardy annual”; frost tolerance itself is not given, so Frost stays Unknown.'
+derived_fields:
+- water
+values:
+  botanical_name: Senecio arenarius
+  synonyms: ''
+  family: Asteraceae
+  common_en: Unknown
+  common_af: hongerblom
+  common_other: Unknown
+  plant_type: Unknown
+  leaf_habit: Unknown
+  provinces: Western Cape, Northern Cape
+  biomes: Fynbos, Succulent Karoo
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: 0.15
+  height_max: 0.4
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Purple
+  flowering_months: Jul, Aug, Sep
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio arenarius
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_af:
+  - src: pza
+    basis: stated
+    quote: 'Common names: hongerblom (Afr.)'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Fynbos, Succulent Karoo'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: This is an annual herb up to 150–400 mm high.
+  height_max:
+  - *id002
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It performs well as a container specimen, bedding plant or in a rockery.
+  - src: pza
+    basis: stated
+    quote: It performs well as a container specimen, bedding plant or in a rockery.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering period is from July–September.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: It is likely that bees or beetles play a role
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

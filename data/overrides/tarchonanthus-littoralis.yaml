@@ -1,0 +1,13 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Toxicity mentioned
+pet_toxicity:
+  value: Unknown
+  src: pza
+  quote: The wood is said to be poisonous and capable of causing a septic sore on the skin
+notes:
+- 'Toxicity (PZA): the wood is only “said to be poisonous” and to cause septic sores on the skin; nothing about eating it, so Pet toxicity stays Unknown.'
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Plant in well-drained

@@ -1,0 +1,172 @@
+id: P1245
+botanical_name: Pachypodium succulentum
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/pachypodium-succulentum
+- https://redlist.sanbi.org/species.php?species=983-10
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2022/07/15.
+- 'Frost: PZA says it survives subzero winters but is “not suitable for cold, wet gardens”; keep it dry
+  in winter.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- flowering_months
+- water
+values:
+  botanical_name: Pachypodium succulentum
+  synonyms: ''
+  family: Apocynaceae
+  common_en: star-flower thick-foot; porcupine-kambroo
+  common_af: bergkambroo; bobbejaankambroo; bobbejaankos; ystervarkkambroo; ystervarkkos; dikvoet
+  common_other: Unknown
+  plant_type: Shrub, Succulent
+  leaf_habit: Unknown
+  provinces: Free State, Eastern Cape, Western Cape, Northern Cape
+  biomes: Grassland, Savanna, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 0.6
+  height_max: 1.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: White, Pink
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Pachypodium succulentum
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family APOCYNACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: star-flower thick-foot, porcupine-kambroo (Eng.); bergkambroo, bobbejaankambroo,
+      bobbejaankos, ystervarkkambroo, ystervarkkos, dikvoet (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Free State, Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Thukela Thornveld, Thukela Valley Bushveld, Agter-Sederberg Shrubland, Upper
+      Karoo Hardeveld, Drakensberg Foothill Moist Grassland, Algoa Sandstone Fynbos, Doubledrift Karroid
+      Thicket'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Pachypodium succulentum is a dwarf shrub, which grows 0.6 to 1 m tall, depending on the climate
+      and conditions of the area.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: A slow-growing shrublet characterized by its unusual thickened, underground, water-storing,
+      tuberous stem, which helps the plant to survive during drought peri…
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: It is best suited to sunny, warm, dry and rocky gardens, and in rockeries, and is suitable
+      for containers.
+  - src: pza
+    basis: stated
+    quote: It is best suited to sunny, warm, dry and rocky gardens, and in rockeries, and is suitable
+      for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  thorns:
+  - src: pza
+    basis: stated
+    quote: The leaves are borne towards the tips of the branches, among brownish spines, 10 mm to 20 mm
+      long.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  frost:
+  - src: pza
+    basis: stated
+    quote: it will survive subzero winter temperatures
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,170 @@
+id: P1276
+botanical_name: Senecio deltoideus
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/senecio-deltoideus
+- https://redlist.sanbi.org/species.php?species=3152-113
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Keep it out of direct sunlight and water regularly.”.'
+- 'Shape derived: “Senecio deltoideus is a soft-leaved perennial climbing herb with zigzag branching.”.'
+- 'Birds ''Insects'' derived: “Flowers produce copious nectar to attract insects.”.'
+- Red List assessment date 2005/06/30.
+- 'Sun: PlantZAfrica lists full sun but its growing advice says to keep it out of direct sunlight; both
+  are shown.'
+- 'Growth: PZA says both that it “grows slowly” and that mature plants grow vigorously and can take over
+  small spaces; Unknown is used.'
+derived_fields:
+- biomes
+- birds
+- shape
+- water
+values:
+  botanical_name: Senecio deltoideus
+  synonyms: ''
+  family: Asteraceae
+  common_en: zigzag canary creeper
+  common_af: sigsag-kanarieklimop
+  common_other: undenze (Xhosa)
+  plant_type: Climber, Shrub
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Climbing
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Screen
+  flower_colour: Yellow
+  flowering_months: May, Jun, Jul
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Senecio deltoideus
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: zigzag canary creeper (Eng.); sigsag-kanarieklimop (Afr.); undenze (isiXhosa)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Climber'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: In its native range the species is generally found in rocky areas within montane grassland,
+      ecotones between forest and grassland, riparian zones, and also alo…
+  - src: pza
+    basis: derived
+    quote: In its native range the species is generally found in rocky areas within montane grassland,
+      ecotones between forest and grassland, riparian zones, and also alo…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: stated
+    quote: Keep it out of direct sunlight and water regularly.
+  water:
+  - src: pza
+    basis: derived
+    quote: Keep it out of direct sunlight and water regularly.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  shape:
+  - src: pza
+    basis: derived
+    quote: Senecio deltoideus is a soft-leaved perennial climbing herb with zigzag branching.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Due to the vigorous growth of mature plants, it can get out of hand
+  hedge:
+  - &id003
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  hedge_type:
+  - *id003
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering time is in winter, from May to July.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Flowers produce copious nectar to attract insects.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

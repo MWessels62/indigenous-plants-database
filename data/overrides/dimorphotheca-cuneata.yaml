@@ -1,0 +1,14 @@
+# Batch 23: corrections made after reading each value against its source.
+height_max:
+  value: 1.5
+  src: pza
+  quote: In cultivation it can grow as tall as 1.5 m.
+  note: 'Height: about 1 m in the wild, up to 1.5 m in cultivation (PZA).'
+garden_height_max:
+  value: 1.5
+  src: pza
+  quote: In cultivation it can grow as tall as 1.5 m.
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: Dimorphotheca cuneata flourishes in well-drained

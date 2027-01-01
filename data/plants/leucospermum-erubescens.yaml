@@ -1,0 +1,154 @@
+id: P1219
+botanical_name: Leucospermum erubescens
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/leucospermum-erubescens
+- https://redlist.sanbi.org/species.php?species=795-24
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “It requires moderate watering and is water-wise when established.”.'
+- 'Shape derived: “Leucospermum erubescens is an upright shrub, 1-2 m tall, with a single main stem.”.'
+- Red List assessment date 2019/08/12.
+- 'Frost: moderately frost hardy, to about -4°C (PZA).'
+- 'Conservation: Rare, so buy only nursery-raised plants.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Leucospermum erubescens
+  synonyms: ''
+  family: Proteaceae
+  common_en: orange flame pincushion; Langeberg pincushion
+  common_af: oranjevlamspeldekussing
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Western Cape
+  biomes: Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Moderate
+  drought: High
+  water: Low
+  soil: Well-drained, Sandy
+  garden_height_max: Unknown
+  height_min: 1.0
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Rockery
+  flower_colour: Yellow, Orange, Red
+  flowering_months: Jan, Aug, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Leucospermum erubescens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: orange flame pincushion, Langeberg pincushion (Eng.); oranjevlamspeldekussing
+      (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: North Langeberg Sandstone Fynbos'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: stated
+    quote: It is moderately frost hardy and should survive in temperatures to -4 ºC
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: It requires moderate watering and is water-wise when established.
+  soil:
+  - src: pza
+    basis: stated
+    quote: Leucospermum erubescens needs a sunny position, in well-drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Leucospermum erubescens is an upright shrub, 1-2 m tall, with a single main stem.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: Leucospermum erubescens is an upright shrub, 1-2 m tall, with a single main stem.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Leucospermum erubescens is a lovely garden shrub, well suited to fynbos gardens and sunny rockeries.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering season is late winter, through spring into summer (August to January).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The brightly coloured, unscented flower heads are pollinated by nectar-feeding sugarbirds and
+      sunbirds - and both are seen visiting the flower heads at Kirsten…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

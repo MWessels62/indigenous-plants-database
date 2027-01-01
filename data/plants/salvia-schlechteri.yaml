@@ -1,0 +1,162 @@
+id: P1270
+botanical_name: Salvia schlechteri
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/salvia-schlechteri
+- https://redlist.sanbi.org/species.php?species=1685-56
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Birds ''Insects'' derived: “Bees and insects are attracted to salvia flowers.”.'
+- 'Maintenance derived: “The plants can be pruned back, almost to the ground, every year when they go
+  dormant.”.'
+- Red List assessment date 2006/05/12.
+- 'Water: PZA calls it water wise but also says it survives with regular watering in summer; Medium is
+  used.'
+derived_fields:
+- birds
+- flowering_months
+- maintenance
+- water
+values:
+  botanical_name: Salvia schlechteri
+  synonyms: ''
+  family: Lamiaceae
+  common_en: Xobo Valley sage
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Perennial
+  leaf_habit: Deciduous
+  provinces: Eastern Cape
+  biomes: Grassland, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 0.3
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Upright
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border
+  flower_colour: White, Purple
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Insects
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Data Deficient (DDD)
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Salvia schlechteri
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family LAMIACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Perennial'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Indian Ocean Coastal Belt'
+  - src: redlist
+    basis: stated
+    quote: Coastal grasslands.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: This sage will survive with regular watering in summer
+  soil:
+  - src: pza
+    basis: stated
+    quote: It requires well-drained
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: The Xobo Valley sage is a quick growing perennial, but has a semi-dormant period over winter.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Little is known about Salvia schlechteri , but with its unusual foliage and pale blue flowers,
+      it deserves a place amid a herbaceous border or summer display p…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: derived
+    quote: Bees and insects are attracted to salvia flowers.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: The plants can be pruned back, almost to the ground, every year when they go dormant.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Data Deficient (DDD)'
+  height_max:
+  - src: pza
+    basis: stated
+    quote: The erect stems, up to 300 mm
+  shape:
+  - src: pza
+    basis: stated
+    quote: The erect stems, up to 300 mm
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: every year when they go dormant
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Xobo Valley sage
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

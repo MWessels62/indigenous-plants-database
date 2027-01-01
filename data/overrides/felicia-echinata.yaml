@@ -1,0 +1,9 @@
+# Batch 23: corrections made after reading each value against its source.
+frost:
+  value: Tender
+  src: pza
+  quote: This plant can be considered tender to frost
+water:
+  value: Low
+  src: pza
+  quote: is well suited to the waterwise garden

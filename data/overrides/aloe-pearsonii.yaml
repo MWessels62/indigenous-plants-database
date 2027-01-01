@@ -1,0 +1,21 @@
+# Batch 25: corrections made after reading each value against its source.
+drop_notes:
+- Flowering months derived
+growth_rate:
+  value: Unknown
+  src: pza
+  quote: grows quickly and splits into three parts
+height_max:
+  value: 2.0
+  src: pza
+  quote: much-branched shrubs of up to x 2 m or more
+flowering_months:
+  value: Jan, Dec
+  src: pza
+  quote: is summer flowering (Dec.-Jan.)
+flowering_count:
+  value: 2
+  src: pza
+  quote: is summer flowering (Dec.-Jan.)
+notes:
+- 'Conservation: Critically Endangered, so buy only nursery-raised plants.'

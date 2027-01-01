@@ -1,0 +1,162 @@
+id: P1208
+botanical_name: Ledebouria davidsoniae
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/drimiopsis-davidsoniae
+- https://redlist.sanbi.org/species.php?species=3800-38
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2006/11/15.
+- 'Toxicity mentioned (not dog-specific): PlantZAfrica lists it as “Poisonous”.'
+- 'Cold (PZA): withstands cold winters if the soil is kept completely dry and the bulbs are dormant; frost
+  itself is not mentioned, so Frost stays Unknown.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- biomes
+- water
+values:
+  botanical_name: Ledebouria davidsoniae
+  synonyms: Drimiopsis davidsoniae
+  family: Hyacinthaceae
+  common_en: striped African hyacinth
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Mpumalanga
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 0.03
+  height_max: 0.05
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: White, Pink, Purple
+  flowering_months: Aug, Sep, Oct, Nov
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ledebouria davidsoniae
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Drimiopsis davidsoniae
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family HYACINTHACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: Dwarf, deciduous bulbous plants, 30–50 mm high, usually occurring as clusters of a few to numerous
+      plants, in small groups.
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: The striped African hyacinth occurs in Mpumalanga province in the Blyde River Nature Reserve,
+      it is known from three locations where it occurs in rock crevices…
+  - src: pza
+    basis: derived
+    quote: The striped African hyacinth occurs in Mpumalanga province in the Blyde River Nature Reserve,
+      it is known from three locations where it occurs in rock crevices…
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Dwarf, deciduous bulbous plants, 30–50 mm high, usually occurring as clusters of a few to numerous
+      plants, in small groups.
+  height_max:
+  - *id002
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Pink, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: A slender, erect flower spike, up to 70 mm high, is produced in early spring and summer (August
+      to November), usually in response to the summer rains.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Poisonous'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: they are best maintained in containers
+  common_en:
+  - src: pza
+    basis: stated
+    quote: striped African hyacinth
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

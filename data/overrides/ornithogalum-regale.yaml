@@ -1,0 +1,9 @@
+# Batch 24: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: in rich, well-drained soil in full sun or semi-shade
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: This species prefers well-drained

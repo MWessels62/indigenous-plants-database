@@ -1,0 +1,11 @@
+# Batch 24: corrections made after reading each value against its source.
+sun:
+  value: Full sun, Partial shade
+  src: pza
+  quote: Keep it out of direct sunlight and water regularly.
+  note: 'Sun: PlantZAfrica lists full sun but its growing advice says to keep it out of direct sunlight; both are shown.'
+growth_rate:
+  value: Unknown
+  src: pza
+  quote: Due to the vigorous growth of mature plants, it can get out of hand
+  note: 'Growth: PZA says both that it “grows slowly” and that mature plants grow vigorously and can take over small spaces; Unknown is used.'

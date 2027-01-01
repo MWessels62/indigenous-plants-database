@@ -1,0 +1,140 @@
+id: P1121
+botanical_name: Alberta magna
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/alberta-magna
+- https://redlist.sanbi.org/species.php?species=1454-1
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2022/08/05.
+- 'Cold (PZA): “it does not like dry heat and cold”; frost itself is not mentioned, so Frost stays Unknown.'
+- 'Conservation: Near Threatened, so buy only nursery-raised plants.'
+derived_fields: []
+values:
+  botanical_name: Alberta magna
+  synonyms: ''
+  family: Rubiaceae
+  common_en: Natal flame bush
+  common_af: Breekhout
+  common_other: iGibampondo (Zulu); umCumane (Zulu); uMabophe (Xhosa); isiQalaba (Xhosa)
+  plant_type: Tree
+  leaf_habit: Evergreen
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 13.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: Red
+  flowering_months: Feb, Mar, Apr, May, Jun
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Near Threatened
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Alberta magna
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family RUBIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Natal flame bush (Eng), Breekhout (Afr) uMabophe, isiQalaba (Xhosa), iGibampondo,
+      umCumane (Zulu)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: The crown of shiny, evergreen foliage makes a foil for the large sprays of brilliant red, tubular
+      flowers which form at the end of the branches in late summer/…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Midlands Mistbelt Grassland, Dry Coast Hinterland Grassland, Scarp Forest,
+      Pondoland-Ugu Sandstone Coastal Sourveld'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Alberta magna grows very well at the coast to altitudes of 1 800 m, and can form a medium-size
+      tree of 13 m high.
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Alberta magna is grown from seed and cuttings, but is not an easy tree to propagate, and even
+      under good conditions it is usually slow growing, but it does flo…
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The crown of shiny, evergreen foliage makes a foil for the large sprays of brilliant red, tubular
+      flowers which form at the end of the branches in late summer/…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Near Threatened'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

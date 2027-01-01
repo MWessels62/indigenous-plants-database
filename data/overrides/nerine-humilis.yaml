@@ -1,0 +1,19 @@
+# Batch 24: corrections made after reading each value against its source.
+height_min:
+  value: 0.15
+  src: pza
+  quote: Dwarf nerines are deciduous bulbs, 150-350 mm tall
+height_max:
+  value: 0.35
+  src: pza
+  quote: Dwarf nerines are deciduous bulbs, 150-350 mm tall
+frost:
+  value: Tender
+  src: pza
+  quote: where frost occurs plants are best grown in pots where they can be kept indoors
+sun:
+  value: Full sun, Partial shade, Shade
+  src: pza
+  quote: grown in sunny or partially shaded areas
+notes:
+- 'Growing (PZA): keep it dry in summer, its rest period, so grow it in a pot away from Joburg’s summer rain.'

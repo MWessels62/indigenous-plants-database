@@ -1,0 +1,9 @@
+# Batch 24: corrections made after reading each value against its source.
+height_min:
+  value: 3.0
+  src: pza
+  quote: Adult trees can attain a height of approximately 3–10 metres
+height_max:
+  value: 10.0
+  src: pza
+  quote: Adult trees can attain a height of approximately 3–10 metres

@@ -1,0 +1,10 @@
+# Batch 23: corrections made after reading each value against its source.
+frost:
+  value: Tender
+  src: pza
+  quote: and protection from frost
+  note: 'Frost: PZA says it needs protection from frost; on the Highveld it should be protected from severe frost.'
+height_max:
+  value: 6.0
+  src: pza
+  quote: occasionally reaching up to 5 or 6 m high

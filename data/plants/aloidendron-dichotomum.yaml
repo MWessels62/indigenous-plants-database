@@ -1,0 +1,172 @@
+id: P1135
+botanical_name: Aloidendron dichotomum
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/aloidendron-dichotomum
+- https://redlist.sanbi.org/species.php?species=15461-2
+- https://treesa.org/aloidendron-dichotomum/
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- 'Shape derived: “The crown is often densely rounded as a result of the repeatedly forked branches, hence
+  t…”.'
+- Red List assessment date 2022/04/08.
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- shape
+- water
+values:
+  botanical_name: Aloidendron dichotomum
+  synonyms: Aloe dichotoma
+  family: Asphodelaceae
+  common_en: quiver tree
+  common_af: kokerboom
+  common_other: Unknown
+  plant_type: Succulent, Tree
+  leaf_habit: Unknown
+  provinces: Western Cape, Northern Cape
+  biomes: Grassland, Succulent Karoo, Desert
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Sandy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 7.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container, Rockery
+  flower_colour: Yellow
+  flowering_months: Jun, Jul
+  flowering_count: 2
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar, Nesting
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloidendron dichotomum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Aloe dichotoma
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: quiver tree (Eng.); kokerboom (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Hantam Karoo, Umdaus Mountains Succulent Shrubland, Rooiberg Quartz Vygieveld,
+      Central Richtersveld Mountain Shrubland, Namaqualand Shale Shrubland, Namaqualand Klipkoppe Shrubland,
+      Northern Knersvlakte Vygieveld, Bushmanland Arid Grassland, Blouputs Karroid Thornveld, Lower Gariep
+      Broken Veld, Kahams Mountain Desert, Eastern Gariep Rocky Desert, Upper Gariep Alluvial Vegetation'
+  - src: redlist
+    basis: stated
+    quote: This species grows in both winter and summer rainfall climates, predominantly within the biomes
+      of Nama and Succulent Karoo. Plants typically grow in dense gro…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: Aloidendron dichotomum is an extremely tough tree that may reach an age of over 80 years and
+      a height of approximately 7 metres.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: The crown is often densely rounded as a result of the repeatedly forked branches, hence the
+      species name dichotoma .
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: A position in a hot and dry rock garden is best if one wants to grow this aloe in open ground.
+  - src: pza
+    basis: stated
+    quote: Alternatively, quiver trees can be grown in large containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The bright yellow flowers are borne from June to July.
+  birds:
+  - src: pza
+    basis: stated
+    quote: Sugar birds are drawn to these flowers in winter where they feed on the nectar
+  thorns:
+  - src: treesa
+    basis: stated
+    quote: The dense rounded crown has simple spear-shaped Leaves with an amplexicaul base and marginal
+      yellow spines.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

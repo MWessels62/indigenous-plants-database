@@ -1,0 +1,20 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- 'Height: sources'
+height_min:
+  value: 2.0
+  src: pza
+  quote: can reach up to 8m
+height_max:
+  value: 8.0
+  src: pza
+  quote: can reach up to 8m
+  note: 'Height: normally 2–4 m, only about 1 m in harsh places, and up to 8 m in ideal garden conditions (PZA).'
+garden_height_max:
+  value: 8.0
+  src: pza
+  quote: can reach up to 8m
+garden_uses:
+  value: Unknown
+  src: pza
+  quote: definitely deserves a place in the collector

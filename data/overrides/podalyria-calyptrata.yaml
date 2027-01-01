@@ -1,0 +1,27 @@
+# Batch 23: corrections made after reading each value against its source.
+drop_notes:
+- Water needs derived
+frost:
+  value: Hardy
+  src: pza
+  quote: it is considered to be frost hardy on the Highveld
+height_min:
+  value: 2.0
+  src: pza
+  quote: well-branched shrub of 2-3 m or a small tree of 4-5 m
+height_max:
+  value: 5.0
+  src: pza
+  quote: well-branched shrub of 2-3 m or a small tree of 4-5 m
+water:
+  value: Medium
+  src: pza
+  quote: in summer rainfall areas it must be watered well in autumn and winter
+hedge_type:
+  value: Informal, Screen
+  src: pza
+  quote: to provide an informal hedge or screen
+garden_uses:
+  value: Screen, Border, Feature, Container
+  src: pza
+  quote: It makes a handsome specimen plant

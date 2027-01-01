@@ -1,0 +1,166 @@
+id: P1133
+botanical_name: Aloe pluridens
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/aloe-pluridens
+- https://redlist.sanbi.org/species.php?species=2206-208
+notes:
+- 'Frost-tender: needs a sheltered spot or winter protection in Joburg.'
+- 'Highveld suitability (PZA): “On the Highveld it should be planted in semi-shade and protected from
+  severe frost.”.'
+- 'Other types per sources: Tree.'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2018/10/24.
+- 'Frost: PZA says it needs protection from frost; on the Highveld it should be protected from severe
+  frost.'
+derived_fields:
+- water
+values:
+  botanical_name: Aloe pluridens
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: French aloe
+  common_af: Fransaalwyn; garaa
+  common_other: Unknown
+  plant_type: Shrub, Succulent
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal, Eastern Cape
+  biomes: Savanna, Albany Thicket, Indian Ocean Coastal Belt
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Tender
+  drought: High
+  water: Low
+  soil: Sandy, Loamy, Adaptable
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature, Container
+  flower_colour: Orange, Red, Pink
+  flowering_months: May, Jun, Jul
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe pluridens
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: French aloe (Eng.), Fransaalwyn, garaa (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, KwaZulu-Natal'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Indian Ocean Coastal Belt, Savanna'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: stated
+    quote: and protection from frost
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: It is relatively easy to grow and tolerates a wide range of soils.
+  height_min:
+  - src: pza
+    basis: stated
+    quote: This is a tall, slender aloe, 2-3 m tall, occasionally reaching up to 5 or 6 m high.
+  height_max:
+  - src: pza
+    basis: stated
+    quote: occasionally reaching up to 5 or 6 m high
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  - src: pza
+    basis: stated
+    quote: It is well suited to coastal gardens and is suitable for containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red, Pink, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers in autumn and winter, from May to July.
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe pluridens flowers attract nectar-feeding birds, such as sunbirds, as well as honeybees.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: On the Highveld it should be planted in semi-shade and protected from severe frost.

@@ -54,7 +54,7 @@ species:
   - {name: Nerine gibsonii, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Ornithogalum regale, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Ledebouria zebrina, synonyms: [], redlist: null, subspecies_pages: true}
-  - {name: Ledebouria concolor, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ledebouria nitida, synonyms: [Ledebouria concolor], redlist: null, pza_page: Ledebouria concolor, subspecies_pages: true}
   - {name: Ledebouria crispa, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Ledebouria floribunda, synonyms: [], redlist: null, subspecies_pages: true}
   # Succulents
@@ -68,4 +68,4 @@ species:
   - {name: Curio crassulifolius, synonyms: [Senecio crassulifolius], redlist: null, subspecies_pages: true}
   - {name: Drosanthemum striatum, synonyms: [], redlist: null, subspecies_pages: true}
   - {name: Gasteria disticha, synonyms: [], redlist: null, subspecies_pages: true}
-  - {name: Sceletium tortuosum, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Mesembryanthemum tortuosum, synonyms: [Sceletium tortuosum], redlist: null, pza_page: Sceletium tortuosum, subspecies_pages: true}

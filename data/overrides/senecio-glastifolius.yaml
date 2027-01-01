@@ -1,0 +1,13 @@
+# Batch 24: corrections made after reading each value against its source.
+height_max:
+  value: 1.0
+  src: pza
+  quote: It is an upright perennial growing about 1 m tall
+water:
+  value: High
+  src: pza
+  quote: This water-loving habit has given it the common name waterdissel
+maintenance:
+  value: Medium
+  src: pza
+  quote: needs to be staked or pruned lightly while young

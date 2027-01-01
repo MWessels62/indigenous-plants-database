@@ -1,0 +1,156 @@
+id: P1119
+botanical_name: Agapanthus coddii
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/agapanthus-coddii
+- https://redlist.sanbi.org/species.php?species=481-7
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2004/09/03.
+- 'Frost: PZA says it is hardy to about -7 °C, but needs a thick mulch where it stays at -5 °C or lower
+  for long periods.'
+- 'Height: leaves 0.8–1 m, flower stalks up to 1.5 m (PZA).'
+- 'Conservation: Rare, so buy only nursery-raised plants.'
+derived_fields:
+- flowering_months
+values:
+  botanical_name: Agapanthus coddii
+  synonyms: ''
+  family: Agapanthaceae
+  common_en: Waterberg agapanthus; Codd's agapanthus
+  common_af: Waterberg-bloulelie
+  common_other: Unknown
+  plant_type: Bulb
+  leaf_habit: Deciduous
+  provinces: Limpopo
+  biomes: Grassland, Savanna
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: Unknown
+  water: High
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.8
+  height_max: 1.5
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Border, Container
+  flower_colour: Blue
+  flowering_months: Feb
+  flowering_count: 1
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Rare
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Agapanthus coddii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family AGAPANTHACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Waterberg agapanthus, Codd''s agapanthus (Eng.), Waterberg-bloulelie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Bulb'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It is deciduous, losing all its leaves in autumn, lying dormant during the winter months and
+      producing a new set of leaves in the spring.
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Waterberg Mountain Bushveld, Waterberg-Magaliesberg Summit Sourveld'
+  - src: redlist
+    basis: stated
+    quote: Montane grassland, found in permanently moist seepage areas below cliffs.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Agapanthus coddii is ideal for mass displays or as a backdrop to the herbaceous border.
+  - src: pza
+    basis: stated
+    quote: It is also suitable for pot cultivation although it is a bit big and it will require regular
+      supplementary feeding and a large tub.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Blue'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Rare'
+  frost:
+  - src: pza
+    basis: stated
+    quote: Agapanthus coddii is frost hardy
+  height_min:
+  - src: pza
+    basis: stated
+    quote: a dense umbel of bright blue flowers on a 1-1.5 m high stalk
+  height_max:
+  - src: pza
+    basis: stated
+    quote: a dense umbel of bright blue flowers on a 1-1.5 m high stalk
+  water:
+  - src: pza
+    basis: stated
+    quote: and plenty of water in summer
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

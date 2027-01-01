@@ -1,0 +1,9 @@
+# Batch 25: corrections made after reading each value against its source.
+height_max:
+  value: 0.7
+  src: pza
+  quote: 0.70 m high and 0.5 m in diameter
+water:
+  value: Medium
+  src: pza
+  quote: should also have a bit of moisture in the soil

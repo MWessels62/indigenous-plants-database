@@ -1,0 +1,188 @@
+id: P1157
+botanical_name: Cassine peragua
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/cassine-peragua
+- https://redlist.sanbi.org/genus.php?genus=1875
+- https://redlist.sanbi.org/species.php?species=1875-37
+- https://redlist.sanbi.org/species.php?species=1875-36
+- https://redlist.sanbi.org/species.php?species=1875-18
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
+- Biomes partly derived from habitat wording (Forest).
+- 'Shape derived: “An evergreen shrub or small to medium-sized tree with a rounded crown, usually 2-5
+  m tall…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+- 'Toxicity mentioned (not dog-specific): “The leaves are reported to be toxic and have caused deaths
+  in animals in trials.”.'
+- 'Height: usually 2–5 m, but up to 12–15 m as a tree; subsp. barbara stays at about 2 m (PZA).'
+derived_fields:
+- biomes
+- flowering_months
+- shape
+values:
+  botanical_name: Cassine peragua
+  synonyms: ''
+  family: Celastraceae
+  common_en: Cape saffron; bastard saffron; false saffron; bastard saffronwood
+  common_af: bastersaffraan; lepelhout
+  common_other: umKhukhuze (Zulu); umBofanyamogone (Zulu); iKhukhuzi (Xhosa)
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal, Eastern Cape, Western Cape, Northern Cape
+  biomes: Forest, Fynbos
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 15.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Rounded
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White
+  flowering_months: Feb, Mar, Apr, May, Jun, Jul, Aug
+  flowering_count: 7
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Cassine peragua
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family CELASTRACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Cape saffron, bastard saffron, false saffron, bastard saffronwood (Eng.); bastersaffraan,
+      lepelhout (Afr.); iKhukhuzi (Xhosa); umKhukhuze, umBofa…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: An evergreen shrub or small to medium-sized tree with a rounded crown, usually 2-5 m tall but
+      it can be a handsome well-branched tree up to 12-15 m in height w…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. affinis: Northern Cape, Western Cape'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. barbara: Western Cape'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. peragua: Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Blombos Strandveld, Overberg Dune Strandveld, Cape Flats Dune Strandveld,
+      Langebaan Dune Strandveld, Saldanha Limestone Strandveld, Saldanha Flats Strandveld, Saldanha Granite
+      Strandveld, Cape Winelands Shale Fynbos, Albertinia Sand Fynbos, Agulhas Sand Fynbos, Hangklip Sand
+      Fynbos, Cape Flats Sand Fynbos, Cape Seashore Vegetation, Hartenbos Dune Thicket'
+  - src: pza
+    basis: derived
+    quote: It grows in forest, forest margins and in kloofs, in dune scrub, coastal thickets, on dry rocky
+      areas, on mountain slopes, and along streams.
+  highveld_native:
+  - *id002
+  - *id003
+  - *id004
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: a handsome well-branched tree up to 12-15 m in height
+  height_max:
+  - src: pza
+    basis: stated
+    quote: a handsome well-branched tree up to 12-15 m in height
+  shape:
+  - src: pza
+    basis: derived
+    quote: An evergreen shrub or small to medium-sized tree with a rounded crown, usually 2-5 m tall but
+      it can be a handsome well-branched tree up to 12-15 m in height w…
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Cassine peragua is a quite slow-growing, but tough and wind-tolerant tree for small or large
+      gardens.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Late Summer, Autumn, Winter'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  birds:
+  - src: pza
+    basis: stated
+    quote: The fruits are eaten by birds.
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: The leaves are reported to be toxic and have caused deaths in animals in trials.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Cassine peragua L. subsp. affinis (Sond.) R.H.Archer: Least Concern; Cassine
+      peragua L. subsp. barbara (L.) R.H.Archer: Least Concern; Cassine peragua L. subsp. peragua: Least
+      Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

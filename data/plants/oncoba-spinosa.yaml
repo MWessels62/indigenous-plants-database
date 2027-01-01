@@ -1,0 +1,148 @@
+id: P1242
+botanical_name: Oncoba spinosa
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/oncoba-spinosa
+- https://redlist.sanbi.org/species.php?species=3656-2
+- https://treesa.org/oncoba-spinosa/
+notes:
+- 'Highveld suitability (PZA): “It can grow up to 500 mm per year in the Highveld region and even up to
+  1 m in areas with a high rainfall.”.'
+- Biomes derived from habitat wording.
+- 'Conservation: Red List status is for Oncoba spinosa Forssk. subsp. spinosa. Red List assessment date
+  2005/06/30.'
+derived_fields:
+- biomes
+values:
+  botanical_name: Oncoba spinosa
+  synonyms: ''
+  family: Salicaceae
+  common_en: snuff-box tree
+  common_af: snuifkalbassie
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Savanna, Forest
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: White, Yellow
+  flowering_months: Jan, Sep, Oct, Nov, Dec
+  flowering_count: 5
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Oncoba spinosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family SALICACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: snuff-box tree (Eng.); snuifkalbassie (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: It is found over a large range of altitudes, from bushveld areas to riverine fringe forest.
+  - src: pza
+    basis: derived
+    quote: It is found over a large range of altitudes, from bushveld areas to riverine fringe forest.
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: The snuff-box tree grows up to 5 m, but may sometimes reach a height of 8 m.
+  height_max:
+  - *id003
+  spread_min:
+  - src: pza
+    basis: stated
+    quote: It bears large (90 mm wide) showy, sweet-scented, white flowers with masses of yellow, overlapping
+      stamens in the centre.
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: It bears large (90 mm wide) showy, sweet-scented, white flowers
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: White, Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: It flowers from September to January.
+  thorns:
+  - src: pza
+    basis: stated
+    quote: This spiny shrub or small tree with pretty white flowers is known for the snuff boxes that
+      can be made from its hard-shelled fruit.
+  - src: treesa
+    basis: stated
+    quote: Single spines & lenticels are present.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: sentence
+  evidence:
+  - src: pza
+    basis: stated
+    quote: It can grow up to 500 mm per year in the Highveld region and even up to 1 m in areas with a
+      high rainfall.

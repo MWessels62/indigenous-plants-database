@@ -1,0 +1,127 @@
+id: P1227
+botanical_name: Macowania corymbosa
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/macowania-corymbosa
+notes:
+- 'Highveld suitability: Red List distribution not available, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Growing (PZA): not known in cultivation, so its garden uses are the author’s suggestion.'
+derived_fields: []
+values:
+  botanical_name: Macowania corymbosa
+  synonyms: ''
+  family: Asteraceae
+  common_en: Unknown
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: KwaZulu-Natal
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: Unknown
+  water: High
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 1.2
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Good
+  hedge_type: Screen
+  garden_uses: Border, Screen
+  flower_colour: Yellow
+  flowering_months: Jun, Jul, Aug
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Unknown
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Macowania corymbosa
+  family:
+  - src: pza
+    basis: stated
+    quote: 'Family: Asteraceae'
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  provinces:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'SA Distribution: KwaZulu-Natal'
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id002
+    src: pza
+    basis: stated
+    quote: Macowania corymbosa is a tall, single-stemmed shrub, growing up to about 1.2 m high and with
+      a tree-like shape; the slender main stem branching to form a ‘cano…
+  height_max:
+  - *id002
+  hedge:
+  - &id003
+    src: pza
+    basis: mapped
+    quote: 'Special feature: Hedge/screen'
+  - &id004
+    src: pza
+    basis: stated
+    quote: Although M. corymbosa has not (to my knowledge) been cultivated, it would make an attractive
+      taller hedge or shrubby border plant in wetter sites in all garden…
+  hedge_type:
+  - *id003
+  - *id004
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: it would make an attractive taller hedge or shrubby border plant
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The main flowering period is in winter (June–August).
+  water:
+  - src: pza
+    basis: stated
+    quote: clearly requires a moist habitat with a high water table
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

@@ -1,0 +1,155 @@
+id: P1264
+botanical_name: Protea rubropilosa
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/protea-rubropilosa
+- https://redlist.sanbi.org/species.php?species=799-125
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Shape derived: “Cultivated plants have a spreading, rounded shape with foliage touching the ground.”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2019/06/12.
+- 'Height: normally 2–4 m, only about 1 m in harsh places, and up to 8 m in ideal garden conditions (PZA).'
+derived_fields:
+- flowering_months
+- shape
+values:
+  botanical_name: Protea rubropilosa
+  synonyms: ''
+  family: Proteaceae
+  common_en: transvaal sugarbush; transvaal mountain protea; red velvet protea; escarpment protea
+  common_af: transvaalbergsuikerbos
+  common_other: segwapi (Sotho)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga
+  biomes: Grassland, Fynbos
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy
+  garden_height_max: 8.0
+  height_min: 2.0
+  height_max: 8.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Slow
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Unknown
+  flower_colour: Pink, Brown
+  flowering_months: Sep, Oct, Nov, Dec
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Protea rubropilosa
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family PROTEACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: transvaal sugarbush, transvaal mountain protea, red velvet protea, escarpment
+      protea (Eng.); transvaalbergsuikerbos (Afr.); segwapi (Sotho)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Limpopo, Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Long Tom Pass Montane Grassland, Strydpoort Summit Sourveld, Northern Escarpment
+      Afromontane Fynbos, Northern Escarpment Quartzite Sourveld'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - src: pza
+    basis: stated
+    quote: can reach up to 8m
+  height_max:
+  - src: pza
+    basis: stated
+    quote: can reach up to 8m
+  shape:
+  - src: pza
+    basis: derived
+    quote: Cultivated plants have a spreading, rounded shape with foliage touching the ground.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: P. rubropilosa is a slow grower but in protea terms is long-lived, surviving upwards of 60
+      years.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: definitely deserves a place in the collector
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Brown, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  garden_height_max:
+  - src: pza
+    basis: stated
+    quote: can reach up to 8m
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

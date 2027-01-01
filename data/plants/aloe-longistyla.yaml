@@ -1,0 +1,152 @@
+id: P1128
+botanical_name: Aloe longistyla
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/aloe-longistyla
+- https://redlist.sanbi.org/species.php?species=2206-150
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Drought tolerance High: Special feature: Drought resistant”.'
+- Red List assessment date 2019/06/11.
+- 'Growing (PZA): “so difficult to grow, it is hardly recommended for cultivation”.'
+derived_fields:
+- water
+values:
+  botanical_name: Aloe longistyla
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Karoo aloe
+  common_af: ramenas; Karoo-aalwyn
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Eastern Cape, Western Cape
+  biomes: Grassland, Fynbos, Succulent Karoo
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Low
+  soil: Clay
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Unknown
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Red
+  flowering_months: Jul, Aug
+  flowering_count: 2
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Y
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe longistyla
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Karoo aloe (Eng.); ramenas, Karoo-aalwyn (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Prince Albert Succulent Karoo, Eastern Little Karoo, Eastern Upper Karoo,
+      Eastern Lower Karoo, Gamka Karoo, Karoo Escarpment Grassland, Kouga Grassy Sandstone Fynbos, North
+      Swartberg Sandstone Fynbos, Oudshoorn Karroid Thicket, Fish Valley Thicket'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: 'Drought tolerance High: Special feature: Drought resistant'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: Artificially, a smallish rock garden that provides some shelter to A. longistyla provides the
+      best growing conditions but only if it is in its natural environm…
+  - src: pza
+    basis: stated
+    quote: There is no doubt that A. longistyla would make a very attractive plant for gardens and containers
+      but, as this species is so difficult to grow, it is hardly r…
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Red'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Up to 50 pale salmon-pink to coral-red flowers are borne on these plants in the winter from
+      July to August.
+  pollinators:
+  - src: pza
+    basis: stated
+    quote: Aloe longistyla produces nectar and is pollinated by sugar birds as well as winged and crawling
+      insects such as ants which are small enough to enter the flower…
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe longistyla produces nectar and is pollinated by sugar birds as well as winged and crawling
+      insects such as ants which are small enough to enter the flower…
+  thorns:
+  - src: pza
+    basis: stated
+    quote: There are firm white spines of up to 4 mm long on both surfaces, and rows of these spines can
+      also be seen along the leaf margins.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

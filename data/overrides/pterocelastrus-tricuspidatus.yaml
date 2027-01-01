@@ -1,0 +1,10 @@
+# Batch 23: corrections made after reading each value against its source.
+leaf_habit:
+  value: Evergreen
+  src: pza
+  quote: widely distributed, evergreen bush or tree
+height_max:
+  value: 20.0
+  src: pza
+  quote: In forests it may reach 20m with a straight trunk
+  note: 'Height: up to 20 m in forest; often a low spreading tree or dense bush in the open (PZA).'

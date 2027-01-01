@@ -1,0 +1,176 @@
+id: P1274
+botanical_name: Searsia glauca
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/searsia-glauca
+- https://redlist.sanbi.org/species.php?species=5522-43
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Water needs derived: “Very well adapted to harsh coastal conditions and so can tolerate poor soil and
+  salty con…”.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Maintenance derived: “Fast-growing, low maintenance shrub that does best in full sun.”.'
+- Red List assessment date 2018/11/06.
+derived_fields:
+- flowering_months
+- maintenance
+- water
+values:
+  botanical_name: Searsia glauca
+  synonyms: ''
+  family: Anacardiaceae
+  common_en: blue kunibush
+  common_af: bloukoeniebos
+  common_other: Unknown
+  plant_type: Shrub, Tree
+  leaf_habit: Evergreen
+  provinces: Eastern Cape, Western Cape
+  biomes: Fynbos, Succulent Karoo, Albany Thicket
+  highveld_native: N
+  sun: Full sun
+  frost: Hardy
+  drought: High
+  water: Low
+  soil: Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 4.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Formal
+  garden_uses: Unknown
+  flower_colour: White, Green
+  flowering_months: Jan, Feb, Sep, Oct, Nov, Dec
+  flowering_count: 6
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Fruit
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Low
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Searsia glauca
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ANACARDIACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: blue kunibush (Engl.); bloukoeniebos (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: This is an evergreen, densely branched shrub 2–3 m tall, sometimes a small, multi-stemmed tree
+      up to 4 m tall, with branches that are characteristically angula…
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Eastern Cape, Western Cape'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Albany Thicket, Fynbos, Succulent Karoo'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: Very well adapted to harsh coastal conditions and so can tolerate poor soil and salty conditions,
+      while still thrive as it is wind and drought resistant Suitab…
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: derived
+    quote: Very well adapted to harsh coastal conditions and so can tolerate poor soil and salty conditions,
+      while still thrive as it is wind and drought resistant Suitab…
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: This is an evergreen, densely branched shrub 2–3 m tall, sometimes a small, multi-stemmed tree
+      up to 4 m tall, with branches that are characteristically angula…
+  height_max:
+  - *id003
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Fast-growing, low maintenance shrub that does best in full sun.
+  hedge:
+  - &id004
+    src: pza
+    basis: stated
+    quote: Blue kunibush tends to grow straggly and needs light pruning to keep it shaped well; it can
+      also be shaped to form a small tree and can be clipped into a hedge.
+  hedge_type:
+  - *id004
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Green, White'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring, Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Searsia glauca is a sprawling, wind resistant shrub or small tree, that is perfect in harsh
+      coastal conditions, with berries that attract pollinators and birds.
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Fast-growing, low maintenance shrub that does best in full sun.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

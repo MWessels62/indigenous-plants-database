@@ -1,0 +1,13 @@
+# Batch 24: corrections made after reading each value against its source.
+height_max:
+  value: 1.2
+  src: pza
+  quote: is an erect, branched shrub, up to 1.2 m
+sun:
+  value: Full sun
+  src: pza
+  quote: ideal for those sunny and slightly drier spots in the garden
+soil:
+  value: Well-drained, Sandy, Loamy
+  src: pza
+  quote: winter rainfall region of southern Africa in full sun and well-drained sandy

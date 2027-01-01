@@ -1,0 +1,13 @@
+# Batch 23: corrections made after reading each value against its source.
+garden_height_max:
+  value: 4.0
+  src: pza
+  quote: usually only reaching 3–4 m high
+growth_rate:
+  value: Fast
+  src: pza
+  quote: grows very fast following the seedling stage
+nursery:
+  value: Rare
+  src: pza
+  quote: This species is very rarely seen in gardens or made available in nurseries

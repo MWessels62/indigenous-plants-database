@@ -1,0 +1,149 @@
+id: P1292
+botanical_name: Ursinia cakilefolia
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/ursinia-cakilefolia
+- https://redlist.sanbi.org/species.php?species=3084-16
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Red List assessment date 2005/06/30.
+- 'Life cycle (PZA): an annual that lives about six months.'
+- 'Cold (PZA): should be frost hardy to zone 9, but where frost occurs sow after the last frost; Frost
+  stays Unknown.'
+derived_fields: []
+values:
+  botanical_name: Ursinia cakilefolia
+  synonyms: ''
+  family: Asteraceae
+  common_en: glossy-eyed parachute daisy; sandveld paraseed
+  common_af: glansoogbergmargriet; bergmargriet
+  common_other: Unknown
+  plant_type: Groundcover
+  leaf_habit: Unknown
+  provinces: Western Cape, Northern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Medium
+  soil: Well-drained, Sandy, Loamy
+  garden_height_max: Unknown
+  height_min: 0.25
+  height_max: 0.45
+  spread_min: Unknown
+  spread_max: 0.35
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container, Rockery
+  flower_colour: Yellow, Orange
+  flowering_months: Jul, Aug, Sep, Oct
+  flowering_count: 4
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Ursinia cakilefolia
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: glossy-eyed parachute daisy, sandveld paraseed (Eng.), glansoogbergmargriet,
+      bergmargriet (Afr.)'
+  common_af:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Ground Cover'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Northern Cape, Western Cape'
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: stated
+    quote: The ursinias must be planted in full sun and in well-drained
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: The plants are single-stemmed but bushy, branching at the base and reaching 250-450 mm in height
+      and 350 mm across.
+  height_max:
+  - *id003
+  spread_min:
+  - &id004
+    src: pza
+    basis: stated
+    quote: The plants are single-stemmed but bushy, branching at the base and reaching 250-450 mm in height
+      and 350 mm across.
+  spread_max:
+  - *id004
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Their strategy is therefore to grow fast and set seed while they can, and to survive the inhospitable
+      part of the year as dormant seeds.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: This species is an excellent garden ornamental suited to annual beds or various sizes, rockeries
+      and containers.
+  - src: pza
+    basis: stated
+    quote: This species is an excellent garden ornamental suited to annual beds or various sizes, rockeries
+      and containers.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Yellow, Orange'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: Flowering is from midwinter to late spring (July to October).
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feeds honeybees'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  water:
+  - src: pza
+    basis: stated
+    quote: The beds are watered regularly to keep the soil moist.
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

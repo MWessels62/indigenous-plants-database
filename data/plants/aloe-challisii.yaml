@@ -1,0 +1,145 @@
+id: P1124
+botanical_name: Aloe challisii
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/aloe-challisii
+- https://redlist.sanbi.org/species.php?species=2206-793
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes partly derived from habitat wording (Forest).
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- Red List assessment date 2018/10/09.
+- 'Growing (PZA): cool, moist conditions in summer and dry winters, in sandy acid soil that drains very
+  well.'
+- 'Conservation: Vulnerable, so buy only nursery-raised plants.'
+derived_fields:
+- biomes
+- flowering_months
+values:
+  botanical_name: Aloe challisii
+  synonyms: ''
+  family: Asphodelaceae
+  common_en: Steenkampsberg cliff aloe
+  common_af: Unknown
+  common_other: Unknown
+  plant_type: Succulent
+  leaf_habit: Unknown
+  provinces: Mpumalanga
+  biomes: Grassland, Forest
+  highveld_native: N
+  sun: Full sun, Partial shade, Shade
+  frost: Hardy
+  drought: Unknown
+  water: Unknown
+  soil: Loamy
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: Unknown
+  spread_min: Unknown
+  spread_max: 0.2
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Container
+  flower_colour: Orange
+  flowering_months: Sep, Oct, Nov
+  flowering_count: 3
+  pollinators: Unknown
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Nectar
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Vulnerable
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Aloe challisii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASPHODELACEAE
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Succulent'
+  provinces:
+  - &id001
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: Mpumalanga'
+  biomes:
+  - src: redlist
+    basis: stated
+    quote: 'Major habitats: Steenkampsberg Montane Grassland'
+  - src: pza
+    basis: derived
+    quote: Vegetation of the region includes Afromontane grassland and forest in the kloofs.
+  highveld_native:
+  - *id001
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Shade'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  frost:
+  - src: pza
+    basis: mapped
+    quote: It is frost resistant and fairly pest-free, but will rapidly rot if there is insufficient drainage.
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Aloe challisii is a fast-growing dwarf succulent with fleshy roots and subterranean suckers,
+      forming small, dense groups up to 200 mm in diameter.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: It is easily grown from cuttings and thrives as a pot plant.
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Orange'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Spring'
+  birds:
+  - src: pza
+    basis: stated
+    quote: Aloe challisii is pollinated by sunbirds.
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Vulnerable'
+  spread_max:
+  - src: pza
+    basis: stated
+    quote: dense groups up to 200 mm in diameter
+  common_en:
+  - src: pza
+    basis: stated
+    quote: Steenkampsberg cliff aloe
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

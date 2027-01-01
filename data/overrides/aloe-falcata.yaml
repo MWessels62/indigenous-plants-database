@@ -1,0 +1,13 @@
+# Batch 24: corrections made after reading each value against its source.
+garden_uses:
+  value: Feature
+  src: pza
+  quote: planted into a small, 9 cm plastic pots
+shape:
+  value: Clumping
+  src: pza
+  quote: forms a dense, compact clump
+common_en:
+  value: Vanrhynsdorp aloe
+  src: pza
+  quote: Vanrhynsdorp aloe

@@ -1,0 +1,23 @@
+# Batch 24: corrections made after reading each value against its source.
+drop_notes:
+- Shape derived
+height_max:
+  value: 0.8
+  src: pza
+  quote: Plants can grow up to 0.8 m
+frost:
+  value: Tender
+  src: pza
+  quote: They need to be protected from frost
+garden_uses:
+  value: Groundcover
+  src: pza
+  quote: They perform very well in shade, mostly as groundcovers
+sun:
+  value: Full sun, Partial shade, Shade
+  src: pza
+  quote: They perform very well in shade, mostly as groundcovers
+shape:
+  value: Spreading
+  src: pza
+  quote: they normally scramble or creep sideways

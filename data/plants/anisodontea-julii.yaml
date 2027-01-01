@@ -1,0 +1,180 @@
+id: P1139
+botanical_name: Anisodontea julii
+confidence: Low
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/anisodontea-julii
+- https://redlist.sanbi.org/genus.php?genus=2598
+- https://redlist.sanbi.org/species.php?species=2598-10
+- https://redlist.sanbi.org/species.php?species=2598-11
+- https://redlist.sanbi.org/species.php?species=2598-12
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- 'Provinces: Red List pages of all 3 subspecies/varieties combined; none in Gauteng.'
+- Flowering months derived from PZA seasons (Sep–Nov spring, Dec–Feb summer, Mar–May autumn, Jun–Aug winter).
+- 'Conservation: assessed only below species level; all listed taxa share this status (3 taxa).'
+- 'Cold (PZA): in the wild it is “protected from fire and the worst frosts” by boulders; frost tolerance
+  in gardens is not stated.'
+- 'Roots (PZA): plants spread by producing suckers.'
+derived_fields:
+- flowering_months
+values:
+  botanical_name: Anisodontea julii
+  synonyms: ''
+  family: Malvaceae
+  common_en: Drakensberg mallow; mountain mallow; African mallow
+  common_af: bergroos
+  common_other: letjeane-la-noka (Sotho); llefeta (Sotho)
+  plant_type: Shrub
+  leaf_habit: Unknown
+  provinces: Free State, KwaZulu-Natal, Eastern Cape
+  biomes: Unknown
+  highveld_native: N
+  sun: Full sun
+  frost: Unknown
+  drought: Unknown
+  water: Unknown
+  soil: Sandy, Loamy, Clay, Adaptable
+  garden_height_max: Unknown
+  height_min: Unknown
+  height_max: 2.0
+  spread_min: Unknown
+  spread_max: 1.0
+  shape: Unknown
+  growth_rate: Fast
+  hedge: Good
+  hedge_type: Informal, Screen
+  garden_uses: Screen, Border
+  flower_colour: Pink, Purple
+  flowering_months: Jan, Feb, Dec
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Unknown
+  butterfly_species: ''
+  birds: Unknown
+  pet_toxicity: Unknown
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Unknown
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Anisodontea julii
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family MALVACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: Drakensberg mallow, mountain mallow, African mallow (Eng.); bergroos (Afr.);
+      letjeane-la-noka, llefeta (SS)'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  leaf_habit:
+  - src: pza
+    basis: stated
+    quote: It occurs in evergreen scrub
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'subsp. julii: Eastern Cape, Free State, KwaZulu-Natal'
+  - &id003
+    src: redlist
+    basis: stated
+    quote: 'subsp. pannosa: KwaZulu-Natal'
+  - &id004
+    src: redlist
+    basis: stated
+    quote: 'subsp. prostrata: Eastern Cape, Free State, KwaZulu-Natal'
+  highveld_native:
+  - *id002
+  - *id003
+  - *id004
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  - src: pza
+    basis: stated
+    quote: Plant in full sun in any soil, but for better results add compost and irrigate occasionally.
+  height_min:
+  - &id005
+    src: pza
+    basis: stated
+    quote: Anisodontea julii has an airy growth habit forming a sparse shrub of about 2 x 1 m, with very
+      hairy stems towards the base.
+  height_max:
+  - *id005
+  spread_min:
+  - &id006
+    src: pza
+    basis: stated
+    quote: Anisodontea julii has an airy growth habit forming a sparse shrub of about 2 x 1 m, with very
+      hairy stems towards the base.
+  spread_max:
+  - *id006
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: Anisodontea julii makes an excellent fast-growing flowering screen or hedge.
+  garden_uses:
+  - src: pza
+    basis: stated
+    quote: makes an excellent fast-growing flowering screen or hedge
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, Pink'
+  flowering_months:
+  - src: pza
+    basis: derived
+    quote: 'Flowering season: Early Summer, Late Summer'
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Genus listing: Anisodontea julii (Burch. ex DC.) Bates subsp. julii: Least Concern; Anisodontea
+      julii (Burch. ex DC.) Bates subsp. pannosa (Bolus) Bates: Least Concern; Anisodontea julii (Burch.
+      ex DC.) Bates subsp. prostrata (E.Mey. ex Turcz.) Bates: Least Concern'
+  hedge:
+  - src: pza
+    basis: stated
+    quote: makes an excellent fast-growing flowering screen or hedge
+  hedge_type:
+  - src: pza
+    basis: stated
+    quote: makes an excellent fast-growing flowering screen or hedge
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'

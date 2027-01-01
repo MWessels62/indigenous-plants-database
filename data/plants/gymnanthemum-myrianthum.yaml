@@ -1,0 +1,198 @@
+id: P1196
+botanical_name: Gymnanthemum myrianthum
+confidence: Medium
+last_updated: '2027-01-01'
+source_urls:
+- https://pza.sanbi.org/gymnanthemum-myrianthum
+- https://redlist.sanbi.org/species.php?species=15263-23
+notes:
+- 'Highveld suitability: not native to Gauteng per the Red List, and no source checked says how it performs
+  in Gauteng; PlantZAfrica lists it for Zone 4 (summer rainfall Karoo and Highveld, frost in winter).
+  Not found in the Gauteng nursery catalogue checked (Random Harvest).'
+- Biomes derived from habitat wording.
+- 'Shape derived: “A soft-wooded tree or a large spreading shrub, 2–6 m tall, with robust, angular, upright
+  …”.'
+- 'Maintenance derived: “Plants are best pruned back by a third each year after flowering and seeding,
+  to encourag…”.'
+- Red List assessment date 2005/06/30.
+- 'Toxicity mentioned (not dog-specific): “…although the leaves are poisonous to stock.”.'
+- 'Water: PZA says moderate to low once established; the more demanding value, Medium, is used.'
+derived_fields:
+- biomes
+- maintenance
+- shape
+- water
+values:
+  botanical_name: Gymnanthemum myrianthum
+  synonyms: Vernonia myriantha
+  family: Asteraceae
+  common_en: blue bitter-tea; eared bitter-tea; blue vernonia; eared vernonia; poison tree-vernonia; wild
+    lilac
+  common_af: bloubittertee; bosbloutee
+  common_other: uhluhlunga (Zulu); umhlungahlunga (Zulu); linyatselo (Siswati)
+  plant_type: Shrub, Tree
+  leaf_habit: Unknown
+  provinces: Limpopo, Mpumalanga, KwaZulu-Natal
+  biomes: Forest
+  highveld_native: N
+  sun: Full sun, Partial shade
+  frost: Unknown
+  drought: High
+  water: Medium
+  soil: Sandy, Loamy, Clay
+  garden_height_max: Unknown
+  height_min: 2.0
+  height_max: 6.0
+  spread_min: Unknown
+  spread_max: Unknown
+  shape: Spreading
+  growth_rate: Fast
+  hedge: Unknown
+  hedge_type: Unknown
+  garden_uses: Feature
+  flower_colour: White, Purple
+  flowering_months: Jun, Jul, Aug
+  flowering_count: 3
+  pollinators: Y
+  butterfly_host: Y
+  butterfly_species: Charaxes species
+  birds: Unknown
+  pet_toxicity: Poisonous – dogs not confirmed
+  thorns: Unknown
+  invasive_roots: Unknown
+  maintenance: Medium
+  nursery: Unknown
+  conservation: Least Concern
+evidence:
+  botanical_name:
+  - src: batch
+    basis: stated
+    quote: Gymnanthemum myrianthum
+  synonyms:
+  - src: batch
+    basis: stated
+    quote: Vernonia myriantha
+  family:
+  - src: redlist
+    basis: stated
+    quote: Family ASTERACEAE
+  common_en:
+  - &id001
+    src: pza
+    basis: stated
+    quote: 'Common names: blue bitter-tea, eared bitter-tea, blue vernonia, eared vernonia, poison tree-vernonia,
+      wild lilac (Eng.); bloubittertee, bosbloutee (Afr.); uhlu…'
+  common_af:
+  - *id001
+  common_other:
+  - *id001
+  plant_type:
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Shrub'
+  - src: pza
+    basis: stated
+    quote: 'Plant Type: Tree'
+  provinces:
+  - &id002
+    src: redlist
+    basis: stated
+    quote: 'Provincial distribution: KwaZulu-Natal, Limpopo, Mpumalanga'
+  biomes:
+  - src: pza
+    basis: derived
+    quote: Gymnanthemum myrianthum occurs naturally in South Africa, where it is found in riverine vegetation,
+      on forest margins and bushy places in KwaZulu-Natal, Limpop…
+  highveld_native:
+  - *id002
+  sun:
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Full Sun'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Morning Sun (Semi Shade)'
+  - src: pza
+    basis: mapped
+    quote: 'Aspect: Afternoon Sun (Semi Shade)'
+  drought:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Drought resistant'
+  water:
+  - src: pza
+    basis: stated
+    quote: it grows well with moderate to low watering in summer
+  soil:
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Sandy'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Clay'
+  - src: pza
+    basis: mapped
+    quote: 'Soil type: Loam'
+  height_min:
+  - &id003
+    src: pza
+    basis: stated
+    quote: A soft-wooded tree or a large spreading shrub, 2–6 m tall, with robust, angular, upright stems,
+      that all arise from the base of the plant, sparsely branched.
+  height_max:
+  - *id003
+  shape:
+  - src: pza
+    basis: derived
+    quote: A soft-wooded tree or a large spreading shrub, 2–6 m tall, with robust, angular, upright stems,
+      that all arise from the base of the plant, sparsely branched.
+  growth_rate:
+  - src: pza
+    basis: stated
+    quote: It is relatively fast growing and, it doesn’t take long before it flowers.
+  garden_uses:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Feature plant'
+  flower_colour:
+  - src: pza
+    basis: stated
+    quote: 'Flower colour: Purple, White, Mauve/Lilac'
+  flowering_months:
+  - src: pza
+    basis: stated
+    quote: The ‘flowers’, as with all the members of the daisy family, are actually flower heads composed
+      of many tiny florets, clustered together in a dome-shaped inflor…
+  pollinators:
+  - src: pza
+    basis: mapped
+    quote: 'Special feature: Attracts butterflies'
+  pet_toxicity:
+  - src: pza
+    basis: mapped
+    quote: Gymnanthemum myrianthum flower heads are visited by butterflies, beetles and bees, and Charaxes
+      butterflies breed on them, although the leaves are poisonous to…
+  maintenance:
+  - src: pza
+    basis: derived
+    quote: Plants are best pruned back by a third each year after flowering and seeding, to encourage
+      a more compact shape, but at Kirstenbosch we just leave the plants t…
+  conservation:
+  - src: redlist
+    basis: stated
+    quote: 'Status and Criteria: Least Concern'
+  butterfly_host:
+  - src: pza
+    basis: stated
+    quote: Charaxes butterflies breed on them
+  butterfly_species:
+  - src: pza
+    basis: stated
+    quote: Charaxes butterflies breed on them
+inclusion:
+  qualifies: true
+  basis: zone4
+  evidence:
+  - src: pza
+    basis: stated
+    quote: 'Horticultural zones: Zone 4 Summer rainfall Karoo and Highveld, Frost in winter'
