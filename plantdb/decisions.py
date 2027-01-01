@@ -605,8 +605,9 @@ DECISIONS: list[Decision] = [
              "out: Plumbago zeylanica (a naturalised exotic per the Red List and "
              "PlantZAfrica) and Coleus tenuicaulis (native to Angola). Since "
              "2027-01-01 the quality check scans every plant's sources for such "
-             "wording. Gomphocarpus physocarpus is kept for now because its sources "
-             "disagree (see its Notes).",
+             "wording. Gomphocarpus physocarpus is kept by the owner's decision "
+             "(2027-01-01): PlantZAfrica calls it an introduced weed, but the Red "
+             "List includes it in the South African flora.",
              "All", "Owner – review", "Agreed", "2026-12-29"),
     Decision("W24", "Field rules",
              "Batch 5 reading rules: \"not frost-hardy\" and \"needs protection "
