@@ -1,0 +1,20 @@
+# Batch 27. Approved by the owner 2027-01-02: the 11 recommended plants in docs/zone4-shortlist.md.
+# Source of names: PlantZAfrica's list for horticultural Zone 4 (summer rainfall Karoo and Highveld,
+# frost in winter). The other names on that shortlist are left out for now.
+# Native status, names and all values are checked against each plant's page (S08, W23).
+# ON HOLD 2027-01-02, NOT in the Sheet: PlantZAfrica refused a request (HTTP 403) at Euphorbia globosa, so
+# the run was stopped. Still to fetch: the PlantZAfrica pages of Euphorbia globosa and Ledebouria purpurea,
+# and the Red List entries of all but Encephalartos lehmannii and E. friderici-guilielmi.
+batch: batch-27
+species:
+  - {name: Albuca deaconii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Albuca heydenrychii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Chlorophytum capense, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Cordylogyne globosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos friderici-guilielmi, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos inopinus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos lehmannii, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos natalensis, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Encephalartos trispinosus, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Euphorbia globosa, synonyms: [], redlist: null, subspecies_pages: true}
+  - {name: Ledebouria purpurea, synonyms: [], redlist: null, subspecies_pages: true}
